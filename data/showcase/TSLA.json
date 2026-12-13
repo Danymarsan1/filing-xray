@@ -1,0 +1,2745 @@
+{
+  "ticker": "TSLA",
+  "company_name": "Tesla, Inc.",
+  "cik": "0001318605",
+  "generated_at": "2026-12-13T15:26:36.096225+00:00",
+  "corpus_stats": {
+    "num_filings": 12,
+    "year_start": 2016,
+    "year_end": 2026,
+    "total_chars": 5048456,
+    "est_tokens": 1069581,
+    "forms_breakdown": {
+      "10-K": 10,
+      "10-Q": 2
+    }
+  },
+  "filings": [
+    {
+      "doc_id": "TSLA_10-K_2017-03-01",
+      "form": "10-K",
+      "year": 2016,
+      "filing_date": "2017-03-01",
+      "report_date": "2016-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459017003118/tsla-10k_20161231.htm",
+      "chars": 553701,
+      "est_tokens": 117309,
+      "ticker": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "period_label": "FY2016"
+    },
+    {
+      "doc_id": "TSLA_10-K_2018-02-23",
+      "form": "10-K",
+      "year": 2017,
+      "filing_date": "2018-02-23",
+      "report_date": "2017-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459018002956/tsla-10k_20171231.htm",
+      "chars": 536906,
+      "est_tokens": 113751,
+      "ticker": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "period_label": "FY2017"
+    },
+    {
+      "doc_id": "TSLA_10-K_2019-02-19",
+      "form": "10-K",
+      "year": 2018,
+      "filing_date": "2019-02-19",
+      "report_date": "2018-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/tsla-10k_20181231.htm",
+      "chars": 606505,
+      "est_tokens": 128496,
+      "ticker": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "period_label": "FY2018"
+    },
+    {
+      "doc_id": "TSLA_10-K_2020-02-13",
+      "form": "10-K",
+      "year": 2019,
+      "filing_date": "2020-02-13",
+      "report_date": "2019-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459020004475/tsla-10k_20191231.htm",
+      "chars": 541503,
+      "est_tokens": 114725,
+      "ticker": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "period_label": "FY2019"
+    },
+    {
+      "doc_id": "TSLA_10-K_2021-02-08",
+      "form": "10-K",
+      "year": 2020,
+      "filing_date": "2021-02-08",
+      "report_date": "2020-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/tsla-10k_20201231.htm",
+      "chars": 516307,
+      "est_tokens": 109387,
+      "ticker": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "period_label": "FY2020"
+    },
+    {
+      "doc_id": "TSLA_10-K_2022-02-07",
+      "form": "10-K",
+      "year": 2021,
+      "filing_date": "2022-02-07",
+      "report_date": "2021-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm",
+      "chars": 451671,
+      "est_tokens": 95693,
+      "ticker": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "period_label": "FY2021"
+    },
+    {
+      "doc_id": "TSLA_10-K_2023-01-31",
+      "form": "10-K",
+      "year": 2022,
+      "filing_date": "2023-01-31",
+      "report_date": "2022-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm",
+      "chars": 410653,
+      "est_tokens": 87002,
+      "ticker": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "period_label": "FY2022"
+    },
+    {
+      "doc_id": "TSLA_10-K_2024-01-29",
+      "form": "10-K",
+      "year": 2023,
+      "filing_date": "2024-01-29",
+      "report_date": "2023-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/tsla-20231231.htm",
+      "chars": 396055,
+      "est_tokens": 83909,
+      "ticker": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "period_label": "FY2023"
+    },
+    {
+      "doc_id": "TSLA_10-K_2025-01-30",
+      "form": "10-K",
+      "year": 2024,
+      "filing_date": "2025-01-30",
+      "report_date": "2024-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+      "chars": 383887,
+      "est_tokens": 81331,
+      "ticker": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "period_label": "FY2024"
+    },
+    {
+      "doc_id": "TSLA_10-K_2026-01-29",
+      "form": "10-K",
+      "year": 2025,
+      "filing_date": "2026-01-29",
+      "report_date": "2025-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+      "chars": 393822,
+      "est_tokens": 83436,
+      "ticker": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "period_label": "FY2025"
+    },
+    {
+      "doc_id": "TSLA_10-Q_2026-07-23",
+      "form": "10-Q",
+      "year": 2026,
+      "filing_date": "2026-07-23",
+      "report_date": "2026-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049270/tsla-20260630.htm",
+      "chars": 123107,
+      "est_tokens": 26081,
+      "ticker": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "period_label": "2026 Q2"
+    },
+    {
+      "doc_id": "TSLA_10-Q_2026-10-22",
+      "form": "10-Q",
+      "year": 2026,
+      "filing_date": "2026-10-22",
+      "report_date": "2026-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+      "chars": 134339,
+      "est_tokens": 28461,
+      "ticker": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "period_label": "2026 Q3"
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 1058995,
+    "cached_tokens": 0,
+    "completion_tokens": 31035,
+    "reasoning_tokens": 23982,
+    "total_tokens": 1090030,
+    "latency_seconds": 402.15,
+    "estimated_cost_usd": 0.1214,
+    "cached_followup_cost_usd": 0.0111,
+    "sonnet_equiv_cost_usd": 3.18
+  },
+  "report": {
+    "executive_summary": "Across 2017-2026 Tesla moved from a two-vehicle, loss-making manufacturer absorbing SolarCity to a profitable $94.8 billion-revenue company that now describes its mission as building abundance through real-world AI, Robotaxi and Optimus, with net income of $3.79 billion in 2025. The disclosure trail shows automotive gross margin compressing from 29.3% in 2021 to 17.8% in 2025 while the energy-storage segment rose from a 1% to a 29.8% gross margin, and regulatory-credit revenue swung from a $2.76 billion peak in 2024 to steep declines by Q3 2026. Autonomy language evolved from a 2017 claim that all vehicles had full-self-driving hardware to explicit FSD (Supervised) disclaimers and a June 2025 Robotaxi launch, while governance disclosures expanded from one key-man mention to a contested 2018 pay package, a 2025 interim award, a 423.7 million-share 2025 award and a $2 billion related-party investment later re-described as SpaceX common stock. Repeated promises on Model 3 volume, Solar Roof production and Buffalo program payments are quietly reframed years later rather than formally retracted.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "CONTRADICTION",
+        "severity": "MEDIUM",
+        "title": "Vertical-integration claim downgraded from 'only' to 'first'",
+        "summary": "The 2017 filing asserted Tesla was 'the world's only vertically integrated energy company.' Two years later, after the SolarCity integration matured, the same sentence became 'the world's first vertically integrated sustainable energy company,' and by 2025 the claim had shrunk further to a generic 'vertically integrated business model.' The superlative migrated from uniqueness to chronology to boilerplate without explanation.",
+        "why_rag_misses_this": "The passages are nearly identical sentences in Item 1 of filings two years apart, differing by one adjective, so top-K retrieval returns one version and never surfaces the delta.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Brand & Competition",
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2017-03-01",
+            "year": 2017,
+            "section": "Item 1. Business",
+            "quote": "We are the world’s only vertically integrated energy company, offering end-to-end clean energy products, including generation, storage and consumption. We have established a global network of vehicle stores, service centers and Supercharger stations to accelerate the widespread adoption of our products.",
+            "interpretation": "The 2017 filing claimed unique vertical integration as a defining competitive advantage.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 7222,
+            "context_snippet": "gn, develop, manufacture and sell high-performance fully electric vehicles, and energy storage systems, as well as install, operate and maintain solar and energy storage products. We are the world’s only vertically integrated energy company, offering end-to-end clean energy products, including generation, storage and consumption. We have established a global network of vehicle stores, service centers and Supercharger stations to accelerate the widespread adoption of our products. Our vehicles, engineering expertise across multiple products and systems, intense focus to accelerate the world's transition to sustainable transport, and business model different",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459017003118/tsla-10k_20161231.htm",
+            "filing_date": "2017-03-01",
+            "form": "10-K",
+            "matched_excerpt": "We are the world’s only vertically integrated energy company, offering end-to-end clean energy products, including generation, storage and consumption. We have established a global network of vehicle stores, service centers and Supercharger stations to accelerate the widespread adoption of our products.",
+            "context_before": "gn, develop, manufacture and sell high-performance fully electric vehicles, and energy storage systems, as well as install, operate and maintain solar and energy storage products. ",
+            "context_after": " Our vehicles, engineering expertise across multiple products and systems, intense focus to accelerate the world's transition to sustainable transport, and business model different",
+            "ticker": "TSLA",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "TSLA_10-K_2019-02-19",
+            "year": 2019,
+            "section": "Item 1. Business",
+            "quote": "We are the world’s first vertically integrated sustainable energy company, offering end-to-end clean energy products, including generation, storage and consumption.",
+            "interpretation": "By 2019 the claim was reframed as being first in time rather than the only integrated player, a subtle concession to competitors.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 7520,
+            "context_snippet": " and sell high-performance fully electric vehicles (“EVs”) and energy generation and storage systems, and also install and maintain such energy systems and sell solar electricity. We are the world’s first vertically integrated sustainable energy company, offering end-to-end clean energy products, including generation, storage and consumption. We have established and continue to grow a global network of stores, galleries, vehicle service centers, Mobile Service technicians, body shops, Supercharger stations and Destinat",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/tsla-10k_20181231.htm",
+            "filing_date": "2019-02-19",
+            "form": "10-K",
+            "matched_excerpt": "We are the world’s first vertically integrated sustainable energy company, offering end-to-end clean energy products, including generation, storage and consumption.",
+            "context_before": " and sell high-performance fully electric vehicles (“EVs”) and energy generation and storage systems, and also install and maintain such energy systems and sell solar electricity. ",
+            "context_after": " We have established and continue to grow a global network of stores, galleries, vehicle service centers, Mobile Service technicians, body shops, Supercharger stations and Destinat",
+            "ticker": "TSLA",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "caught_by_rag": false,
+        "rag_miss_reason": "RAG never tracked the vertical-integration superlative migrating from 'only' to 'first' to boilerplate across filings.",
+        "snap_verification": {
+          "finding_id": "F01",
+          "contradiction_confidence": 0.678,
+          "investor_materiality": 1.07,
+          "desk_routing": "equity_research",
+          "input_tokens": 657,
+          "latency_ms": 1534.3
+        },
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "caught_by_rag_128k": false,
+        "rag_128k_reason": "RAG never examined the vertical-integration superlative shift from 'only' to 'first' to boilerplate."
+      },
+      {
+        "id": "F02",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Full self-driving hardware claim outruns supervised reality",
+        "summary": "In October 2016 Tesla said it began equipping every vehicle with hardware needed for full self-driving capability. Yet filings from 2019 through 2025 repeatedly stress that the driver must remain fully engaged, brand the product FSD (Supervised), and warn that FSD features may take longer to enable, be legally restricted or face onerous regulation.",
+        "why_rag_misses_this": "The hardware assertion sits in the Technology section of the 2017 filing, while the legal and functional caveats sit in Risk Factors and Technology sections of later filings, so no single retrieval window aligns them.",
+        "timeline_span": "2016 -> 2024",
+        "topic": "Autonomy & FSD",
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2017-03-01",
+            "year": 2017,
+            "section": "Item 1. Business - Technology",
+            "quote": "In October 2016, we began equipping all Tesla vehicles with hardware needed for full self-driving capability, including cameras that provide 360 degree visibility, updated ultrasonic sensors for object detection, a forward-facing radar with enhanced processing, and a powerful new onboard computer.",
+            "interpretation": "The 2017 filing presented full self-driving as a hardware-complete capability.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 26538,
+            "context_snippet": "ng and Summon and driver warning systems. In October 2014, we began equipping all Model S vehicles with hardware to allow for the incremental introduction of autopilot technology. In October 2016, we began equipping all Tesla vehicles with hardware needed for full self-driving capability, including cameras that provide 360 degree visibility, updated ultrasonic sensors for object detection, a forward-facing radar with enhanced processing, and a powerful new onboard computer. Our autopilot systems relieve our drivers of the most tedious and potentially dangerous aspects of road travel. Although, at present, the driver is ultimately responsible for cont",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459017003118/tsla-10k_20161231.htm",
+            "filing_date": "2017-03-01",
+            "form": "10-K",
+            "matched_excerpt": "In October 2016, we began equipping all Tesla vehicles with hardware needed for full self-driving capability, including cameras that provide 360 degree visibility, updated ultrasonic sensors for object detection, a forward-facing radar with enhanced processing, and a powerful new onboard computer.",
+            "context_before": "ng and Summon and driver warning systems. In October 2014, we began equipping all Model S vehicles with hardware to allow for the incremental introduction of autopilot technology. ",
+            "context_after": " Our autopilot systems relieve our drivers of the most tedious and potentially dangerous aspects of road travel. Although, at present, the driver is ultimately responsible for cont",
+            "ticker": "TSLA",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "TSLA_10-K_2025-01-30",
+            "year": 2025,
+            "section": "Item 1. Business - Technology",
+            "quote": "Although at present, same as in the past, the driver is responsible for remaining fully engaged in the driving operation, our systems provide safety and convenience functionality that can relieve drivers of many tedious and potentially dangerous aspects of road travel",
+            "interpretation": "Eight years later the same technology is described as driver-assist only, and the product is marketed as FSD (Supervised).",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 15207,
+            "context_snippet": "rove these neural networks for real-world performance. Currently, we offer in our vehicles certain advanced driver assist systems under our Autopilot and FSD (Supervised) options. Although at present, same as in the past, the driver is responsible for remaining fully engaged in the driving operation, our systems provide safety and convenience functionality that can relieve drivers of many tedious and potentially dangerous aspects of road travel much like the system that airplane pilots use, when conditions permit. As with other vehicle systems, we improve these functions in our vehicles over time through over-the-air sof",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+            "filing_date": "2025-01-30",
+            "form": "10-K",
+            "matched_excerpt": "Although at present, same as in the past, the driver is responsible for remaining fully engaged in the driving operation, our systems provide safety and convenience functionality that can relieve drivers of many tedious and potentially dangerous aspects of road travel",
+            "context_before": "rove these neural networks for real-world performance. Currently, we offer in our vehicles certain advanced driver assist systems under our Autopilot and FSD (Supervised) options. ",
+            "context_after": " much like the system that airplane pilots use, when conditions permit. As with other vehicle systems, we improve these functions in our vehicles over time through over-the-air sof",
+            "ticker": "TSLA",
+            "period_label": "FY2024"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "caught_by_rag": false,
+        "rag_miss_reason": "RAG caught only a 2021-2024 FSD label shift to Supervised, missing the 2016 claim that all vehicles had full self-driving hardware.",
+        "snap_verification": {
+          "finding_id": "F02",
+          "contradiction_confidence": 0.997,
+          "investor_materiality": 2.7,
+          "desk_routing": "legal_regulatory",
+          "input_tokens": 671,
+          "latency_ms": 1580.9
+        },
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "caught_by_rag_128k": false,
+        "rag_128k_reason": "RAG addressed autonomy regulation, not the full-self-driving hardware claim versus supervised/FSD caveats."
+      },
+      {
+        "id": "F03",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Buffalo program payment recast as immaterial",
+        "summary": "The 2017 filing treated a $41.2 million annual payment to the SUNY Foundation as a hard obligation if Gigafactory New York employment and investment covenants were missed. The 2025 filing describes such program payments as financial liabilities 'not expected to have a material adverse effect,' even though the underlying $5 billion New York commitment was extended to 2029.",
+        "why_rag_misses_this": "The covenant is discussed in 2017 legal proceedings and again in 2025 risk factors with different materiality framing, while the 2021 extension appears only in an intermediate filing.",
+        "timeline_span": "2016 -> 2024",
+        "topic": "Gigafactory New York",
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2017-03-01",
+            "year": 2017,
+            "section": "Item 1A. Risk Factors",
+            "quote": "If we fail in any year over the course of the term of the agreement to meet these obligations, we would be obligated to pay a “program payment” of $41.2 million to the Foundation in such year.",
+            "interpretation": "The 2017 filing framed the payment as a firm contractual penalty.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 115192,
+            "context_snippet": " operational expenses, costs of goods sold and other costs in the State of New York during the 10-year period following the achievement of full production output at Gigafactory 2. If we fail in any year over the course of the term of the agreement to meet these obligations, we would be obligated to pay a “program payment” of $41.2 million to the Foundation in such year. Any inability on our part to comply with the requirements of this agreement may result in the payment of significant amounts to the Foundation, the termination of our lease at Gig",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459017003118/tsla-10k_20161231.htm",
+            "filing_date": "2017-03-01",
+            "form": "10-K",
+            "matched_excerpt": "If we fail in any year over the course of the term of the agreement to meet these obligations, we would be obligated to pay a “program payment” of $41.2 million to the Foundation in such year.",
+            "context_before": " operational expenses, costs of goods sold and other costs in the State of New York during the 10-year period following the achievement of full production output at Gigafactory 2. ",
+            "context_after": " Any inability on our part to comply with the requirements of this agreement may result in the payment of significant amounts to the Foundation, the termination of our lease at Gig",
+            "ticker": "TSLA",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "TSLA_10-K_2025-01-30",
+            "year": 2025,
+            "section": "Item 1A. Risk Factors",
+            "quote": "any failure by us in any year over the course of the term of the agreement to meet all applicable future obligations may result in our incurring financial liabilities in the form of “program payments”",
+            "interpretation": "The same obligation is now softened to a possible liability, with the filing adding it would not be expected to be material.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 90087,
+            "context_snippet": "o time, based on our current and anticipated level of operations. While we expect to have and grow significant operations at Gigafactory New York and the surrounding Buffalo area, any failure by us in any year over the course of the term of the agreement to meet all applicable future obligations may result in our incurring financial liabilities in the form of “program payments” which would not be expected to have a material adverse effect to our financial operations, the termination of our lease at Gigafactory New York, and/or the need to adjust certain",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+            "filing_date": "2025-01-30",
+            "form": "10-K",
+            "matched_excerpt": "any failure by us in any year over the course of the term of the agreement to meet all applicable future obligations may result in our incurring financial liabilities in the form of “program payments",
+            "context_before": "o time, based on our current and anticipated level of operations. While we expect to have and grow significant operations at Gigafactory New York and the surrounding Buffalo area, ",
+            "context_after": "” which would not be expected to have a material adverse effect to our financial operations, the termination of our lease at Gigafactory New York, and/or the need to adjust certain",
+            "ticker": "TSLA",
+            "period_label": "FY2024"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "caught_by_rag": false,
+        "rag_miss_reason": "RAG did not address the Buffalo $41.2M program payment being recast as immaterial while the New York commitment was extended.",
+        "snap_verification": {
+          "finding_id": "F03",
+          "contradiction_confidence": 0.938,
+          "investor_materiality": 1.72,
+          "desk_routing": "credit_accounting",
+          "input_tokens": 653,
+          "latency_ms": 1598.8
+        },
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "caught_by_rag_128k": false,
+        "rag_128k_reason": "RAG did not compare the Buffalo/SUNY payment obligation with its later immateriality language."
+      },
+      {
+        "id": "F04",
+        "category": "CONTRADICTION",
+        "severity": "CRITICAL",
+        "title": "xAI preferred stake reappears as SpaceX common stock",
+        "summary": "In January 2026 Tesla agreed to invest about $2 billion in xAI Series E preferred stock, as disclosed in the FY2025 10-K. The Q2 2026 10-Q describes the same $2 billion as SpaceX common stock '(formerly a preferred share investment in xAI),' with no intervening filing in the corpus explaining the change in issuer or security.",
+        "why_rag_misses_this": "The transaction is described in a 10-K related-party note and re-described in a later 10-Q related-party note; retrieving either passage alone yields a coherent but incomplete story.",
+        "timeline_span": "2025 -> 2026",
+        "topic": "Related-Party Investments",
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2026-01-29",
+            "year": 2026,
+            "section": "Item 9B. Other Information - Investment in xAI",
+            "quote": "Tesla entered into an agreement to invest approximately $2 billion to acquire shares of Series E Preferred Stock of xAI as part of xAI’s recent publicly-disclosed financing round.",
+            "interpretation": "The FY2025 filing characterizes the investment as xAI preferred stock.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 379812,
+            "context_snippet": "tment in xAI On January 16, 2026, following review in a manner consistent with the Board’s fiduciary duties and the Company’s related party transactions policy (the “RPT Policy”), Tesla entered into an agreement to invest approximately $2 billion to acquire shares of Series E Preferred Stock of xAI as part of xAI’s recent publicly-disclosed financing round. Tesla’s investment was made on market terms consistent with those already received by other investors in the financing, including with respect to price, customary information righ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+            "filing_date": "2026-01-29",
+            "form": "10-K",
+            "matched_excerpt": "Tesla entered into an agreement to invest approximately $2 billion to acquire shares of Series E Preferred Stock of xAI as part of xAI’s recent publicly-disclosed financing round.",
+            "context_before": "tment in xAI On January 16, 2026, following review in a manner consistent with the Board’s fiduciary duties and the Company’s related party transactions policy (the “RPT Policy”), ",
+            "context_after": " Tesla’s investment was made on market terms consistent with those already received by other investors in the financing, including with respect to price, customary information righ",
+            "ticker": "TSLA",
+            "period_label": "FY2025"
+          },
+          {
+            "doc_id": "TSLA_10-Q_2026-07-23",
+            "year": 2026,
+            "section": "Note 13 - Related Party Transactions",
+            "quote": "Upon receiving the applicable regulatory approvals, the Company invested $2.00 billion in SpaceX common stock (formerly a preferred share investment in xAI)",
+            "interpretation": "The Q2 2026 filing recasts the same investment as SpaceX common stock, implying an unreported corporate combination or conversion.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 77430,
+            "context_snippet": "elated parties in the three and six months ended June 30, 2026 were immaterial. Transactions with related parties were immaterial for the three and six months ended June 30, 2025. Upon receiving the applicable regulatory approvals, the Company invested $2.00 billion in SpaceX common stock (formerly a preferred share investment in xAI) representing an ownership interest of less than 1% in March 2026. We have determined that under the applicable accounting standards, we are presumed to have significant influence ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049270/tsla-20260630.htm",
+            "filing_date": "2026-07-23",
+            "form": "10-Q",
+            "matched_excerpt": "Upon receiving the applicable regulatory approvals, the Company invested $2.00 billion in SpaceX common stock (formerly a preferred share investment in xAI)",
+            "context_before": "elated parties in the three and six months ended June 30, 2026 were immaterial. Transactions with related parties were immaterial for the three and six months ended June 30, 2025. ",
+            "context_after": " representing an ownership interest of less than 1% in March 2026. We have determined that under the applicable accounting standards, we are presumed to have significant influence ",
+            "ticker": "TSLA",
+            "period_label": "2026 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "caught_by_rag": false,
+        "rag_miss_reason": "RAG has no related-party investment finding tracking the $2B xAI preferred stake reappearing as SpaceX common stock.",
+        "snap_verification": {
+          "finding_id": "F04",
+          "contradiction_confidence": 0.996,
+          "investor_materiality": 2.99,
+          "desk_routing": "governance_proxy",
+          "input_tokens": 648,
+          "latency_ms": 1521.6
+        },
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "caught_by_rag_128k": false,
+        "rag_128k_reason": "RAG did not trace the $2 billion xAI preferred investment becoming SpaceX common stock."
+      },
+      {
+        "id": "F05",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Key-man risk narrows to Musk alone",
+        "summary": "The 2017 filing named both Elon Musk and CTO Jeffrey Straubel as critical dependencies. By the 2020 filing only Musk is named, silently concentrating key-man risk after Straubel's departure, while later filings document Musk's expanding outside roles at SpaceX, X Corp., xAI, Neuralink and the Boring Company.",
+        "why_rag_misses_this": "Key-person language is annual boilerplate; the deletion of one name is invisible unless consecutive versions are diffed, and the outside-role disclosure sits in a different risk paragraph.",
+        "timeline_span": "2016 -> 2019",
+        "topic": "Key-Man Risk",
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2017-03-01",
+            "year": 2017,
+            "section": "Item 1A. Risk Factors",
+            "quote": "In particular, we are highly dependent on the services of Elon Musk, our Chief Executive Officer, and Jeffrey B. Straubel, our Chief Technical Officer.",
+            "interpretation": "The 2017 filing identified two executives as the company's key-person exposure.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 117663,
+            "context_snippet": "y employees could disrupt our operations, delay the development and introduction of our vehicles and services, and negatively impact our business, prospects and operating results. In particular, we are highly dependent on the services of Elon Musk, our Chief Executive Officer, and Jeffrey B. Straubel, our Chief Technical Officer. None of our key employees is bound by an employment agreement for any specific term and we may not be able to successfully attract and retain senior leadership necessary to grow o",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459017003118/tsla-10k_20161231.htm",
+            "filing_date": "2017-03-01",
+            "form": "10-K",
+            "matched_excerpt": "In particular, we are highly dependent on the services of Elon Musk, our Chief Executive Officer, and Jeffrey B. Straubel, our Chief Technical Officer.",
+            "context_before": "y employees could disrupt our operations, delay the development and introduction of our vehicles and services, and negatively impact our business, prospects and operating results. ",
+            "context_after": " None of our key employees is bound by an employment agreement for any specific term and we may not be able to successfully attract and retain senior leadership necessary to grow o",
+            "ticker": "TSLA",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "TSLA_10-K_2020-02-13",
+            "year": 2020,
+            "section": "Item 1A. Risk Factors",
+            "quote": "In particular, we are highly dependent on the services of Elon Musk, our Chief Executive Officer. Although Mr. Musk spends significant time with Tesla and is highly active in our management, he does not devote his full time and attention to Tesla.",
+            "interpretation": "By 2019 only Musk remained named, and the filing simultaneously concedes his divided attention.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 114084,
+            "context_snippet": "ion philosophy, our ability to retain and hire qualified personnel would be negatively impacted. We are highly dependent on the services of Elon Musk, our Chief Executive Officer. We are highly dependent on the services of Elon Musk, our Chief Executive Officer and largest stockholder. Although Mr. Musk spends significant time with Tesla and is highly active in our management, he does not devote his full time and attention to Tesla. Mr. Musk also currently serves as Chief Executive Officer and Chief Technical Officer of Space Exploration Technologies Corp., a developer and manufacturer of space launch vehicle",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459020004475/tsla-10k_20191231.htm",
+            "filing_date": "2020-02-13",
+            "form": "10-K",
+            "matched_excerpt": "We are highly dependent on the services of Elon Musk, our Chief Executive Officer and largest stockholder. Although Mr. Musk spends significant time with Tesla and is highly active in our management, he does not devote his full time and attention to Tesla.",
+            "context_before": "ion philosophy, our ability to retain and hire qualified personnel would be negatively impacted. We are highly dependent on the services of Elon Musk, our Chief Executive Officer. ",
+            "context_after": " Mr. Musk also currently serves as Chief Executive Officer and Chief Technical Officer of Space Exploration Technologies Corp., a developer and manufacturer of space launch vehicle",
+            "ticker": "TSLA",
+            "period_label": "FY2019"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "caught_by_rag": false,
+        "rag_miss_reason": "RAG did not capture key-man risk narrowing from Musk and Straubel to Musk alone after Straubel's departure.",
+        "snap_verification": {
+          "finding_id": "F05",
+          "contradiction_confidence": 0.999,
+          "investor_materiality": 2.16,
+          "desk_routing": "governance_proxy",
+          "input_tokens": 640,
+          "latency_ms": 1514.9
+        },
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "caught_by_rag_128k": false,
+        "rag_128k_reason": "RAG did not track the narrowing of key-man risk from Musk and Straubel to Musk alone."
+      },
+      {
+        "id": "F06",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "CRITICAL",
+        "title": "Regulatory credit earnings pillar peaks then collapses",
+        "summary": "Regulatory-credit revenue rose 54% to $2.76 billion in 2024 as rivals scaled back EV plans, then fell 28% in 2025 and 73% in Q3 2026 after regulatory actions such as the OBBBA restricted credit programs tied to Tesla products. These credits carried negligible incremental cost, so their reversal hits margins directly.",
+        "why_rag_misses_this": "The peak, the policy cause and the collapse appear in three separate MD&A tables as year-over-year percentages; no chunk presents the full arc or its margin significance.",
+        "timeline_span": "2024 -> 2026",
+        "topic": "Regulatory Credits",
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2025-01-30",
+            "year": 2025,
+            "section": "Item 7. MD&A - Results of Operations",
+            "quote": "Automotive regulatory credits revenue increased $973 million, or 54%, in the year ended December 31, 2024 as compared to the year ended December 31, 2023, driven by demand for credits in North America as other automobile manufacturers scale back on their battery electric vehicle plans.",
+            "interpretation": "The 2024 filing shows credits at a peak, fueled by competitors' EV retrenchment.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 175214,
+            "context_snippet": "ther models primarily due to our production ramp of Cybertruck. Additionally, we recognized $596 million of FSD (Supervised) revenue due to release of certain features in 2024. 37 Automotive regulatory credits revenue increased $973 million, or 54%, in the year ended December 31, 2024 as compared to the year ended December 31, 2023, driven by demand for credits in North America as other automobile manufacturers scale back on their battery electric vehicle plans. Automotive leasing revenue decreased $293 million, or 14%, in the year ended December 31, 2024 as compared to the year ended December 31, 2023, primarily due to lower direct sales",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+            "filing_date": "2025-01-30",
+            "form": "10-K",
+            "matched_excerpt": "Automotive regulatory credits revenue increased $973 million, or 54%, in the year ended December 31, 2024 as compared to the year ended December 31, 2023, driven by demand for credits in North America as other automobile manufacturers scale back on their battery electric vehicle plans.",
+            "context_before": "ther models primarily due to our production ramp of Cybertruck. Additionally, we recognized $596 million of FSD (Supervised) revenue due to release of certain features in 2024. 37 ",
+            "context_after": " Automotive leasing revenue decreased $293 million, or 14%, in the year ended December 31, 2024 as compared to the year ended December 31, 2023, primarily due to lower direct sales",
+            "ticker": "TSLA",
+            "period_label": "FY2024"
+          },
+          {
+            "doc_id": "TSLA_10-K_2026-01-29",
+            "year": 2026,
+            "section": "Item 7. MD&A - Results of Operations",
+            "quote": "Automotive regulatory credits revenue decreased $770 million, or 28%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024. Fluctuations in automotive regulatory credits are impacted by our supply of credits, subject to changes in regulation, production and sales.",
+            "interpretation": "One year later the credit stream is shrinking and attributed to regulatory change.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 181165,
+            "context_snippet": "decrease of approximately 8% in cash deliveries and a lower average selling price per unit driven by sales mix and higher customer incentives such as attractive financing options. Automotive regulatory credits revenue decreased $770 million, or 28%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024. Fluctuations in automotive regulatory credits are impacted by our supply of credits, subject to changes in regulation, production and sales. In 2025, governmental and regulatory actions, such as OBBBA, have restricted certain regulatory credit programs tied to our products. Furthermore, we are impacted by the demand fo",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+            "filing_date": "2026-01-29",
+            "form": "10-K",
+            "matched_excerpt": "Automotive regulatory credits revenue decreased $770 million, or 28%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024. Fluctuations in automotive regulatory credits are impacted by our supply of credits, subject to changes in regulation, production and sales.",
+            "context_before": "decrease of approximately 8% in cash deliveries and a lower average selling price per unit driven by sales mix and higher customer incentives such as attractive financing options. ",
+            "context_after": " In 2025, governmental and regulatory actions, such as OBBBA, have restricted certain regulatory credit programs tied to our products. Furthermore, we are impacted by the demand fo",
+            "ticker": "TSLA",
+            "period_label": "FY2025"
+          },
+          {
+            "doc_id": "TSLA_10-Q_2026-10-22",
+            "year": 2026,
+            "section": "Item 2. MD&A - Results of Operations",
+            "quote": "Automotive regulatory credits revenue decreased $304 million, or 73%, in the three months ended September 30, 2026 as compared to the three months ended September 30, 2025.",
+            "interpretation": "By Q3 2026 the high-margin credit pillar had fallen by nearly three quarters year over year.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 106721,
+            "context_snippet": "ening of the United States dollar when compared to foreign currencies year over year and an increase from higher revenue from FSD (Supervised) subscriptions in the current period. Automotive regulatory credits revenue decreased $304 million, or 73%, in the three months ended September 30, 2026 as compared to the three months ended September 30, 2025. Automotive regulatory credits revenue decreased $812 million, or 56%, in the nine months ended September 30, 2026 as compared to the nine months ended September 30, 2025. Fluctuat",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+            "filing_date": "2026-10-22",
+            "form": "10-Q",
+            "matched_excerpt": "Automotive regulatory credits revenue decreased $304 million, or 73%, in the three months ended September 30, 2026 as compared to the three months ended September 30, 2025.",
+            "context_before": "ening of the United States dollar when compared to foreign currencies year over year and an increase from higher revenue from FSD (Supervised) subscriptions in the current period. ",
+            "context_after": " Automotive regulatory credits revenue decreased $812 million, or 56%, in the nine months ended September 30, 2026 as compared to the nine months ended September 30, 2025. Fluctuat",
+            "ticker": "TSLA",
+            "period_label": "2026 Q3"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "caught_by_rag": true,
+        "rag_miss_reason": "RAG tracked regulatory credit revenue across filings through the 73% Q3 2026 collapse, matching the peak-then-reversal finding.",
+        "snap_verification": {
+          "finding_id": "F06",
+          "contradiction_confidence": 0.999,
+          "investor_materiality": 2.98,
+          "desk_routing": "equity_research",
+          "input_tokens": 836,
+          "latency_ms": 1562.8
+        },
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "caught_by_rag_128k": false,
+        "rag_128k_reason": "RAG discussed regulatory credits but not the 2024 peak-to-2026 collapse tied to OBBBA restrictions."
+      },
+      {
+        "id": "F07",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "500,000-vehicle 2018 target meets 254,530 actual",
+        "summary": "In 2017 Tesla announced a target of 500,000 vehicles produced in 2018, roughly double its prior plan. The FY2018 filing reports 254,530 vehicles produced and 245,506 delivered, about half the target, and the 2018 goal quietly disappears from later filings.",
+        "why_rag_misses_this": "The target appears in 2017 MD&A and the actual result in the 2019 overview, with no passage explicitly reconciling them; retrieval returns one or the other.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Production Targets",
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2017-03-01",
+            "year": 2017,
+            "section": "Item 7. MD&A - Management Opportunities, Challenges and Risks",
+            "quote": "In the first quarter of 2016, we announced our target to increase overall vehicle production level to 500,000 vehicles in 2018.",
+            "interpretation": "The 2017 filing set a 500,000-unit production goal for 2018.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 181220,
+            "context_snippet": "n of Grohmann Engineering GmbH, a German manufacturing company with expertise in automated production. We expect this acquisition will facilitate and expand vehicle production. 35 In the first quarter of 2016, we announced our target to increase overall vehicle production level to 500,000 vehicles in 2018. Increasing production will require additional capital. We have started the installation of Model 3 manufacturing equipment in Fremont and at Gigafactory 1, and we are on track to ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459017003118/tsla-10k_20161231.htm",
+            "filing_date": "2017-03-01",
+            "form": "10-K",
+            "matched_excerpt": "In the first quarter of 2016, we announced our target to increase overall vehicle production level to 500,000 vehicles in 2018.",
+            "context_before": "n of Grohmann Engineering GmbH, a German manufacturing company with expertise in automated production. We expect this acquisition will facilitate and expand vehicle production. 35 ",
+            "context_after": " Increasing production will require additional capital. We have started the installation of Model 3 manufacturing equipment in Fremont and at Gigafactory 1, and we are on track to ",
+            "ticker": "TSLA",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "TSLA_10-K_2019-02-19",
+            "year": 2019,
+            "section": "Item 7. MD&A - Overview and 2018 Highlights",
+            "quote": "In 2018, we continued to scale our automotive operations, particularly our ramp of Model 3, and achieved total production of 254,530 vehicles and delivered 245,506 vehicles, representing year-over-year increases of approximately 152% and 138%, respectively.",
+            "interpretation": "Actual 2018 output was roughly half the target despite the large percentage growth.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 182601,
+            "context_snippet": "nce features. In addition, we have several future electric vehicles in our product pipeline, including Model Y, Tesla Semi, a pickup truck and a new version of the Tesla Roadster. In 2018, we continued to scale our automotive operations, particularly our ramp of Model 3, and achieved total production of 254,530 vehicles and delivered 245,506 vehicles, representing year-over-year increases of approximately 152% and 138%, respectively. Energy Generation and Storage We lease and sell retrofit solar energy systems and sell renewable energy and energy storage products to our customers, and are ramping our Solar Roo",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/tsla-10k_20181231.htm",
+            "filing_date": "2019-02-19",
+            "form": "10-K",
+            "matched_excerpt": "In 2018, we continued to scale our automotive operations, particularly our ramp of Model 3, and achieved total production of 254,530 vehicles and delivered 245,506 vehicles, representing year-over-year increases of approximately 152% and 138%, respectively.",
+            "context_before": "nce features. In addition, we have several future electric vehicles in our product pipeline, including Model Y, Tesla Semi, a pickup truck and a new version of the Tesla Roadster. ",
+            "context_after": " Energy Generation and Storage We lease and sell retrofit solar energy systems and sell renewable energy and energy storage products to our customers, and are ramping our Solar Roo",
+            "ticker": "TSLA",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "caught_by_rag": false,
+        "rag_miss_reason": "RAG discussed Model 3 ramp timing but never confronted the 500,000-vehicle 2018 target with the 254,530 actual production.",
+        "snap_verification": {
+          "finding_id": "F07",
+          "contradiction_confidence": 0.998,
+          "investor_materiality": 2.07,
+          "desk_routing": "equity_research",
+          "input_tokens": 714,
+          "latency_ms": 1663.4
+        },
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "caught_by_rag_128k": false,
+        "rag_128k_reason": "RAG did not compare the 500,000-vehicle 2018 target with the 254,530 actual production."
+      },
+      {
+        "id": "F08",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "Solar Roof production promise slips eight years",
+        "summary": "In 2017 Tesla expected Solar Roof production in summer 2017 and customer installations later that year. The 2025 filing still describes improving installation capability and collaborating with builders, while Solar Roof has repeatedly been cited as a margin drag from manufacturing underutilization.",
+        "why_rag_misses_this": "Each annual filing describes the current Solar Roof status plausibly in isolation; only comparing the earliest promise with the latest status exposes the persistent delay.",
+        "timeline_span": "2016 -> 2024",
+        "topic": "Solar Roof",
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2017-03-01",
+            "year": 2017,
+            "section": "Item 1. Business - Solar Energy Systems",
+            "quote": "We currently expect to commence production in the summer of 2017 at our Gigafactory 2 in Buffalo, New York, and begin customer installations of the solar roof later in 2017.",
+            "interpretation": "The 2017 filing promised Solar Roof production and installations within months.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 19190,
+            "context_snippet": "ar roof, integrating solar energy production with aesthetically pleasing and durable glass roofing tiles, designed to complement and power customer homes and commercial buildings. We currently expect to commence production in the summer of 2017 at our Gigafactory 2 in Buffalo, New York, and begin customer installations of the solar roof later in 2017. Technology Vehicles Our core competencies are powertrain engineering, vehicle engineering, innovative manufacturing and energy storage. Our core intellectual property resides not ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459017003118/tsla-10k_20161231.htm",
+            "filing_date": "2017-03-01",
+            "form": "10-K",
+            "matched_excerpt": "We currently expect to commence production in the summer of 2017 at our Gigafactory 2 in Buffalo, New York, and begin customer installations of the solar roof later in 2017.",
+            "context_before": "ar roof, integrating solar energy production with aesthetically pleasing and durable glass roofing tiles, designed to complement and power customer homes and commercial buildings. ",
+            "context_after": " Technology Vehicles Our core competencies are powertrain engineering, vehicle engineering, innovative manufacturing and energy storage. Our core intellectual property resides not ",
+            "ticker": "TSLA",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "TSLA_10-K_2025-01-30",
+            "year": 2025,
+            "section": "Item 1. Business - Solar Energy Offerings",
+            "quote": "We sell our Solar Roof, which combines premium glass roof tiles with energy generation, to consumers, including through channel customers. We continue to improve our installation capability and efficiency, including through collaboration with real estate developers and builders on new homes.",
+            "interpretation": "Eight years later installations are still being improved and scaled rather than being a mature product.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 12726,
+            "context_snippet": "ofit solar energy systems from multiple sources to ensure competitive pricing and adequate supply. We also design and manufacture certain components for our solar energy products. We sell our Solar Roof, which combines premium glass roof tiles with energy generation, to consumers, including through channel customers. We continue to improve our installation capability and efficiency, including through collaboration with real estate developers and builders on new homes. Technology Automotive Battery and Powertrain Our core vehicle technology competencies include powertrain engineering and manufacturing and our ability to design vehicles that util",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+            "filing_date": "2025-01-30",
+            "form": "10-K",
+            "matched_excerpt": "We sell our Solar Roof, which combines premium glass roof tiles with energy generation, to consumers, including through channel customers. We continue to improve our installation capability and efficiency, including through collaboration with real estate developers and builders on new homes.",
+            "context_before": "ofit solar energy systems from multiple sources to ensure competitive pricing and adequate supply. We also design and manufacture certain components for our solar energy products. ",
+            "context_after": " Technology Automotive Battery and Powertrain Our core vehicle technology competencies include powertrain engineering and manufacturing and our ability to design vehicles that util",
+            "ticker": "TSLA",
+            "period_label": "FY2024"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "caught_by_rag": false,
+        "rag_miss_reason": "RAG contains no Solar Roof production-timeline finding spanning the 2017 promise to later installation and margin commentary.",
+        "snap_verification": {
+          "finding_id": "F08",
+          "contradiction_confidence": 0.994,
+          "investor_materiality": 1.78,
+          "desk_routing": "equity_research",
+          "input_tokens": 634,
+          "latency_ms": 1642.0
+        },
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "caught_by_rag_128k": false,
+        "rag_128k_reason": "RAG did not follow the Solar Roof production timeline from summer 2017 to later installation and margin-drag disclosures."
+      },
+      {
+        "id": "F09",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "Model 3 volume-production 2017 promise meets bottleneck",
+        "summary": "The 2017 filing promised volume Model 3 production and deliveries in the second half of 2017. The FY2018 filing concedes bottlenecks at the Gigafactory 1 battery module line that delayed the ramp, and later filings describe reducing automation and adding manual processes to recover.",
+        "why_rag_misses_this": "The promise is in Item 1 and the bottleneck admission in Item 1A of separate years, so a retrieval query for either returns a one-sided narrative.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Model 3 Ramp",
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2017-03-01",
+            "year": 2017,
+            "section": "Item 1. Business - Overview",
+            "quote": "Our next vehicle introduction is the Model 3, a lower priced sedan designed for the mass market. We intend to begin volume production and deliveries of Model 3 in the second half of 2017.",
+            "interpretation": "The 2017 filing committed to volume Model 3 output within the year.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 8441,
+            "context_snippet": "ting for up to seven people, all-wheel drive, and our autopilot functionality. We are currently ramping production and deliveries of Model X in the United States, Europe and Asia. Our next vehicle introduction is the Model 3, a lower priced sedan designed for the mass market. We intend to begin volume production and deliveries of Model 3 in the second half of 2017. We also intend to bring additional vehicles to market in the future. The production of fully electric vehicles that meets consumers’ range and performance expectations requires su",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459017003118/tsla-10k_20161231.htm",
+            "filing_date": "2017-03-01",
+            "form": "10-K",
+            "matched_excerpt": "Our next vehicle introduction is the Model 3, a lower priced sedan designed for the mass market. We intend to begin volume production and deliveries of Model 3 in the second half of 2017.",
+            "context_before": "ting for up to seven people, all-wheel drive, and our autopilot functionality. We are currently ramping production and deliveries of Model X in the United States, Europe and Asia. ",
+            "context_after": " We also intend to bring additional vehicles to market in the future. The production of fully electric vehicles that meets consumers’ range and performance expectations requires su",
+            "ticker": "TSLA",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "TSLA_10-K_2018-02-23",
+            "year": 2019,
+            "section": "Item 1A. Risk Factors",
+            "quote": "Similarly, we have experienced certain bottlenecks in the production of Model 3 in places like the battery module assembly line at Gigafactory 1, leading to delays in its ramp.",
+            "interpretation": "The FY2018 filing admits the volume ramp was delayed by manufacturing bottlenecks.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 67086,
+            "context_snippet": "ond version of autopilot hardware. For example, we encountered unanticipated challenges, such as certain supply chain constraints, that led to initial delays in producing Model X. Similarly, we have experienced certain bottlenecks in the production of Model 3 in places like the battery module assembly line at Gigafactory 1, leading to delays in its ramp. If such issues continue longer than expected, or new issues arise or recur with respect to Model 3 or any of our other production vehicles, we could experience further delays. In ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459018002956/tsla-10k_20171231.htm",
+            "filing_date": "2018-02-23",
+            "form": "10-K",
+            "matched_excerpt": "Similarly, we have experienced certain bottlenecks in the production of Model 3 in places like the battery module assembly line at Gigafactory 1, leading to delays in its ramp.",
+            "context_before": "ond version of autopilot hardware. For example, we encountered unanticipated challenges, such as certain supply chain constraints, that led to initial delays in producing Model X. ",
+            "context_after": " If such issues continue longer than expected, or new issues arise or recur with respect to Model 3 or any of our other production vehicles, we could experience further delays. In ",
+            "ticker": "TSLA",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "caught_by_rag": true,
+        "rag_miss_reason": "RAG's Model 3 timeline finding cites 2016, 2017 and 2018 filings showing the volume-production promise slipping to later annualized-rate targets.",
+        "snap_verification": {
+          "finding_id": "F09",
+          "contradiction_confidence": 0.997,
+          "investor_materiality": 2.31,
+          "desk_routing": "equity_research",
+          "input_tokens": 636,
+          "latency_ms": 1680.0
+        },
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "caught_by_rag_128k": false,
+        "rag_128k_reason": "RAG did not address the Model 3 volume-production promise or the battery-module bottleneck."
+      },
+      {
+        "id": "F10",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "MEDIUM",
+        "title": "Interest-rate 'no exposure' stance becomes billion-dollar income",
+        "summary": "The 2017 filing said Tesla had no material interest-rate exposure because cash equivalents were short-term, when interest income was $8.5 million. By 2025 interest income reached $1.68 billion, up 7% year over year, becoming a major profit cushion as automotive gross margin fell, making the company far more rate-sensitive than the original disclosure implied.",
+        "why_rag_misses_this": "Market-risk boilerplate is rarely retrieved, and the later evidence is a single MD&A line; the cumulative shift in earnings mix requires combining both.",
+        "timeline_span": "2016 -> 2025",
+        "topic": "Interest-Rate Exposure",
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2017-03-01",
+            "year": 2017,
+            "section": "Item 7A. Quantitative and Qualitative Disclosures About Market Risk",
+            "quote": "We do not have any material exposure to changes in the fair value of our cash equivalents as a result of changes in interest rates due to the short-term nature of our cash equivalents.",
+            "interpretation": "The 2017 filing dismissed interest-rate risk as immaterial.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 262198,
+            "context_snippet": "valents were invested in money market funds. Cash and cash equivalents are held for working capital purposes. We do not enter into investments for trading or speculative purposes. We do not have any material exposure to changes in the fair value of our cash equivalents as a result of changes in interest rates due to the short-term nature of our cash equivalents. We are exposed to interest rate risk for our borrowings that bear interest at floating rates plus a specified margin. Pursuant to our risk management policies, in certain cases, w",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459017003118/tsla-10k_20161231.htm",
+            "filing_date": "2017-03-01",
+            "form": "10-K",
+            "matched_excerpt": "We do not have any material exposure to changes in the fair value of our cash equivalents as a result of changes in interest rates due to the short-term nature of our cash equivalents.",
+            "context_before": "valents were invested in money market funds. Cash and cash equivalents are held for working capital purposes. We do not enter into investments for trading or speculative purposes. ",
+            "context_after": " We are exposed to interest rate risk for our borrowings that bear interest at floating rates plus a specified margin. Pursuant to our risk management policies, in certain cases, w",
+            "ticker": "TSLA",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "TSLA_10-K_2026-01-29",
+            "year": 2026,
+            "section": "Item 7. MD&A - Results of Operations",
+            "quote": "Interest income increased $111 million, or 7%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due to higher interest earned on our cash and cash equivalents and short-term investments",
+            "interpretation": "Interest income is now a multibillion-dollar earnings line and a material macroeconomic exposure.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 191487,
+            "context_snippet": "nterest Income Year Ended December 31, 2025 vs. 2024 Change 2024 vs. 2023 Change (Dollars in millions) 2025 2024 2023 $ % $ % Interest income $1,680 $1,569 $1,066 $111 7% $503 47% Interest income increased $111 million, or 7%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due to higher interest earned on our cash and cash equivalents and short-term investments due to an increase in our average portfolio balance, partially offset by a lower average interest rate. Other Income (Expense), Net Year Ended December 31, 2025 vs. 2024 Change 20",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+            "filing_date": "2026-01-29",
+            "form": "10-K",
+            "matched_excerpt": "Interest income increased $111 million, or 7%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due to higher interest earned on our cash and cash equivalents and short-term investments",
+            "context_before": "nterest Income Year Ended December 31, 2025 vs. 2024 Change 2024 vs. 2023 Change (Dollars in millions) 2025 2024 2023 $ % $ % Interest income $1,680 $1,569 $1,066 $111 7% $503 47% ",
+            "context_after": " due to an increase in our average portfolio balance, partially offset by a lower average interest rate. Other Income (Expense), Net Year Ended December 31, 2025 vs. 2024 Change 20",
+            "ticker": "TSLA",
+            "period_label": "FY2025"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "caught_by_rag": false,
+        "rag_miss_reason": "RAG did not examine the interest-rate 'no material exposure' disclosure or its reversal into $1.68B of interest income.",
+        "snap_verification": {
+          "finding_id": "F10",
+          "contradiction_confidence": 0.98,
+          "investor_materiality": 2.56,
+          "desk_routing": "equity_research",
+          "input_tokens": 671,
+          "latency_ms": 1738.8
+        },
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "caught_by_rag_128k": false,
+        "rag_128k_reason": "RAG did not trace the interest-rate exposure disclosure from 'no material exposure' to $1.68 billion interest income."
+      },
+      {
+        "id": "F11",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "CRITICAL",
+        "title": "Residual guarantee exposure multiplies from $856M to $4B",
+        "summary": "Maximum cash exposure under resale value guarantee and buyback programs rose from $855.9 million at year-end 2016 to $3.45 billion at year-end 2025 and $4.07 billion at mid-2026, roughly a fivefold increase. The exposure is disclosed only in scattered guarantee footnotes and is tied to used-vehicle residual values that can fall with new-car price cuts.",
+        "why_rag_misses_this": "Each filing reports only the current maximum in a footnote; the trend emerges only by comparing footnotes across a decade of filings.",
+        "timeline_span": "2016 -> 2026",
+        "topic": "Resale Value Guarantees",
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2017-03-01",
+            "year": 2017,
+            "section": "Item 7. MD&A - Revenue Recognition",
+            "quote": "The maximum cash we could be required to pay under this program, assuming we repurchase of all vehicles under this program is $855.9 million at December 31, 2016.",
+            "interpretation": "The 2016 exposure under the leasing-partner guarantee program was under $1 billion.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 200708,
+            "context_snippet": "cases where the bank retains ownership of the vehicle after the end of our guarantee period, we expense the net value of the leased vehicle to costs of automotive leasing revenue. The maximum cash we could be required to pay under this program, assuming we repurchase of all vehicles under this program is $855.9 million at December 31, 2016. As of December 31, 2016 and December 31, 2015, we had $1.18 billion and $527.5 million of such borrowings recorded in the resale value guarantee liability and $289.1 million and $",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459017003118/tsla-10k_20161231.htm",
+            "filing_date": "2017-03-01",
+            "form": "10-K",
+            "matched_excerpt": "The maximum cash we could be required to pay under this program, assuming we repurchase of all vehicles under this program is $855.9 million at December 31, 2016.",
+            "context_before": "cases where the bank retains ownership of the vehicle after the end of our guarantee period, we expense the net value of the leased vehicle to costs of automotive leasing revenue. ",
+            "context_after": " As of December 31, 2016 and December 31, 2015, we had $1.18 billion and $527.5 million of such borrowings recorded in the resale value guarantee liability and $289.1 million and $",
+            "ticker": "TSLA",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "TSLA_10-Q_2026-07-23",
+            "year": 2026,
+            "section": "Note 1 - Summary of Significant Accounting Policies",
+            "quote": "Our maximum exposure on the guarantees we provide if they are unable to sell the vehicle at or above the vehicle’s contractual residual value at the end of the lease term was $4.07 billion and $3.45 billion as of June 30, 2026 and December 31, 2025, respectively.",
+            "interpretation": "By mid-2026 the maximum guarantee exposure had grown roughly fivefold and is highly sensitive to residual values.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 21370,
+            "context_snippet": "terial changes to their estimated values. The total recorded guarantee liabilities on vehicles sold under these programs were immaterial as of June 30, 2026 and December 31, 2025. Our maximum exposure on the guarantees we provide if they are unable to sell the vehicle at or above the vehicle’s contractual residual value at the end of the lease term was $4.07 billion and $3.45 billion as of June 30, 2026 and December 31, 2025, respectively. Automotive Regulatory Credits As of June 30, 2026, total transaction price allocated to performance obligations that were unsatisfied or partially unsatisfied for contracts with a",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049270/tsla-20260630.htm",
+            "filing_date": "2026-07-23",
+            "form": "10-Q",
+            "matched_excerpt": "Our maximum exposure on the guarantees we provide if they are unable to sell the vehicle at or above the vehicle’s contractual residual value at the end of the lease term was $4.07 billion and $3.45 billion as of June 30, 2026 and December 31, 2025, respectively.",
+            "context_before": "terial changes to their estimated values. The total recorded guarantee liabilities on vehicles sold under these programs were immaterial as of June 30, 2026 and December 31, 2025. ",
+            "context_after": " Automotive Regulatory Credits As of June 30, 2026, total transaction price allocated to performance obligations that were unsatisfied or partially unsatisfied for contracts with a",
+            "ticker": "TSLA",
+            "period_label": "2026 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "caught_by_rag": false,
+        "rag_miss_reason": "RAG has no finding on resale value guarantee exposure growing roughly fivefold from $856M to over $4B.",
+        "snap_verification": {
+          "finding_id": "F11",
+          "contradiction_confidence": 0.996,
+          "investor_materiality": 2.79,
+          "desk_routing": "credit_accounting",
+          "input_tokens": 710,
+          "latency_ms": 1741.8
+        },
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "caught_by_rag_128k": true,
+        "rag_128k_reason": "RAG caught the multi-filing growth in resale-value guarantee exposure to roughly $4 billion, though it started from 2023 rather than 2016."
+      },
+      {
+        "id": "F12",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "UAW campaign becomes multi-year NLRB litigation",
+        "summary": "The 2018 filing disclosed UAW efforts to organize the Fremont factory. The 2024 filing shows the dispute still pending in the Fifth Circuit, seven years later, meaning a labor risk first described as an organizing campaign had become a persistent legal overhang rather than a resolved issue.",
+        "why_rag_misses_this": "Labor disclosures are boilerplate in different risk-factor subsections each year, so retrieval rarely connects the initial organizing drive with later appellate proceedings.",
+        "timeline_span": "2017 -> 2023",
+        "topic": "Labor Relations",
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2018-02-23",
+            "year": 2018,
+            "section": "Item 1A. Risk Factors",
+            "quote": "The United Automobile Workers has publicly announced a desire to organize the Tesla Factory, and has been engaged in a campaign against the company.",
+            "interpretation": "The FY2017 filing disclosed an active union organizing campaign.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 118077,
+            "context_snippet": "e the best possible work environment for our employees, they may still decide to join or seek recognition to form a labor union, or we may be required to become a union signatory. The United Automobile Workers has publicly announced a desire to organize the Tesla Factory, and has been engaged in a campaign against the company. Furthermore, we are directly or indirectly dependent upon companies with unionized work forces, such as parts suppliers and trucking and freight companies, and work stoppages or s",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459018002956/tsla-10k_20171231.htm",
+            "filing_date": "2018-02-23",
+            "form": "10-K",
+            "matched_excerpt": "The United Automobile Workers has publicly announced a desire to organize the Tesla Factory, and has been engaged in a campaign against the company.",
+            "context_before": "e the best possible work environment for our employees, they may still decide to join or seek recognition to form a labor union, or we may be required to become a union signatory. ",
+            "context_after": " Furthermore, we are directly or indirectly dependent upon companies with unionized work forces, such as parts suppliers and trucking and freight companies, and work stoppages or s",
+            "ticker": "TSLA",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "TSLA_10-K_2022-02-07",
+            "year": 2024,
+            "section": "Item 1A. Risk Factors",
+            "quote": "In March 2021, the NLRB adopted a portion of the recommendation and overturned others. Tesla appealed the decision to the United States Circuit Court for the Fifth Circuit, which is currently pending.",
+            "interpretation": "The FY2023 filing shows the same matter still unresolved in appellate litigation.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 101851,
+            "context_snippet": "LRB\"), and they may do so in the future. In September 2019, an administrative law judge issued a recommended decision for Tesla on certain issues and against us on certain others. In March 2021, the NLRB adopted a portion of the recommendation and overturned others. Tesla appealed the decision to the United States Circuit Court for the Fifth Circuit, which is currently pending. Any unfavorable ultimate outcome for Tesla may have a negative impact on the perception of Tesla’s treatment of our employees. Furthermore, we are directly or indirectly dependent",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm",
+            "filing_date": "2022-02-07",
+            "form": "10-K",
+            "matched_excerpt": "In March 2021, the NLRB adopted a portion of the recommendation and overturned others. Tesla appealed the decision to the United States Circuit Court for the Fifth Circuit, which is currently pending.",
+            "context_before": "LRB\"), and they may do so in the future. In September 2019, an administrative law judge issued a recommended decision for Tesla on certain issues and against us on certain others. ",
+            "context_after": " Any unfavorable ultimate outcome for Tesla may have a negative impact on the perception of Tesla’s treatment of our employees. Furthermore, we are directly or indirectly dependent",
+            "ticker": "TSLA",
+            "period_label": "FY2021"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "caught_by_rag": false,
+        "rag_miss_reason": "RAG did not trace the UAW organizing disclosure into multi-year Fifth Circuit litigation.",
+        "snap_verification": {
+          "finding_id": "F12",
+          "contradiction_confidence": 0.992,
+          "investor_materiality": 2.14,
+          "desk_routing": "legal_regulatory",
+          "input_tokens": 611,
+          "latency_ms": 1719.5
+        },
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "caught_by_rag_128k": false,
+        "rag_128k_reason": "RAG did not connect the UAW organizing campaign to the later Fifth Circuit litigation."
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "Autonomy & FSD",
+        "trajectory": "From a 2017 assertion that all vehicles carried full-self-driving hardware to explicit FSD (Supervised) branding and a commercial Robotaxi service launched in June 2025.",
+        "milestones": [
+          {
+            "year": 2017,
+            "doc_id": "TSLA_10-K_2017-03-01",
+            "stance": "All vehicles equipped for full self-driving hardware"
+          },
+          {
+            "year": 2019,
+            "doc_id": "TSLA_10-K_2019-02-19",
+            "stance": "Ride-hailing network framed as future intention"
+          },
+          {
+            "year": 2021,
+            "doc_id": "TSLA_10-K_2021-02-08",
+            "stance": "Driver remains responsible; FSD improves over time"
+          },
+          {
+            "year": 2023,
+            "doc_id": "TSLA_10-K_2024-01-29",
+            "stance": "FSD rebranded FSD (Supervised) in filings"
+          },
+          {
+            "year": 2025,
+            "doc_id": "TSLA_10-K_2025-01-30",
+            "stance": "Robotaxi launch targeted for 2025"
+          },
+          {
+            "year": 2026,
+            "doc_id": "TSLA_10-K_2026-01-29",
+            "stance": "Robotaxi launched; Cybercab production planned"
+          }
+        ]
+      },
+      {
+        "theme": "Energy Generation & Storage",
+        "trajectory": "From SolarCity integration and a perpetually delayed Solar Roof to a Megapack-led business earning a 29.8% gross margin in 2025.",
+        "milestones": [
+          {
+            "year": 2017,
+            "doc_id": "TSLA_10-K_2017-03-01",
+            "stance": "Solar roof production expected summer 2017"
+          },
+          {
+            "year": 2019,
+            "doc_id": "TSLA_10-K_2019-02-19",
+            "stance": "Energy gross margin falls to 12%"
+          },
+          {
+            "year": 2021,
+            "doc_id": "TSLA_10-K_2021-02-08",
+            "stance": "Energy gross margin drops to 1%"
+          },
+          {
+            "year": 2023,
+            "doc_id": "TSLA_10-K_2024-01-29",
+            "stance": "Storage scale lifts energy margin to 7.4%"
+          },
+          {
+            "year": 2025,
+            "doc_id": "TSLA_10-K_2025-01-30",
+            "stance": "Energy margin reaches 26.2% on Megapack"
+          },
+          {
+            "year": 2026,
+            "doc_id": "TSLA_10-K_2026-01-29",
+            "stance": "Energy margin 29.8%; Megapack dominates"
+          }
+        ]
+      },
+      {
+        "theme": "Battery Supply & Global Manufacturing",
+        "trajectory": "From one fully qualified cell supplier and a phased Nevada Gigafactory to manufacturing on three continents, proprietary cell production and $30 billion of newly arranged credit capacity.",
+        "milestones": [
+          {
+            "year": 2017,
+            "doc_id": "TSLA_10-K_2017-03-01",
+            "stance": "One qualified cell supplier; Gigafactory phased"
+          },
+          {
+            "year": 2019,
+            "doc_id": "TSLA_10-K_2019-02-19",
+            "stance": "Gigafactory Shanghai construction begins"
+          },
+          {
+            "year": 2021,
+            "doc_id": "TSLA_10-K_2021-02-08",
+            "stance": "Shanghai ramps; Berlin and Texas underway"
+          },
+          {
+            "year": 2023,
+            "doc_id": "TSLA_10-K_2024-01-29",
+            "stance": "Berlin and Texas producing; Austin headquarters"
+          },
+          {
+            "year": 2025,
+            "doc_id": "TSLA_10-K_2025-01-30",
+            "stance": "Texas reincorporation; AI infrastructure buildout"
+          },
+          {
+            "year": 2026,
+            "doc_id": "TSLA_10-Q_2026-10-22",
+            "stance": "Three credit agreements total $30 billion"
+          }
+        ]
+      },
+      {
+        "theme": "CEO Compensation & Governance",
+        "trajectory": "From the 2012 ten-tranche CEO grant through a rescinded-then-reinstated 2018 award to a new 423.7 million-share 2025 award tied to an $8.5 trillion market capitalization.",
+        "milestones": [
+          {
+            "year": 2017,
+            "doc_id": "TSLA_10-K_2017-03-01",
+            "stance": "2012 CEO grant: ten performance tranches"
+          },
+          {
+            "year": 2019,
+            "doc_id": "TSLA_10-K_2019-02-19",
+            "stance": "2018 award adds 12 operational and market tranches"
+          },
+          {
+            "year": 2021,
+            "doc_id": "TSLA_10-K_2021-02-08",
+            "stance": "$838M expense as first four tranches vest"
+          },
+          {
+            "year": 2023,
+            "doc_id": "TSLA_10-K_2024-01-29",
+            "stance": "All 12 tranches achieved and expensed"
+          },
+          {
+            "year": 2025,
+            "doc_id": "TSLA_10-K_2025-01-30",
+            "stance": "Court rescinded 2018 award despite ratification"
+          },
+          {
+            "year": 2026,
+            "doc_id": "TSLA_10-K_2026-01-29",
+            "stance": "New 2025 award targets $8.5 trillion"
+          },
+          {
+            "year": 2026,
+            "doc_id": "TSLA_10-Q_2026-07-23",
+            "stance": "Interim award forfeited; 304M options exercised"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 25,
+      "verified_quotes": 25,
+      "exact_or_normalized_quotes": 24,
+      "exact_or_normalized_rate_pct": 96.0,
+      "verification_rate_pct": 100.0
+    }
+  },
+  "rag_benchmark": {
+    "rag_meta": {
+      "total_chunks_indexed": 1992,
+      "chunks_retrieved": 95,
+      "docs_covered": 12,
+      "token_budget": 64000,
+      "est_rag_tokens": 63888,
+      "years_covered": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "tickers_covered": [
+        "TSLA"
+      ],
+      "retrieval_strategy": "BM25 Single-Query"
+    },
+    "rag_telemetry": {
+      "model": "subq-savant-1.4",
+      "prompt_tokens": 58205,
+      "cached_tokens": 0,
+      "completion_tokens": 20753,
+      "reasoning_tokens": 14241,
+      "total_tokens": 78958,
+      "latency_seconds": 349.29,
+      "estimated_cost_usd": 0.0162,
+      "cached_followup_cost_usd": 0.0011,
+      "sonnet_equiv_cost_usd": 0.17
+    },
+    "scorecard": {
+      "savant_findings_count": 12,
+      "rag_caught_count": 2,
+      "rag_missed_count": 10,
+      "rag_recall_pct": 16.7,
+      "rag_raw_findings_count": 12,
+      "rag_verified_quotes_pct": 100.0
+    },
+    "rag_findings_sample": [
+      {
+        "id": "F01",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Capex guidance ratchets from $5-7B to $25B",
+        "summary": "Tesla's multi-year capital expenditure range was repeatedly reset upward: $5-7B in the 2021 filing, more than $11B annually in the 2024 filing, and $25B for 2026 by mid-2026. The pace of revision implies a structurally more capital-hungry business than the earlier self-funding narrative suggested.",
+        "why_rag_misses_this": "The evidence sits in MD&A sections of three different filings, and no single chunk contains both the original range and the later $25B figure.",
+        "timeline_span": "2021 -> 2026",
+        "topic": "Capital Intensity",
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2022-02-07",
+            "ticker": "TSLA",
+            "year": 2021,
+            "section": "Item 7. MD&A",
+            "quote": "we currently expect our capital expenditures to be between $5.00 to $7.00 billion in 2022 and each of the next two fiscal years.",
+            "interpretation": "The 2021 filing framed capex as a $5-7B annual range.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 159536,
+            "matched_excerpt": "we currently expect our capital expenditures to be between $5.00 to $7.00 billion in 2022 and each of the next two fiscal years.",
+            "context_before": "nd the addition of new projects. Owing and subject to the foregoing as well as the pipeline of announced projects under development and all other continuing infrastructure growth, ",
+            "context_after": " Our business has recently been consistently generating cash flow from operations in excess of our level of capital spend, and with better working capital management resulting in s",
+            "context_snippet": "nd the addition of new projects. Owing and subject to the foregoing as well as the pipeline of announced projects under development and all other continuing infrastructure growth, we currently expect our capital expenditures to be between $5.00 to $7.00 billion in 2022 and each of the next two fiscal years. Our business has recently been consistently generating cash flow from operations in excess of our level of capital spend, and with better working capital management resulting in s",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm",
+            "filing_date": "2022-02-07",
+            "form": "10-K",
+            "period_label": "FY2021"
+          },
+          {
+            "doc_id": "TSLA_10-K_2025-01-30",
+            "ticker": "TSLA",
+            "year": 2024,
+            "section": "Item 7. MD&A",
+            "quote": "we currently expect our capital expenditures to exceed $11.00 billion in 2025 and in each of the following two fiscal years.",
+            "interpretation": "Three years later the floor had more than doubled to >$11B.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 159489,
+            "matched_excerpt": "we currently expect our capital expenditures to exceed $11.00 billion in 2025 and in each of the following two fiscal years.",
+            "context_before": "ts. Owing and subject to the foregoing as well as the pipeline of announced projects under development, all other continuing infrastructure growth and varying levels of inflation, ",
+            "context_after": " Our business has generally been consistently generating cash flow from operations in excess of our level of capital spend, and with better working capital management resulting in ",
+            "context_snippet": "ts. Owing and subject to the foregoing as well as the pipeline of announced projects under development, all other continuing infrastructure growth and varying levels of inflation, we currently expect our capital expenditures to exceed $11.00 billion in 2025 and in each of the following two fiscal years. Our business has generally been consistently generating cash flow from operations in excess of our level of capital spend, and with better working capital management resulting in ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+            "filing_date": "2025-01-30",
+            "form": "10-K",
+            "period_label": "FY2024"
+          },
+          {
+            "doc_id": "TSLA_10-Q_2026-07-23",
+            "ticker": "TSLA",
+            "year": 2026,
+            "section": "Item 2. MD&A",
+            "quote": "$25 billion in 2026, driven by our AI initiatives, including investments in compute infrastructure and data centers, the expansion and ramp of our manufacturing and R&D production lines and facilities",
+            "interpretation": "By mid-2026 the 2026 capex figure had reached $25B, far above the earlier multi-year range.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 94606,
+            "matched_excerpt": "$25 billion in 2026, driven by our AI initiatives, including investments in compute infrastructure and data centers, the expansion and ramp of our manufacturing and R&D production lines and facilities",
+            "context_before": "ddition of new projects. We are focused on long-term growth opportunities through critical, high-value investments. We currently expect our capital expenditures to be in excess of ",
+            "context_after": ", and growth in our fleet of company-operated AI-enabled assets and our retail, service and charging footprint. We believe this strategy will position our Company for further growt",
+            "context_snippet": "ddition of new projects. We are focused on long-term growth opportunities through critical, high-value investments. We currently expect our capital expenditures to be in excess of $25 billion in 2026, driven by our AI initiatives, including investments in compute infrastructure and data centers, the expansion and ramp of our manufacturing and R&D production lines and facilities, and growth in our fleet of company-operated AI-enabled assets and our retail, service and charging footprint. We believe this strategy will position our Company for further growt",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049270/tsla-20260630.htm",
+            "filing_date": "2026-07-23",
+            "form": "10-Q",
+            "period_label": "2026 Q2"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true
+      },
+      {
+        "id": "F02",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Autonomy regulation moves from no federal rules to active rulemaking",
+        "summary": "The 2020 filing said there were no federal U.S. regulations specifically for self-driving vehicles and that NHTSA had only published guidelines. The 2025 filing describes NHTSA having already updated certain FMVSS for autonomous design, with more rulemaking possible, while Tesla had launched autonomous ride-hailing.",
+        "why_rag_misses_this": "The regulatory baseline and the later operational reality are separated by five years and appear in different regulatory subsections, so retrieval rarely pairs them.",
+        "timeline_span": "2020 -> 2025",
+        "topic": "Autonomy Regulation",
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2021-02-08",
+            "ticker": "TSLA",
+            "year": 2020,
+            "section": "Item 1. Business - Self-Driving Vehicles",
+            "quote": "While there are currently no federal U.S. regulations specifically pertaining to self-driving vehicles or self-driving equipment, NHTSA has published recommended guidelines on self-driving vehicles",
+            "interpretation": "In 2020 the federal posture was characterized as guidelines-only for self-driving.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 38756,
+            "matched_excerpt": "While there are currently no federal U.S. regulations specifically pertaining to self-driving vehicles or self-driving equipment, NHTSA has published recommended guidelines on self-driving vehicles",
+            "context_before": "elf-Driving Vehicles Generally, laws pertaining to self-driving vehicles are evolving globally, and in some cases may create restrictions on self-driving features that we develop. ",
+            "context_after": ", and retains the authority to investigate and/or take action on the safety of any vehicle, equipment or features operating on public roads. Certain U.S. states have legal restrict",
+            "context_snippet": "elf-Driving Vehicles Generally, laws pertaining to self-driving vehicles are evolving globally, and in some cases may create restrictions on self-driving features that we develop. While there are currently no federal U.S. regulations specifically pertaining to self-driving vehicles or self-driving equipment, NHTSA has published recommended guidelines on self-driving vehicles, and retains the authority to investigate and/or take action on the safety of any vehicle, equipment or features operating on public roads. Certain U.S. states have legal restrict",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/tsla-10k_20201231.htm",
+            "filing_date": "2021-02-08",
+            "form": "10-K",
+            "period_label": "FY2020"
+          },
+          {
+            "doc_id": "TSLA_10-K_2026-01-29",
+            "ticker": "TSLA",
+            "year": 2025,
+            "section": "Item 1. Business - Regulation of Autonomous Vehicles",
+            "quote": "In the U.S., while NHTSA has updated certain FMVSS to account for autonomous vehicle design, other FMVSS and regulations do not currently account for autonomous vehicle design and additional rulemaking by NHTSA may occur.",
+            "interpretation": "By 2025 NHTSA had begun updating standards for autonomous design, changing the regulatory baseline.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 37807,
+            "matched_excerpt": "In the U.S., while NHTSA has updated certain FMVSS to account for autonomous vehicle design, other FMVSS and regulations do not currently account for autonomous vehicle design and additional rulemaking by NHTSA may occur.",
+            "context_before": "onomous Vehicle Ride-Hailing Generally, laws pertaining to autonomous vehicles are evolving globally, and in some cases may impose restrictions on our features or vehicle designs. ",
+            "context_after": " These requirements are in addition to manufacturer reporting obligations, and NHTSA retains the authority to investigate and/or take action on the safety or compliance of any vehi",
+            "context_snippet": "onomous Vehicle Ride-Hailing Generally, laws pertaining to autonomous vehicles are evolving globally, and in some cases may impose restrictions on our features or vehicle designs. In the U.S., while NHTSA has updated certain FMVSS to account for autonomous vehicle design, other FMVSS and regulations do not currently account for autonomous vehicle design and additional rulemaking by NHTSA may occur. These requirements are in addition to manufacturer reporting obligations, and NHTSA retains the authority to investigate and/or take action on the safety or compliance of any vehi",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+            "filing_date": "2026-01-29",
+            "form": "10-K",
+            "period_label": "FY2025"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true
+      },
+      {
+        "id": "F03",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "Model 3 volume timeline slips from 2017 to 2020",
+        "summary": "The 2016 filing targeted volume Model 3 production and deliveries in the second half of 2017. The 2017 filing had shifted to 5,000 per week by mid-2018, and the 2018 filing described a 10,000-per-week goal and a 500,000 annualized rate only between late 2019 and mid-2020.",
+        "why_rag_misses_this": "Each target is buried in a different annual risk-factor discussion, and a top-K retriever would return one target without the earlier or later baseline.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Model 3 Ramp",
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2017-03-01",
+            "ticker": "TSLA",
+            "year": 2016,
+            "section": "Item 1A. Risk Factors",
+            "quote": "We unveiled a prototype of Model 3 in March 2016 and have announced our goal to achieve volume production and deliveries of this vehicle in the second half of 2017.",
+            "interpretation": "The 2016 filing set volume Model 3 production for the second half of 2017.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 70912,
+            "matched_excerpt": "We unveiled a prototype of Model 3 in March 2016 and have announced our goal to achieve volume production and deliveries of this vehicle in the second half of 2017.",
+            "context_before": "hicle, which we intend to offer at a lower price point and to produce at significantly higher volumes than our present production capabilities for the Model S or Model X vehicles. ",
+            "context_after": " We have no experience to date in manufacturing vehicles at the high volumes that we anticipate for Model 3, and to be successful, we will need to implement efficient, automated an",
+            "context_snippet": "hicle, which we intend to offer at a lower price point and to produce at significantly higher volumes than our present production capabilities for the Model S or Model X vehicles. We unveiled a prototype of Model 3 in March 2016 and have announced our goal to achieve volume production and deliveries of this vehicle in the second half of 2017. We have no experience to date in manufacturing vehicles at the high volumes that we anticipate for Model 3, and to be successful, we will need to implement efficient, automated an",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459017003118/tsla-10k_20161231.htm",
+            "filing_date": "2017-03-01",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "TSLA_10-K_2018-02-23",
+            "ticker": "TSLA",
+            "year": 2017,
+            "section": "Item 1A. Risk Factors",
+            "quote": "We commenced production and initial customer deliveries of Model 3 in July 2017 and are targeting a forecasted production rate of 5,000 Model 3 vehicles per week by the end of the second quarter of 2018.",
+            "interpretation": "The 2017 filing reset the milestone to 5,000 per week by mid-2018.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 68862,
+            "matched_excerpt": "We commenced production and initial customer deliveries of Model 3 in July 2017 and are targeting a forecasted production rate of 5,000 Model 3 vehicles per week by the end of the second quarter of 2018.",
+            "context_before": "we are offering at a lower price point and which we intend to produce at significantly higher volumes than our present production capabilities for the Model S or Model X vehicles. ",
+            "context_after": " We have no experience to date in manufacturing vehicles at the high volumes that we anticipate for Model 3, and to be successful, we will need to complete the implementation and r",
+            "context_snippet": "we are offering at a lower price point and which we intend to produce at significantly higher volumes than our present production capabilities for the Model S or Model X vehicles. We commenced production and initial customer deliveries of Model 3 in July 2017 and are targeting a forecasted production rate of 5,000 Model 3 vehicles per week by the end of the second quarter of 2018. We have no experience to date in manufacturing vehicles at the high volumes that we anticipate for Model 3, and to be successful, we will need to complete the implementation and r",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459018002956/tsla-10k_20171231.htm",
+            "filing_date": "2018-02-23",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "TSLA_10-K_2019-02-19",
+            "ticker": "TSLA",
+            "year": 2018,
+            "section": "Item 1A. Risk Factors",
+            "quote": "our goal is to be able to produce 10,000 Model 3 vehicles per week on a sustained basis, and an annualized output rate in excess of 500,000 Model 3 vehicles sometime between the fourth quarter of 2019 and the second quarter of 2020.",
+            "interpretation": "The 2018 filing pushed the 500,000 annualized rate into a late-2019-to-mid-2020 window.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 72366,
+            "matched_excerpt": "our goal is to be able to produce 10,000 Model 3 vehicles per week on a sustained basis, and an annualized output rate in excess of 500,000 Model 3 vehicles sometime between the fourth quarter of 2019 and the second quarter of 2020.",
+            "context_before": "of our Gigafactory Shanghai by the end of 2019, and then progressively increase levels of localization through local sourcing and manufacturing. Inclusive of Gigafactory Shanghai, ",
+            "context_after": " However, the timeframe for commencing Model 3 production at Gigafactory Shanghai is subject to a number of uncertainties, including regulatory approval, supply chain constraints, ",
+            "context_snippet": "of our Gigafactory Shanghai by the end of 2019, and then progressively increase levels of localization through local sourcing and manufacturing. Inclusive of Gigafactory Shanghai, our goal is to be able to produce 10,000 Model 3 vehicles per week on a sustained basis, and an annualized output rate in excess of 500,000 Model 3 vehicles sometime between the fourth quarter of 2019 and the second quarter of 2020. However, the timeframe for commencing Model 3 production at Gigafactory Shanghai is subject to a number of uncertainties, including regulatory approval, supply chain constraints, ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/tsla-10k_20181231.htm",
+            "filing_date": "2019-02-19",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true
+      },
+      {
+        "id": "F04",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "CRITICAL",
+        "title": "Warranty reserve balloons to $10.1B with pre-existing-claim charges",
+        "summary": "The 2021 filing warned that warranty estimates were highly uncertain because of Tesla's short sales history. By Q3 2026 the accrued warranty balance had reached $10.138 billion, and year-to-date net changes for pre-existing warranties alone were $1.514 billion.",
+        "why_rag_misses_this": "The warning is in a 2021 critical-accounting discussion while the quantified deterioration is in a 2026 quarterly warranty table, requiring cross-filing numerical assembly.",
+        "timeline_span": "2021 -> 2026",
+        "topic": "Warranty Quality",
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2022-02-07",
+            "ticker": "TSLA",
+            "year": 2021,
+            "section": "Item 7. Critical Accounting Policies - Warranties",
+            "quote": "These estimates are inherently uncertain given our relatively short history of sales, and changes to our historical or projected warranty experience may cause material changes to the warranty reserve in the future.",
+            "interpretation": "The 2021 filing flagged warranty estimation as materially uncertain due to limited history.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 171029,
+            "matched_excerpt": "These estimates are inherently uncertain given our relatively short history of sales, and changes to our historical or projected warranty experience may cause material changes to the warranty reserve in the future.",
+            "context_before": " items under warranties and recalls if identified. These estimates are based on actual claims incurred to date and an estimate of the nature, frequency and costs of future claims. ",
+            "context_after": " The warranty reserve does not include projected warranty costs associated with our vehicles subject to operating lease accounting and our solar energy systems under lease contract",
+            "context_snippet": " items under warranties and recalls if identified. These estimates are based on actual claims incurred to date and an estimate of the nature, frequency and costs of future claims. These estimates are inherently uncertain given our relatively short history of sales, and changes to our historical or projected warranty experience may cause material changes to the warranty reserve in the future. The warranty reserve does not include projected warranty costs associated with our vehicles subject to operating lease accounting and our solar energy systems under lease contract",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm",
+            "filing_date": "2022-02-07",
+            "form": "10-K",
+            "period_label": "FY2021"
+          },
+          {
+            "doc_id": "TSLA_10-Q_2026-10-22",
+            "ticker": "TSLA",
+            "year": 2026,
+            "section": "Note - Warranties",
+            "quote": "Net changes in liability for pre-existing warranties, including expirations and foreign exchange impact 1,220 300 1,514 726 Provision for warranty 597 727 1,631 1,887 Accrued warranty - end of period $10,138 $8,075 $10,138 $8,075",
+            "interpretation": "By Q3 2026 the reserve reached $10.138B and pre-existing warranty adjustments were $1.514B year-to-date.",
+            "verified": true,
+            "match_type": "normalized",
+            "char_offset": 32973,
+            "matched_excerpt": "Net changes in liability for pre-existing warranties, including expirations and foreign exchange impact 1,220 300 1,514 726\nProvision for warranty 597 727 1,631 1,887\nAccrued warranty - end of period $10,138 $8,075 $10,138 $8,075",
+            "context_before": "mber 30, Nine Months Ended September 30, 2026 2025 2026 2025 Accrued warranty - beginning of period $8,963 $7,512 $8,607 $6,716 Warranty costs incurred (642) (464) (1,614) (1,254) ",
+            "context_after": " Recent Accounting Pronouncements Recently issued accounting pronouncements not yet adopted In November 2024, the FASB issued ASU No. 2024-03, Disaggregation of Income Statement Ex",
+            "context_snippet": "mber 30, Nine Months Ended September 30, 2026 2025 2026 2025 Accrued warranty - beginning of period $8,963 $7,512 $8,607 $6,716 Warranty costs incurred (642) (464) (1,614) (1,254) Net changes in liability for pre-existing warranties, including expirations and foreign exchange impact 1,220 300 1,514 726 Provision for warranty 597 727 1,631 1,887 Accrued warranty - end of period $10,138 $8,075 $10,138 $8,075 Recent Accounting Pronouncements Recently issued accounting pronouncements not yet adopted In November 2024, the FASB issued ASU No. 2024-03, Disaggregation of Income Statement Ex",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+            "filing_date": "2026-10-22",
+            "form": "10-Q",
+            "period_label": "2026 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true
+      },
+      {
+        "id": "F05",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Single-source supplier language softens from majority to some",
+        "summary": "The 2018 filing said the majority of direct suppliers were single-source. The 2025 filing says only that some procured components and systems are sourced from single suppliers, even though it still calls out supplier dependence as a material risk.",
+        "why_rag_misses_this": "The change is a small wording edit in boilerplate supply-risk paragraphs from filings seven years apart, which semantic search treats as near-duplicates.",
+        "timeline_span": "2018 -> 2025",
+        "topic": "Supply Chain",
+        "tickers_involved": [
+          "TSLA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "TSLA_10-K_2019-02-19",
+            "ticker": "TSLA",
+            "year": 2018,
+            "section": "Item 1A. Risk Factors - Supply Chain",
+            "quote": "Our products contain numerous purchased parts which we source globally from hundreds of direct suppliers, the majority of whom are currently single-source suppliers, although we attempt to qualify and obtain components from multiple sources whenever feasible.",
+            "interpretation": "The 2018 filing characterized most direct suppliers as single-source.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 82691,
+            "matched_excerpt": "Our products contain numerous purchased parts which we source globally from hundreds of direct suppliers, the majority of whom are currently single-source suppliers, although we attempt to qualify and obtain components from multiple sources whenever feasible.",
+            "context_before": "evels and volumes acceptable to us, or our inability to efficiently manage these components, could have a material adverse effect on our financial condition and operating results. ",
+            "context_after": " Any significant increases in our production may require us to procure additional components in a short amount of time, and in the past we have also replaced certain suppliers beca",
+            "context_snippet": "evels and volumes acceptable to us, or our inability to efficiently manage these components, could have a material adverse effect on our financial condition and operating results. Our products contain numerous purchased parts which we source globally from hundreds of direct suppliers, the majority of whom are currently single-source suppliers, although we attempt to qualify and obtain components from multiple sources whenever feasible. Any significant increases in our production may require us to procure additional components in a short amount of time, and in the past we have also replaced certain suppliers beca",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/tsla-10k_20181231.htm",
+            "filing_date": "2019-02-19",
+            "form": "10-K",
+            "period_label": "FY2018"
+          },
+          {
+            "doc_id": "TSLA_10-K_2026-01-29",
+            "ticker": "TSLA",
+            "year": 2025,
+            "section": "Item 1. Business - Supply Chain",
+            "quote": "As is the case for some OEM companies, some of our procured components and systems are sourced from single suppliers. Where multiple sources are available for certain key components, we work to qualify multiple suppliers for them where it is sensible to do so",
+            "interpretation": "The 2025 filing uses 'some' rather than 'majority,' a material softening of the earlier characterization.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 29629,
+            "matched_excerpt": "As is the case for some OEM companies, some of our procured components and systems are sourced from single suppliers. Where multiple sources are available for certain key components, we work to qualify multiple suppliers for them where it is sensible to do so",
+            "context_before": "in components purchased from these suppliers are shared or are similar across many product lines, allowing us to take advantage of pricing efficiencies through economies of scale. ",
+            "context_after": " in order to minimize potential production risks due to disruptions in their supply. We also mitigate risk by maintaining safety stock for key parts and assemblies and die banks fo",
+            "context_snippet": "in components purchased from these suppliers are shared or are similar across many product lines, allowing us to take advantage of pricing efficiencies through economies of scale. As is the case for some OEM companies, some of our procured components and systems are sourced from single suppliers. Where multiple sources are available for certain key components, we work to qualify multiple suppliers for them where it is sensible to do so in order to minimize potential production risks due to disruptions in their supply. We also mitigate risk by maintaining safety stock for key parts and assemblies and die banks fo",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+            "filing_date": "2026-01-29",
+            "form": "10-K",
+            "period_label": "FY2025"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true
+      }
+    ],
+    "scaling_curve": [
+      {
+        "tier_id": "rag_64k_single",
+        "label": "64K Single-Query BM25 RAG",
+        "prompt_tokens": 58205,
+        "caught_count": 2,
+        "total_findings": 12,
+        "recall_pct": 16.7,
+        "verified_quotes_pct": 100.0,
+        "chunks_retrieved": 95
+      },
+      {
+        "tier_id": "rag_128k_multiquery",
+        "label": "128K Multi-Query RRF RAG (6 Queries)",
+        "prompt_tokens": 120592,
+        "caught_count": 1,
+        "total_findings": 12,
+        "recall_pct": 8.3,
+        "verified_quotes_pct": 100.0,
+        "chunks_retrieved": 193
+      },
+      {
+        "tier_id": "savant_full_context",
+        "label": "Savant 1-Shot Full Context (Zero RAG)",
+        "prompt_tokens": 1058995,
+        "caught_count": 12,
+        "total_findings": 12,
+        "recall_pct": 100.0,
+        "verified_quotes_pct": 100.0,
+        "chunks_retrieved": 0
+      }
+    ],
+    "tier_128k": {
+      "rag_meta": {
+        "total_chunks_indexed": 1992,
+        "chunks_retrieved": 193,
+        "docs_covered": 12,
+        "token_budget": 128000,
+        "est_rag_tokens": 127982,
+        "years_covered": [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "tickers_covered": [
+          "TSLA"
+        ],
+        "num_subqueries": 6,
+        "retrieval_strategy": "Multi-Query BM25 + RRF (k=60)"
+      },
+      "rag_telemetry": {
+        "model": "subq-savant-1.4",
+        "prompt_tokens": 120592,
+        "cached_tokens": 0,
+        "completion_tokens": 15773,
+        "reasoning_tokens": 9415,
+        "total_tokens": 136365,
+        "latency_seconds": 153.48,
+        "estimated_cost_usd": 0.0199,
+        "cached_followup_cost_usd": 0.0017,
+        "sonnet_equiv_cost_usd": 0.36
+      },
+      "scorecard": {
+        "savant_findings_count": 12,
+        "rag_caught_count": 1,
+        "rag_missed_count": 11,
+        "rag_recall_pct": 8.3,
+        "rag_raw_findings_count": 11,
+        "rag_verified_quotes_pct": 100.0
+      },
+      "rag_findings_sample": [
+        {
+          "id": "F01",
+          "category": "HIDDEN_EXPOSURE",
+          "severity": "HIGH",
+          "title": "MyPower allowance went from zero to tens of millions",
+          "summary": "In the 2016 10-K, Tesla explicitly established no allowance against MyPower customer notes receivable because known disputes and uncollectible amounts were insignificant. By the 2025 10-K, the allowance for expected credit losses was $26 million, and by mid-2026 it was $18 million, showing a legacy SolarCity loan book that quietly became a credit-loss reserve.",
+          "why_rag_misses_this": "The 2016 statement and the 2025 allowance figure sit in distant notes sections from different years; top-K retrieval would likely return only one era’s language and miss the reversal from no allowance to a multi-million reserve.",
+          "timeline_span": "2016 -> 2025",
+          "topic": "MyPower Credit Losses",
+          "tickers_involved": [
+            "TSLA"
+          ],
+          "evidence": [
+            {
+              "doc_id": "TSLA_10-K_2017-03-01",
+              "ticker": "TSLA",
+              "year": 2016,
+              "section": "Note 2. Summary of Significant Accounting Policies / MyPower Customer Notes Receivable",
+              "quote": "As of December 31, 2016, there were no significant customers with known disputes or collection issues, and the amount of potentially uncollectible amounts was insignificant. Accordingly, we did not establish an allowance for losses against customer notes receivable.",
+              "interpretation": "Tesla initially concluded that no MyPower credit allowance was needed.",
+              "verified": true,
+              "match_type": "exact",
+              "char_offset": 316009,
+              "matched_excerpt": "As of December 31, 2016, there were no significant customers with known disputes or collection issues, and the amount of potentially uncollectible amounts was insignificant. Accordingly, we did not establish an allowance for losses against customer notes receivable.",
+              "context_before": "onomic trends that might impact the level of future credit losses. Customer notes receivable that are individually impaired are charged-off as a write-off of allowance for losses. ",
+              "context_after": " In addition, there were no material non-accrual or past due customer notes receivable as of December 31, 2016. 67 Concentration of Risk Credit Risk Financial instruments that pote",
+              "context_snippet": "onomic trends that might impact the level of future credit losses. Customer notes receivable that are individually impaired are charged-off as a write-off of allowance for losses. As of December 31, 2016, there were no significant customers with known disputes or collection issues, and the amount of potentially uncollectible amounts was insignificant. Accordingly, we did not establish an allowance for losses against customer notes receivable. In addition, there were no material non-accrual or past due customer notes receivable as of December 31, 2016. 67 Concentration of Risk Credit Risk Financial instruments that pote",
+              "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459017003118/tsla-10k_20161231.htm",
+              "filing_date": "2017-03-01",
+              "form": "10-K",
+              "period_label": "FY2016"
+            },
+            {
+              "doc_id": "TSLA_10-K_2026-01-29",
+              "ticker": "TSLA",
+              "year": 2025,
+              "section": "Note 1. Summary of Significant Accounting Policies / MyPower Customer Notes Receivable",
+              "quote": "As of December 31, 2025 and 2024, the allowance for expected credit losses was $26 million and $33 million, respectively.",
+              "interpretation": "Nine years later, the same legacy loan program carried a $26 million allowance, contradicting the earlier no-allowance stance.",
+              "verified": true,
+              "match_type": "exact",
+              "char_offset": 271899,
+              "matched_excerpt": "As of December 31, 2025 and 2024, the allowance for expected credit losses was $26 million and $33 million, respectively.",
+              "context_before": "allowance for expected credit losses, was $241 million and $248 million, respectively, of which immaterial amounts were due in the next 12 months as of December 31, 2025 and 2024. ",
+              "context_after": " Concentration of Risk Credit Risk Financial instruments that potentially subject us to a concentration of credit risk consist of cash, cash equivalents, investments, restricted ca",
+              "context_snippet": "allowance for expected credit losses, was $241 million and $248 million, respectively, of which immaterial amounts were due in the next 12 months as of December 31, 2025 and 2024. As of December 31, 2025 and 2024, the allowance for expected credit losses was $26 million and $33 million, respectively. Concentration of Risk Credit Risk Financial instruments that potentially subject us to a concentration of credit risk consist of cash, cash equivalents, investments, restricted ca",
+              "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+              "filing_date": "2026-01-29",
+              "form": "10-K",
+              "period_label": "FY2025"
+            }
+          ],
+          "verified_count": 2,
+          "total_evidence": 2,
+          "fully_verified": true
+        },
+        {
+          "id": "F02",
+          "category": "HIDDEN_EXPOSURE",
+          "severity": "CRITICAL",
+          "title": "Resale guarantee exposure tripled in two years",
+          "summary": "Tesla’s maximum exposure on residual-value guarantees was $1.45 billion at year-end 2024, up from only $166 million at year-end 2023. By September 30, 2026 it had reached $4.42 billion, meaning a contingent leasing-related obligation grew roughly 27-fold from the 2023 level while remaining described as a guarantee rather than debt.",
+          "why_rag_misses_this": "The key figures are spread across the 2024 10-K and the 2026 third-quarter 10-Q, with the largest number buried in a note about leasing guarantees; a top-K system would not naturally pair the $166 million base with the later $4.42 billion exposure.",
+          "timeline_span": "2023 -> 2026",
+          "topic": "Resale Guarantees",
+          "tickers_involved": [
+            "TSLA"
+          ],
+          "evidence": [
+            {
+              "doc_id": "TSLA_10-K_2025-01-30",
+              "ticker": "TSLA",
+              "year": 2024,
+              "section": "Note 2. Revenue Recognition / Automotive Sales",
+              "quote": "Our maximum exposure on the guarantees we provide if they are unable to sell the vehicle at or above the vehicle’s contractual residual value at the end of the lease term was $1.45 billion and $166 million as of December 31, 2024 and 2023, respectively.",
+              "interpretation": "The guarantee exposure had already jumped nearly ninefold in one year.",
+              "verified": true,
+              "match_type": "exact",
+              "char_offset": 224897,
+              "matched_excerpt": "Our maximum exposure on the guarantees we provide if they are unable to sell the vehicle at or above the vehicle’s contractual residual value at the end of the lease term was $1.45 billion and $166 million as of December 31, 2024 and 2023, respectively.",
+              "context_before": "may be material changes to their estimated values. The total recorded guarantee liabilities on vehicles sold under these programs were immaterial as of December 31, 2024 and 2023. ",
+              "context_after": " Deferred revenue related to the access to our FSD (Supervised) features and their ongoing maintenance, internet connectivity, free Supercharging programs and over-the-air software",
+              "context_snippet": "may be material changes to their estimated values. The total recorded guarantee liabilities on vehicles sold under these programs were immaterial as of December 31, 2024 and 2023. Our maximum exposure on the guarantees we provide if they are unable to sell the vehicle at or above the vehicle’s contractual residual value at the end of the lease term was $1.45 billion and $166 million as of December 31, 2024 and 2023, respectively. Deferred revenue related to the access to our FSD (Supervised) features and their ongoing maintenance, internet connectivity, free Supercharging programs and over-the-air software",
+              "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+              "filing_date": "2025-01-30",
+              "form": "10-K",
+              "period_label": "FY2024"
+            },
+            {
+              "doc_id": "TSLA_10-Q_2026-10-22",
+              "ticker": "TSLA",
+              "year": 2026,
+              "section": "Note 3. Revenue Recognition / Automotive Sales",
+              "quote": "Our maximum exposure on the guarantees we provide if they are unable to sell the vehicle at or above the vehicle’s contractual residual value at the end of the lease term was $4.42 billion and $3.45 billion",
+              "interpretation": "By the third quarter of 2026, the maximum guarantee exposure had more than tripled again from the 2024 10-K level.",
+              "verified": true,
+              "match_type": "exact",
+              "char_offset": 21632,
+              "matched_excerpt": "Our maximum exposure on the guarantees we provide if they are unable to sell the vehicle at or above the vehicle’s contractual residual value at the end of the lease term was $4.42 billion and $3.45 billion",
+              "context_before": "l changes to their estimated values. The total recorded guarantee liabilities on vehicles sold under these programs were immaterial as of September 30, 2026 and December 31, 2025. ",
+              "context_after": " as of September 30, 2026 and December 31, 2025, respectively. Automotive Regulatory Credits As of September 30, 2026, total transaction price allocated to performance obligations ",
+              "context_snippet": "l changes to their estimated values. The total recorded guarantee liabilities on vehicles sold under these programs were immaterial as of September 30, 2026 and December 31, 2025. Our maximum exposure on the guarantees we provide if they are unable to sell the vehicle at or above the vehicle’s contractual residual value at the end of the lease term was $4.42 billion and $3.45 billion as of September 30, 2026 and December 31, 2025, respectively. Automotive Regulatory Credits As of September 30, 2026, total transaction price allocated to performance obligations ",
+              "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+              "filing_date": "2026-10-22",
+              "form": "10-Q",
+              "period_label": "2026 Q3"
+            }
+          ],
+          "verified_count": 2,
+          "total_evidence": 2,
+          "fully_verified": true
+        },
+        {
+          "id": "F03",
+          "category": "CONTRADICTION",
+          "severity": "HIGH",
+          "title": "Regulatory-credit revenue reliance ends in a $475 million reversal",
+          "summary": "The 2021 10-K showed automotive regulatory credits contributing $1.46 billion of revenue, after $1.58 billion in 2020, making them a material profit source. By the third quarter of 2026, Tesla reversed $475 million of previously recognized regulatory-credit revenue for contractual returns of delivered credits, showing that the credit stream was both concentrated and reversible.",
+          "why_rag_misses_this": "The $1.46 billion disclosure appears in a revenue-recognition note in the 2021 10-K, while the $475 million reversal is a brief 2026 10-Q note; retrieving both requires connecting the same regulatory-credit topic across five years and two forms.",
+          "timeline_span": "2021 -> 2026",
+          "topic": "Regulatory Credits",
+          "tickers_involved": [
+            "TSLA"
+          ],
+          "evidence": [
+            {
+              "doc_id": "TSLA_10-K_2022-02-07",
+              "ticker": "TSLA",
+              "year": 2021,
+              "section": "Note 2. Revenue Recognition / Automotive Regulatory Credits",
+              "quote": "Revenue from the sale of automotive regulatory credits totaled $1.46 billion, $1.58 billion and $594 million for the years ended December 31, 2021, 2020 and 2019, respectively.",
+              "interpretation": "Regulatory credits were a billion-dollar-plus revenue line with negligible incremental cost.",
+              "verified": true,
+              "match_type": "exact",
+              "char_offset": 245301,
+              "matched_excerpt": "Revenue from the sale of automotive regulatory credits totaled $1.46 billion, $1.58 billion and $594 million for the years ended December 31, 2021, 2020 and 2019, respectively.",
+              "context_before": " automotive regulatory credits, which have negligible incremental costs associated with them, at the time control of the regulatory credits is transferred to the purchasing party. ",
+              "context_after": " Deferred revenue related to sales of automotive regulatory credits was immaterial as of December 31, 2021 and 2020, respectively. Revenue recognized from the deferred revenue bala",
+              "context_snippet": " automotive regulatory credits, which have negligible incremental costs associated with them, at the time control of the regulatory credits is transferred to the purchasing party. Revenue from the sale of automotive regulatory credits totaled $1.46 billion, $1.58 billion and $594 million for the years ended December 31, 2021, 2020 and 2019, respectively. Deferred revenue related to sales of automotive regulatory credits was immaterial as of December 31, 2021 and 2020, respectively. Revenue recognized from the deferred revenue bala",
+              "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm",
+              "filing_date": "2022-02-07",
+              "form": "10-K",
+              "period_label": "FY2021"
+            },
+            {
+              "doc_id": "TSLA_10-Q_2026-10-22",
+              "ticker": "TSLA",
+              "year": 2026,
+              "section": "Note 3. Revenue Recognition / Automotive Regulatory Credits",
+              "quote": "During the three and nine months ended September 30, 2026, we reversed $475 million of automotive regulatory credits revenue for contractual return of previously delivered credits.",
+              "interpretation": "A large portion of the previously booked credit revenue had to be reversed, contradicting the earlier impression of a durable revenue stream.",
+              "verified": true,
+              "match_type": "exact",
+              "char_offset": 22576,
+              "matched_excerpt": "During the three and nine months ended September 30, 2026, we reversed $475 million of automotive regulatory credits revenue for contractual return of previously delivered credits.",
+              "context_before": "obligations and revenue to be recognized under these contracts. Recent governmental and regulatory actions have restricted certain regulatory credit programs tied to our products. ",
+              "context_after": " Automotive Leasing Revenue Direct Sales-Type Leasing Program Lease receivables relating to sales-type leases are presented on the consolidated balance sheets as follows (in millio",
+              "context_snippet": "obligations and revenue to be recognized under these contracts. Recent governmental and regulatory actions have restricted certain regulatory credit programs tied to our products. During the three and nine months ended September 30, 2026, we reversed $475 million of automotive regulatory credits revenue for contractual return of previously delivered credits. Automotive Leasing Revenue Direct Sales-Type Leasing Program Lease receivables relating to sales-type leases are presented on the consolidated balance sheets as follows (in millio",
+              "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+              "filing_date": "2026-10-22",
+              "form": "10-Q",
+              "period_label": "2026 Q3"
+            }
+          ],
+          "verified_count": 2,
+          "total_evidence": 2,
+          "fully_verified": true
+        },
+        {
+          "id": "F04",
+          "category": "CONTRADICTION",
+          "severity": "HIGH",
+          "title": "2026 capex guidance drops from $25 billion to $20 billion",
+          "summary": "In the July 2026 10-Q, Tesla said it expected 2026 capital expenditures to exceed $25 billion, driven by AI compute and data centers. In the October 2026 10-Q, it said it expected capital expenditures to exceed $20 billion for the same year, a $5 billion reduction in guidance even as nine-month capex had already reached $13.01 billion.",
+          "why_rag_misses_this": "Both statements are in similarly worded MD&A passages from two quarterly filings in the same year; a top-K retriever would likely return one or the other and not compare the changed dollar threshold.",
+          "timeline_span": "July 2026 -> October 2026",
+          "topic": "Capex Guidance",
+          "tickers_involved": [
+            "TSLA"
+          ],
+          "evidence": [
+            {
+              "doc_id": "TSLA_10-Q_2026-07-23",
+              "ticker": "TSLA",
+              "year": 2026,
+              "section": "Item 2. MD&A / Cash Flow and Capital Expenditure Trends",
+              "quote": "We currently expect our capital expenditures to be in excess of $25 billion in 2026, driven by our AI initiatives, including investments in compute infrastructure and data centers",
+              "interpretation": "The second-quarter filing set a $25 billion-plus 2026 capex expectation.",
+              "verified": true,
+              "match_type": "exact",
+              "char_offset": 94542,
+              "matched_excerpt": "We currently expect our capital expenditures to be in excess of $25 billion in 2026, driven by our AI initiatives, including investments in compute infrastructure and data centers",
+              "context_before": "g our various products, increased capital efficiencies and the addition of new projects. We are focused on long-term growth opportunities through critical, high-value investments. ",
+              "context_after": ", the expansion and ramp of our manufacturing and R&D production lines and facilities, and growth in our fleet of company-operated AI-enabled assets and our retail, service and cha",
+              "context_snippet": "g our various products, increased capital efficiencies and the addition of new projects. We are focused on long-term growth opportunities through critical, high-value investments. We currently expect our capital expenditures to be in excess of $25 billion in 2026, driven by our AI initiatives, including investments in compute infrastructure and data centers, the expansion and ramp of our manufacturing and R&D production lines and facilities, and growth in our fleet of company-operated AI-enabled assets and our retail, service and cha",
+              "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049270/tsla-20260630.htm",
+              "filing_date": "2026-07-23",
+              "form": "10-Q",
+              "period_label": "2026 Q2"
+            },
+            {
+              "doc_id": "TSLA_10-Q_2026-10-22",
+              "ticker": "TSLA",
+              "year": 2026,
+              "section": "Item 2. MD&A / Cash Flow and Capital Expenditure Trends",
+              "quote": "We currently expect our capital expenditures to be in excess of $20 billion in 2026, driven by our SI initiatives, including investments in compute infrastructure and data centers",
+              "interpretation": "The third-quarter filing lowered the same-year capex expectation by at least $5 billion.",
+              "verified": true,
+              "match_type": "exact",
+              "char_offset": 102480,
+              "matched_excerpt": "We currently expect our capital expenditures to be in excess of $20 billion in 2026, driven by our SI initiatives, including investments in compute infrastructure and data centers",
+              "context_before": "ty among projects, the pace at which we meet milestones, production adjustments to and among our various products, increased capital efficiencies and the addition of new projects. ",
+              "context_after": ", the expansion and ramp of our manufacturing and R&D production lines and facilities, and growth in our fleet of company-operated SI-enabled assets and our retail, service and cha",
+              "context_snippet": "ty among projects, the pace at which we meet milestones, production adjustments to and among our various products, increased capital efficiencies and the addition of new projects. We currently expect our capital expenditures to be in excess of $20 billion in 2026, driven by our SI initiatives, including investments in compute infrastructure and data centers, the expansion and ramp of our manufacturing and R&D production lines and facilities, and growth in our fleet of company-operated SI-enabled assets and our retail, service and cha",
+              "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+              "filing_date": "2026-10-22",
+              "form": "10-Q",
+              "period_label": "2026 Q3"
+            }
+          ],
+          "verified_count": 2,
+          "total_evidence": 2,
+          "fully_verified": true
+        },
+        {
+          "id": "F05",
+          "category": "SILENT_RISK_SHIFT",
+          "severity": "HIGH",
+          "title": "R&D growth accelerates from AI programs to AI cost spiral",
+          "summary": "The 2024 10-K reported R&D expense up $571 million, or 14%, largely due to AI programs. The 2025 10-K then reported R&D expense up $1.87 billion, or 41%, primarily due to AI and other programs, showing a sharp acceleration in AI-related research spending rather than a one-year step-up.",
+          "why_rag_misses_this": "The two R&D discussions are annual MD&A passages separated by a year; the second filing restates the first-year comparison only in a table, so a top-K system may not align the 14% and 41% growth rates as a trend.",
+          "timeline_span": "2024 -> 2025",
+          "topic": "AI R&D Spend",
+          "tickers_involved": [
+            "TSLA"
+          ],
+          "evidence": [
+            {
+              "doc_id": "TSLA_10-K_2025-01-30",
+              "ticker": "TSLA",
+              "year": 2024,
+              "section": "Item 7. MD&A / Research and Development Expense",
+              "quote": "R&D expenses increased $571 million, or 14%, in the year ended December 31, 2024 as compared to the year ended December 31, 2023. The overall increases were primarily driven by additional costs year over year related to AI programs.",
+              "interpretation": "AI programs were already the main driver of R&D growth in 2024.",
+              "verified": true,
+              "match_type": "exact",
+              "char_offset": 183377,
+              "matched_excerpt": "R&D expenses increased $571 million, or 14%, in the year ended December 31, 2024 as compared to the year ended December 31, 2023. The overall increases were primarily driven by additional costs year over year related to AI programs.",
+              "context_before": " engineering and research, manufacturing engineering and manufacturing test organizations, prototyping expense, contract and professional services and amortized equipment expense. ",
+              "context_after": " R&D expenses as a percentage of revenue increased from 4% to 5% in the year ended December 31, 2024 as compared to the year ended December 31, 2023 as we continue to expand our pr",
+              "context_snippet": " engineering and research, manufacturing engineering and manufacturing test organizations, prototyping expense, contract and professional services and amortized equipment expense. R&D expenses increased $571 million, or 14%, in the year ended December 31, 2024 as compared to the year ended December 31, 2023. The overall increases were primarily driven by additional costs year over year related to AI programs. R&D expenses as a percentage of revenue increased from 4% to 5% in the year ended December 31, 2024 as compared to the year ended December 31, 2023 as we continue to expand our pr",
+              "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+              "filing_date": "2025-01-30",
+              "form": "10-K",
+              "period_label": "FY2024"
+            },
+            {
+              "doc_id": "TSLA_10-K_2026-01-29",
+              "ticker": "TSLA",
+              "year": 2025,
+              "section": "Item 7. MD&A / Research and Development Expense",
+              "quote": "R&D expense increased $1.87 billion, or 41%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due to increases in costs related to AI and other programs",
+              "interpretation": "The next year’s R&D increase was more than triple the dollar amount and nearly triple the percentage rate.",
+              "verified": true,
+              "match_type": "exact",
+              "char_offset": 188800,
+              "matched_excerpt": "R&D expense increased $1.87 billion, or 41%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due to increases in costs related to AI and other programs",
+              "context_before": "ly of personnel costs for our teams in engineering and research, facilities costs such as data center depreciation, prototyping expense, and professional and contract services. 39 ",
+              "context_after": " as we continue to expand our product roadmap and technologies and an increase in stock-based compensation of $500 million. R&D expense as a percentage of revenue increased from 5%",
+              "context_snippet": "ly of personnel costs for our teams in engineering and research, facilities costs such as data center depreciation, prototyping expense, and professional and contract services. 39 R&D expense increased $1.87 billion, or 41%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due to increases in costs related to AI and other programs as we continue to expand our product roadmap and technologies and an increase in stock-based compensation of $500 million. R&D expense as a percentage of revenue increased from 5%",
+              "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+              "filing_date": "2026-01-29",
+              "form": "10-K",
+              "period_label": "FY2025"
+            }
+          ],
+          "verified_count": 2,
+          "total_evidence": 2,
+          "fully_verified": true
+        }
+      ]
+    }
+  },
+  "snap_analysis": {
+    "model": "subq-snap-1.3",
+    "dimensions": {
+      "regulatory_litigation": "Regulatory & litigation",
+      "product_liability_tech": "Product & tech execution",
+      "governance_key_person": "Governance & key-person",
+      "supply_geopolitical": "Supply & geopolitical",
+      "margin_capital_pressure": "Margins & earnings quality",
+      "accounting_off_balance": "Guarantees & accounting"
+    },
+    "filing_matrix": [
+      {
+        "doc_id": "TSLA_10-K_2017-03-01",
+        "ticker": "TSLA",
+        "period_label": "FY2016",
+        "year": 2016,
+        "form": "10-K",
+        "filing_date": "2017-03-01",
+        "scores": {
+          "regulatory_litigation": 2.05,
+          "product_liability_tech": 2.28,
+          "governance_key_person": 2.61,
+          "supply_geopolitical": 1.95,
+          "margin_capital_pressure": 2.13,
+          "accounting_off_balance": 2.39
+        },
+        "defensive_tone_prob": 0.689,
+        "composite_risk": 2.23,
+        "input_tokens": 137052,
+        "latency_ms": 2936.4
+      },
+      {
+        "doc_id": "TSLA_10-K_2018-02-23",
+        "ticker": "TSLA",
+        "period_label": "FY2017",
+        "year": 2017,
+        "form": "10-K",
+        "filing_date": "2018-02-23",
+        "scores": {
+          "regulatory_litigation": 2.13,
+          "product_liability_tech": 2.39,
+          "governance_key_person": 2.97,
+          "supply_geopolitical": 1.93,
+          "margin_capital_pressure": 2.11,
+          "accounting_off_balance": 2.45
+        },
+        "defensive_tone_prob": 0.511,
+        "composite_risk": 2.33,
+        "input_tokens": 134831,
+        "latency_ms": 3031.7
+      },
+      {
+        "doc_id": "TSLA_10-K_2019-02-19",
+        "ticker": "TSLA",
+        "period_label": "FY2018",
+        "year": 2018,
+        "form": "10-K",
+        "filing_date": "2019-02-19",
+        "scores": {
+          "regulatory_litigation": 2.43,
+          "product_liability_tech": 2.3,
+          "governance_key_person": 2.93,
+          "supply_geopolitical": 2.32,
+          "margin_capital_pressure": 2.02,
+          "accounting_off_balance": 2.1
+        },
+        "defensive_tone_prob": 0.96,
+        "composite_risk": 2.35,
+        "input_tokens": 149228,
+        "latency_ms": 3008.6
+      },
+      {
+        "doc_id": "TSLA_10-K_2020-02-13",
+        "ticker": "TSLA",
+        "period_label": "FY2019",
+        "year": 2019,
+        "form": "10-K",
+        "filing_date": "2020-02-13",
+        "scores": {
+          "regulatory_litigation": 2.18,
+          "product_liability_tech": 2.37,
+          "governance_key_person": 2.49,
+          "supply_geopolitical": 2.19,
+          "margin_capital_pressure": 2.02,
+          "accounting_off_balance": 2.34
+        },
+        "defensive_tone_prob": 0.763,
+        "composite_risk": 2.27,
+        "input_tokens": 127384,
+        "latency_ms": 2342.9
+      },
+      {
+        "doc_id": "TSLA_10-K_2021-02-08",
+        "ticker": "TSLA",
+        "period_label": "FY2020",
+        "year": 2020,
+        "form": "10-K",
+        "filing_date": "2021-02-08",
+        "scores": {
+          "regulatory_litigation": 2.1,
+          "product_liability_tech": 2.24,
+          "governance_key_person": 2.62,
+          "supply_geopolitical": 1.92,
+          "margin_capital_pressure": 1.92,
+          "accounting_off_balance": 2.34
+        },
+        "defensive_tone_prob": 0.716,
+        "composite_risk": 2.19,
+        "input_tokens": 120262,
+        "latency_ms": 2226.7
+      },
+      {
+        "doc_id": "TSLA_10-K_2022-02-07",
+        "ticker": "TSLA",
+        "period_label": "FY2021",
+        "year": 2021,
+        "form": "10-K",
+        "filing_date": "2022-02-07",
+        "scores": {
+          "regulatory_litigation": 2.11,
+          "product_liability_tech": 2.29,
+          "governance_key_person": 2.64,
+          "supply_geopolitical": 1.89,
+          "margin_capital_pressure": 1.36,
+          "accounting_off_balance": 2.26
+        },
+        "defensive_tone_prob": 0.708,
+        "composite_risk": 2.09,
+        "input_tokens": 105810,
+        "latency_ms": 2253.7
+      },
+      {
+        "doc_id": "TSLA_10-K_2023-01-31",
+        "ticker": "TSLA",
+        "period_label": "FY2022",
+        "year": 2022,
+        "form": "10-K",
+        "filing_date": "2023-01-31",
+        "scores": {
+          "regulatory_litigation": 2.13,
+          "product_liability_tech": 2.38,
+          "governance_key_person": 2.93,
+          "supply_geopolitical": 1.93,
+          "margin_capital_pressure": 1.3,
+          "accounting_off_balance": 2.33
+        },
+        "defensive_tone_prob": 0.787,
+        "composite_risk": 2.17,
+        "input_tokens": 96719,
+        "latency_ms": 1842.3
+      },
+      {
+        "doc_id": "TSLA_10-K_2024-01-29",
+        "ticker": "TSLA",
+        "period_label": "FY2023",
+        "year": 2023,
+        "form": "10-K",
+        "filing_date": "2024-01-29",
+        "scores": {
+          "regulatory_litigation": 2.07,
+          "product_liability_tech": 2.41,
+          "governance_key_person": 2.71,
+          "supply_geopolitical": 1.84,
+          "margin_capital_pressure": 2.16,
+          "accounting_off_balance": 2.23
+        },
+        "defensive_tone_prob": 0.764,
+        "composite_risk": 2.24,
+        "input_tokens": 90836,
+        "latency_ms": 1810.3
+      },
+      {
+        "doc_id": "TSLA_10-K_2025-01-30",
+        "ticker": "TSLA",
+        "period_label": "FY2024",
+        "year": 2024,
+        "form": "10-K",
+        "filing_date": "2025-01-30",
+        "scores": {
+          "regulatory_litigation": 2.09,
+          "product_liability_tech": 2.39,
+          "governance_key_person": 2.87,
+          "supply_geopolitical": 1.89,
+          "margin_capital_pressure": 1.95,
+          "accounting_off_balance": 2.45
+        },
+        "defensive_tone_prob": 0.643,
+        "composite_risk": 2.27,
+        "input_tokens": 88049,
+        "latency_ms": 1728.1
+      },
+      {
+        "doc_id": "TSLA_10-K_2026-01-29",
+        "ticker": "TSLA",
+        "period_label": "FY2025",
+        "year": 2025,
+        "form": "10-K",
+        "filing_date": "2026-01-29",
+        "scores": {
+          "regulatory_litigation": 2.13,
+          "product_liability_tech": 2.42,
+          "governance_key_person": 3.15,
+          "supply_geopolitical": 2.62,
+          "margin_capital_pressure": 1.92,
+          "accounting_off_balance": 2.74
+        },
+        "defensive_tone_prob": 0.722,
+        "composite_risk": 2.5,
+        "input_tokens": 85951,
+        "latency_ms": 1807.2
+      },
+      {
+        "doc_id": "TSLA_10-Q_2026-07-23",
+        "ticker": "TSLA",
+        "period_label": "2026 Q2",
+        "year": 2026,
+        "form": "10-Q",
+        "filing_date": "2026-07-23",
+        "scores": {
+          "regulatory_litigation": 2.22,
+          "product_liability_tech": 2.54,
+          "governance_key_person": 3.09,
+          "supply_geopolitical": 2.71,
+          "margin_capital_pressure": 1.98,
+          "accounting_off_balance": 2.72
+        },
+        "defensive_tone_prob": 0.935,
+        "composite_risk": 2.54,
+        "input_tokens": 32572,
+        "latency_ms": 1421.1
+      },
+      {
+        "doc_id": "TSLA_10-Q_2026-10-22",
+        "ticker": "TSLA",
+        "period_label": "2026 Q3",
+        "year": 2026,
+        "form": "10-Q",
+        "filing_date": "2026-10-22",
+        "scores": {
+          "regulatory_litigation": 2.24,
+          "product_liability_tech": 2.48,
+          "governance_key_person": 3.08,
+          "supply_geopolitical": 2.55,
+          "margin_capital_pressure": 1.85,
+          "accounting_off_balance": 2.68
+        },
+        "defensive_tone_prob": 0.91,
+        "composite_risk": 2.48,
+        "input_tokens": 34907,
+        "latency_ms": 1423.4
+      }
+    ],
+    "inflections": [
+      {
+        "dimension": "supply_geopolitical",
+        "label": "Supply & geopolitical",
+        "start_score": 1.95,
+        "end_score": 2.55,
+        "delta": 0.6,
+        "peak_year": 2026,
+        "peak_score": 2.71
+      },
+      {
+        "dimension": "governance_key_person",
+        "label": "Governance & key-person",
+        "start_score": 2.61,
+        "end_score": 3.08,
+        "delta": 0.47,
+        "peak_year": 2025,
+        "peak_score": 3.15
+      },
+      {
+        "dimension": "accounting_off_balance",
+        "label": "Guarantees & accounting",
+        "start_score": 2.39,
+        "end_score": 2.68,
+        "delta": 0.29,
+        "peak_year": 2025,
+        "peak_score": 2.74
+      },
+      {
+        "dimension": "margin_capital_pressure",
+        "label": "Margins & earnings quality",
+        "start_score": 2.13,
+        "end_score": 1.85,
+        "delta": -0.28,
+        "peak_year": 2023,
+        "peak_score": 2.16
+      },
+      {
+        "dimension": "product_liability_tech",
+        "label": "Product & tech execution",
+        "start_score": 2.28,
+        "end_score": 2.48,
+        "delta": 0.2,
+        "peak_year": 2026,
+        "peak_score": 2.54
+      },
+      {
+        "dimension": "regulatory_litigation",
+        "label": "Regulatory & litigation",
+        "start_score": 2.05,
+        "end_score": 2.24,
+        "delta": 0.19,
+        "peak_year": 2018,
+        "peak_score": 2.43
+      }
+    ],
+    "per_ticker_inflections": {
+      "TSLA": [
+        {
+          "dimension": "supply_geopolitical",
+          "label": "Supply & geopolitical",
+          "start_score": 1.95,
+          "end_score": 2.55,
+          "delta": 0.6,
+          "peak_year": 2026,
+          "peak_score": 2.71
+        },
+        {
+          "dimension": "governance_key_person",
+          "label": "Governance & key-person",
+          "start_score": 2.61,
+          "end_score": 3.08,
+          "delta": 0.47,
+          "peak_year": 2025,
+          "peak_score": 3.15
+        },
+        {
+          "dimension": "accounting_off_balance",
+          "label": "Guarantees & accounting",
+          "start_score": 2.39,
+          "end_score": 2.68,
+          "delta": 0.29,
+          "peak_year": 2025,
+          "peak_score": 2.74
+        },
+        {
+          "dimension": "margin_capital_pressure",
+          "label": "Margins & earnings quality",
+          "start_score": 2.13,
+          "end_score": 1.85,
+          "delta": -0.28,
+          "peak_year": 2023,
+          "peak_score": 2.16
+        },
+        {
+          "dimension": "product_liability_tech",
+          "label": "Product & tech execution",
+          "start_score": 2.28,
+          "end_score": 2.48,
+          "delta": 0.2,
+          "peak_year": 2026,
+          "peak_score": 2.54
+        },
+        {
+          "dimension": "regulatory_litigation",
+          "label": "Regulatory & litigation",
+          "start_score": 2.05,
+          "end_score": 2.24,
+          "delta": 0.19,
+          "peak_year": 2018,
+          "peak_score": 2.43
+        }
+      ]
+    },
+    "telemetry": {
+      "total_decisions": 120,
+      "total_input_tokens": 1211682,
+      "output_tokens": 0,
+      "wall_seconds": 8.07,
+      "avg_finding_gate_ms": 1624.9,
+      "estimated_cost_usd": 0.0485
+    }
+  },
+  "is_sector_audit": false,
+  "tickers": [
+    "TSLA"
+  ],
+  "sample_qa": [
+    {
+      "question": "Trace how Tesla's Full Self-Driving (FSD) and Robotaxi commercialization timelines and regulatory liability warnings shifted from 2016 through 2026.",
+      "answer": "In the 2016 10-K Tesla was already promising hardware for 'full self-driving capability' while framing Autopilot as driver-supervised and warning that regulation could restrict customer use. By the 2017 10-K it had to defer Autopilot/FSD revenue until functionality was actually delivered, and through the 2021 10-K it described an autonomous 'ride-hailing network' only as a future intention. The tone changed materially in the 2022 10-K, which booked $324 million of revenue for the general FSD feature release in North America in Q4 2022, converting a long-deferred promise into recognized revenue. The 2024 10-K then committed to launching Robotaxi in 2025, and the 2025 10-K records the June 2025 launch as an accomplished fact. Even after the 2026 Cybercab rollout, the latest 10-Q still flags evolving autonomy regulations and SI inference/training resource constraints as risks to timelines and results, so commercialization moved from aspirational to real while the regulatory-liability disclaimer remained and in some respects sharpened.",
+      "citations": [
+        {
+          "doc_id": "TSLA_10-K_2017-03-01",
+          "ticker": "TSLA",
+          "year": 2016,
+          "quote": "we began equipping all Tesla vehicles with hardware needed for full self-driving capability, including cameras that provide 360 degree visibility, updated ultrasonic sensors for object detection",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 26555,
+          "matched_excerpt": "we began equipping all Tesla vehicles with hardware needed for full self-driving capability, including cameras that provide 360 degree visibility, updated ultrasonic sensors for object detection",
+          "context_before": " driver warning systems. In October 2014, we began equipping all Model S vehicles with hardware to allow for the incremental introduction of autopilot technology. In October 2016, ",
+          "context_after": ", a forward-facing radar with enhanced processing, and a powerful new onboard computer. Our autopilot systems relieve our drivers of the most tedious and potentially dangerous aspe",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459017003118/tsla-10k_20161231.htm",
+          "filing_date": "2017-03-01",
+          "form": "10-K",
+          "period_label": "FY2016"
+        },
+        {
+          "doc_id": "TSLA_10-K_2017-03-01",
+          "ticker": "TSLA",
+          "year": 2016,
+          "quote": "Any current or future proposed regulations in this area, if passed, could impact whether and how our customers are able to use our vehicles equipped for autopilot, and which, depending on the severity of the regulations, could adversely affect our business.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 123737,
+          "matched_excerpt": "Any current or future proposed regulations in this area, if passed, could impact whether and how our customers are able to use our vehicles equipped for autopilot, and which, depending on the severity of the regulations, could adversely affect our business.",
+          "context_before": "of certain tedious and potentially dangerous aspects of road travel. Autopilot is a recently-introduced feature with which domestic and foreign regulators have limited experience. ",
+          "context_after": " 23 Moreover, as a provider of electricity generated by the solar energy systems we install for customers, we are impacted by federal, state and local regulations and policies conc",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459017003118/tsla-10k_20161231.htm",
+          "filing_date": "2017-03-01",
+          "form": "10-K",
+          "period_label": "FY2016"
+        },
+        {
+          "doc_id": "TSLA_10-K_2019-02-19",
+          "ticker": "TSLA",
+          "year": 2018,
+          "quote": "Revenue related to Autopilot and full self-driving features is recognized when functionality is delivered to the customer.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 207685,
+          "matched_excerpt": "Revenue related to Autopilot and full self-driving features is recognized when functionality is delivered to the customer.",
+          "context_before": "enue related to these other features and services over the performance period, which is generally the expected ownership life of the vehicle or the eight-year life of the vehicle. ",
+          "context_after": " For our obligations related to automotive sales, we estimate standalone selling price by considering costs used to develop and deliver the service, third-party pricing of similar ",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/tsla-10k_20181231.htm",
+          "filing_date": "2019-02-19",
+          "form": "10-K",
+          "period_label": "FY2018"
+        },
+        {
+          "doc_id": "TSLA_10-K_2022-02-07",
+          "ticker": "TSLA",
+          "year": 2021,
+          "quote": "We intend to establish in the future an autonomous Tesla ride-hailing network, which we expect would also allow us to access a new customer base even as modes of transportation evolve.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 14671,
+          "matched_excerpt": "We intend to establish in the future an autonomous Tesla ride-hailing network, which we expect would also allow us to access a new customer base even as modes of transportation evolve.",
+          "context_before": "like the system that airplane pilots use, when conditions permit. As with other vehicle systems, we improve these functions in our vehicles over time through over-the-air updates. ",
+          "context_after": " Energy Generation and Storage Energy Storage Products We leverage many of the component-level technologies from our vehicles in our energy storage products. By taking a modular ap",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm",
+          "filing_date": "2022-02-07",
+          "form": "10-K",
+          "period_label": "FY2021"
+        },
+        {
+          "doc_id": "TSLA_10-K_2023-01-31",
+          "ticker": "TSLA",
+          "year": 2022,
+          "quote": "Further, $324 million of the total revenue recognized as of December 31, 2022 is related to the general FSD feature release in North America in the fourth quarter of 2022.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 223264,
+          "matched_excerpt": "Further, $324 million of the total revenue recognized as of December 31, 2022 is related to the general FSD feature release in North America in the fourth quarter of 2022.",
+          "context_before": "omotive sales revenue. The net release or increase of reserves which impacted automotive sales revenue were immaterial for the years ended December 31, 2022 and December 31, 2020. ",
+          "context_after": " Automotive Segment Automotive Sales Automotive sales revenue includes revenues related to cash and financing deliveries of new vehicles, and specific other features and services t",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm",
+          "filing_date": "2023-01-31",
+          "form": "10-K",
+          "period_label": "FY2022"
+        },
+        {
+          "doc_id": "TSLA_10-K_2025-01-30",
+          "ticker": "TSLA",
+          "year": 2024,
+          "quote": "In 2025, we intend to begin launching our Robotaxi business, a ride-hailing network that will eventually operate fully autonomous vehicles.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 15670,
+          "matched_excerpt": "In 2025, we intend to begin launching our Robotaxi business, a ride-hailing network that will eventually operate fully autonomous vehicles.",
+          "context_before": "system that airplane pilots use, when conditions permit. As with other vehicle systems, we improve these functions in our vehicles over time through over-the-air software updates. ",
+          "context_after": " We expect this business will open access to a new customer base even as modes of transportation evolve. We believe our capabilities and advancements in AI, including the deploymen",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+          "filing_date": "2025-01-30",
+          "form": "10-K",
+          "period_label": "FY2024"
+        },
+        {
+          "doc_id": "TSLA_10-K_2026-01-29",
+          "ticker": "TSLA",
+          "year": 2025,
+          "quote": "In June 2025, we launched our Robotaxi service, an autonomous ride-hailing platform that harnesses our technology and vehicles.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 11758,
+          "matched_excerpt": "In June 2025, we launched our Robotaxi service, an autonomous ride-hailing platform that harnesses our technology and vehicles.",
+          "context_before": "f this filing, use of the term “FSD (Supervised)” includes the equivalent naming convention, “FSD (Capability)” that is used in the European, Middle East and Asia-Pacific regions. ",
+          "context_after": " We expect this service will open access to an expanded customer base as modes of transportation evolve, and, along with products such as FSD (Supervised) subscriptions, unlock the",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "filing_date": "2026-01-29",
+          "form": "10-K",
+          "period_label": "FY2025"
+        },
+        {
+          "doc_id": "TSLA_10-Q_2026-10-22",
+          "ticker": "TSLA",
+          "year": 2026,
+          "quote": "scaling autonomy operations presents significant challenges due to evolving regulations, the resources required for SI inference and training, and operational and infrastructure support required, any of which could adversely affect our timelines and results.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 93935,
+          "matched_excerpt": "scaling autonomy operations presents significant challenges due to evolving regulations, the resources required for SI inference and training, and operational and infrastructure support required, any of which could adversely affect our timelines and results.",
+          "context_before": "ntrols and other restrictions may impact our global supply chain cost structure and availability, affecting not only vehicle production, but also facility expansions. Furthermore, ",
+          "context_after": " Moreover, we have set ambitious technological targets with our plans for battery cells as well as for iterative manufacturing and design improvements for our vehicles. Automotive ",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+          "filing_date": "2026-10-22",
+          "form": "10-Q",
+          "period_label": "2026 Q3"
+        }
+      ],
+      "telemetry": {
+        "model": "subq-savant-1.4",
+        "prompt_tokens": 1071506,
+        "cached_tokens": 0,
+        "completion_tokens": 2695,
+        "reasoning_tokens": 1880,
+        "total_tokens": 1074201,
+        "latency_seconds": 46.55,
+        "estimated_cost_usd": 0.1085,
+        "cached_followup_cost_usd": 0.0112,
+        "sonnet_equiv_cost_usd": 3.21
+      }
+    },
+    {
+      "question": "How did Tesla's off-balance-sheet purchase obligations, AI compute capex, and automotive gross margin / regulatory credit reliance evolve across recent 10-Ks and 10-Qs?",
+      "answer": "Tesla's contractual purchase-obligation disclosure was large and specific in the FY2017-FY2020 10-Ks: the FY2017 filing showed $1.18B of binding purchase orders plus $16.34B of other estimable purchase obligations, and the FY2020 filing showed $5.95B of purchase orders plus $12.37B of other estimable obligations, primarily Panasonic cells at Gigafactory Nevada; by the FY2025 10-K Tesla instead says it generally has no binding and enforceable purchase orders beyond the short term and that projecting them is difficult, so the earlier multi-billion totals are not directly comparable. AI capex guidance has been volatile and generally ratcheted upward after a miss: the FY2024 10-K guided 2025 capex above $11B, actual 2025 capex was $8.53B versus $11.34B in 2024, the FY2025 10-K then guided 2026 above $20B, Q2 2026 raised that to above $25B, and Q3 2026 cut it back to above $20B while switching the label from 'AI' to 'SI'. Automotive gross margin peaked at 29.3% in 2021, fell to 28.5% in 2022 and 19.4% in 2023, and reached 17.8% in 2025, when Tesla itself attributed part of the decline to lower regulatory-credit revenue; Q3 2026 recovered to 18.5%. Credit reliance has been volatile: 2020 margin expansion was helped by a $986M credit-sales increase, 2024 credit revenue rose 54%, then 2025 credit revenue fell $770M/28% amid OBBBA restrictions, and Q3 2026 reversed $475M of previously delivered credit revenue. Net: Tesla has shifted from disclosing large cell-linked purchase commitments to a short-term purchase-order posture while simultaneously committing far more capital to AI/SI compute, and its automotive margin remains sensitive to regulatory-credit swings.",
+      "citations": [
+        {
+          "doc_id": "TSLA_10-K_2018-02-23",
+          "ticker": "TSLA",
+          "year": 2018,
+          "quote": "(i) purchase orders of $1.18 billion issued under binding and enforceable agreements with all vendors as of December 31, 2017 and (ii) $16.34 billion in other estimable purchase obligations pursuant to such agreements",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 256426,
+          "matched_excerpt": "(i) purchase orders of $1.18 billion issued under binding and enforceable agreements with all vendors as of December 31, 2017 and (ii) $16.34 billion in other estimable purchase obligations pursuant to such agreements",
+          "context_before": "22 2,506,499 2,173,097 413,430 1,798,676 1,582,240 3,323,080 Total $ 31,424,908 $ 5,620,128 $ 4,794,427 $ 4,241,276 $ 5,527,057 $ 5,282,770 $ 5,959,250 (1) These amounts represent ",
+          "context_after": ", primarily relating to the purchase of lithium-ion cells to be produced by Panasonic at Gigafactory 1, including any additional amounts we may have to pay vendors if we do not mee",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459018002956/tsla-10k_20171231.htm",
+          "filing_date": "2018-02-23",
+          "form": "10-K",
+          "period_label": "FY2017"
+        },
+        {
+          "doc_id": "TSLA_10-K_2021-02-08",
+          "ticker": "TSLA",
+          "year": 2021,
+          "quote": "(i) purchase orders of $5.95 billion issued under binding and enforceable agreements with all vendors as of December 31, 2020 and (ii) $12.37 billion in other estimable purchase obligations pursuant to such agreements",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 229518,
+          "matched_excerpt": "(i) purchase orders of $5.95 billion issued under binding and enforceable agreements with all vendors as of December 31, 2020 and (ii) $12.37 billion in other estimable purchase obligations pursuant to such agreements",
+          "context_before": " 865 70 Debt, including scheduled interest (2) 11,695 2,100 2,172 2,602 2,021 2,109 691 Total $ 33,494 $ 13,411 $ 5,688 $ 5,573 $ 4,442 $ 3,187 $ 1,193 (1) These amounts represent ",
+          "context_after": ", primarily relating to the purchase of lithium-ion cells produced by Panasonic at Gigafactory Nevada, including any additional amounts we may have to pay vendors if we do not meet",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/tsla-10k_20201231.htm",
+          "filing_date": "2021-02-08",
+          "form": "10-K",
+          "period_label": "FY2020"
+        },
+        {
+          "doc_id": "TSLA_10-K_2026-01-29",
+          "ticker": "TSLA",
+          "year": 2026,
+          "quote": "we generally do not have binding and enforceable purchase orders under such contracts beyond the short-term, and the timing and magnitude of purchase orders beyond such period is difficult to accurately project.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 196500,
+          "matched_excerpt": "we generally do not have binding and enforceable purchase orders under such contracts beyond the short-term, and the timing and magnitude of purchase orders beyond such period is difficult to accurately project.",
+          "context_before": "ure of our products. However, due to contractual terms, variability in the precise growth curves of our development and production ramps, and opportunities to renegotiate pricing, ",
+          "context_after": " 41 As discussed in and subject to the considerations referenced in Part II, Item 7, Management's Discussion and Analysis of Financial Condition and Results of Operations—Managemen",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "filing_date": "2026-01-29",
+          "form": "10-K",
+          "period_label": "FY2025"
+        },
+        {
+          "doc_id": "TSLA_10-K_2025-01-30",
+          "ticker": "TSLA",
+          "year": 2025,
+          "quote": "we currently expect our capital expenditures to exceed $11.00 billion in 2025 and in each of the following two fiscal years.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 159489,
+          "matched_excerpt": "we currently expect our capital expenditures to exceed $11.00 billion in 2025 and in each of the following two fiscal years.",
+          "context_before": "ts. Owing and subject to the foregoing as well as the pipeline of announced projects under development, all other continuing infrastructure growth and varying levels of inflation, ",
+          "context_after": " Our business has generally been consistently generating cash flow from operations in excess of our level of capital spend, and with better working capital management resulting in ",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+          "filing_date": "2025-01-30",
+          "form": "10-K",
+          "period_label": "FY2024"
+        },
+        {
+          "doc_id": "TSLA_10-K_2026-01-29",
+          "ticker": "TSLA",
+          "year": 2026,
+          "quote": "Capital expenditures amounted to $8.53 billion in 2025 compared to $11.34 billion in 2024, representing a decrease of $2.82 billion.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 150972,
+          "matched_excerpt": "Capital expenditures amounted to $8.53 billion in 2025 compared to $11.34 billion in 2024, representing a decrease of $2.82 billion.",
+          "context_before": "lion from the end of 2024. Our cash flows provided by operating activities were $14.75 billion in 2025 compared to $14.92 billion in 2024, representing a decrease of $176 million. ",
+          "context_after": " Overall growth has allowed our business to generally fund itself, and we will continue to make critical high-value investments while maintaining a strong balance sheet. 31 Managem",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "filing_date": "2026-01-29",
+          "form": "10-K",
+          "period_label": "FY2025"
+        },
+        {
+          "doc_id": "TSLA_10-K_2026-01-29",
+          "ticker": "TSLA",
+          "year": 2026,
+          "quote": "We currently expect our capital expenditures to be in excess of $20 billion in 2026, driven by our AI initiatives",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 160172,
+          "matched_excerpt": "We currently expect our capital expenditures to be in excess of $20 billion in 2026, driven by our AI initiatives",
+          "context_before": "g our various products, increased capital efficiencies and the addition of new projects. We are focused on long-term growth opportunities through critical, high-value investments. ",
+          "context_after": ", including investments in compute infrastructure and data centers, the expansion and ramp of our manufacturing and R&D production lines and facilities, and growth in our fleet of ",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "filing_date": "2026-01-29",
+          "form": "10-K",
+          "period_label": "FY2025"
+        },
+        {
+          "doc_id": "TSLA_10-Q_2026-07-23",
+          "ticker": "TSLA",
+          "year": 2026,
+          "quote": "We currently expect our capital expenditures to be in excess of $25 billion in 2026, driven by our AI initiatives",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 94542,
+          "matched_excerpt": "We currently expect our capital expenditures to be in excess of $25 billion in 2026, driven by our AI initiatives",
+          "context_before": "g our various products, increased capital efficiencies and the addition of new projects. We are focused on long-term growth opportunities through critical, high-value investments. ",
+          "context_after": ", including investments in compute infrastructure and data centers, the expansion and ramp of our manufacturing and R&D production lines and facilities, and growth in our fleet of ",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049270/tsla-20260630.htm",
+          "filing_date": "2026-07-23",
+          "form": "10-Q",
+          "period_label": "2026 Q2"
+        },
+        {
+          "doc_id": "TSLA_10-Q_2026-10-22",
+          "ticker": "TSLA",
+          "year": 2026,
+          "quote": "We currently expect our capital expenditures to be in excess of $20 billion in 2026, driven by our SI initiatives",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 102480,
+          "matched_excerpt": "We currently expect our capital expenditures to be in excess of $20 billion in 2026, driven by our SI initiatives",
+          "context_before": "ty among projects, the pace at which we meet milestones, production adjustments to and among our various products, increased capital efficiencies and the addition of new projects. ",
+          "context_after": ", including investments in compute infrastructure and data centers, the expansion and ramp of our manufacturing and R&D production lines and facilities, and growth in our fleet of ",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+          "filing_date": "2026-10-22",
+          "form": "10-Q",
+          "period_label": "2026 Q3"
+        },
+        {
+          "doc_id": "TSLA_10-K_2021-02-08",
+          "ticker": "TSLA",
+          "year": 2021,
+          "quote": "Gross margin for total automotive increased from 21% to 26% in the year ended December 31, 2020 as compared to the year ended December 31, 2019",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 205190,
+          "matched_excerpt": "Gross margin for total automotive increased from 21% to 26% in the year ended December 31, 2020 as compared to the year ended December 31, 2019",
+          "context_before": "-ins, partially offset by increases in non-warranty maintenance services as our fleet continues to grow and an increase in costs of retail merchandise as our sales have increased. ",
+          "context_after": ", primarily due to an improvement of Model 3 gross margin primarily from lower material, manufacturing, freight and duty costs from localized procurement and manufacturing in China",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/tsla-10k_20201231.htm",
+          "filing_date": "2021-02-08",
+          "form": "10-K",
+          "period_label": "FY2020"
+        },
+        {
+          "doc_id": "TSLA_10-K_2021-02-08",
+          "ticker": "TSLA",
+          "year": 2021,
+          "quote": "Additionally, there was an increase of $986 million in sales of regulatory credits and a positive impact from Model Y deliveries in 2020 as Model Y gross margin was higher than our prior year total automotive gross margin.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 205693,
+          "matched_excerpt": "Additionally, there was an increase of $986 million in sales of regulatory credits and a positive impact from Model Y deliveries in 2020 as Model Y gross margin was higher than our prior year total automotive gross margin.",
+          "context_before": ", partially offset by a decrease in the average selling price of Model 3 due to a higher proportion of Model 3 Standard Range variants in our sales mix compared to the prior year. ",
+          "context_after": " These increases were partially offset by idle capacity charges of $213 million as a result of a temporary suspension of production at the Fremont Factory and Gigafactory Nevada du",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/tsla-10k_20201231.htm",
+          "filing_date": "2021-02-08",
+          "form": "10-K",
+          "period_label": "FY2020"
+        },
+        {
+          "doc_id": "TSLA_10-K_2023-01-31",
+          "ticker": "TSLA",
+          "year": 2023,
+          "quote": "Gross margin for total automotive decreased from 29.3% to 28.5% in the year ended December 31, 2022 as compared to the year ended December 31, 2021.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 174342,
+          "matched_excerpt": "Gross margin for total automotive decreased from 29.3% to 28.5% in the year ended December 31, 2022 as compared to the year ended December 31, 2021.",
+          "context_before": "la and non-Tesla vehicle sales, an increase in non-warranty maintenance service revenue, and an increase in costs of paid Supercharging, insurance services and retail merchandise. ",
+          "context_after": " This was driven by the changes in automotive sales revenue and cost of automotive sales revenue, partially offset by an increase in regulatory credits revenue, as discussed earlie",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm",
+          "filing_date": "2023-01-31",
+          "form": "10-K",
+          "period_label": "FY2022"
+        },
+        {
+          "doc_id": "TSLA_10-K_2024-01-29",
+          "ticker": "TSLA",
+          "year": 2024,
+          "quote": "Gross margin for total automotive decreased from 28.5% to 19.4% in the year ended December 31, 2023 as compared to the year ended December 31, 2022.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 175695,
+          "matched_excerpt": "Gross margin for total automotive decreased from 28.5% to 19.4% in the year ended December 31, 2023 as compared to the year ended December 31, 2022.",
+          "context_before": "year ended December 31, 2023 as compared to the year ended December 31, 2022. The increase was generally in line with the changes in services and other revenue as discussed above. ",
+          "context_after": " The decrease was primarily due to a lower average selling price on our vehicles partially offset by the favorable change in our average combined cost per unit of our vehicles and ",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/tsla-20231231.htm",
+          "filing_date": "2024-01-29",
+          "form": "10-K",
+          "period_label": "FY2023"
+        },
+        {
+          "doc_id": "TSLA_10-K_2026-01-29",
+          "ticker": "TSLA",
+          "year": 2026,
+          "quote": "Gross margin for total automotive decreased from 18.4% to 17.8% in the year ended December 31, 2025 as compared to the year ended December 31, 2024 primarily due to a decrease in regulatory credits revenue",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 185961,
+          "matched_excerpt": "Gross margin for total automotive decreased from 18.4% to 17.8% in the year ended December 31, 2025 as compared to the year ended December 31, 2024 primarily due to a decrease in regulatory credits revenue",
+          "context_before": " and cost, cost of paid Supercharging sessions, cost related to our automotive insurance business, and cost related to our non-warranty maintenance services and collision revenue. ",
+          "context_after": " as well as the changes in automotive sales revenue and cost of automotive sales revenue, as discussed above. Gross margin for total automotive & services and other segment decreas",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "filing_date": "2026-01-29",
+          "form": "10-K",
+          "period_label": "FY2025"
+        },
+        {
+          "doc_id": "TSLA_10-K_2026-01-29",
+          "ticker": "TSLA",
+          "year": 2026,
+          "quote": "Automotive regulatory credits revenue decreased $770 million, or 28%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 181165,
+          "matched_excerpt": "Automotive regulatory credits revenue decreased $770 million, or 28%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024.",
+          "context_before": "decrease of approximately 8% in cash deliveries and a lower average selling price per unit driven by sales mix and higher customer incentives such as attractive financing options. ",
+          "context_after": " Fluctuations in automotive regulatory credits are impacted by our supply of credits, subject to changes in regulation, production and sales. In 2025, governmental and regulatory a",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "filing_date": "2026-01-29",
+          "form": "10-K",
+          "period_label": "FY2025"
+        },
+        {
+          "doc_id": "TSLA_10-K_2025-01-30",
+          "ticker": "TSLA",
+          "year": 2025,
+          "quote": "Automotive regulatory credits revenue increased $973 million, or 54%, in the year ended December 31, 2024 as compared to the year ended December 31, 2023",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 175214,
+          "matched_excerpt": "Automotive regulatory credits revenue increased $973 million, or 54%, in the year ended December 31, 2024 as compared to the year ended December 31, 2023",
+          "context_before": "ther models primarily due to our production ramp of Cybertruck. Additionally, we recognized $596 million of FSD (Supervised) revenue due to release of certain features in 2024. 37 ",
+          "context_after": ", driven by demand for credits in North America as other automobile manufacturers scale back on their battery electric vehicle plans. Automotive leasing revenue decreased $293 mill",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+          "filing_date": "2025-01-30",
+          "form": "10-K",
+          "period_label": "FY2024"
+        },
+        {
+          "doc_id": "TSLA_10-K_2026-01-29",
+          "ticker": "TSLA",
+          "year": 2026,
+          "quote": "In 2025, governmental and regulatory actions, such as OBBBA, have restricted certain regulatory credit programs tied to our products.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 181461,
+          "matched_excerpt": "In 2025, governmental and regulatory actions, such as OBBBA, have restricted certain regulatory credit programs tied to our products.",
+          "context_before": "d to the year ended December 31, 2024. Fluctuations in automotive regulatory credits are impacted by our supply of credits, subject to changes in regulation, production and sales. ",
+          "context_after": " Furthermore, we are impacted by the demand for credits by other automobile manufacturers. 37 Services and other revenue increased $2.00 billion, or 19%, in the year ended December",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "filing_date": "2026-01-29",
+          "form": "10-K",
+          "period_label": "FY2025"
+        },
+        {
+          "doc_id": "TSLA_10-Q_2026-10-22",
+          "ticker": "TSLA",
+          "year": 2026,
+          "quote": "During the three and nine months ended September 30, 2026, we reversed $475 million of automotive regulatory credits revenue for contractual return of previously delivered credits.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 22576,
+          "matched_excerpt": "During the three and nine months ended September 30, 2026, we reversed $475 million of automotive regulatory credits revenue for contractual return of previously delivered credits.",
+          "context_before": "obligations and revenue to be recognized under these contracts. Recent governmental and regulatory actions have restricted certain regulatory credit programs tied to our products. ",
+          "context_after": " Automotive Leasing Revenue Direct Sales-Type Leasing Program Lease receivables relating to sales-type leases are presented on the consolidated balance sheets as follows (in millio",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+          "filing_date": "2026-10-22",
+          "form": "10-Q",
+          "period_label": "2026 Q3"
+        },
+        {
+          "doc_id": "TSLA_10-Q_2026-10-22",
+          "ticker": "TSLA",
+          "year": 2026,
+          "quote": "Gross margin for total automotive increased from 17.0% to 18.5% in the three months ended September 30, 2026 as compared to the three months ended September 30, 2025.",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 111182,
+          "matched_excerpt": "Gross margin for total automotive increased from 17.0% to 18.5% in the three months ended September 30, 2026 as compared to the three months ended September 30, 2025.",
+          "context_before": " September 30, 2026 as compared to the nine months ended September 30, 2025. These increases were in alignment with the increases in services and other revenue as discussed above. ",
+          "context_after": " Gross margin for total automotive increased from 16.9% to 18.7% in the nine months ended September 30, 2026 as compared to the nine months ended September 30, 2025. The increases ",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+          "filing_date": "2026-10-22",
+          "form": "10-Q",
+          "period_label": "2026 Q3"
+        }
+      ],
+      "telemetry": {
+        "model": "subq-savant-1.4",
+        "prompt_tokens": 1071513,
+        "cached_tokens": 1071360,
+        "completion_tokens": 15321,
+        "reasoning_tokens": 13526,
+        "total_tokens": 1086834,
+        "latency_seconds": 142.03,
+        "estimated_cost_usd": 0.0184,
+        "cached_followup_cost_usd": 0.0112,
+        "sonnet_equiv_cost_usd": 3.21
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "audits": [
+    {
+      "ticker": "BIGTECH_5",
+      "company_name": "Five-Hyperscaler Decade Antitrust, AI Capex & Lease Contagion (AAPL · MSFT · GOOGL · AMZN · META)",
+      "is_sector_audit": true,
+      "tickers": [
+        "AAPL",
+        "MSFT",
+        "GOOGL",
+        "AMZN",
+        "META"
+      ],
+      "generated_at": "2026-12-13T19:18:01.447320+00:00",
+      "prompt_tokens": 3744773,
+      "num_filings": 60,
+      "year_start": 2016,
+      "year_end": 2026,
+      "findings_count": 14,
+      "verification_rate_pct": 100.0,
+      "rag_recall_pct": 0.0,
+      "rag_128k_recall_pct": 7.1,
+      "snap_decisions": 462
+    },
+    {
+      "ticker": "AI_CONTAGION",
+      "company_name": "AI Infrastructure & Hyperscaler Capex Contagion",
+      "is_sector_audit": true,
+      "tickers": [
+        "NVDA",
+        "MSFT",
+        "META",
+        "ORCL"
+      ],
+      "generated_at": "2026-12-13T17:45:58.458255+00:00",
+      "prompt_tokens": 3452785,
+      "num_filings": 48,
+      "year_start": 2016,
+      "year_end": 2026,
+      "findings_count": 12,
+      "verification_rate_pct": 100.0,
+      "rag_recall_pct": 8.3,
+      "rag_128k_recall_pct": 16.7,
+      "snap_decisions": 372
+    },
+    {
+      "ticker": "TSLA_PROXIES",
+      "company_name": "Tesla, Inc. — 10-Year Proxy (DEF 14A) vs 10-K/10-Q Governance X-Ray",
+      "is_sector_audit": false,
+      "tickers": [
+        "TSLA"
+      ],
+      "generated_at": "2026-12-13T18:43:22.983251+00:00",
+      "prompt_tokens": 2479720,
+      "num_filings": 34,
+      "year_start": 2016,
+      "year_end": 2026,
+      "findings_count": 11,
+      "verification_rate_pct": 100.0,
+      "rag_recall_pct": 0.0,
+      "rag_128k_recall_pct": 0.0,
+      "snap_decisions": 271
+    },
+    {
+      "ticker": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "is_sector_audit": false,
+      "tickers": [
+        "TSLA"
+      ],
+      "generated_at": "2026-12-13T15:26:36.096225+00:00",
+      "prompt_tokens": 1058995,
+      "num_filings": 12,
+      "year_start": 2016,
+      "year_end": 2026,
+      "findings_count": 12,
+      "verification_rate_pct": 100.0,
+      "rag_recall_pct": 16.7,
+      "rag_128k_recall_pct": 8.3,
+      "snap_decisions": 120
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA CORP",
+      "is_sector_audit": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "generated_at": "2026-12-13T15:51:13.478797+00:00",
+      "prompt_tokens": 715186,
+      "num_filings": 12,
+      "year_start": 2017,
+      "year_end": 2026,
+      "findings_count": 12,
+      "verification_rate_pct": 100.0,
+      "rag_recall_pct": 16.7,
+      "rag_128k_recall_pct": 8.3,
+      "snap_decisions": 120
+    }
+  ]
+}
