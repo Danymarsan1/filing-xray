@@ -1,0 +1,2890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>filing-xray — SEC EDGAR Forensic Audit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F4F6F8;
+      --surface: #FFFFFF;
+      --rail: #EBEEF2;
+      --surface-subtle: #F8FAFC;
+      --border: #D8E0E8;
+      --border-strong: #BCC7D3;
+      --ink: #0F172A;
+      --ink-2: #475569;
+      --ink-3: #64748B;
+
+      --cat-contradiction: #B42318;
+      --cat-contradiction-bg: #FEF3F2;
+      --cat-risk: #B54708;
+      --cat-risk-bg: #FFFAEB;
+      --cat-timeline: #4338CA;
+      --cat-timeline-bg: #EEF2FF;
+      --cat-exposure: #0E7490;
+      --cat-exposure-bg: #ECFEFF;
+      --verified: #067647;
+      --verified-bg: #ECFDF3;
+
+      --radius: 6px;
+      --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection { background: #141412; color: #FFFFFF; }
+    :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hidden { display: none !important; }
+
+    /* TOP BAR */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      min-width: 0;
+    }
+
+    .wordmark {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .divider-v {
+      width: 1px;
+      height: 18px;
+      background: var(--border);
+      flex-shrink: 0;
+    }
+
+    .ticker-select {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 5px 10px;
+      height: 30px;
+      cursor: pointer;
+    }
+
+    .ticker-select:hover { border-color: var(--border-strong); }
+
+    .nav-tabs {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      height: 52px;
+    }
+
+    .tab-btn {
+      position: relative;
+      background: none;
+      border: none;
+      height: 52px;
+      padding: 0 12px;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-2);
+      cursor: pointer;
+      transition: color 150ms ease-out;
+      white-space: nowrap;
+    }
+
+    .tab-btn:hover { color: var(--ink); }
+
+    .tab-btn.active {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .tab-btn.active::after {
+      content: "";
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 0;
+      height: 2px;
+      background: var(--ink);
+    }
+
+    .btn-primary {
+      background: var(--ink);
+      color: #FFFFFF;
+      border: 1px solid var(--ink);
+      border-radius: var(--radius);
+      padding: 0 12px;
+      height: 30px;
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 150ms ease-out;
+      white-space: nowrap;
+    }
+
+    .btn-primary:hover { background: #2B2A27; }
+    .btn-primary:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0 12px;
+      height: 30px;
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color 150ms ease-out, background-color 150ms ease-out;
+      white-space: nowrap;
+    }
+
+    .btn-secondary:hover { border-color: var(--border-strong); background: var(--bg); }
+
+    /* INLINE AUDIT DRAWER (replaces intrusive modal) */
+    .audit-drawer {
+      background: var(--rail);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .audit-drawer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .audit-form-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      gap: 12px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .field label {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-2);
+    }
+
+    .field input[type="text"],
+    .field input[type="number"],
+    .field input[type="password"] {
+      height: 32px;
+      padding: 0 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 13px;
+    }
+
+    .field-check {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      height: 32px;
+      font-size: 12px;
+      color: var(--ink-2);
+      cursor: pointer;
+    }
+
+    .job-log {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px 12px;
+      max-height: 140px;
+      overflow-y: auto;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-2);
+      line-height: 1.6;
+    }
+
+    /* MAIN CONTAINER */
+    .page {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px 24px 56px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* MASTHEAD (Asymmetric hierarchy — one dominant comparison + compact ledger) */
+    .masthead {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 340px;
+    }
+
+    .masthead-main {
+      padding: 24px 28px;
+      border-right: 1px solid var(--border);
+    }
+
+    .company-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .company-name {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .company-meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-3);
+    }
+
+    .company-tickers {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .exec-summary {
+      margin: 12px 0 0;
+      max-width: 70ch;
+      font-size: 13.5px;
+      line-height: 1.62;
+      color: var(--ink-2);
+    }
+
+    .masthead-ledger {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      background: var(--surface-subtle);
+    }
+
+    .hero-ratio-block {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .hero-ratio-label {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-3);
+    }
+
+    .hero-ratio-value {
+      font-family: var(--font-mono);
+      font-size: 28px;
+      font-weight: 500;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .hero-ratio-value .rag-dim {
+      color: var(--cat-contradiction);
+    }
+
+    .hero-ratio-note {
+      font-size: 12px;
+      color: var(--ink-2);
+    }
+
+    .ledger-rows {
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .ledger-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 12px;
+    }
+
+    .ledger-row dt { color: var(--ink-3); }
+    .ledger-row dd {
+      margin: 0;
+      font-family: var(--font-mono);
+      font-weight: 500;
+      color: var(--ink);
+    }
+    .ledger-row dd.verified-val { color: var(--verified); }
+
+    /* SURFACE PANEL */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .panel-header {
+      padding: 16px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .panel-title {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .legend-inline {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+      font-size: 12px;
+      color: var(--ink-2);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .swatch {
+      width: 10px;
+      height: 2px;
+      display: inline-block;
+    }
+
+    /* SVG GRAPH */
+    .graph-wrap {
+      padding: 16px 24px 8px;
+      overflow-x: auto;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .arc-path {
+      fill: none;
+      cursor: pointer;
+      transition: opacity 150ms ease-out, stroke-width 150ms ease-out;
+    }
+
+    .arc-path:hover { opacity: 1 !important; stroke-width: 2.5 !important; }
+    .arc-path.selected { opacity: 1 !important; stroke-width: 2.75 !important; }
+
+    /* MASTER-DETAIL SPLIT BELOW GRAPH */
+    .split-pane {
+      display: grid;
+      grid-template-columns: 320px minmax(0, 1fr);
+      min-height: 360px;
+    }
+
+    .finding-rail {
+      border-right: 1px solid var(--border);
+      max-height: 460px;
+      overflow-y: auto;
+      background: var(--surface-subtle);
+    }
+
+    .rail-item {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      transition: background-color 150ms ease-out;
+    }
+
+    .rail-item:last-child { border-bottom: none; }
+    .rail-item:hover { background: var(--rail); }
+    .rail-item.selected { background: var(--surface); }
+
+    .rail-item-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-3);
+    }
+
+    .rail-item-title {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+
+    .rail-item.selected .rail-item-title { font-weight: 600; }
+
+    .detail-pane {
+      padding: 24px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 500;
+      font-size: 11px;
+    }
+
+    .tag-contradiction { color: var(--cat-contradiction); background: var(--cat-contradiction-bg); }
+    .tag-risk { color: var(--cat-risk); background: var(--cat-risk-bg); }
+    .tag-timeline { color: var(--cat-timeline); background: var(--cat-timeline-bg); }
+    .tag-exposure { color: var(--cat-exposure); background: var(--cat-exposure-bg); }
+    .tag-neutral { color: var(--ink-2); background: var(--rail); }
+    .tag-verified { color: var(--verified); background: var(--verified-bg); }
+
+    .detail-title {
+      margin: 6px 0 0;
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .detail-summary {
+      margin: 6px 0 0;
+      max-width: 68ch;
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--ink-2);
+    }
+
+    /* SIDE-BY-SIDE EVIDENCE (hairline divider, no nested cards, no edge accent stripe) */
+    .evidence-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .evidence-col {
+      padding: 16px 20px 16px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .evidence-col:nth-child(even) {
+      padding: 16px 0 16px 20px;
+      border-left: 1px solid var(--border);
+    }
+
+    .evidence-col:nth-child(n+3) {
+      border-top: 1px solid var(--border);
+    }
+
+    .evidence-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11.5px;
+    }
+
+    .evidence-doc {
+      font-family: var(--font-mono);
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .evidence-sec {
+      font-size: 11.5px;
+      color: var(--ink-3);
+    }
+
+    .evidence-quote {
+      margin: 0;
+      padding: 10px 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-size: 12.5px;
+      font-style: italic;
+      line-height: 1.55;
+      color: var(--ink);
+    }
+
+    .evidence-interp {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--ink-2);
+    }
+
+    .sec-link {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-2);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .sec-link:hover { color: var(--ink); }
+
+    .sec-ctx-btn {
+      background: none;
+      border: none;
+      padding: 0;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-2);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+    }
+
+    .sec-ctx-btn:hover { color: var(--ink); }
+
+    .sec-ctx-box {
+      margin-top: 2px;
+      padding: 10px 12px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      line-height: 1.55;
+      color: var(--ink-2);
+      word-break: break-word;
+    }
+
+    .rag-note {
+      font-size: 12.5px;
+      color: var(--ink-2);
+      margin: 0;
+    }
+
+    .rag-note strong { color: var(--ink); font-weight: 600; }
+
+    /* EVOLUTION TRACKS */
+    .tracks-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .track-cell {
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .track-cell:nth-child(odd) { border-right: 1px solid var(--border); }
+    .track-cell:nth-last-child(-n+2) { border-bottom: none; }
+
+    .track-title {
+      margin: 0;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .track-arc {
+      margin: 4px 0 12px;
+      font-size: 12.5px;
+      color: var(--ink-2);
+    }
+
+    .milestones {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .milestones li {
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr);
+      gap: 8px;
+      font-size: 12.5px;
+    }
+
+    .milestones .yr {
+      font-family: var(--font-mono);
+      font-weight: 500;
+      color: var(--ink-3);
+    }
+
+    /* FILTERS BAR */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-2);
+      cursor: pointer;
+      transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out;
+    }
+
+    .filter-btn:hover { border-color: var(--border-strong); color: var(--ink); }
+    .filter-btn.active { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
+
+    .finding-row {
+      padding: 24px 28px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .finding-row:last-child { border-bottom: none; }
+
+    /* BENCHMARK VIEW */
+    .bench-summary {
+      padding: 24px;
+      border-bottom: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 360px;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .bar-group {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .bar-row {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .bar-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+    }
+
+    .bar-track {
+      height: 8px;
+      background: var(--rail);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .bar-fill-savant { height: 100%; background: var(--ink); }
+    .bar-fill-mid { height: 100%; background: var(--cat-risk); }
+    .bar-fill-rag { height: 100%; background: var(--cat-contradiction); }
+
+    .bench-table-wrap { overflow-x: auto; }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+
+    table.data-table th {
+      text-align: left;
+      padding: 10px 16px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-3);
+      background: var(--surface-subtle);
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+
+    table.data-table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--ink-2);
+    }
+
+    table.data-table tr:last-child td { border-bottom: none; }
+    table.data-table td.col-title { color: var(--ink); font-weight: 500; }
+
+    /* ASK CORPUS VIEW */
+    .qa-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .qa-presets {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .preset-btn {
+      text-align: left;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px 12px;
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      color: var(--ink-2);
+      cursor: pointer;
+      transition: border-color 150ms ease-out, color 150ms ease-out;
+    }
+
+    .preset-btn:hover { border-color: var(--border-strong); color: var(--ink); }
+
+    .qa-form {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .qa-form label {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .qa-input-row {
+      display: flex;
+      gap: 8px;
+    }
+
+    .qa-input {
+      flex: 1;
+      height: 36px;
+      padding: 0 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 13px;
+    }
+
+    .qa-submit { height: 36px; padding: 0 16px; }
+
+    .qa-entry {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .qa-entry-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      align-items: baseline;
+    }
+
+    .qa-q { font-size: 14px; font-weight: 600; color: var(--ink); }
+    .qa-telemetry { font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-3); }
+    .qa-answer { margin: 0; max-width: 72ch; font-size: 13.5px; line-height: 1.62; color: var(--ink-2); }
+
+    /* SNAP 1.3 RISK HEATMAP MATRIX */
+    .heatmap-wrap { overflow-x: auto; }
+
+    table.heatmap-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+
+    table.heatmap-table th {
+      padding: 10px 10px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-3);
+      background: var(--surface-subtle);
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    table.heatmap-table th.col-dim {
+      text-align: left;
+      padding-left: 20px;
+      font-family: var(--font-sans);
+      font-weight: 600;
+      color: var(--ink-2);
+    }
+
+    table.heatmap-table td {
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    table.heatmap-table td.col-dim {
+      text-align: left;
+      padding-left: 20px;
+      font-family: var(--font-sans);
+      font-weight: 500;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    table.heatmap-table tr:last-child td { border-bottom: none; }
+
+    .delta-up { color: var(--cat-contradiction); font-weight: 500; }
+    .delta-down { color: var(--verified); font-weight: 500; }
+    .delta-flat { color: var(--ink-3); }
+
+    .snap-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+      padding: 10px 14px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-size: 12px;
+      color: var(--ink-2);
+    }
+
+    .snap-bar strong { color: var(--ink); font-weight: 600; }
+
+    .matrix-toolbar {
+      padding: 12px 20px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .matrix-toolbar-label {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-3);
+    }
+
+    .hm-cell {
+      cursor: pointer;
+    }
+
+    .hm-cell:hover {
+      outline: 1.5px solid var(--border-strong);
+      outline-offset: -1.5px;
+    }
+
+    .hm-cell.hm-cell-selected {
+      outline: 1.5px solid var(--ink);
+      outline-offset: -1.5px;
+      font-weight: 600;
+    }
+
+    .matrix-drilldown {
+      padding: 14px 20px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 12.5px;
+    }
+
+    .drill-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .drill-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      color: var(--ink-2);
+    }
+
+    .drill-findings {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .drill-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 4px 10px;
+      font-family: var(--font-sans);
+      font-size: 12px;
+      color: var(--ink);
+      cursor: pointer;
+      transition: border-color 150ms ease-out, background-color 150ms ease-out;
+      text-align: left;
+    }
+
+    .drill-chip:hover {
+      border-color: var(--ink);
+      background: var(--bg);
+    }
+
+    @media (max-width: 960px) {
+      .masthead, .split-pane, .bench-summary { grid-template-columns: 1fr; }
+      .masthead-main { border-right: none; border-bottom: 1px solid var(--border); }
+      .finding-rail { border-right: none; border-bottom: 1px solid var(--border); max-height: 240px; }
+      .evidence-grid, .tracks-grid, .qa-presets { grid-template-columns: 1fr; }
+      .evidence-col + .evidence-col, .evidence-col:nth-child(even) { padding: 16px 0 0; border-left: none; border-top: 1px solid var(--border); }
+      .track-cell:nth-child(odd) { border-right: none; }
+      .track-cell:nth-last-child(-n+2) { border-bottom: 1px solid var(--border); }
+      .track-cell:last-child { border-bottom: none; }
+    }
+
+    @media (max-width: 760px) {
+      .topbar-inner {
+        height: auto;
+        padding: 10px 16px 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+      .brand-group {
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .divider-v { display: none; }
+      .ticker-select { flex: 1; min-width: 0; }
+      .nav-tabs {
+        height: 40px;
+        border-top: 1px solid var(--border);
+        margin: 0 -16px;
+        padding: 0 12px;
+        overflow-x: auto;
+      }
+      .tab-btn { height: 40px; padding: 0 10px; font-size: 12.5px; }
+      .page { padding: 16px 16px 40px; }
+      .masthead-main, .masthead-ledger, .detail-pane, .finding-row { padding: 18px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP NAVIGATION BAR -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <a href="/" class="wordmark">filing-xray</a>
+        <span class="divider-v" aria-hidden="true"></span>
+        <select id="tickerSelect" class="ticker-select" aria-label="Select audited company">
+          <option value="">Loading...</option>
+        </select>
+        <button id="toggleDrawerBtn" type="button" class="btn-secondary" aria-expanded="false" aria-controls="auditDrawer">
+          Audit ticker
+        </button>
+        <button id="exportMemoBtn" type="button" class="btn-secondary">
+          Export memo (.md)
+        </button>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Audit views">
+        <button class="tab-btn active" type="button" data-tab="xray">X-Ray</button>
+        <button class="tab-btn" type="button" data-tab="matrix">Risk matrix</button>
+        <button class="tab-btn" type="button" data-tab="findings">Findings</button>
+        <button class="tab-btn" type="button" data-tab="benchmark">RAG benchmark</button>
+        <button class="tab-btn" type="button" data-tab="qa">Ask corpus</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- INLINE LIVE AUDIT DRAWER -->
+  <section id="auditDrawer" class="audit-drawer hidden" aria-label="Run SEC EDGAR audit">
+    <div class="audit-drawer-inner">
+      <form id="auditForm" class="audit-form-row">
+        <div class="field">
+          <label for="drawerTicker">US ticker</label>
+          <input id="drawerTicker" type="text" value="NVDA" required style="width: 100px; text-transform: uppercase;" />
+        </div>
+        <div class="field">
+          <label for="drawerYears">10-K years</label>
+          <input id="drawerYears" type="number" value="10" min="3" max="12" style="width: 84px;" />
+        </div>
+        <div class="field">
+          <label for="drawer10Q">Recent 10-Qs</label>
+          <input id="drawer10Q" type="number" value="2" min="0" max="12" style="width: 84px;" />
+        </div>
+        <div class="field">
+          <label for="drawerProxies">DEF 14A proxies</label>
+          <input id="drawerProxies" type="number" value="0" min="0" max="12" style="width: 96px;" />
+        </div>
+        <div class="field">
+          <label for="drawerApiKey">SubQ API key (optional override)</label>
+          <input id="drawerApiKey" type="password" placeholder="Uses server .env if blank" autocomplete="off" style="width: 196px;" />
+        </div>
+        <label class="field-check">
+          <input id="drawerWithRag" type="checkbox" checked />
+          Run 64K BM25 RAG comparison
+        </label>
+        <button type="submit" id="startAuditBtn" class="btn-primary">Run 1-shot audit</button>
+        <button type="button" id="closeDrawerBtn" class="btn-secondary">Cancel</button>
+      </form>
+      <div id="jobLogBox" class="job-log hidden" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <main class="page">
+    <!-- ASYMMETRIC MASTHEAD -->
+    <section class="masthead" aria-label="Company summary">
+      <div class="masthead-main">
+        <div class="company-row">
+          <h1 id="companyName" class="company-name">Loading audit...</h1>
+          <span id="companyMeta" class="company-meta"></span>
+          <span id="companyTickers" class="company-tickers"></span>
+        </div>
+        <p id="execSummary" class="exec-summary"></p>
+      </div>
+
+      <aside class="masthead-ledger" aria-label="Audit metrics">
+        <div class="hero-ratio-block">
+          <span id="heroRatioLabel" class="hero-ratio-label">Cross-year findings (Savant vs 64K RAG)</span>
+          <div id="heroRatio" class="hero-ratio-value">--</div>
+          <span id="heroRatioNote" class="hero-ratio-note"></span>
+        </div>
+        <dl class="ledger-rows">
+          <div class="ledger-row">
+            <dt>Prompt context</dt>
+            <dd id="ledgerTokens">--</dd>
+          </div>
+          <div class="ledger-row">
+            <dt>Verbatim quotes verified</dt>
+            <dd id="ledgerVerified" class="verified-val">--</dd>
+          </div>
+          <div class="ledger-row">
+            <dt>1-shot cost / cached Q&amp;A</dt>
+            <dd id="ledgerCost">--</dd>
+          </div>
+          <div class="ledger-row">
+            <dt>Savant 1.4 / latency</dt>
+            <dd id="ledgerModel">--</dd>
+          </div>
+          <div class="ledger-row">
+            <dt>Snap 1.3 telemetry</dt>
+            <dd id="ledgerSnap">--</dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+
+    <!-- TAB 1: X-RAY GRAPH + MASTER-DETAIL -->
+    <section id="tab-xray" class="space-y">
+      <div class="panel">
+        <div class="panel-header">
+          <h2 class="panel-title">Cross-year disclosure arcs</h2>
+          <div class="legend-inline">
+            <span class="legend-item"><span class="swatch" style="background: var(--cat-contradiction);"></span>Contradiction</span>
+            <span class="legend-item"><span class="swatch" style="background: var(--cat-risk);"></span>Silent risk shift</span>
+            <span class="legend-item"><span class="swatch" style="background: var(--cat-timeline);"></span>Timeline slip</span>
+            <span class="legend-item"><span class="swatch" style="background: var(--cat-exposure);"></span>Hidden exposure</span>
+          </div>
+        </div>
+
+        <div class="graph-wrap">
+          <svg id="xrayGraph" viewBox="0 0 1180 215" style="width: 100%; min-width: 760px; height: 205px;" role="img" aria-label="Arc diagram connecting SEC filings across years"></svg>
+        </div>
+
+        <div class="split-pane">
+          <div id="findingRail" class="finding-rail" role="listbox" aria-label="Forensic findings"></div>
+          <div id="detailPane" class="detail-pane"></div>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top: 24px;">
+        <div class="panel-header">
+          <h2 class="panel-title">Decade disclosure tracks</h2>
+        </div>
+        <div id="evolutionTracks" class="tracks-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: SNAP 1.3 DECADE RISK MATRIX -->
+    <section id="tab-matrix" class="hidden">
+      <div class="panel">
+        <div class="panel-header">
+          <h2 class="panel-title">SubQ Snap 1.3 decade risk matrix</h2>
+          <span id="snapMatrixMeta" class="mono" style="font-size: 12px; color: var(--ink-3);"></span>
+        </div>
+        <div id="snapMatrixToolbar" class="matrix-toolbar hidden"></div>
+        <div id="snapHeatmapWrap" class="heatmap-wrap"></div>
+        <div id="snapDrilldown" class="matrix-drilldown hidden"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: ALL FINDINGS -->
+    <section id="tab-findings" class="hidden">
+      <div class="panel">
+        <div class="panel-header">
+          <h2 class="panel-title">Forensic findings</h2>
+          <div class="filter-bar" id="findingFilters">
+            <button type="button" class="filter-btn active" data-filter="ALL">All</button>
+            <button type="button" class="filter-btn" data-filter="CONTRADICTION">Contradictions</button>
+            <button type="button" class="filter-btn" data-filter="SILENT_RISK_SHIFT">Silent risk shifts</button>
+            <button type="button" class="filter-btn" data-filter="TIMELINE_SLIP">Timeline slips</button>
+            <button type="button" class="filter-btn" data-filter="HIDDEN_EXPOSURE">Hidden exposures</button>
+            <button type="button" class="filter-btn" data-filter="RAG_MISSED">Missed by 64K RAG</button>
+          </div>
+        </div>
+        <div id="findingsList"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: RAG BENCHMARK -->
+    <section id="tab-benchmark" class="hidden">
+      <div class="panel">
+        <div class="panel-header">
+          <h2 id="benchPanelTitle" class="panel-title">Full-context Savant vs 64K BM25 RAG</h2>
+          <span id="benchBadge" class="mono" style="font-size: 12px; color: var(--cat-contradiction); font-weight: 500;"></span>
+        </div>
+
+        <div id="benchSummary" class="bench-summary"></div>
+
+        <div class="bench-table-wrap">
+          <table class="data-table">
+            <thead id="ragTableHead">
+              <tr>
+                <th>ID</th>
+                <th>Finding</th>
+                <th>Span</th>
+                <th>Savant</th>
+                <th>64K RAG</th>
+                <th>Reason</th>
+              </tr>
+            </thead>
+            <tbody id="ragTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: ASK CORPUS -->
+    <section id="tab-qa" class="hidden">
+      <div class="panel">
+        <div class="panel-header">
+          <h2 class="panel-title">Query full filing corpus</h2>
+          <span id="qaCostTag" class="mono" style="font-size: 12px; color: var(--ink-3);"></span>
+        </div>
+        <div class="qa-body">
+          <form id="qaForm" class="qa-form">
+            <label for="qaInput">Forensic question</label>
+            <div class="qa-input-row">
+              <input id="qaInput" class="qa-input" type="text" placeholder="e.g. How did warranty reserve estimates change between 2017 and 2025?" />
+              <button type="submit" id="qaSubmitBtn" class="btn-primary qa-submit">Run query</button>
+            </div>
+          </form>
+          <div id="presetQuestions" class="qa-presets"></div>
+          <div id="qaHistory"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const CAT_META = {
+      CONTRADICTION: { label: 'Contradiction', stroke: '#B42318', tagClass: 'tag-contradiction' },
+      SILENT_RISK_SHIFT: { label: 'Silent risk shift', stroke: '#B54708', tagClass: 'tag-risk' },
+      TIMELINE_SLIP: { label: 'Timeline slip', stroke: '#4338CA', tagClass: 'tag-timeline' },
+      HIDDEN_EXPOSURE: { label: 'Hidden exposure', stroke: '#0E7490', tagClass: 'tag-exposure' },
+    };
+
+    const DESK_LABELS = {
+      equity_research: 'Equity research',
+      legal_regulatory: 'Legal & regulatory',
+      governance_proxy: 'Governance & proxy',
+      credit_accounting: 'Credit & accounting',
+    };
+
+    const DIM_MATCH_RULES = {
+      regulatory_litigation: {
+        desk: 'legal_regulatory',
+        re: /regulat|export|china|tariff|antitrust|doj|sec|ftc|litigat|lawsuit|investigat|subpoena|compliance|foreclos|license|sovereign/i,
+      },
+      product_liability_tech: {
+        cat: 'TIMELINE_SLIP',
+        re: /product|tech|autonom|fsd|autopilot|recall|defect|delay|roadmap|arm|blackwell|architecture|launch|timeline|safety|robotaxi/i,
+      },
+      governance_key_person: {
+        desk: 'governance_proxy',
+        re: /govern|board|ceo|musk|executive|compensat|key.?person|control|voting|related.?party|audit committee|pledg/i,
+      },
+      supply_geopolitical: {
+        re: /supply|supplier|tsmc|taiwan|china|geopolit|capacity|commit|inventory|wafer|fab|tariff|import|export|power|datacenter|data center/i,
+      },
+      margin_capital_pressure: {
+        desk: 'equity_research',
+        re: /margin|capex|capital|price|pricing|demand|crypto|revenue|customer|concentrat|impair|depreciat|useful.?life|monetiz|roi/i,
+      },
+      accounting_off_balance: {
+        desk: 'credit_accounting',
+        cat: 'HIDDEN_EXPOSURE',
+        re: /account|off.?balance|lease|guarante|commit|warranty|reserve|impair|write.?off|recogni|tax|obligat|conting|financing|circular|credit/i,
+      },
+    };
+
+    const API_KEY_STORAGE_KEY = 'filing_xray_subq_api_key';
+
+    let currentAudit = null;
+    let activeTab = 'xray';
+    let activeFilter = 'ALL';
+    let selectedFindingId = null;
+    let activeMatrixTicker = 'SECTOR_AVG';
+    let selectedMatrixCell = null;
+    let lastMatrixColumns = [];
+    let evUidCounter = 0;
+
+    const fmtNum = (n) => Number(n || 0).toLocaleString('en-US');
+    const fmtTok = (n) => {
+      if (!n) return '--';
+      if (n >= 1_000_000) return (n / 1_000_000).toFixed(2) + 'M';
+      if (n >= 1_000) return Math.round(n / 1_000) + 'K';
+      return String(n);
+    };
+    const esc = (s) => String(s ?? '')
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const catInfo = (c) => CAT_META[c] || CAT_META.HIDDEN_EXPOSURE;
+
+    function isSectorAudit(d) {
+      return Boolean(d && (d.is_sector_audit || (Array.isArray(d.tickers) && d.tickers.length > 1)));
+    }
+
+    function getFilingById(docId) {
+      if (!docId || !currentAudit?.filings) return null;
+      return currentAudit.filings.find((f) => f.doc_id === docId) || null;
+    }
+
+    function getDocTicker(item) {
+      if (!item) return '';
+      if (item.ticker) return String(item.ticker).toUpperCase();
+      const linked = item.doc_id ? getFilingById(item.doc_id) : null;
+      if (linked?.ticker) return String(linked.ticker).toUpperCase();
+      if (item.doc_id && String(item.doc_id).includes('_')) {
+        return String(item.doc_id).split('_')[0].toUpperCase();
+      }
+      return '';
+    }
+
+    function getPeriodLabel(item) {
+      if (!item) return '';
+      if (item.period_label) return String(item.period_label);
+      const linked = item.doc_id ? getFilingById(item.doc_id) : null;
+      if (linked?.period_label) return String(linked.period_label);
+      const form = item.form || linked?.form || '10-K';
+      const year = item.year || linked?.year || '';
+      const dateStr = item.report_date || linked?.report_date || item.filing_date || linked?.filing_date || '';
+      if (String(form).toUpperCase().includes('10-Q') && dateStr) {
+        const parts = String(dateStr).split('-');
+        const month = Number(parts[1] || 0);
+        if (month >= 1 && month <= 12) {
+          return `${year} Q${Math.ceil(month / 3)}`;
+        }
+      }
+      return String(year);
+    }
+
+    function getFindingTickers(f) {
+      if (!f) return [];
+      if (Array.isArray(f.tickers_involved) && f.tickers_involved.length > 0) {
+        return [...new Set(f.tickers_involved.map((t) => String(t).toUpperCase()).filter(Boolean))];
+      }
+      const fromEv = (f.evidence || []).map((ev) => getDocTicker(ev)).filter(Boolean);
+      return [...new Set(fromEv)];
+    }
+
+    function getApiKeyOverride() {
+      const inputEl = document.getElementById('drawerApiKey');
+      const val = (inputEl?.value || sessionStorage.getItem(API_KEY_STORAGE_KEY) || '').trim();
+      return val || undefined;
+    }
+
+    async function fetchJsonWithFallback(urls) {
+      for (const url of urls) {
+        try {
+          const res = await fetch(url);
+          if (!res.ok) continue;
+          const text = await res.text();
+          const trimmed = text.trim();
+          if (trimmed.startsWith('{') || trimmed.startsWith('[')) {
+            return JSON.parse(trimmed);
+          }
+        } catch (_) {
+          // Try next fallback URL
+        }
+      }
+      return null;
+    }
+
+    function syncUrl() {
+      const params = new URLSearchParams();
+      if (currentAudit?.ticker) params.set('ticker', currentAudit.ticker);
+      if (activeTab !== 'xray') params.set('tab', activeTab);
+      if (selectedFindingId) params.set('finding', selectedFindingId);
+      const q = params.toString();
+      history.replaceState(null, '', q ? `?${q}` : location.pathname);
+    }
+
+    function setTab(tab) {
+      activeTab = tab;
+      document.querySelectorAll('.tab-btn').forEach((b) => {
+        b.classList.toggle('active', b.dataset.tab === tab);
+      });
+      ['xray', 'matrix', 'findings', 'benchmark', 'qa'].forEach((t) => {
+        document.getElementById(`tab-${t}`).classList.toggle('hidden', t !== tab);
+      });
+      syncUrl();
+    }
+
+    async function loadShowcaseList() {
+      const raw = await fetchJsonWithFallback([
+        '/api/showcases',
+        './data/showcase/index.json',
+        '/data/showcase/index.json',
+      ]);
+      let audits = Array.isArray(raw) ? raw : (raw?.audits || []);
+      if (audits.length === 0) {
+        // Zero-install static fallback probe if index.json was not generated
+        const probed = [];
+        for (const candidate of ['AI_CONTAGION', 'NVDA', 'TSLA']) {
+          const d = await fetchJsonWithFallback([
+            `./data/showcase/${candidate}.json`,
+            `/data/showcase/${candidate}.json`,
+          ]);
+          if (d && d.ticker) {
+            probed.push({
+              ticker: d.ticker,
+              company_name: d.company_name,
+              is_sector_audit: Boolean(d.is_sector_audit),
+              tickers: d.tickers || [],
+              prompt_tokens: d.telemetry?.prompt_tokens || d.corpus_stats?.est_tokens || 0,
+              num_filings: d.corpus_stats?.num_filings || (d.filings || []).length,
+              year_start: d.corpus_stats?.year_start || '',
+              year_end: d.corpus_stats?.year_end || '',
+            });
+          }
+        }
+        audits = probed;
+      }
+      // Keep flagship sector audits at the top of the selector
+      return [...audits].sort((a, b) => {
+        const aSec = isSectorAudit(a) ? 1 : 0;
+        const bSec = isSectorAudit(b) ? 1 : 0;
+        if (aSec !== bSec) return bSec - aSec;
+        return 0;
+      });
+    }
+
+    async function init() {
+      const savedKey = sessionStorage.getItem(API_KEY_STORAGE_KEY);
+      if (savedKey) {
+        const keyInput = document.getElementById('drawerApiKey');
+        if (keyInput) keyInput.value = savedKey;
+      }
+
+      const params = new URLSearchParams(location.search);
+      const audits = await loadShowcaseList();
+      const sel = document.getElementById('tickerSelect');
+      sel.innerHTML = '';
+
+      if (!audits || audits.length === 0) {
+        sel.innerHTML = '<option value="">No audits saved</option>';
+        return;
+      }
+
+      for (const a of audits) {
+        const opt = document.createElement('option');
+        opt.value = a.ticker;
+        if (isSectorAudit(a)) {
+          const cohort = Array.isArray(a.tickers) && a.tickers.length > 1
+            ? ` (${a.tickers.join('+')})`
+            : '';
+          opt.textContent = `★ ${a.ticker}${cohort} · ${fmtTok(a.prompt_tokens)} tok`;
+        } else {
+          opt.textContent = `${a.ticker} · ${a.year_start}–${a.year_end} (${fmtTok(a.prompt_tokens)} tok)`;
+        }
+        sel.appendChild(opt);
+      }
+
+      const initialTicker = params.get('ticker')?.toUpperCase();
+      const targetTicker = audits.some((a) => a.ticker === initialTicker)
+        ? initialTicker
+        : audits[0].ticker;
+      sel.value = targetTicker;
+
+      sel.onchange = () => loadAudit(sel.value);
+      await loadAudit(targetTicker, params.get('finding'));
+
+      const initialTab = params.get('tab');
+      if (['xray', 'matrix', 'findings', 'benchmark', 'qa'].includes(initialTab)) {
+        setTab(initialTab);
+      }
+    }
+
+    async function loadAudit(ticker, preferredFindingId = null) {
+      if (!ticker) return;
+      const enc = encodeURIComponent(ticker);
+      const data = await fetchJsonWithFallback([
+        `/api/audit/${enc}`,
+        `./data/showcase/${enc}.json`,
+        `/data/showcase/${enc}.json`,
+      ]);
+      if (!data) return;
+
+      currentAudit = data;
+      const findings = currentAudit.report?.findings || [];
+      const defaultFinding = findings.find((f) => f.severity === 'CRITICAL') || findings[0];
+      selectedFindingId = findings.some((f) => f.id === preferredFindingId)
+        ? preferredFindingId
+        : (defaultFinding?.id || null);
+
+      const matrixRows = currentAudit.snap_analysis?.filing_matrix || [];
+      const matrixTickers = [...new Set(matrixRows.map((r) => getDocTicker(r)).filter(Boolean))];
+      activeMatrixTicker = matrixTickers.length > 1 ? 'SECTOR_AVG' : (matrixTickers[0] || 'ALL');
+      selectedMatrixCell = null;
+
+      renderSampleQa();
+      renderAll();
+      syncUrl();
+    }
+
+    function buildQaEntryHtml(item, isCachedSample = false) {
+      const t = item.telemetry || {};
+      const hasTok = Boolean(t.prompt_tokens);
+      const teleParts = [];
+      if (hasTok) {
+        teleParts.push(`${fmtTok(t.prompt_tokens)} tok${t.cached_tokens ? ` (${fmtTok(t.cached_tokens)} cached)` : ''}`);
+      }
+      if (t.latency_seconds !== undefined && t.latency_seconds !== null) {
+        teleParts.push(`${t.latency_seconds}s`);
+      }
+      if (t.estimated_cost_usd !== undefined && t.estimated_cost_usd !== null) {
+        teleParts.push(`$${Number(t.estimated_cost_usd || 0).toFixed(4)}`);
+      }
+      return `
+        <div class="qa-entry-head">
+          <span class="qa-q">${esc(item.question || '')}</span>
+          <span class="qa-telemetry">
+            ${isCachedSample ? '<span class="tag tag-verified" style="margin-right: 6px;">Cached corpus verification</span>' : ''}
+            ${esc(teleParts.join(' · '))}
+          </span>
+        </div>
+        <p class="qa-answer">${esc(item.answer || '')}</p>
+        ${(item.citations || []).length ? renderEvidenceBlock(item.citations) : ''}
+      `;
+    }
+
+    function renderSampleQa() {
+      const qaHistory = document.getElementById('qaHistory');
+      qaHistory.innerHTML = '';
+      const samples = currentAudit?.sample_qa;
+      if (!Array.isArray(samples) || samples.length === 0) return;
+      for (const item of samples) {
+        const entry = document.createElement('div');
+        entry.className = 'qa-entry';
+        entry.innerHTML = buildQaEntryHtml(item, true);
+        qaHistory.appendChild(entry);
+      }
+    }
+
+    function renderAll() {
+      const d = currentAudit;
+      if (!d) return;
+      const t = d.telemetry || {};
+      const c = d.corpus_stats || {};
+      const r = d.report || {};
+      const v = r.verification_stats || {};
+      const rb = d.rag_benchmark || null;
+      const sc = rb?.scorecard || null;
+      const sectorMode = isSectorAudit(d);
+
+      document.getElementById('companyName').textContent = d.company_name;
+      const tickersBox = document.getElementById('companyTickers');
+      if (sectorMode) {
+        document.getElementById('companyMeta').textContent =
+          `${d.ticker} · ${c.num_filings} filings (${c.year_start}–${c.year_end})`;
+        const cohort = Array.isArray(d.tickers) ? d.tickers : [];
+        tickersBox.innerHTML = cohort
+          .map((tk) => `<span class="tag tag-neutral mono">${esc(tk)}</span>`)
+          .join('');
+      } else {
+        document.getElementById('companyMeta').textContent =
+          `${d.ticker} · CIK ${d.cik} · ${c.num_filings} filings (${c.year_start}–${c.year_end})`;
+        tickersBox.innerHTML = '';
+      }
+      document.getElementById('execSummary').textContent = r.executive_summary || '';
+
+      document.getElementById('heroRatioLabel').textContent = sectorMode
+        ? 'Sector contagion findings (Savant vs 64K RAG)'
+        : 'Cross-year findings (Savant vs 64K RAG)';
+
+      if (sc) {
+        document.getElementById('heroRatio').innerHTML =
+          `${sc.savant_findings_count}/${sc.savant_findings_count} <span style="color: var(--ink-3); font-weight: 400;">vs</span> <span class="rag-dim">${sc.rag_caught_count}/${sc.savant_findings_count}</span>`;
+        const tier128 = Array.isArray(rb?.scaling_curve)
+          ? rb.scaling_curve.find((x) => /128k/i.test(x.tier_id || '') || /128k/i.test(x.label || ''))
+          : null;
+        if (tier128) {
+          document.getElementById('heroRatioNote').textContent =
+            `64K RAG caught ${sc.rag_caught_count}/${sc.savant_findings_count} (${sc.rag_recall_pct}%); 128K Multi-Q caught ${tier128.caught_count}/${tier128.total_findings} (${tier128.recall_pct}%).`;
+        } else {
+          document.getElementById('heroRatioNote').textContent =
+            `64K BM25 RAG missed ${sc.rag_missed_count} of ${sc.savant_findings_count} cross-year findings (${(100 - sc.rag_recall_pct).toFixed(1)}%).`;
+        }
+      } else {
+        document.getElementById('heroRatio').textContent = `${(r.findings || []).length} findings`;
+        document.getElementById('heroRatioNote').textContent = 'Full-corpus 1-shot audit.';
+      }
+
+      document.getElementById('ledgerTokens').textContent = `${fmtNum(t.prompt_tokens)} tok`;
+      document.getElementById('ledgerVerified').textContent =
+        `${v.verified_quotes || 0}/${v.total_quotes || 0} (${v.verification_rate_pct ?? 0}%)`;
+      document.getElementById('ledgerCost').textContent =
+        `$${Number(t.estimated_cost_usd || 0).toFixed(2)} / $${Number(t.cached_followup_cost_usd || 0).toFixed(3)}`;
+      document.getElementById('ledgerModel').textContent =
+        `${t.model || 'subq-savant-1.4'} · ${Math.round(t.latency_seconds || 0)}s`;
+      const st = d.snap_analysis?.telemetry;
+      document.getElementById('ledgerSnap').textContent = st
+        ? `${st.total_decisions} dec · ${Math.round(st.wall_seconds)}s · $${Number(st.estimated_cost_usd || 0).toFixed(2)}`
+        : 'Not run';
+      document.getElementById('qaCostTag').textContent =
+        `${fmtTok(t.prompt_tokens)} tokens · ~$${Number(t.cached_followup_cost_usd || 0).toFixed(3)} cached`;
+
+      renderGraph();
+      renderFindingRail();
+      renderDetailPane(selectedFindingId);
+      renderEvolutionTracks();
+      renderSnapMatrix();
+      renderFindingsList();
+      renderBenchmark();
+      renderPresets();
+    }
+
+    function renderGraph() {
+      const svg = document.getElementById('xrayGraph');
+      const filings = currentAudit.filings || [];
+      const findings = currentAudit.report?.findings || [];
+      if (!filings.length) return;
+
+      const W = 1180, baseY = 172, padX = 52;
+      const useYearNodes = filings.length > 16;
+
+      let axisNodes = [];
+      const docIdx = {};
+      const yearIdx = {};
+
+      if (useYearNodes) {
+        const yearMap = new Map();
+        filings.forEach((f) => {
+          const yr = Number(f.year);
+          if (!yr) return;
+          if (!yearMap.has(yr)) yearMap.set(yr, { year: yr, count: 0, tickers: new Set() });
+          const bucket = yearMap.get(yr);
+          bucket.count += 1;
+          const tk = getDocTicker(f);
+          if (tk) bucket.tickers.add(tk);
+        });
+        const sortedYears = [...yearMap.keys()].sort((a, b) => a - b);
+        axisNodes = sortedYears.map((yr, i) => {
+          yearIdx[yr] = i;
+          const b = yearMap.get(yr);
+          return {
+            line1: String(yr),
+            line2: `${b.count} ${b.count === 1 ? 'filing' : 'filings'}`,
+            isPrimary: true,
+            tooltip: `${yr}: ${b.count} filings (${[...b.tickers].join(', ')})`,
+          };
+        });
+        filings.forEach((f) => {
+          if (yearIdx[Number(f.year)] !== undefined) {
+            docIdx[f.doc_id] = yearIdx[Number(f.year)];
+          }
+        });
+      } else {
+        axisNodes = filings.map((f, i) => {
+          docIdx[f.doc_id] = i;
+          return {
+            line1: getPeriodLabel(f),
+            line2: f.form || '10-K',
+            isPrimary: f.form === '10-K',
+            tooltip: `${f.doc_id} (${f.filing_date || f.year})`,
+          };
+        });
+      }
+
+      const stepX = axisNodes.length > 1 ? (W - padX * 2) / (axisNodes.length - 1) : 0;
+      let html = `<line x1="${padX}" y1="${baseY}" x2="${W - padX}" y2="${baseY}" stroke="#D8E0E8" stroke-width="1" />`;
+
+      // Track intra-node loops so multiple same-year cross-company contradictions stagger cleanly
+      const sameNodeSlots = {};
+      findings.forEach((f) => {
+        const idxs = [];
+        (f.evidence || []).forEach((ev) => {
+          if (docIdx[ev.doc_id] !== undefined) idxs.push(docIdx[ev.doc_id]);
+          else if (ev.year && useYearNodes && yearIdx[Number(ev.year)] !== undefined) {
+            idxs.push(yearIdx[Number(ev.year)]);
+          } else if (ev.year && !useYearNodes) {
+            const m = filings.findIndex((doc) => doc.year === Number(ev.year));
+            if (m !== -1) idxs.push(m);
+          }
+        });
+        if (idxs.length >= 2 && Math.min(...idxs) === Math.max(...idxs)) {
+          const nIdx = idxs[0];
+          sameNodeSlots[nIdx] = sameNodeSlots[nIdx] || [];
+          sameNodeSlots[nIdx].push(f.id);
+        }
+      });
+
+      // Draw unselected first, selected on top
+      const ordered = [...findings].sort((a, b) => (a.id === selectedFindingId ? 1 : b.id === selectedFindingId ? -1 : 0));
+      ordered.forEach((f, idx) => {
+        const indices = [];
+        (f.evidence || []).forEach((ev) => {
+          if (docIdx[ev.doc_id] !== undefined) indices.push(docIdx[ev.doc_id]);
+          else if (ev.year && useYearNodes && yearIdx[Number(ev.year)] !== undefined) {
+            indices.push(yearIdx[Number(ev.year)]);
+          } else if (ev.year && !useYearNodes) {
+            const m = filings.findIndex((doc) => doc.year === Number(ev.year));
+            if (m !== -1) indices.push(m);
+          }
+        });
+        if (indices.length < 2) return;
+        const i1 = Math.min(...indices);
+        const i2 = Math.max(...indices);
+
+        const stroke = catInfo(f.category).stroke;
+        const isSel = f.id === selectedFindingId;
+        const fTickers = getFindingTickers(f);
+        const showTickers = isSectorAudit(currentAudit) || fTickers.length > 1;
+        const tickerLabel = showTickers && fTickers.length ? `${fTickers.join('↔')}` : '';
+
+        let pathD = '';
+        let midX = 0;
+        let apexY = 0;
+
+        if (i1 === i2) {
+          // Same-year cross-company (or intra-filing) vertical teardrop loop
+          const x = padX + i1 * stepX;
+          const slotRank = Math.max(0, (sameNodeSlots[i1] || []).indexOf(f.id));
+          const loopH = Math.min(134, 72 + (slotRank % 4) * 20);
+          const loopW = 22 + (slotRank % 3) * 6;
+          const y0 = baseY - 6;
+          pathD = `M ${x - 3} ${y0} C ${x - loopW} ${y0 - loopH}, ${x + loopW} ${y0 - loopH}, ${x + 3} ${y0}`;
+          midX = x;
+          apexY = y0 - 0.75 * loopH;
+        } else {
+          const x1 = padX + i1 * stepX;
+          const x2 = padX + i2 * stepX;
+          midX = (x1 + x2) / 2;
+          const span = Math.abs(i2 - i1);
+          const arcH = Math.min(132, 42 + span * 12 + (idx % 3) * 10);
+          const ctrlY = baseY - arcH * 1.45;
+          pathD = `M ${x1} ${baseY - 5} Q ${midX} ${ctrlY} ${x2} ${baseY - 5}`;
+          apexY = 0.5 * (baseY - 5) + 0.5 * ctrlY;
+        }
+
+        html += `
+          <path
+            class="arc-path ${isSel ? 'selected' : ''}"
+            data-fid="${esc(f.id)}"
+            d="${pathD}"
+            stroke="${stroke}"
+            stroke-width="${isSel ? 2.5 : 1.25}"
+            opacity="${isSel ? 1 : 0.28}"
+          >
+            <title>${esc(f.id)}${tickerLabel ? ` (${esc(tickerLabel)})` : ''}: ${esc(f.title)} (${esc(f.timeline_span)})</title>
+          </path>
+        `;
+
+        if (isSel) {
+          const labelY = Math.max(8, apexY - 30);
+          const maxChars = tickerLabel ? 36 : 48;
+          const shortTitle = `${f.title.slice(0, maxChars)}${f.title.length > maxChars ? '…' : ''}`;
+          const labelText = tickerLabel
+            ? `${f.id} · ${tickerLabel} · ${shortTitle}`
+            : `${f.id} · ${shortTitle}`;
+          const boxW = Math.min(460, Math.max(175, labelText.length * 6.85 + 22));
+          const boxX = Math.max(12, Math.min(W - 12 - boxW, midX - boxW / 2));
+          const anchorX = Math.max(boxX + 12, Math.min(boxX + boxW - 12, midX));
+          html += `
+            <g>
+              <line x1="${anchorX}" y1="${labelY + 24}" x2="${midX}" y2="${apexY}" stroke="${stroke}" stroke-width="1" stroke-dasharray="2,2" />
+              <rect x="${boxX}" y="${labelY}" width="${boxW}" height="24" rx="4" fill="#FFFFFF" stroke="${stroke}" stroke-width="1" />
+              <text x="${boxX + boxW / 2}" y="${labelY + 16}" text-anchor="middle" fill="#0F172A" font-size="11" font-family="IBM Plex Mono" font-weight="500">
+                ${esc(labelText)}
+              </text>
+            </g>
+          `;
+        }
+      });
+
+      // Axis nodes
+      axisNodes.forEach((node, i) => {
+        const x = padX + i * stepX;
+        html += `
+          <g>
+            <title>${esc(node.tooltip)}</title>
+            <circle cx="${x}" cy="${baseY}" r="${node.isPrimary ? 4.5 : 3.5}" fill="${node.isPrimary ? '#0F172A' : '#FFFFFF'}" stroke="#0F172A" stroke-width="1.5" />
+            <text x="${x}" y="${baseY + 20}" text-anchor="middle" fill="#0F172A" font-size="10.5" font-family="IBM Plex Mono" font-weight="500">${esc(node.line1)}</text>
+            <text x="${x}" y="${baseY + 34}" text-anchor="middle" fill="#64748B" font-size="9.5" font-family="IBM Plex Mono">${esc(node.line2)}</text>
+          </g>
+        `;
+      });
+
+      svg.innerHTML = html;
+      svg.querySelectorAll('.arc-path').forEach((el) => {
+        el.addEventListener('click', () => selectFinding(el.getAttribute('data-fid')));
+      });
+    }
+
+    function selectFinding(fid) {
+      selectedFindingId = fid;
+      renderGraph();
+      renderFindingRail();
+      renderDetailPane(fid);
+      syncUrl();
+    }
+
+    function renderFindingRail() {
+      const rail = document.getElementById('findingRail');
+      const findings = currentAudit.report?.findings || [];
+      const sectorMode = isSectorAudit(currentAudit);
+      rail.innerHTML = findings.map((f) => {
+        const ci = catInfo(f.category);
+        const isSel = f.id === selectedFindingId;
+        const fTickers = getFindingTickers(f);
+        const rightMeta = sectorMode && fTickers.length
+          ? `${fTickers.join('↔')} · ${f.timeline_span}`
+          : f.timeline_span;
+        return `
+          <button type="button" class="rail-item ${isSel ? 'selected' : ''}" role="option" aria-selected="${isSel}" data-fid="${esc(f.id)}">
+            <div class="rail-item-top">
+              <span style="color: ${ci.stroke}; font-weight: 500;">${esc(f.id)} · ${esc(ci.label)}</span>
+              <span>${esc(rightMeta)}</span>
+            </div>
+            <div class="rail-item-title">${esc(f.title)}</div>
+          </button>
+        `;
+      }).join('');
+
+      rail.querySelectorAll('.rail-item').forEach((btn) => {
+        btn.addEventListener('click', () => selectFinding(btn.getAttribute('data-fid')));
+      });
+    }
+
+    function buildSecContextHtml(ev) {
+      const markOpen = '<mark style="background:#DCFCE7; color:#065F46; padding:1px 2px; border-radius:2px;">';
+      const markClose = '</mark>';
+
+      if (ev.matched_excerpt && (ev.context_before !== undefined || ev.context_after !== undefined)) {
+        return `…${esc(ev.context_before || '')}${markOpen}${esc(ev.matched_excerpt)}${markClose}${esc(ev.context_after || '')}…`;
+      }
+
+      if (ev.context_snippet) {
+        const snippet = String(ev.context_snippet);
+        const snippetLower = snippet.toLowerCase();
+        const needle = String(ev.matched_excerpt || ev.quote || '').trim();
+        let startIdx = -1;
+        let endIdx = -1;
+
+        if (needle) {
+          const exactIdx = snippet.indexOf(needle);
+          if (exactIdx !== -1) {
+            startIdx = exactIdx;
+            endIdx = exactIdx + needle.length;
+          } else {
+            const ciIdx = snippetLower.indexOf(needle.toLowerCase());
+            if (ciIdx !== -1) {
+              startIdx = ciIdx;
+              endIdx = ciIdx + needle.length;
+            }
+          }
+
+          // Fallback for ellipsis or anchor-substring matches truncated at boundaries
+          if (startIdx === -1 && needle.length >= 24) {
+            const candidates = needle
+              .split(/\.{3}|…/)
+              .map((s) => s.trim())
+              .filter((s) => s.length >= 20);
+            for (const len of [72, 54, 36, 24]) {
+              if (needle.length >= len) {
+                candidates.push(needle.slice(0, len));
+                candidates.push(needle.slice(needle.length - len));
+                const mid = Math.floor((needle.length - len) / 2);
+                candidates.push(needle.slice(mid, mid + len));
+              }
+            }
+            candidates.sort((a, b) => b.length - a.length);
+            for (const cand of candidates) {
+              const idx = snippetLower.indexOf(cand.toLowerCase());
+              if (idx !== -1) {
+                startIdx = idx;
+                endIdx = idx + cand.length;
+                break;
+              }
+            }
+          }
+        }
+
+        if (startIdx !== -1 && endIdx > startIdx) {
+          return `…${esc(snippet.slice(0, startIdx))}${markOpen}${esc(snippet.slice(startIdx, endIdx))}${markClose}${esc(snippet.slice(endIdx))}…`;
+        }
+        return `…${esc(snippet)}…`;
+      }
+
+      if (ev.matched_excerpt) {
+        return `${markOpen}${esc(ev.matched_excerpt)}${markClose}`;
+      }
+      return '';
+    }
+
+    function renderEvidenceBlock(evidence) {
+      const sectorMode = isSectorAudit(currentAudit);
+      return `
+        <div class="evidence-grid">
+          ${(evidence || []).map((ev) => {
+            const evTicker = getDocTicker(ev);
+            const period = getPeriodLabel(ev) || ev.year || '';
+            const matchBadge = ev.verified
+              ? (ev.match_type === 'exact' ? 'Verified · Exact' : 'Verified · Normalized')
+              : 'Unverified';
+            const hasOffset = ev.verified && typeof ev.char_offset === 'number' && ev.char_offset >= 0;
+            const ctxHtml = buildSecContextHtml(ev);
+            const ctxId = ctxHtml ? `sec-ctx-${++evUidCounter}` : '';
+
+            return `
+              <div class="evidence-col">
+                <div class="evidence-head">
+                  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px;">
+                    ${sectorMode && evTicker ? `<span class="tag tag-neutral mono">${esc(evTicker)}</span>` : ''}
+                    <span class="evidence-doc">${period ? `${esc(period)} · ` : ''}${esc(ev.doc_id || '')}</span>
+                  </div>
+                  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px;">
+                    ${ev.verified ? `<span class="tag tag-verified">${esc(matchBadge)}</span>` : `<span class="tag tag-neutral">Unverified</span>`}
+                    ${hasOffset ? `<span class="mono" style="font-size: 11px; color: var(--ink-3);">offset #${fmtNum(ev.char_offset)}</span>` : ''}
+                    ${ctxHtml ? `<button type="button" class="sec-ctx-btn" data-toggle-ctx="${ctxId}" aria-expanded="false" aria-controls="${ctxId}">Inspect SEC context</button>` : ''}
+                    ${ev.sec_url ? `<a class="sec-link" href="${esc(ev.sec_url)}" target="_blank" rel="noopener">SEC.gov ↗</a>` : ''}
+                  </div>
+                </div>
+                <div class="evidence-sec">${esc(ev.section || '')}</div>
+                <blockquote class="evidence-quote">"${esc(ev.quote)}"</blockquote>
+                ${ctxHtml ? `<div id="${ctxId}" class="sec-ctx-box hidden">${ctxHtml}</div>` : ''}
+                <p class="evidence-interp">${esc(ev.interpretation || '')}</p>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    function renderSnapStrip(sv) {
+      if (!sv) return '';
+      const confPct = Math.round((sv.contradiction_confidence || 0) * 100);
+      const desk = DESK_LABELS[sv.desk_routing] || sv.desk_routing;
+      return `
+        <div class="snap-bar">
+          <span><strong>Snap 1.3 verification</strong></span>
+          <span class="mono">Confidence: <strong>${confPct}%</strong></span>
+          <span class="mono">Materiality: <strong>${Number(sv.investor_materiality || 0).toFixed(2)} / 4.0</strong></span>
+          <span>Desk: <strong>${esc(desk)}</strong></span>
+        </div>
+      `;
+    }
+
+    function renderFindingTickerTags(f) {
+      const fTickers = getFindingTickers(f);
+      if (!isSectorAudit(currentAudit) && fTickers.length <= 1) return '';
+      return fTickers.map((tk) => `<span class="tag tag-neutral mono">${esc(tk)}</span>`).join('');
+    }
+
+    function renderRagMissTag(f) {
+      if (f.caught_by_rag === false && f.caught_by_rag_128k === false) {
+        return `<span class="tag tag-contradiction">Missed by 64K &amp; 128K RAG</span>`;
+      }
+      if (f.caught_by_rag === false && f.caught_by_rag_128k === true) {
+        return `<span class="tag tag-risk">Missed by 64K · Caught at 128K</span>`;
+      }
+      if (f.caught_by_rag === false) {
+        return `<span class="tag tag-contradiction">Missed by 64K RAG</span>`;
+      }
+      return '';
+    }
+
+    function renderDetailPane(fid) {
+      const pane = document.getElementById('detailPane');
+      const f = (currentAudit.report?.findings || []).find((x) => x.id === fid);
+      if (!f) {
+        pane.innerHTML = '<p style="color: var(--ink-3);">Select a finding from the list.</p>';
+        return;
+      }
+      const ci = catInfo(f.category);
+      pane.innerHTML = `
+        <div>
+          <div class="meta-strip">
+            <span class="tag ${ci.tagClass}">${esc(ci.label)}</span>
+            <span class="tag tag-neutral mono">${esc(f.severity)}</span>
+            ${renderFindingTickerTags(f)}
+            <span class="mono" style="color: var(--ink-3);">${esc(f.timeline_span)}</span>
+            ${renderRagMissTag(f)}
+          </div>
+          <h3 class="detail-title">${esc(f.id)}. ${esc(f.title)}</h3>
+          <p class="detail-summary">${esc(f.summary)}</p>
+        </div>
+        ${renderSnapStrip(f.snap_verification)}
+        ${renderEvidenceBlock(f.evidence)}
+        <p class="rag-note"><strong>Why 64K RAG missed this:</strong> ${esc(f.rag_miss_reason || f.why_rag_misses_this || '')}</p>
+      `;
+    }
+
+    function scoreCellBg(val) {
+      const v = Number(val || 0);
+      if (v >= 2.85) return 'background: #FEE2E2; color: #991B1B; font-weight: 500;';
+      if (v >= 2.45) return 'background: #FEF3C7; color: #92400E;';
+      if (v >= 2.0) return 'background: #F1F5F9; color: #0F172A;';
+      return 'background: #FFFFFF; color: #64748B;';
+    }
+
+    function findMatchingFindingsForCell(col, dimKey) {
+      const findings = currentAudit?.report?.findings || [];
+      const rule = DIM_MATCH_RULES[dimKey] || {};
+      const colYear = Number(col.year || 0);
+      const colTicker = col.isAggregate ? '' : getDocTicker(col);
+      const sectorMode = isSectorAudit(currentAudit);
+
+      const scored = [];
+      for (const f of findings) {
+        const fTickers = getFindingTickers(f);
+        if (sectorMode && colTicker && fTickers.length && !fTickers.includes(colTicker)) {
+          continue;
+        }
+
+        const evs = f.evidence || [];
+        const touchesDoc = !col.isAggregate && col.doc_id && evs.some((ev) => ev.doc_id === col.doc_id);
+        const evYears = evs
+          .map((ev) => Number(ev.year || getFilingById(ev.doc_id)?.year || 0))
+          .filter(Boolean);
+        const touchesYear = colYear && evYears.includes(colYear);
+        const spansYear = colYear && evYears.length >= 2 && colYear >= Math.min(...evYears) && colYear <= Math.max(...evYears);
+
+        const hay = `${f.title || ''} ${f.topic || ''} ${f.summary || ''}`;
+        const matchesDesk = Boolean(rule.desk && f.snap_verification?.desk_routing === rule.desk);
+        const matchesCat = Boolean(rule.cat && f.category === rule.cat);
+        const matchesKw = Boolean(rule.re && rule.re.test(hay));
+        const matchesDim = matchesDesk || matchesCat || matchesKw;
+
+        let score = 0;
+        if (touchesDoc) score += 5;
+        else if (touchesYear) score += 3;
+        else if (spansYear) score += 1;
+
+        if (matchesDim) score += 3;
+        if (touchesDoc || touchesYear || (spansYear && matchesDim)) {
+          scored.push({ f, score, touchesDoc, touchesYear, matchesDim });
+        }
+      }
+
+      scored.sort((a, b) => b.score - a.score);
+      return scored.slice(0, 5).map((x) => x.f);
+    }
+
+    function renderMatrixDrilldown() {
+      const drill = document.getElementById('snapDrilldown');
+      const sa = currentAudit?.snap_analysis;
+      if (!sa || !lastMatrixColumns.length) {
+        drill.classList.add('hidden');
+        return;
+      }
+      drill.classList.remove('hidden');
+
+      if (!selectedMatrixCell) {
+        drill.innerHTML = `
+          <div style="color: var(--ink-3); font-size: 12px;">
+            Click any risk score cell above to inspect filing telemetry, SEC EDGAR source link, and linked Savant 1.4 forensic findings.
+          </div>
+        `;
+        return;
+      }
+
+      const col = lastMatrixColumns[selectedMatrixCell.colIndex];
+      const dimKey = selectedMatrixCell.dimKey;
+      const dimLabel = sa.dimensions?.[dimKey] || dimKey;
+      if (!col) return;
+
+      const scoreVal = Number(col.scores?.[dimKey] ?? 0).toFixed(2);
+      const tonePct = Math.round((col.defensive_tone_prob || 0) * 100);
+      const matched = findMatchingFindingsForCell(col, dimKey);
+
+      let headLeft = '';
+      let secLinkHtml = '';
+      if (col.isAggregate) {
+        const perCompany = (col.rows || [])
+          .map((r) => `${getDocTicker(r)} ${Number(r.scores?.[dimKey] ?? 0).toFixed(2)}`)
+          .join(' · ');
+        headLeft = `
+          <div class="drill-meta">
+            <strong style="color: var(--ink);">Sector cohort ${esc(col.year)} (${col.count} filings)</strong>
+            <span>${esc(dimLabel)}: <strong class="mono" style="color: var(--ink);">${scoreVal} / 4.0</strong></span>
+            <span>Mean defensive tone (noul): <strong class="mono" style="color: var(--ink);">${tonePct}%</strong></span>
+            ${perCompany ? `<span class="mono" style="font-size: 11.5px; color: var(--ink-3);">[${esc(perCompany)}]</span>` : ''}
+          </div>
+        `;
+      } else {
+        const linked = getFilingById(col.doc_id);
+        const secUrl = col.sec_url || linked?.sec_url || '';
+        const colTk = getDocTicker(col);
+        headLeft = `
+          <div class="drill-meta">
+            ${isSectorAudit(currentAudit) && colTk ? `<span class="tag tag-neutral mono">${esc(colTk)}</span>` : ''}
+            <strong class="mono" style="color: var(--ink);">${esc(col.doc_id)}</strong>
+            <span>${esc(dimLabel)}: <strong class="mono" style="color: var(--ink);">${scoreVal} / 4.0</strong></span>
+            <span>Defensive tone (noul): <strong class="mono" style="color: var(--ink);">${tonePct}%</strong></span>
+          </div>
+        `;
+        if (secUrl) {
+          secLinkHtml = `<a class="sec-link" href="${esc(secUrl)}" target="_blank" rel="noopener">SEC.gov ↗</a>`;
+        }
+      }
+
+      const chipsHtml = matched.length
+        ? matched.map((f) => {
+            const ci = catInfo(f.category);
+            const fTk = isSectorAudit(currentAudit) ? getFindingTickers(f).join('↔') : '';
+            return `
+              <button type="button" class="drill-chip" data-jump-fid="${esc(f.id)}">
+                <span class="mono" style="color: ${ci.stroke}; font-weight: 600;">${esc(f.id)}</span>
+                ${fTk ? `<span class="mono" style="font-size: 11px; color: var(--ink-3);">${esc(fTk)}</span>` : ''}
+                <span>${esc(f.title)}</span>
+              </button>
+            `;
+          }).join('')
+        : '<span style="color: var(--ink-3); font-size: 12px;">No Savant findings directly cite this filing/year on this dimension.</span>';
+
+      drill.innerHTML = `
+        <div class="drill-head">
+          ${headLeft}
+          ${secLinkHtml}
+        </div>
+        <div class="drill-findings">
+          <span style="font-size: 11.5px; font-weight: 500; color: var(--ink-3);">Savant 1.4 forensic findings →</span>
+          ${chipsHtml}
+        </div>
+      `;
+    }
+
+    function renderSnapMatrix() {
+      const sa = currentAudit.snap_analysis;
+      const meta = document.getElementById('snapMatrixMeta');
+      const toolbar = document.getElementById('snapMatrixToolbar');
+      const wrap = document.getElementById('snapHeatmapWrap');
+      const drill = document.getElementById('snapDrilldown');
+
+      if (!sa || !sa.filing_matrix?.length) {
+        meta.textContent = 'Not run';
+        toolbar.classList.add('hidden');
+        drill.classList.add('hidden');
+        wrap.innerHTML = '<div style="padding: 20px; color: var(--ink-3);">Run Snap 1.3 enrichment to populate the decade risk matrix.</div>';
+        return;
+      }
+
+      const st = sa.telemetry || {};
+      meta.textContent = `${st.total_decisions} calibrated decisions · ${fmtTok(st.total_input_tokens)} tok · ${st.wall_seconds}s · $${Number(st.estimated_cost_usd || 0).toFixed(3)} (0 output tok)`;
+
+      const allRows = sa.filing_matrix;
+      const dims = Object.entries(sa.dimensions || {});
+
+      // Identify unique tickers in filing_matrix
+      const rawTickers = [...new Set(allRows.map((r) => getDocTicker(r)).filter(Boolean))];
+      const orderedTickers = Array.isArray(currentAudit.tickers) && currentAudit.tickers.length > 1
+        ? [...new Set([...currentAudit.tickers.map((t) => String(t).toUpperCase()), ...rawTickers])].filter((t) => rawTickers.includes(t))
+        : rawTickers;
+      const multiCompanyMatrix = orderedTickers.length > 1;
+
+      if (multiCompanyMatrix) {
+        if (activeMatrixTicker !== 'SECTOR_AVG' && !orderedTickers.includes(activeMatrixTicker)) {
+          activeMatrixTicker = 'SECTOR_AVG';
+        }
+        toolbar.classList.remove('hidden');
+        const pills = [
+          { id: 'SECTOR_AVG', label: 'Sector avg by year' },
+          ...orderedTickers.map((tk) => ({ id: tk, label: tk })),
+        ];
+        toolbar.innerHTML = `
+          <span class="matrix-toolbar-label">Cohort view</span>
+          <div class="filter-bar">
+            ${pills.map((p) => `
+              <button type="button" class="filter-btn ${activeMatrixTicker === p.id ? 'active' : ''}" data-mticker="${esc(p.id)}">
+                ${esc(p.label)}
+              </button>
+            `).join('')}
+          </div>
+        `;
+        toolbar.querySelectorAll('[data-mticker]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeMatrixTicker = btn.getAttribute('data-mticker');
+            selectedMatrixCell = null;
+            renderSnapMatrix();
+          });
+        });
+      } else {
+        toolbar.classList.add('hidden');
+      }
+
+      // Build columns & inflection map for current selection
+      let columns = [];
+      const inflMap = {};
+
+      if (multiCompanyMatrix && activeMatrixTicker === 'SECTOR_AVG') {
+        const byYear = new Map();
+        allRows.forEach((r) => {
+          const yr = Number(r.year);
+          if (!byYear.has(yr)) byYear.set(yr, []);
+          byYear.get(yr).push(r);
+        });
+        const sortedYears = [...byYear.keys()].sort((a, b) => a - b);
+        columns = sortedYears.map((yr) => {
+          const yrRows = byYear.get(yr);
+          const meanScores = {};
+          dims.forEach(([key]) => {
+            const sum = yrRows.reduce((acc, row) => acc + Number(row.scores?.[key] ?? 0), 0);
+            meanScores[key] = yrRows.length ? sum / yrRows.length : 0;
+          });
+          const meanTone = yrRows.length
+            ? yrRows.reduce((acc, row) => acc + Number(row.defensive_tone_prob || 0), 0) / yrRows.length
+            : 0;
+          return {
+            isAggregate: true,
+            year: yr,
+            count: yrRows.length,
+            rows: yrRows,
+            headerTop: String(yr),
+            headerSub: `${yrRows.length} filings`,
+            scores: meanScores,
+            defensive_tone_prob: meanTone,
+          };
+        });
+        (sa.inflections || []).forEach((x) => { inflMap[x.dimension] = x.delta; });
+      } else {
+        const filteredRows = multiCompanyMatrix
+          ? allRows.filter((r) => getDocTicker(r) === activeMatrixTicker)
+          : allRows;
+        columns = filteredRows.map((r) => ({
+          ...r,
+          isAggregate: false,
+          headerTop: getPeriodLabel(r),
+          headerSub: r.form || '10-K',
+        }));
+
+        const tickerInfl = multiCompanyMatrix
+          ? sa.per_ticker_inflections?.[activeMatrixTicker]
+          : sa.inflections;
+        if (Array.isArray(tickerInfl) && tickerInfl.length) {
+          tickerInfl.forEach((x) => { inflMap[x.dimension] = x.delta; });
+        }
+      }
+
+      // Fallback delta computation if inflections missing for any dimension
+      dims.forEach(([key]) => {
+        if (inflMap[key] === undefined && columns.length >= 2) {
+          const first = Number(columns[0].scores?.[key] ?? 0);
+          const last = Number(columns[columns.length - 1].scores?.[key] ?? 0);
+          inflMap[key] = last - first;
+        }
+      });
+
+      lastMatrixColumns = columns;
+
+      const headerCols = columns.map((col) =>
+        `<th>${esc(col.headerTop)}<br><span style="font-size: 9.5px; font-weight: 400;">${esc(col.headerSub)}</span></th>`
+      ).join('');
+
+      const bodyRows = dims.map(([key, label]) => {
+        const delta = Number(inflMap[key] ?? 0);
+        const deltaClass = delta >= 0.2 ? 'delta-up' : (delta <= -0.2 ? 'delta-down' : 'delta-flat');
+        const deltaStr = `${delta > 0 ? '+' : ''}${delta.toFixed(2)}`;
+        const cells = columns.map((col, colIdx) => {
+          const val = col.scores?.[key] ?? 0;
+          const isSel = selectedMatrixCell && selectedMatrixCell.colIndex === colIdx && selectedMatrixCell.dimKey === key;
+          return `<td class="hm-cell ${isSel ? 'hm-cell-selected' : ''}" tabindex="0" role="button" aria-pressed="${Boolean(isSel)}" data-col="${colIdx}" data-dim="${esc(key)}" style="${scoreCellBg(val)}">${Number(val).toFixed(2)}</td>`;
+        }).join('');
+        return `
+          <tr>
+            <td class="col-dim">${esc(label)}</td>
+            ${cells}
+            <td class="${deltaClass}">${deltaStr}</td>
+          </tr>
+        `;
+      }).join('');
+
+      const toneCells = columns.map((col) => {
+        const pct = Math.round((col.defensive_tone_prob || 0) * 100);
+        return `<td style="color: var(--ink-2);">${pct}%</td>`;
+      }).join('');
+
+      wrap.innerHTML = `
+        <table class="heatmap-table">
+          <thead>
+            <tr>
+              <th class="col-dim">Risk dimension (0–4 scale)</th>
+              ${headerCols}
+              <th>10-yr Δ</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${bodyRows}
+            <tr>
+              <td class="col-dim" style="color: var(--ink-2);">Defensive tone probability (noul)</td>
+              ${toneCells}
+              <td class="delta-flat">—</td>
+            </tr>
+          </tbody>
+        </table>
+      `;
+
+      const activateCell = (el) => {
+        const colIndex = Number(el.getAttribute('data-col'));
+        const dimKey = el.getAttribute('data-dim');
+        selectedMatrixCell = { colIndex, dimKey };
+        wrap.querySelectorAll('.hm-cell').forEach((c) => {
+          const match = Number(c.getAttribute('data-col')) === colIndex && c.getAttribute('data-dim') === dimKey;
+          c.classList.toggle('hm-cell-selected', match);
+          c.setAttribute('aria-pressed', String(match));
+        });
+        renderMatrixDrilldown();
+      };
+
+      wrap.querySelectorAll('.hm-cell').forEach((cell) => {
+        cell.addEventListener('click', () => activateCell(cell));
+        cell.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            activateCell(cell);
+          }
+        });
+      });
+
+      renderMatrixDrilldown();
+    }
+
+    function renderEvolutionTracks() {
+      const el = document.getElementById('evolutionTracks');
+      const tracks = currentAudit.report?.evolution_tracks || [];
+      el.innerHTML = tracks.map((tr) => `
+        <div class="track-cell">
+          <h3 class="track-title">${esc(tr.theme)}</h3>
+          <p class="track-arc">${esc(tr.trajectory)}</p>
+          <ul class="milestones">
+            ${(tr.milestones || []).map((m) => `
+              <li>
+                <span class="yr">${esc(m.year)}</span>
+                <span>${esc(m.stance)}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+      `).join('');
+    }
+
+    function renderFindingsList() {
+      const el = document.getElementById('findingsList');
+      let list = currentAudit.report?.findings || [];
+      if (activeFilter === 'RAG_MISSED') list = list.filter((f) => f.caught_by_rag === false);
+      else if (activeFilter !== 'ALL') list = list.filter((f) => f.category === activeFilter);
+
+      el.innerHTML = list.map((f) => {
+        const ci = catInfo(f.category);
+        return `
+          <article class="finding-row">
+            <div>
+              <div class="meta-strip">
+                <span class="tag ${ci.tagClass}">${esc(ci.label)}</span>
+                <span class="tag tag-neutral mono">${esc(f.severity)}</span>
+                ${renderFindingTickerTags(f)}
+                <span class="mono" style="color: var(--ink-3);">${esc(f.timeline_span)}</span>
+                ${renderRagMissTag(f)}
+              </div>
+              <h3 class="detail-title">${esc(f.id)}. ${esc(f.title)}</h3>
+              <p class="detail-summary">${esc(f.summary)}</p>
+            </div>
+            ${renderSnapStrip(f.snap_verification)}
+            ${renderEvidenceBlock(f.evidence)}
+            <p class="rag-note"><strong>Why 64K RAG missed this:</strong> ${esc(f.rag_miss_reason || f.why_rag_misses_this || '')}</p>
+          </article>
+        `;
+      }).join('') || '<div class="finding-row" style="color: var(--ink-3);">No findings match this filter.</div>';
+    }
+
+    function renderBenchmark() {
+      const rb = currentAudit.rag_benchmark;
+      const panelTitle = document.getElementById('benchPanelTitle');
+      const badge = document.getElementById('benchBadge');
+      const summary = document.getElementById('benchSummary');
+      const thead = document.getElementById('ragTableHead');
+      const tbody = document.getElementById('ragTableBody');
+      const findings = currentAudit.report?.findings || [];
+
+      if (!rb) {
+        badge.textContent = 'Not run';
+        summary.innerHTML = '<p style="color: var(--ink-3); margin: 0;">Run an audit with the 64K BM25 RAG comparison enabled to populate this benchmark.</p>';
+        tbody.innerHTML = '';
+        return;
+      }
+
+      const sc = rb.scorecard || {};
+      const rm = rb.rag_meta || {};
+      const fullTok = currentAudit.telemetry?.prompt_tokens || 1;
+      const ragTok = rb.rag_telemetry?.prompt_tokens || rm.est_rag_tokens || 64000;
+      const covPct = Math.min(100, (ragTok / fullTok) * 100).toFixed(1);
+      const curve = Array.isArray(rb.scaling_curve) && rb.scaling_curve.length > 0 ? rb.scaling_curve : null;
+      const has128k = findings.some((f) => f.caught_by_rag_128k !== undefined);
+
+      if (curve) {
+        panelTitle.textContent = 'Context scaling curve: Savant 1-shot vs multi-tier RAG';
+        const curveSummary = curve
+          .map((tier) => `${tier.tier_id ? tier.tier_id.toUpperCase() : tier.label}: ${tier.caught_count}/${tier.total_findings} (${Number(tier.recall_pct ?? 0).toFixed(1)}%)`)
+          .join(' · ');
+        badge.textContent = curveSummary;
+
+        const barsHtml = curve.map((tier) => {
+          const isFull = /savant|full/i.test(tier.tier_id || '') || /savant|full/i.test(tier.label || '') || Number(tier.recall_pct) >= 99.9;
+          const isMid = !isFull && (/128k|multi/i.test(tier.tier_id || '') || /128k|multi/i.test(tier.label || ''));
+          const barClass = isFull ? 'bar-fill-savant' : (isMid ? 'bar-fill-mid' : 'bar-fill-rag');
+          const countColor = isFull ? 'var(--ink)' : (isMid ? 'var(--cat-risk)' : 'var(--cat-contradiction)');
+          const verStr = tier.verified_quotes_pct !== undefined && tier.verified_quotes_pct !== null
+            ? ` · ${Number(tier.verified_quotes_pct).toFixed(0)}% verified quotes`
+            : '';
+          const chunksStr = tier.chunks_retrieved
+            ? ` · ${fmtNum(tier.chunks_retrieved)} chunks`
+            : '';
+
+          return `
+            <div class="bar-row">
+              <div class="bar-label">
+                <span>${esc(tier.label)} (${fmtTok(tier.prompt_tokens)} tok${chunksStr}${verStr})</span>
+                <span class="mono" style="font-weight: 500; color: ${countColor};">${tier.caught_count}/${tier.total_findings} (${Number(tier.recall_pct ?? 0).toFixed(1)}%)</span>
+              </div>
+              <div class="bar-track"><div class="${barClass}" style="width: ${Math.max(3, Number(tier.recall_pct || 0))}%;"></div></div>
+            </div>
+          `;
+        }).join('');
+
+        const tier128 = curve.find((x) => /128k/i.test(x.tier_id || '') || /128k/i.test(x.label || ''));
+        const cov128 = tier128?.prompt_tokens ? Math.min(100, (tier128.prompt_tokens / fullTok) * 100).toFixed(1) : null;
+
+        summary.innerHTML = `
+          <div class="bar-group">${barsHtml}</div>
+          <dl class="ledger-rows" style="border-top: none; padding-top: 0;">
+            ${rm.total_chunks_indexed ? `<div class="ledger-row"><dt>BM25 chunks indexed</dt><dd>${fmtNum(rm.total_chunks_indexed)}</dd></div>` : ''}
+            <div class="ledger-row"><dt>64K RAG coverage</dt><dd>${rm.chunks_retrieved ? `${fmtNum(rm.chunks_retrieved)} chunks · ` : ''}${covPct}%</dd></div>
+            ${cov128 ? `<div class="ledger-row"><dt>128K Multi-Q RRF coverage</dt><dd>${tier128.chunks_retrieved ? `${fmtNum(tier128.chunks_retrieved)} chunks · ` : ''}${cov128}%</dd></div>` : ''}
+            <div class="ledger-row"><dt>Corpus unseen at 64K</dt><dd style="color: var(--cat-contradiction);">${(100 - Number(covPct)).toFixed(1)}%</dd></div>
+            <div class="ledger-row"><dt>Savant 1-shot visibility</dt><dd class="verified-val">100.0%</dd></div>
+          </dl>
+        `;
+      } else {
+        panelTitle.textContent = 'Full-context Savant vs 64K BM25 RAG';
+        badge.textContent = `64K RAG recall: ${sc.rag_caught_count}/${sc.savant_findings_count} (${sc.rag_recall_pct}%)`;
+        summary.innerHTML = `
+          <div class="bar-group">
+            <div class="bar-row">
+              <div class="bar-label">
+                <span>SubQ Savant full context (${fmtTok(fullTok)} tokens)</span>
+                <span class="mono" style="font-weight: 500;">${sc.savant_findings_count}/${sc.savant_findings_count}</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill-savant" style="width: 100%;"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-label">
+                <span>64K BM25 RAG on same model (${fmtTok(ragTok)} tokens)</span>
+                <span class="mono" style="font-weight: 500; color: var(--cat-contradiction);">${sc.rag_caught_count}/${sc.savant_findings_count}</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill-rag" style="width: ${Math.max(3, sc.rag_recall_pct)}%;"></div></div>
+            </div>
+          </div>
+
+          <dl class="ledger-rows" style="border-top: none; padding-top: 0;">
+            <div class="ledger-row"><dt>BM25 chunks indexed</dt><dd>${fmtNum(rm.total_chunks_indexed)}</dd></div>
+            <div class="ledger-row"><dt>Chunks retrieved (64K cap)</dt><dd>${fmtNum(rm.chunks_retrieved)} (${covPct}%)</dd></div>
+            <div class="ledger-row"><dt>Corpus unseen by RAG</dt><dd style="color: var(--cat-contradiction);">${(100 - Number(covPct)).toFixed(1)}%</dd></div>
+            <div class="ledger-row"><dt>Savant 1-shot visibility</dt><dd class="verified-val">100.0%</dd></div>
+          </dl>
+        `;
+      }
+
+      thead.innerHTML = `
+        <tr>
+          <th>ID</th>
+          <th>Finding</th>
+          <th>Span</th>
+          <th>Savant</th>
+          ${has128k ? '<th>128K Multi-Q RAG</th>' : ''}
+          <th>64K RAG</th>
+          <th>Reason</th>
+        </tr>
+      `;
+
+      tbody.innerHTML = findings.map((f) => {
+        const fTickers = isSectorAudit(currentAudit) ? getFindingTickers(f) : [];
+        const reason64 = f.rag_miss_reason || f.why_rag_misses_this || '';
+        const reason128 = has128k && f.rag_128k_reason ? f.rag_128k_reason : '';
+        return `
+          <tr>
+            <td class="mono">${esc(f.id)}</td>
+            <td class="col-title">
+              ${esc(f.title)}
+              ${fTickers.length ? `<div class="mono" style="font-size: 11px; font-weight: 400; color: var(--ink-3); margin-top: 2px;">${esc(fTickers.join(' ↔ '))}</div>` : ''}
+            </td>
+            <td class="mono" style="white-space: nowrap;">${esc(f.timeline_span)}</td>
+            <td><span class="tag tag-verified">Found</span></td>
+            ${has128k ? `<td>${f.caught_by_rag_128k ? '<span class="tag tag-neutral">Caught</span>' : '<span class="tag tag-contradiction">Missed</span>'}</td>` : ''}
+            <td>${f.caught_by_rag ? '<span class="tag tag-neutral">Caught</span>' : '<span class="tag tag-contradiction">Missed</span>'}</td>
+            <td>
+              <div>${esc(reason64)}</div>
+              ${reason128 ? `<div style="margin-top: 4px; font-size: 11.5px; color: var(--ink-3);"><strong>128K Multi-Q:</strong> ${esc(reason128)}</div>` : ''}
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderPresets() {
+      const t = currentAudit.ticker;
+      const presets = isSectorAudit(currentAudit)
+        ? [
+            `Compare AI capex commitments, off-balance-sheet data center leases, and monetizable AI revenue disclosures across ${(currentAudit.tickers || []).join(', ')}.`,
+            `How did server and GPU useful-life depreciation estimates shift across the cohort, and what was the disclosed earnings boost?`,
+            `Trace circular AI ecosystem financing, cloud credit commitments, and customer concentration across supplier and hyperscaler filings.`,
+            `Which power, grid, or export-control bottlenecks disclosed by one company contradict expansion timelines assumed by peers?`,
+          ]
+        : [
+            `How did ${t}'s litigation and regulatory risk disclosures change from the earliest to latest filing?`,
+            `Which product or capex commitments in earlier 10-Ks were delayed or quietly dropped later?`,
+            `Compare how ${t} describes supply chain, tariff, and geographic concentration risks over the decade.`,
+            `Identify changes in revenue recognition, warranty reserves, or accounting estimates across all filings.`,
+          ];
+      const box = document.getElementById('presetQuestions');
+      box.innerHTML = presets.map((q) => `<button type="button" class="preset-btn">${esc(q)}</button>`).join('');
+      box.querySelectorAll('.preset-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.getElementById('qaInput').value = btn.textContent.trim();
+          document.getElementById('qaForm').dispatchEvent(new Event('submit'));
+        });
+      });
+    }
+
+    function exportInstitutionalMemo() {
+      if (!currentAudit) return;
+      const d = currentAudit;
+      const t = d.telemetry || {};
+      const c = d.corpus_stats || {};
+      const r = d.report || {};
+      const v = r.verification_stats || {};
+      const sa = d.snap_analysis || null;
+      const st = sa?.telemetry || null;
+      const rb = d.rag_benchmark || null;
+      const sc = rb?.scorecard || null;
+      const findings = r.findings || [];
+
+      const lines = [];
+      lines.push(`# Forensic SEC EDGAR X-Ray Memo: ${d.company_name} (${d.ticker})`);
+      lines.push('');
+      lines.push(`- **Generated:** ${d.generated_at || new Date().toISOString()}`);
+      if (isSectorAudit(d) && Array.isArray(d.tickers)) {
+        lines.push(`- **Sector Cohort:** ${d.tickers.join(', ')}`);
+      } else if (d.cik) {
+        lines.push(`- **CIK:** ${d.cik}`);
+      }
+      lines.push(`- **Corpus Scope:** ${c.num_filings || (d.filings || []).length} SEC filings (${c.year_start}–${c.year_end}) · ${fmtNum(t.prompt_tokens || c.est_tokens)} prompt tokens`);
+      lines.push(`- **Verbatim Quote Verification:** ${v.verified_quotes || 0}/${v.total_quotes || 0} (${v.verification_rate_pct ?? 0}%) verified against raw SEC EDGAR filings`);
+      lines.push('');
+
+      lines.push('## 1. Executive Summary');
+      lines.push('');
+      lines.push(r.executive_summary || 'No executive summary available.');
+      lines.push('');
+
+      lines.push('## 2. Dual-Model & Context Scaling Telemetry');
+      lines.push('');
+      lines.push(`- **System 2 (${t.model || 'subq-savant-1.4'} 1-Shot Full Context):** ${fmtNum(t.prompt_tokens)} prompt tokens · ${Math.round(t.latency_seconds || 0)}s latency · $${Number(t.estimated_cost_usd || 0).toFixed(4)} 1-shot cost · ~$${Number(t.cached_followup_cost_usd || 0).toFixed(4)} cached follow-up Q&A`);
+      if (st) {
+        lines.push(`- **System 1 (subq-snap-1.3 Calibrated Gate & Risk Matrix):** ${st.total_decisions} decisions · ${fmtNum(st.total_input_tokens)} input tokens · 0 output tokens · ${st.wall_seconds}s wall time · $${Number(st.estimated_cost_usd || 0).toFixed(4)} cost`);
+      }
+      if (Array.isArray(rb?.scaling_curve) && rb.scaling_curve.length > 0) {
+        lines.push('- **RAG Context Scaling Curve:**');
+        for (const tier of rb.scaling_curve) {
+          const ver = tier.verified_quotes_pct !== undefined ? ` · ${tier.verified_quotes_pct}% verified quotes` : '';
+          lines.push(`  - *${tier.label}* (${fmtNum(tier.prompt_tokens)} tok): **${tier.caught_count}/${tier.total_findings}** findings (${tier.recall_pct}% recall)${ver}`);
+        }
+      } else if (sc) {
+        lines.push(`- **64K BM25 RAG Baseline Recall:** ${sc.rag_caught_count}/${sc.savant_findings_count} (${sc.rag_recall_pct}% recall; missed ${sc.rag_missed_count} cross-year findings)`);
+      }
+      lines.push('');
+
+      lines.push('## 3. Forensic Findings & Verbatim SEC Citations');
+      lines.push('');
+      for (const f of findings) {
+        const ci = catInfo(f.category);
+        const fTickers = getFindingTickers(f);
+        lines.push(`### ${f.id}. ${f.title}`);
+        lines.push('');
+        const metaItems = [
+          `**Category:** ${ci.label}`,
+          `**Severity:** ${f.severity}`,
+          `**Span:** ${f.timeline_span}`,
+        ];
+        if (isSectorAudit(d) && fTickers.length) {
+          metaItems.push(`**Tickers:** ${fTickers.join(', ')}`);
+        }
+        metaItems.push(`**64K RAG:** ${f.caught_by_rag ? 'Caught' : 'MISSED'}`);
+        if (f.caught_by_rag_128k !== undefined) {
+          metaItems.push(`**128K Multi-Q RAG:** ${f.caught_by_rag_128k ? 'Caught' : 'MISSED'}`);
+        }
+        lines.push(`- ${metaItems.join(' | ')}`);
+
+        if (f.snap_verification) {
+          const sv = f.snap_verification;
+          const confPct = Math.round((sv.contradiction_confidence || 0) * 100);
+          const desk = DESK_LABELS[sv.desk_routing] || sv.desk_routing;
+          lines.push(`- **Snap 1.3 Gate:** Confidence ${confPct}% | Materiality ${Number(sv.investor_materiality || 0).toFixed(2)} / 4.0 | Desk: ${desk}`);
+        }
+        lines.push('');
+        lines.push(f.summary || '');
+        lines.push('');
+        if (f.rag_miss_reason || f.why_rag_misses_this) {
+          lines.push(`- **Retrieval Failure Analysis:** ${f.rag_miss_reason || f.why_rag_misses_this}`);
+        }
+        if (f.rag_128k_reason) {
+          lines.push(`- **128K Multi-Query RRF Note:** ${f.rag_128k_reason}`);
+        }
+        lines.push('');
+        lines.push('#### Verbatim SEC Evidence');
+        lines.push('');
+        for (const ev of (f.evidence || [])) {
+          const evTk = getDocTicker(ev);
+          const period = getPeriodLabel(ev) || ev.year || '';
+          const vLabel = ev.verified
+            ? (ev.match_type === 'exact' ? 'Verified · Exact' : 'Verified · Normalized')
+            : 'Unverified';
+          const offsetStr = typeof ev.char_offset === 'number' && ev.char_offset >= 0 ? ` (offset #${fmtNum(ev.char_offset)})` : '';
+          const urlPart = ev.sec_url ? ` — [Official SEC.gov Filing](${ev.sec_url})` : '';
+          lines.push(`- **${evTk ? `[${evTk}] ` : ''}${period} · \`${ev.doc_id}\`** (${ev.section || 'SEC Filing'}) — *${vLabel}${offsetStr}*${urlPart}`);
+          lines.push(`  > "${ev.quote}"`);
+          if (ev.interpretation) {
+            lines.push(`  - *Forensic note:* ${ev.interpretation}`);
+          }
+        }
+        lines.push('');
+      }
+
+      if (Array.isArray(d.sample_qa) && d.sample_qa.length > 0) {
+        lines.push('## 4. Prompt-Cached Corpus Q&A');
+        lines.push('');
+        for (const qa of d.sample_qa) {
+          lines.push(`### Q: ${qa.question}`);
+          lines.push('');
+          lines.push(qa.answer || '');
+          lines.push('');
+          for (const cit of (qa.citations || [])) {
+            const urlPart = cit.sec_url ? ` ([SEC.gov](${cit.sec_url}))` : '';
+            lines.push(`- \`${cit.doc_id}\` (${cit.section || 'Citation'})${urlPart}: "${cit.quote}"`);
+          }
+          lines.push('');
+        }
+      }
+
+      const blob = new Blob([lines.join('\n')], { type: 'text/markdown;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${d.ticker}_forensic_xray_memo.md`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    // Event bindings
+    document.querySelectorAll('.tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => setTab(btn.dataset.tab));
+    });
+
+    document.querySelectorAll('#findingFilters .filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#findingFilters .filter-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeFilter = btn.dataset.filter;
+        renderFindingsList();
+      });
+    });
+
+    document.getElementById('exportMemoBtn').addEventListener('click', exportInstitutionalMemo);
+
+    document.getElementById('drawerApiKey').addEventListener('input', (e) => {
+      const val = e.target.value.trim();
+      if (val) sessionStorage.setItem(API_KEY_STORAGE_KEY, val);
+      else sessionStorage.removeItem(API_KEY_STORAGE_KEY);
+    });
+
+    // Delegated click handler for inline SEC raw excerpt toggles & Matrix -> X-Ray finding jumps
+    document.addEventListener('click', (e) => {
+      const toggleBtn = e.target.closest('[data-toggle-ctx]');
+      if (toggleBtn) {
+        const targetId = toggleBtn.getAttribute('data-toggle-ctx');
+        const box = document.getElementById(targetId);
+        if (box) {
+          const willOpen = box.classList.contains('hidden');
+          box.classList.toggle('hidden', !willOpen);
+          toggleBtn.setAttribute('aria-expanded', String(willOpen));
+          toggleBtn.textContent = willOpen ? 'Hide SEC context' : 'Inspect SEC context';
+        }
+        return;
+      }
+
+      const jumpBtn = e.target.closest('[data-jump-fid]');
+      if (jumpBtn) {
+        const fid = jumpBtn.getAttribute('data-jump-fid');
+        if (fid) {
+          selectFinding(fid);
+          setTab('xray');
+          document.getElementById('tab-xray')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+    });
+
+    // Keyboard navigation for X-Ray finding rail
+    document.addEventListener('keydown', (e) => {
+      if (activeTab !== 'xray' || !currentAudit) return;
+      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)) return;
+      const findings = currentAudit.report?.findings || [];
+      const idx = findings.findIndex((f) => f.id === selectedFindingId);
+      if (e.key === 'ArrowDown' && idx < findings.length - 1) {
+        e.preventDefault();
+        selectFinding(findings[idx + 1].id);
+      } else if (e.key === 'ArrowUp' && idx > 0) {
+        e.preventDefault();
+        selectFinding(findings[idx - 1].id);
+      }
+    });
+
+    // Inline audit drawer
+    const drawer = document.getElementById('auditDrawer');
+    const toggleBtn = document.getElementById('toggleDrawerBtn');
+    const setDrawer = (open) => {
+      drawer.classList.toggle('hidden', !open);
+      toggleBtn.setAttribute('aria-expanded', String(open));
+      if (open) document.getElementById('drawerTicker').focus();
+    };
+    toggleBtn.addEventListener('click', () => setDrawer(drawer.classList.contains('hidden')));
+    document.getElementById('closeDrawerBtn').addEventListener('click', () => setDrawer(false));
+
+    document.getElementById('auditForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const ticker = document.getElementById('drawerTicker').value.trim().toUpperCase();
+      const years = Number(document.getElementById('drawerYears').value);
+      const include_10q = Number(document.getElementById('drawer10Q').value);
+      const include_def14a = Number(document.getElementById('drawerProxies').value || 0);
+      const with_rag_benchmark = document.getElementById('drawerWithRag').checked;
+      const api_key = getApiKeyOverride();
+      const logBox = document.getElementById('jobLogBox');
+      const btn = document.getElementById('startAuditBtn');
+
+      btn.disabled = true;
+      btn.textContent = `Auditing ${ticker}...`;
+      logBox.classList.remove('hidden');
+      logBox.textContent = `Queued SEC EDGAR audit for ${ticker}...`;
+
+      try {
+        const res = await fetch('/api/audit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            ticker,
+            years,
+            include_10q,
+            include_def14a,
+            with_rag_benchmark,
+            ...(api_key ? { api_key } : {}),
+          }),
+        });
+        const job = await res.json();
+        if (!res.ok) throw new Error(job.detail || 'Audit endpoint unavailable');
+
+        const poll = setInterval(async () => {
+          const jr = await fetch(`/api/jobs/${job.job_id}`);
+          const jd = await jr.json();
+          logBox.innerHTML = (jd.logs || []).map((l) => `<div>${esc(l)}</div>`).join('');
+          logBox.scrollTop = logBox.scrollHeight;
+          if (jd.status === 'completed') {
+            clearInterval(poll);
+            btn.disabled = false;
+            btn.textContent = 'Run 1-shot audit';
+            setDrawer(false);
+            await init();
+            document.getElementById('tickerSelect').value = ticker;
+            await loadAudit(ticker);
+          } else if (jd.status === 'failed') {
+            clearInterval(poll);
+            btn.disabled = false;
+            btn.textContent = 'Retry audit';
+          }
+        }, 2000);
+      } catch (err) {
+        logBox.textContent = `Audit failed to start: ${err.message}`;
+        btn.disabled = false;
+        btn.textContent = 'Run 1-shot audit';
+      }
+    });
+
+    // Cached Follow-Up Q&A
+    document.getElementById('qaForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const input = document.getElementById('qaInput');
+      const btn = document.getElementById('qaSubmitBtn');
+      const q = input.value.trim();
+      if (!q || !currentAudit) return;
+
+      const api_key = getApiKeyOverride();
+      btn.disabled = true;
+      btn.textContent = 'Querying...';
+      try {
+        const res = await fetch('/api/ask', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            ticker: currentAudit.ticker,
+            question: q,
+            ...(api_key ? { api_key } : {}),
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || 'Query failed');
+
+        const entry = document.createElement('div');
+        entry.className = 'qa-entry';
+        entry.innerHTML = buildQaEntryHtml({ ...data, question: q }, false);
+        document.getElementById('qaHistory').prepend(entry);
+        input.value = '';
+      } catch (err) {
+        const entry = document.createElement('div');
+        entry.className = 'qa-entry';
+        entry.innerHTML = `<p style="color: var(--cat-contradiction); margin: 0;">Could not complete query: ${esc(err.message)}. Verify SUBQ_API_KEY in .env (or provide an API key override in Audit ticker) and ensure the local SEC corpus is downloaded.</p>`;
+        document.getElementById('qaHistory').prepend(entry);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Run query';
+      }
+    });
+
+    init();
+  </script>
+</body>
+</html>
