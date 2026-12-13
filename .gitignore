@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/cache/
+data/filings/
+!data/showcase/
+*.log
+.DS_Store
+.impeccable/
+.pytest_cache/
+.vercel/
+AGENTS.md
+X_POST_DRAFT.md
