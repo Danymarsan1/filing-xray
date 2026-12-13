@@ -1,62 +1,123 @@
 # filing-xray
 
-**3.74M-Token Cross-Company & Cross-Form SEC EDGAR Forensic Intelligence powered by BOTH SubQ models: Savant 1.4 (System 2) + Snap 1.3 (System 1)**
+**Cross-company, cross-form forensic audits of SEC filings: up to 3.74M tokens in a single SubQ Savant request, with every quote verified against raw EDGAR filings and scored by SubQ Snap 1.3.**
 
-**Live Interactive Demo:** **[https://filing-xray.vercel.app](https://filing-xray.vercel.app)** *(zero install — explore `BIGTECH_5` 3.74M tok, `AI_CONTAGION` 3.45M tok, `TSLA_PROXIES` 2.48M tok, `TSLA` & `NVDA` instantly)*
+**Live Interactive Demo:** **[https://filing-xray.vercel.app](https://filing-xray.vercel.app)** *(zero install — explore all 5 precomputed audits in the browser)*
 
-![filing-xray cross-company SEC disclosure arc map](docs/xray-dashboard.png)
+![filing-xray dashboard: 3.74M-token cross-company SEC disclosure map](docs/xray-dashboard.png)
 
-![SubQ Snap 1.3 decade probabilistic risk matrix & System 1-to-2 drill-down](docs/snap-risk-matrix.png)
+![SubQ Snap 1.3 decade risk matrix & System 1-to-2 drill-down](docs/snap-risk-matrix.png)
 
-![2-Tier BM25 & Multi-Query RRF RAG scaling curve vs Full-Context Savant 1.4](docs/rag-scaling-curve.png)
-
-![Cross-form DEF 14A Annual Proxy vs 10-K Governance X-Ray](docs/proxy-governance-xray.png)
-
-`filing-xray` ingests **entire 10-year cohorts of official SEC EDGAR filings (`10-K`, `10-Q` & `DEF 14A` Annual Proxy Statements) — up to `60` complete filings (`3,744,773` tokens, `93.6%` of Savant's 4M window) in ONE single streaming request —** and pairs **SubQ Savant 1.4** with **SubQ Snap 1.3** to uncover, programmatically verify, and probabilistically score cross-company balance-sheet contagion, off-balance-sheet lease overhangs, Proxy-vs-10-K governance contradictions, and depreciation divergences that neither `64K–128K` RAG nor `1M`-context models can see.
+Built for **The Contextmaxxing Competition** by [@subquadratic](https://x.com/subquadratic) · `#BuiltWithSavant #contest`
 
 ---
 
-## Verified Benchmarks Across 5 Pre-Computed Live Audits (`715K` → `3.74M` Tokens)
+## What it does
 
-Across **5 pre-computed institutional showcases** (**166 full SEC filing passes**, `106` unique `SEC.gov` filings cached & verified):
-* **Up to `3,744,773` prompt tokens in 1 HTTP request** (`60` complete `10-K`/`10-Q` filings across `AAPL + MSFT + GOOGL + AMZN + META`, `2016–2026`, zero chunking, zero vector DBs)
-* **`61 / 61` forensic findings uncovered by SubQ Savant 1.4** vs **`5 / 61 (8.2% recall)` on 64K Single-Query BM25 RAG** and **`5 / 61 (8.2% recall)` on 128K 6-Query RRF RAG** running on the **exact same `subq-savant-1.4` model** (*including **`0 / 11 (0.0%)`** RAG recall on `TSLA_PROXIES` cross-form `DEF 14A` vs `10-K` contradictions and **`0 / 14 (0.0%)`** 64K RAG recall on `BIGTECH_5`*)
-* **`240 / 240 (100.0%)` verbatim `SEC.gov` quotes programmatically verified** (`132/132` audit finding quotes + `108/108` follow-up Q&A citations) via exact `O(N)` character-offset mapping and strict 100% numeric/currency anti-hallucination guardrails
-* **`1,345` calibrated probabilistic decisions** executed by **SubQ Snap 1.3** (`POST /v1/systemone`) across all `score`, `noul`, and `choice` primitives with **`$0` output token cost**
-* **`99.998%` Prompt-Cache Hit on Multi-Million-Token Corpora:** Follow-up corpus Q&A reuses `3,452,928 / 3,453,006` cached tokens in `50.6s` for **`$0.0362`** (*286× cheaper than `$10.36` equivalent input at `$3/1M`*)
+`filing-xray` loads a decade of official SEC EDGAR filings (`10-K`, `10-Q` and `DEF 14A` proxy statements) for a company or a multi-company cohort, sends them **uncut in one streamed request** to **SubQ Savant 1.4**, and surfaces patterns that only appear when the entire filing history sits in context simultaneously:
 
-| Showcase | Filings in 1 Request | Savant 1.4 Context | 64K RAG | 128K 6-Q RRF RAG | Savant 1-Shot | Quotes Verified (Audit + Q&A) | Snap 1.3 Decisions ($0 out) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| ★ **`BIGTECH_5`** (`AAPL·MSFT·GOOGL·AMZN·META`) | **60** (`50× 10-K`, `10× 10-Q`) | **`3,744,773` tok** | `0/14` (`0.0%`) | `1/14` (`7.1%`) | **`14/14` (`100%`)** | **`37/37` + `20/20` (`100%`)** | **462 dec · `23.3s` · `$0.168`** |
-| ★ **`AI_CONTAGION`** (`NVDA·MSFT·META·ORCL`) | **48** (`40× 10-K`, `8× 10-Q`) | **`3,452,785` tok** | `1/12` (`8.3%`) | `2/12` (`16.7%`) | **`12/12` (`100%`)** | **`24/24` + `17/17` (`100%`)** | **372 dec · `26.7s` · `$0.153`** |
-| ★ **`TSLA_PROXIES`** (`10-K` + `10-Q` + `DEF 14A`) | **34** (`10× 10-K`, `10× DEF 14A`, `14× 10-Q`) | **`2,479,720` tok** | **`0/11` (`0.0%`)** | **`0/11` (`0.0%`)** | **`11/11` (`100%`)** | **`22/22` + `22/22` (`100%`)** | **271 dec · `15.4s` · `$0.102`** |
-| **`TSLA`** (10-Yr `10-K` + `10-Q`) | **12** (`10× 10-K`, `2× 10-Q`) | `1,058,995` tok | `2/12` (`16.7%`) | `1/12` (`8.3%`) | **`12/12` (`100%`)** | **`25/25` + `26/26` (`100%`)** | **120 dec · `8.1s` · `$0.049`** |
-| **`NVDA`** (10-Yr `10-K` + `10-Q`) | **12** (`10× 10-K`, `2× 10-Q`) | `715,186` tok | `2/12` (`16.7%`) | `1/12` (`8.3%`) | **`12/12` (`100%`)** | **`24/24` + `23/23` (`100%`)** | **120 dec · `8.4s` · `$0.032`** |
-| **TOTAL / AGGREGATE** | **166 filing passes** | **`11.45M` audit tok** | **`5/61` (`8.2%`)** | **`5/61` (`8.2%`)** | **`61/61` (`100%`)** | **`240 / 240` (`100.0%`)** | **`1,345` decisions (`$0` out)** |
+- **Cross-company balance-sheet contagion:** one company's footnote disclosure paired against a counterparty's or peer's (uncommenced datacenter leases, customer revenue concentration, non-cancelable purchase obligations).
+- **Cross-form governance contradictions (`DEF 14A` vs `10-K`/`10-Q`):** proxy statement representations on shareholder rights, board independence, or executive pay pitted against financial footnotes and subsequent bylaw changes.
+- **Divergent accounting estimates across peers:** server and network equipment useful-life extensions (`3 → 6` years at MSFT/GOOGL, `5.5` years at META) alongside AMZN's subsequent `6 → 5` year reversal and NVDA's annual GPU architecture cadence.
 
-### Selected Verified Forensic Findings (Missed by Both 64K & 128K Multi-Query RAG)
-* **`BIGTECH_5` F01 & F02 (`MSFT ↔ AMZN ↔ GOOGL ↔ META` · Snap `98.4%` conf):** *Synchronized server useful-life extensions (`3 → 6` yrs at MSFT/GOOGL, `5.5` yrs at META) quietly inflated reported operating income by billions—before AMZN reversed server lives (`6 → 5` yrs) due to faster AI hardware obsolescence*
-* **`BIGTECH_5` F05 (`GOOGL ↔ META` · Snap `96.1%` conf · `2.83/4` materiality):** *Non-cancelable purchase commitments surge to `$924.4B` at Alphabet and `$454.52B` at Meta (`$1.38T` combined across just two hyperscalers)*
-* **`AI_CONTAGION` F01 (`MSFT ↔ ORCL` · Snap `86.2%` conf · `3.28/4` materiality):** *`$589B` combined uncommenced data-center leases off balance sheet (`$329.1B` at MSFT + `$260B` at ORCL)*
-* **`TSLA_PROXIES` F06 (`DEF 14A 2024 → DEF 14A 2026` · Snap `99.4%` conf):** *2024 Proxy promised shareholders "equivalent" rights upon Texas reincorporation—followed by a `3%` (`>$30B`) ownership bylaw barrier blocking derivative suits*
-* **`TSLA_PROXIES` F02 & F10 (`10-K ↔ DEF 14A` · Snap `98.9%–99.6%` conf):** *Musk pledged shares climbed to `236M` while "100% at-risk" pay rhetoric shifted to service-vesting restricted stock*
-* **`NVDA` F06 & F10 (`2017 → 2026` · Snap `100%` conf · `3.44/4` materiality):** *From no long-term foundry contracts to `$390B` supply commitments and `$118B` credit-support guarantees (`$105B` SB Energy)*
+Every finding requires verbatim evidence quotes. A local deterministic verifier (`filing_xray/verifier.py`) maps each quote to its exact character offset in the iXBRL-cleaned filing and enforces 100% numeric, currency and percentage parity. **SubQ Snap 1.3** (`/v1/systemone`) then acts as a fast System 1 scoring gate and builds a 10-year filing risk matrix.
+
+## Why this requires multi-million-token context
+
+The largest showcase (`BIGTECH_5`) packs **60 complete filings across AAPL, MSFT, GOOGL, AMZN and META (2016–2026), totalling `3,744,773` prompt tokens (`93.6%` of Savant's 4M window) in a single HTTP request.** That exceeds a 1M-token window by 3.7×, so no smaller-context model can process the cohort without chunking or lossy summarization.
+
+Empirically on SubQ's API, streaming wall-clock latency scaled subquadratically across our runs (`715K` tok in `265s`, `1.06M` tok in `402s`, `2.48M` tok in `437s`, `3.45M` tok in `433s`), and prompt-cached follow-up Q&A over a `3.45M`-token corpus reused `3,452,928 / 3,453,006` cached tokens (`99.998%`) in `50.6s` for `$0.0362`.
 
 ---
 
-## How We Used SubQ Savant 1.4 + SubQ Snap 1.3
+## Precomputed showcases at a glance
 
-1. **System 2 — SubQ Savant 1.4 (`POST /v1/chat/completions`, `subq-savant-1.4`):**
-   * **Cross-Company Sector Contagion (`3.45M–3.74M` tokens)** & **Cross-Form Proxy-vs-10-K Governance X-Ray (`2.48M` tokens):** Streams up to 60 complete SEC filings in **one single request** (`stream=True`, `reasoning_effort="low"`, `max_tokens=65536`) to reconcile counterparty footnotes and proxy statements across decades.
-   * **99.998% Prompt-Cached Corpus Q&A (`$0.01/1M` cached input):** Preserves the exact `system + user(corpus) + assistant` prefix so analysts interrogate 3.45M+ tokens interactively in ~50s for `~$0.036`.
-2. **System 1 — SubQ Snap 1.3 (`POST /v1/systemone`, `subq-snap-1.3`):**
-   Executes **1,345 calibrated probabilistic judgments** (`score`, `noul`, `choice`) at **`$0` output cost**:
-   * **Decade Risk Matrix (`7` simultaneous decisions × every complete filing):** Scores 6 risk dimensions (`0.0–4.0` continuous `score`) + defensive tone probability (`noul`), with cohort vs per-company pills and **clickable cells** linking directly to matching Savant 1.4 findings.
-   * **Independent Finding Verification Gate (`3` decisions × every Savant finding):** Audits Contradiction Confidence (`noul` — even catching prose-vs-citation entity mismatches automatically!), Investor Materiality (`score`, `0–4`), and Institutional Desk Routing (`choice`).
-3. **Exact-Offset & Numeric-Strict Quote Verifier (`filing_xray/verifier.py`):**
-   Maps every normalized character back to its exact index in the iXBRL-cleaned `SEC.gov` filing, enforces 100% numeric/dollar/percentage parity, reconciles cross-filing entity attribution, and powers the UI's inline **Inspect SEC context** viewer.
-4. **2-Tier Reproducible RAG Scaling Benchmark (`filing_xray/rag_baseline.py`):**
-   Evaluates both **64K Single-Query BM25 RAG** and **128K Multi-Query Reciprocal Rank Fusion (`RRF`, 6 forensic sub-queries)** on the **exact same `subq-savant-1.4` model**.
+All five audits are precomputed and stored in `data/showcase/` (`240/240` verified quotes: `132/132` finding quotes + `108/108` Q&A citations), so you can inspect them locally or on the live demo without an API key:
+
+| Showcase | Filings (1 Request) | Prompt Tokens | Savant Findings | Quotes Verified (Audit + Q&A) | Snap 1.3 Decisions (`$0` out) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `BIGTECH_5` (`AAPL·MSFT·GOOGL·AMZN·META`) | 60 (`50× 10-K`, `10× 10-Q`) | `3,744,773` | 14 | `37/37` + `20/20` | 462 (`23.3s`) |
+| `AI_CONTAGION` (`NVDA·MSFT·META·ORCL`) | 48 (`40× 10-K`, `8× 10-Q`) | `3,452,785` | 12 | `24/24` + `17/17` | 372 (`26.7s`) |
+| `TSLA_PROXIES` (`10-K` + `10-Q` + `DEF 14A`) | 34 (`10× 10-K`, `10× DEF 14A`, `14× 10-Q`) | `2,479,720` | 11 | `22/22` + `22/22` | 271 (`15.4s`) |
+| `TSLA` (`10-K` + `10-Q`) | 12 (`10× 10-K`, `2× 10-Q`) | `1,058,995` | 12 | `25/25` + `26/26` | 120 (`8.1s`) |
+| `NVDA` (`10-K` + `10-Q`) | 12 (`10× 10-K`, `2× 10-Q`) | `715,186` | 12 | `24/24` + `23/23` | 120 (`8.4s`) |
+| **Aggregate** | **166 filing passes (`106` unique)** | **`11.45M` audit tok** | **61** | **`240 / 240` (`100%`)** | **`1,345` decisions** |
+
+### Example findings (inspectable in original filing context)
+
+> Quotes and figures below are as produced by the pipeline and verified verbatim against the cached EDGAR filings; click **Inspect SEC context** or **SEC.gov ↗** in the dashboard to read each surrounding passage.
+
+- **Off-balance-sheet datacenter lease overhang (`AI_CONTAGION` F01, `BIGTECH_5` F04).** MSFT Note 13 (`2026-07-29` 10-K) discloses `$329.1B` of additional leases, primarily datacenters, not yet commenced; ORCL Note 9 (`2026-06-22` 10-K) discloses `$260B` of uncommenced datacenter lease commitments (`$589.1B` combined outside recognized balance-sheet lease liabilities, alongside `$278.99B` at META and `$130.5B` at GOOGL).
+- **Divergent AI server depreciation schedules (`BIGTECH_5` F01, `AI_CONTAGION` F03).** MSFT (`4 → 6` yrs) and META (`5.5` yrs, Jan 2025) lengthened server useful lives while AMZN reversed course (`6 → 5` yrs, Jan 2025) and NVDA shifted Data Center GPU architectures to an annual cadence.
+- **Proxy statement rights pitch vs. subsequent derivative-suit barrier (`TSLA_PROXIES` F06).** Tesla's April 2024 `DEF 14A` Special Committee report argued Texas and Delaware corporate laws were *"substantially equivalent, at least on net"*; the September 2025 `DEF 14A` Proposal Ten filing documents Texas's May 2025 statutory change and a `3%` (`~$30B`) ownership threshold for shareholder derivative suits.
+
+---
+
+## Evaluation & RAG comparison: three complementary checks
+
+Evaluating long-context discovery solely by having an LLM judge RAG outputs against Savant's own findings is partially circular. `filing_xray/eval_rigor.py` (`python -m filing_xray eval-rigor`, full output in `docs/rigor_eval.json`) therefore reports **three separate checks**:
+
+![Context scaling curve](docs/rag-scaling-curve.png)
+
+### 1. Deterministic evidence co-retrieval upper bound (no LLM judge)
+For each of the 61 findings (`132` verified quotes), we check locally in Python whether the retrieved chunks actually contain **all cited evidence quotes simultaneously**—the strict prerequisite for an evidence-grounded cross-filing comparison:
+
+| Retrieval setup (same chunking: 450 words, 60-word overlap) | Individual quotes retrieved (`/ 132`) | Complete finding evidence pairs co-retrieved (`/ 61`) |
+| :--- | :---: | :---: |
+| **64K Single-Query BM25** | `15 / 132` (`11.4%`) | **`2 / 61` (`3.3%`)** |
+| **128K 6-Query BM25 + Reciprocal Rank Fusion (`RRF`)** | `29 / 132` (`22.0%`) | **`4 / 61` (`6.6%`)** |
+| **128K 6-Query Hybrid (`BM25` + Subword/Term TF-IDF Cosine + `RRF`)** | `26 / 132` (`19.7%`) | **`3 / 61` (`4.9%`)** |
+| **Savant 1.4 Full-Corpus 1-Shot (`715K–3.74M` tokens)** | `132 / 132` (`100.0%`) | **`61 / 61` (`100.0%`)** |
+
+On both `AI_CONTAGION` (48 filings) and `TSLA_PROXIES` (34 filings), **0%** of complete evidence pairs were co-retrieved by any of the three 64K/128K retrievers.
+
+### 2. External 10-event public SEC ground-truth check (independent of Savant)
+We tested 10 publicly documented multi-filing SEC accounting and governance events (defined in `EXTERNAL_GROUND_TRUTH_EVENTS` in `filing_xray/eval_rigor.py`: MSFT two-step server life extension, GOOGL vs. AMZN server life divergence, META 5.5-yr life vs. NVDA annual cadence, MSFT+ORCL uncommenced leases, NVDA Arm termination charge, NVDA China foreclosure shift, TSLA Bitcoin fair-value shift, Tornetta pay rescission, Texas 3% derivative threshold, and Musk 236M pledged shares):
+- **64K BM25** co-retrieved both filing anchors for **`2 / 10` (`20%`)** events.
+- **128K 6-Query BM25 + RRF** and **128K Hybrid BM25 + Cosine + RRF** each co-retrieved both anchors for **`3 / 10` (`30%`)** events.
+- **Savant 1.4 Full-Context** surfaced **`10 / 10` (`100%`)** events in its 1-shot audit outputs.
+
+### 3. LLM-judged end-to-end RAG recall (with caveats)
+Running the exact same `subq-savant-1.4` model and audit prompt over the `64K BM25` and `128K 6-Query RRF` windows matched **`5 / 61` (`8.2%`)** findings in each tier (`0 / 11` on `TSLA_PROXIES` in both tiers; `0 / 14` at 64K and `1 / 14` at 128K on `BIGTECH_5`). *Read this third metric with care:* the reference list is Savant's full-context output, the judge is the same model, and the retrievers do not use dense neural embeddings or cross-encoder reranking.
+
+---
+
+## How it uses SubQ Savant 1.4 + SubQ Snap 1.3
+
+| Step | Model / endpoint | Role |
+| :--- | :--- | :--- |
+| **1. Full-corpus audit** | **Savant 1.4** (`/v1/chat/completions`) | Streams up to 60 complete SEC filings (`3.74M` tokens) in one request and outputs structured cross-filing findings with verbatim quotes. |
+| **2. Quote & attribution verifier** | Local (`filing_xray/verifier.py`) | Exact `O(N)` character-offset mapping, 100% numeric/currency/percentage parity guardrails, and automatic cross-filing entity attribution reconciliation. |
+| **3. System 1 scoring gate** | **Snap 1.3** (`/v1/systemone`) | Evaluates each finding with contradiction probability (`noul`, `0–1`), investor materiality (`score`, `0–4`), and research desk routing (`choice`) at `$0` output cost. |
+| **4. Decade risk matrix** | **Snap 1.3** (`/v1/systemone`) | Scores every complete filing across 6 risk dimensions (`score`) + defensive disclosure tone (`noul`); matrix cells link directly to related Savant findings. |
+| **5. Cached corpus Q&A** | **Savant 1.4** (`/v1/chat/completions`) | Multi-turn follow-up queries reusing the cached multi-million-token prompt prefix (`$0.01/1M` cached input). |
+
+### Snap 1.3 negative-control check
+Because Snap `noul` probabilities are not formally calibrated against labeled SEC ground truth, we ran a negative-control check (`evaluate_snap_negative_controls` in `filing_xray/eval_rigor.py`) passing **18 non-contradictory cross-year passage pairs** (consistent 2018–2019 vs. 2025 accounting policies across all 8 companies: 90-day cash equivalents, straight-line building depreciation, R&D expensed as incurred, FIFO/NRV inventory) through the exact same Snap 1.3 prompt:
+- **18 consistent cross-year negative controls:** median `noul` probability = **`0.027`** (mean `0.035`, range `0.007–0.124`), median materiality = **`0.30 / 4.0`**.
+- **61 surfaced cross-filing findings:** median `noul` probability = **`0.988`** (mean `0.926`), median materiality = **`2.43 / 4.0`** (**Mann-Whitney `AUROC = 1.000`**).
+- During development, Snap 1.3 also flagged prose-vs-citation ticker mislabels on raw LLM outputs (`noul` dropping to `0.43–0.48`), rising above `0.95` once entity attribution was reconciled to the verified filing.
+
+---
+
+## Limitations
+
+- **Quote verification checks the text, not the financial conclusion.** A verified quote is guaranteed to exist in the cited SEC filing with matching numbers, but whether the cross-filing inference is analytically sound still requires a human reader. Near-verbatim matches (`6 / 132` finding quotes across page-break numbers or spelled-out numerals) are accepted only when leading/trailing anchors match, word recall is `≥ 82%`, and 100% of numeric tokens match.
+- **Snap `noul` outputs are uncalibrated ranking probabilities.** Although negative controls separate cleanly (`median 0.027 vs 0.988`), treat `noul` as a relative verification signal rather than an empirical frequentist probability.
+- **Retrieval baselines do not use neural dense embeddings or cross-encoder reranking.** They combine lexical BM25, 6-query decomposition, subword/term TF-IDF cosine similarity, and Reciprocal Rank Fusion up to 128K tokens.
+- **Heuristic iXBRL/HTML cleanup.** `clean_sec_html` preserves inline `<ix:nonFraction>` figures and table cell boundaries, but complex multi-column financial tables remain lossier in plain text than structured XBRL facts.
+- **Not investment or legal advice.** Outputs are forensic research leads for human analysts.
+
+### Manual spot-check against official `SEC.gov` filings
+
+Four findings across the showcases were manually checked by opening the cited EDGAR HTML filings directly on `SEC.gov` and verifying both verbatim text and surrounding footnote context:
+
+| Finding | Verbatim quotes in filing? | Inference holds? | Human inspection notes |
+| :--- | :---: | :---: | :--- |
+| **`BIGTECH_5` F01** (*Server useful-life divergence*) | Yes (`3/3` exact in [MSFT FY23](https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm), [AMZN FY24](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm), [META FY25](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm)) | **Yes** | All three Note 1 disclosures appear verbatim; AMZN explicitly anticipates lower 2025 operating income from shortening a subset of server/network lives (`6 → 5` yrs) effective Jan 1, 2025, the same date META lengthened most server lives to `5.5` yrs. |
+| **`AI_CONTAGION` F01** (*`$589.1B` uncommenced datacenter leases*) | Yes (`2/2` exact in [MSFT FY26 Note 13](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm), [ORCL FY26 Note 9](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm)) | **Yes** | Both figures (`$329.1B` MSFT, `$260B` ORCL) sit directly below the lease maturity tables; ORCL's immediately following clause explicitly confirms the `$260B` commitments *"were not reflected on our consolidated balance sheet as of May 31, 2026"*. |
+| **`TSLA_PROXIES` F06** (*Texas reincorporation rights vs. `3%` suit barrier*) | Yes (`2/2` exact in [Apr 2024 DEF 14A](https://www.sec.gov/Archives/edgar/data/1318605/000110465924053333/tm2326076d15_def14a.htm), [Sep 2025 DEF 14A](https://www.sec.gov/Archives/edgar/data/1318605/000110465925090866/tm252289-12_def14a.htm)) | **Yes (with nuance)** | Contrast holds, with two nuances noted on inspection: Quote 2 appears inside the Proposal Ten Stockholder Supporting Statement of the Sep 2025 `DEF 14A` (noting the `3%` hurdle equals `~$30B`), and the LLM summary labeled the Sep 2025 proxy as "2026 proxy". |
+| **`NVDA` F04** (*Arm pending acquisition to termination charge*) | Yes (`2/2` exact in [NVDA FY21 Item 1](https://www.sec.gov/Archives/edgar/data/1045810/000104581021000010/nvda-20210131.htm), [NVDA FY22 Item 7](https://www.sec.gov/Archives/edgar/data/1045810/000104581022000036/nvda-20220130.htm)) | **Yes** | FY21 Item 1 describes active regulatory engagement and a `$1.25B` refund clause; FY22 Item 7 confirms Feb 8, 2022 termination due to regulatory challenges and an expected `$1.36B` operating write-off (`$1.35B` realized in FY23). |
 
 ---
 
@@ -66,21 +127,46 @@ Across **5 pre-computed institutional showcases** (**166 full SEC filing passes*
 git clone https://github.com/Danymarsan1/filing-xray.git
 cd filing-xray
 python -m venv .venv
-.venv\Scripts\activate   # macOS/Linux: source .venv/bin/activate
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-cp .env.example .env     # Optional for browsing pre-computed showcases; add SUBQ_API_KEY for live runs
-python -m filing_xray serve
+cp .env.example .env             # add SUBQ_API_KEY only for live runs
+python -m filing_xray serve      # http://127.0.0.1:8000
 ```
-Open **http://127.0.0.1:8000** to explore **`BIGTECH_5` (`3.74M` tok)**, **`AI_CONTAGION` (`3.45M` tok)**, **`TSLA_PROXIES` (`2.48M` tok)**, **`TSLA`**, and **`NVDA`**, or run live audits from the CLI:
+
+CLI commands (live runs require `SUBQ_API_KEY` and a descriptive `SEC_USER_AGENT`):
+
 ```bash
-# ~3.74M-token 5-company 60-filing sector contagion audit in ONE Savant 1.4 request
+# 5 companies, 60 filings, ~3.74M tokens in one Savant 1.4 request
 python -m filing_xray audit-sector --id BIGTECH_5 --tickers AAPL MSFT GOOGL AMZN META --years 10 --q-filings 2 --max-tokens 3850000
 
-# ~2.48M-token cross-form 10-K + 10-Q + DEF 14A Proxy governance audit
+# Single company cross-form audit: 10-K + 10-Q + DEF 14A proxy statements (~2.48M tokens)
 python -m filing_xray audit TSLA --id TSLA_PROXIES --years 10 --q-filings 14 --proxies 10
 
-# Run unit tests
+# Reproduce non-circular co-retrieval, 10-event external ground truth & Snap negative controls
+python -m filing_xray eval-rigor
+
+# Run unit tests (14 tests)
 pytest -v
 ```
 
-Built for **The Contextmaxxing Competition** by `@subquadratic` (`#BuiltWithSavant #contest`).
+## Repository layout
+
+```
+filing_xray/
+  edgar.py         SEC EDGAR download, iXBRL-safe HTML cleanup, auto-hydration
+  analyzer.py      Savant 1.4 single-company & multi-company prompts, streaming, cache Q&A
+  verifier.py      Exact O(N) offset quote verifier, numeric guardrails, entity reconciler
+  snap_engine.py   Snap 1.3 (/v1/systemone) risk matrix & finding scoring gate
+  rag_baseline.py  64K BM25 & 128K 6-query RRF retrieval baselines
+  eval_rigor.py    LLM-free co-retrieval, hybrid TF-IDF cosine RRF, external benchmark & negative controls
+  pipeline.py      End-to-end audit orchestration
+  server.py        FastAPI server & showcase API
+web/index.html     Single-file interactive dashboard
+data/showcase/     5 precomputed verified audits (JSON)
+docs/              Screenshots & reproducible rigor_eval.json output
+tests/             Automated unit test suite (pytest)
+```
+
+## License
+
+MIT. See [LICENSE](LICENSE).

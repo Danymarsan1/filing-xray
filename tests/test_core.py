@@ -533,3 +533,58 @@ def test_fastapi_showcases_and_audit_endpoints() -> None:
     r_static = client.get("/data/showcase/TSLA.json")
     assert r_static.status_code == 200
     assert json.loads(r_static.text)["ticker"] == "TSLA"
+
+
+def test_hybrid_rag_builder_and_auroc_metric() -> None:
+    from filing_xray.eval_rigor import _compute_auroc, build_rag_128k_hybrid_context
+
+    docs = [
+        FilingDoc(
+            doc_id="MSFT_10-K_2022-07-28",
+            ticker="MSFT",
+            company_name="MICROSOFT CORP",
+            cik="0000789019",
+            form="10-K",
+            filing_date="2022-07-28",
+            report_date="2022-06-30",
+            year=2022,
+            accession_number="1",
+            primary_document="msft.htm",
+            sec_url="https://sec.gov/msft",
+            text_path="msft.txt",
+            chars=4000,
+            est_tokens=850,
+        ),
+        FilingDoc(
+            doc_id="AMZN_10-K_2026-02-06",
+            ticker="AMZN",
+            company_name="AMAZON COM INC",
+            cik="0001018724",
+            form="10-K",
+            filing_date="2026-02-06",
+            report_date="2025-12-31",
+            year=2025,
+            accession_number="2",
+            primary_document="amzn.htm",
+            sec_url="https://sec.gov/amzn",
+            text_path="amzn.txt",
+            chars=4000,
+            est_tokens=850,
+        ),
+    ]
+    raw_map = {
+        "MSFT_10-K_2022-07-28": (
+            "Depreciable server useful lives increased from four years to six years impacting operating income " * 35
+        ),
+        "AMZN_10-K_2026-02-06": (
+            "Decreased server and networking equipment depreciable life from six years to five years for AI pace " * 35
+        ),
+    }
+    ctx_hyb, meta_hyb = build_rag_128k_hybrid_context(docs, raw_map, token_budget=128_000)
+    assert meta_hyb["chunks_retrieved"] >= 2
+    assert "Hybrid BM25 + TF-IDF Cosine" in meta_hyb["retrieval_strategy"]
+    assert "TICKER: MSFT" in ctx_hyb and "TICKER: AMZN" in ctx_hyb
+
+    assert _compute_auroc([0.95, 0.90, 0.85], [0.10, 0.20, 0.30]) == 1.0
+    assert _compute_auroc([0.50, 0.50], [0.50, 0.50]) == 0.5
+

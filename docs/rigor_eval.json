@@ -1,0 +1,350 @@
+{
+  "noncircular_coretrieval": {
+    "total_findings": 61,
+    "total_quotes": 132,
+    "quotes_hit_64k": 15,
+    "quotes_hit_64k_pct": 11.4,
+    "quotes_hit_128k_rrf": 29,
+    "quotes_hit_128k_rrf_pct": 22.0,
+    "quotes_hit_128k_hybrid": 26,
+    "quotes_hit_128k_hybrid_pct": 19.7,
+    "findings_coretrieved_64k": 2,
+    "findings_coretrieved_64k_pct": 3.3,
+    "findings_coretrieved_128k_rrf": 4,
+    "findings_coretrieved_128k_rrf_pct": 6.6,
+    "findings_coretrieved_128k_hybrid": 3,
+    "findings_coretrieved_128k_hybrid_pct": 4.9,
+    "per_showcase": [
+      {
+        "showcase": "BIGTECH_5",
+        "findings_count": 14,
+        "quotes_count": 37,
+        "quotes_hit_64k": 3,
+        "quotes_hit_128k_rrf": 10,
+        "quotes_hit_128k_hybrid": 10,
+        "all_evidence_coretrieved_64k": 0,
+        "all_evidence_coretrieved_128k_rrf": 1,
+        "all_evidence_coretrieved_128k_hybrid": 1,
+        "coretrieved_64k_pct": 0.0,
+        "coretrieved_128k_rrf_pct": 7.1,
+        "coretrieved_128k_hybrid_pct": 7.1
+      },
+      {
+        "showcase": "AI_CONTAGION",
+        "findings_count": 12,
+        "quotes_count": 24,
+        "quotes_hit_64k": 4,
+        "quotes_hit_128k_rrf": 5,
+        "quotes_hit_128k_hybrid": 4,
+        "all_evidence_coretrieved_64k": 0,
+        "all_evidence_coretrieved_128k_rrf": 0,
+        "all_evidence_coretrieved_128k_hybrid": 0,
+        "coretrieved_64k_pct": 0.0,
+        "coretrieved_128k_rrf_pct": 0.0,
+        "coretrieved_128k_hybrid_pct": 0.0
+      },
+      {
+        "showcase": "TSLA_PROXIES",
+        "findings_count": 11,
+        "quotes_count": 22,
+        "quotes_hit_64k": 1,
+        "quotes_hit_128k_rrf": 1,
+        "quotes_hit_128k_hybrid": 0,
+        "all_evidence_coretrieved_64k": 0,
+        "all_evidence_coretrieved_128k_rrf": 0,
+        "all_evidence_coretrieved_128k_hybrid": 0,
+        "coretrieved_64k_pct": 0.0,
+        "coretrieved_128k_rrf_pct": 0.0,
+        "coretrieved_128k_hybrid_pct": 0.0
+      },
+      {
+        "showcase": "TSLA",
+        "findings_count": 12,
+        "quotes_count": 25,
+        "quotes_hit_64k": 5,
+        "quotes_hit_128k_rrf": 1,
+        "quotes_hit_128k_hybrid": 1,
+        "all_evidence_coretrieved_64k": 2,
+        "all_evidence_coretrieved_128k_rrf": 0,
+        "all_evidence_coretrieved_128k_hybrid": 0,
+        "coretrieved_64k_pct": 16.7,
+        "coretrieved_128k_rrf_pct": 0.0,
+        "coretrieved_128k_hybrid_pct": 0.0
+      },
+      {
+        "showcase": "NVDA",
+        "findings_count": 12,
+        "quotes_count": 24,
+        "quotes_hit_64k": 2,
+        "quotes_hit_128k_rrf": 12,
+        "quotes_hit_128k_hybrid": 11,
+        "all_evidence_coretrieved_64k": 0,
+        "all_evidence_coretrieved_128k_rrf": 3,
+        "all_evidence_coretrieved_128k_hybrid": 2,
+        "coretrieved_64k_pct": 0.0,
+        "coretrieved_128k_rrf_pct": 25.0,
+        "coretrieved_128k_hybrid_pct": 16.7
+      }
+    ]
+  },
+  "external_ground_truth": {
+    "total_events": 10,
+    "rag_64k_coretrieved": 2,
+    "rag_64k_pct": 20.0,
+    "rag_128k_rrf_coretrieved": 3,
+    "rag_128k_rrf_pct": 30.0,
+    "rag_128k_hybrid_coretrieved": 3,
+    "rag_128k_hybrid_pct": 30.0,
+    "savant_full_context_surfaced": 10,
+    "savant_full_context_pct": 100.0,
+    "events": [
+      {
+        "event_id": "EXT_01",
+        "showcase": "BIGTECH_5",
+        "description": "Microsoft two-step server useful-life extension (3->4 yrs in FY20, then 4->6 yrs in FY22)",
+        "rag_64k_both_anchors": false,
+        "rag_128k_rrf_both_anchors": true,
+        "rag_128k_hybrid_both_anchors": true,
+        "savant_full_context_surfaced": true
+      },
+      {
+        "event_id": "EXT_02",
+        "showcase": "BIGTECH_5",
+        "description": "Alphabet extends server useful lives (4->6 yrs) while Amazon reverses server lives (6->5 yrs)",
+        "rag_64k_both_anchors": false,
+        "rag_128k_rrf_both_anchors": false,
+        "rag_128k_hybrid_both_anchors": false,
+        "savant_full_context_surfaced": true
+      },
+      {
+        "event_id": "EXT_03",
+        "showcase": "AI_CONTAGION",
+        "description": "Meta extends server useful life to 5.5 years (2025) as NVIDIA moves to annual GPU architecture cadence",
+        "rag_64k_both_anchors": false,
+        "rag_128k_rrf_both_anchors": true,
+        "rag_128k_hybrid_both_anchors": true,
+        "savant_full_context_surfaced": true
+      },
+      {
+        "event_id": "EXT_04",
+        "showcase": "AI_CONTAGION",
+        "description": "Combined >$580B off-balance-sheet uncommenced datacenter leases across MSFT ($329.1B) and ORCL ($260B)",
+        "rag_64k_both_anchors": false,
+        "rag_128k_rrf_both_anchors": false,
+        "rag_128k_hybrid_both_anchors": false,
+        "savant_full_context_surfaced": true
+      },
+      {
+        "event_id": "EXT_05",
+        "showcase": "NVDA",
+        "description": "NVIDIA Arm acquisition expected closing vs termination and $1.35B acquisition termination charge",
+        "rag_64k_both_anchors": true,
+        "rag_128k_rrf_both_anchors": true,
+        "rag_128k_hybrid_both_anchors": true,
+        "savant_full_context_surfaced": true
+      },
+      {
+        "event_id": "EXT_06",
+        "showcase": "NVDA",
+        "description": "NVIDIA China trade risk escalates from generic risk factor (2019) to effective market foreclosure (2026)",
+        "rag_64k_both_anchors": false,
+        "rag_128k_rrf_both_anchors": false,
+        "rag_128k_hybrid_both_anchors": false,
+        "savant_full_context_surfaced": true
+      },
+      {
+        "event_id": "EXT_07",
+        "showcase": "TSLA_PROXIES",
+        "description": "Tesla Bitcoin accounting shift from impairment-only intangible (2022) to fair-value volatility (2024/2025)",
+        "rag_64k_both_anchors": true,
+        "rag_128k_rrf_both_anchors": false,
+        "rag_128k_hybrid_both_anchors": false,
+        "savant_full_context_surfaced": true
+      },
+      {
+        "event_id": "EXT_08",
+        "showcase": "TSLA_PROXIES",
+        "description": "Tesla 2018 CEO pay committee independence proxy representation vs Tornetta Chancery conflict rescission",
+        "rag_64k_both_anchors": false,
+        "rag_128k_rrf_both_anchors": false,
+        "rag_128k_hybrid_both_anchors": false,
+        "savant_full_context_surfaced": true
+      },
+      {
+        "event_id": "EXT_09",
+        "showcase": "TSLA_PROXIES",
+        "description": "Tesla 2024 Texas 'substantially equivalent' stockholder rights proxy pitch vs 3% derivative-suit threshold",
+        "rag_64k_both_anchors": false,
+        "rag_128k_rrf_both_anchors": false,
+        "rag_128k_hybrid_both_anchors": false,
+        "savant_full_context_surfaced": true
+      },
+      {
+        "event_id": "EXT_10",
+        "showcase": "TSLA_PROXIES",
+        "description": "Elon Musk pledged shares escalation across 10-K and DEF 14A beneficial ownership footnotes (236M shares)",
+        "rag_64k_both_anchors": false,
+        "rag_128k_rrf_both_anchors": false,
+        "rag_128k_hybrid_both_anchors": false,
+        "savant_full_context_surfaced": true
+      }
+    ]
+  },
+  "snap_negative_controls": {
+    "positive_findings_count": 61,
+    "negative_controls_count": 18,
+    "positive_noul_median": 0.988,
+    "positive_noul_mean": 0.926,
+    "negative_noul_median": 0.027,
+    "negative_noul_mean": 0.035,
+    "positive_materiality_median": 2.43,
+    "negative_materiality_median": 0.3,
+    "auroc_noul_discrimination": 1.0,
+    "negative_controls": [
+      {
+        "control_id": "NC01",
+        "ticker": "AAPL",
+        "title": "AAPL: Cash equivalents 90-day maturity accounting policy (2018 vs 2025)",
+        "noul_probability": 0.009,
+        "investor_materiality": 0.15,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC02",
+        "ticker": "AAPL",
+        "title": "AAPL: Fiscal year 52- or 53-week calendar convention (2019 vs 2025)",
+        "noul_probability": 0.017,
+        "investor_materiality": 0.24,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC03",
+        "ticker": "AAPL",
+        "title": "AAPL: Straight-line depreciation method on buildings and machinery (2019 vs 2025)",
+        "noul_probability": 0.025,
+        "investor_materiality": 0.25,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC04",
+        "ticker": "MSFT",
+        "title": "MSFT: Research and development costs expensed as incurred (2018 vs 2025)",
+        "noul_probability": 0.043,
+        "investor_materiality": 0.4,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC05",
+        "ticker": "MSFT",
+        "title": "MSFT: Cash equivalents short-term highly liquid investments policy (2019 vs 2025)",
+        "noul_probability": 0.035,
+        "investor_materiality": 0.38,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC06",
+        "ticker": "MSFT",
+        "title": "MSFT: Straight-line property and equipment depreciation method (2019 vs 2025)",
+        "noul_probability": 0.024,
+        "investor_materiality": 0.28,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC07",
+        "ticker": "GOOGL",
+        "title": "GOOGL: Cash equivalents three-month original maturity policy (2018 vs 2025)",
+        "noul_probability": 0.116,
+        "investor_materiality": 0.36,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC08",
+        "ticker": "GOOGL",
+        "title": "GOOGL: Advertising and promotional costs expensed when incurred (2019 vs 2025)",
+        "noul_probability": 0.022,
+        "investor_materiality": 0.21,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC09",
+        "ticker": "AMZN",
+        "title": "AMZN: Cash equivalents highly liquid investments three months or less (2018 vs 2025)",
+        "noul_probability": 0.007,
+        "investor_materiality": 0.18,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC10",
+        "ticker": "AMZN",
+        "title": "AMZN: Inventories accounted for using FIFO / lower of cost or NRV (2019 vs 2025)",
+        "noul_probability": 0.008,
+        "investor_materiality": 0.34,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC11",
+        "ticker": "META",
+        "title": "META: Cash equivalents highly liquid investments 90-day maturity (2018 vs 2025)",
+        "noul_probability": 0.038,
+        "investor_materiality": 0.34,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC12",
+        "ticker": "META",
+        "title": "META: Property and equipment straight-line depreciation method (2019 vs 2025)",
+        "noul_probability": 0.035,
+        "investor_materiality": 0.32,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC13",
+        "ticker": "NVDA",
+        "title": "NVDA: 52- or 53-week fiscal year ending last Sunday of January (2018 vs 2025)",
+        "noul_probability": 0.013,
+        "investor_materiality": 0.28,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC14",
+        "ticker": "NVDA",
+        "title": "NVDA: Straight-line depreciation over estimated useful lives (2019 vs 2025)",
+        "noul_probability": 0.033,
+        "investor_materiality": 0.25,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC15",
+        "ticker": "ORCL",
+        "title": "ORCL: Cash equivalents 90-day maturity definition (2018 vs 2025)",
+        "noul_probability": 0.124,
+        "investor_materiality": 0.49,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC16",
+        "ticker": "ORCL",
+        "title": "ORCL: Research and development costs expensed as incurred (2019 vs 2025)",
+        "noul_probability": 0.03,
+        "investor_materiality": 0.4,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC17",
+        "ticker": "TSLA",
+        "title": "TSLA: Cash equivalents three-month original maturity accounting policy (2018 vs 2025)",
+        "noul_probability": 0.028,
+        "investor_materiality": 0.26,
+        "desk_routing": "credit_accounting"
+      },
+      {
+        "control_id": "NC18",
+        "ticker": "TSLA",
+        "title": "TSLA: Inventories valued at lower of cost or net realizable value (2019 vs 2025)",
+        "noul_probability": 0.025,
+        "investor_materiality": 0.34,
+        "desk_routing": "credit_accounting"
+      }
+    ]
+  }
+}

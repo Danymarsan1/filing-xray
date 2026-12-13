@@ -1993,8 +1993,8 @@
       const desk = DESK_LABELS[sv.desk_routing] || sv.desk_routing;
       return `
         <div class="snap-bar">
-          <span><strong>Snap 1.3 verification</strong></span>
-          <span class="mono">Confidence: <strong>${confPct}%</strong></span>
+          <span><strong>Snap 1.3 gate</strong></span>
+          <span class="mono">Probability (noul): <strong>${confPct}%</strong></span>
           <span class="mono">Materiality: <strong>${Number(sv.investor_materiality || 0).toFixed(2)} / 4.0</strong></span>
           <span>Desk: <strong>${esc(desk)}</strong></span>
         </div>
@@ -2197,7 +2197,7 @@
       }
 
       const st = sa.telemetry || {};
-      meta.textContent = `${st.total_decisions} calibrated decisions · ${fmtTok(st.total_input_tokens)} tok · ${st.wall_seconds}s · $${Number(st.estimated_cost_usd || 0).toFixed(3)} (0 output tok)`;
+      meta.textContent = `${st.total_decisions} structured decisions · ${fmtTok(st.total_input_tokens)} tok · ${st.wall_seconds}s · $${Number(st.estimated_cost_usd || 0).toFixed(3)} (0 output tok)`;
 
       const allRows = sa.filing_matrix;
       const dims = Object.entries(sa.dimensions || {});
@@ -2616,7 +2616,7 @@
       lines.push('');
       lines.push(`- **System 2 (${t.model || 'subq-savant-1.4'} 1-Shot Full Context):** ${fmtNum(t.prompt_tokens)} prompt tokens · ${Math.round(t.latency_seconds || 0)}s latency · $${Number(t.estimated_cost_usd || 0).toFixed(4)} 1-shot cost · ~$${Number(t.cached_followup_cost_usd || 0).toFixed(4)} cached follow-up Q&A`);
       if (st) {
-        lines.push(`- **System 1 (subq-snap-1.3 Calibrated Gate & Risk Matrix):** ${st.total_decisions} decisions · ${fmtNum(st.total_input_tokens)} input tokens · 0 output tokens · ${st.wall_seconds}s wall time · $${Number(st.estimated_cost_usd || 0).toFixed(4)} cost`);
+        lines.push(`- **System 1 (subq-snap-1.3 Scoring Gate & Risk Matrix):** ${st.total_decisions} structured decisions · ${fmtNum(st.total_input_tokens)} input tokens · 0 output tokens · ${st.wall_seconds}s wall time · $${Number(st.estimated_cost_usd || 0).toFixed(4)} cost`);
       }
       if (Array.isArray(rb?.scaling_curve) && rb.scaling_curve.length > 0) {
         lines.push('- **RAG Context Scaling Curve:**');
@@ -2654,7 +2654,7 @@
           const sv = f.snap_verification;
           const confPct = Math.round((sv.contradiction_confidence || 0) * 100);
           const desk = DESK_LABELS[sv.desk_routing] || sv.desk_routing;
-          lines.push(`- **Snap 1.3 Gate:** Confidence ${confPct}% | Materiality ${Number(sv.investor_materiality || 0).toFixed(2)} / 4.0 | Desk: ${desk}`);
+          lines.push(`- **Snap 1.3 Gate:** Probability (noul) ${confPct}% | Materiality ${Number(sv.investor_materiality || 0).toFixed(2)} / 4.0 | Desk: ${desk}`);
         }
         lines.push('');
         lines.push(f.summary || '');

@@ -73,6 +73,12 @@ def main() -> None:
     p_serve.add_argument("--host", default="127.0.0.1")
     p_serve.add_argument("--port", type=int, default=8000)
 
+    p_rigor = sub.add_parser(
+        "eval-rigor",
+        help="Run non-circular RAG co-retrieval, external 10-event ground truth, and Snap 1.3 negative controls",
+    )
+    p_rigor.add_argument("--no-snap", action="store_true", help="Skip live Snap 1.3 negative-control API calls")
+
     args = parser.parse_args()
 
     if args.command == "audit":
@@ -130,6 +136,13 @@ def main() -> None:
 
     elif args.command == "serve":
         uvicorn.run("filing_xray.server:app", host=args.host, port=args.port, reload=False)
+
+    elif args.command == "eval-rigor":
+        import json
+        from .eval_rigor import run_full_rigor_evaluation
+
+        res = run_full_rigor_evaluation(run_live_snap_controls=not args.no_snap)
+        print(json.dumps(res, indent=2))
 
 
 def _print_audit_summary(payload: dict) -> None:
