@@ -2,6 +2,8 @@
 
 **3.74M-Token Cross-Company & Cross-Form SEC EDGAR Forensic Intelligence powered by BOTH SubQ models: Savant 1.4 (System 2) + Snap 1.3 (System 1)**
 
+**Live Interactive Demo:** **[https://filing-xray.vercel.app](https://filing-xray.vercel.app)** *(zero install — explore `BIGTECH_5` 3.74M tok, `AI_CONTAGION` 3.45M tok, `TSLA_PROXIES` 2.48M tok, `TSLA` & `NVDA` instantly)*
+
 ![filing-xray cross-company SEC disclosure arc map](docs/xray-dashboard.png)
 
 ![SubQ Snap 1.3 decade probabilistic risk matrix & System 1-to-2 drill-down](docs/snap-risk-matrix.png)

@@ -10,6 +10,7 @@ data/filings/
 .DS_Store
 .impeccable/
 .pytest_cache/
+.vercel
 .vercel/
 AGENTS.md
 X_POST_DRAFT.md

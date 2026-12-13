@@ -1,4 +1,4 @@
-name: CI & Static Demo
+name: CI
 
 on:
   push:
@@ -7,8 +7,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 jobs:
   test:
@@ -24,25 +22,3 @@ jobs:
           pip install -r requirements.txt pytest
       - name: Run unit tests
         run: pytest -v
-
-  deploy-pages:
-    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master')
-    needs: test
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v4
-      - name: Assemble static showcase bundle
-        run: |
-          mkdir -p _site/data/showcase
-          cp web/index.html _site/index.html
-          cp data/showcase/*.json _site/data/showcase/
-          touch _site/.nojekyll
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      - id: deployment
-        uses: actions/deploy-pages@v4
