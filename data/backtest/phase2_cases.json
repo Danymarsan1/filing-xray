@@ -1,0 +1,73 @@
+{
+  "_about": "Phase 2 pre-registered SEC disclosure enforcement backtest. Frozen BEFORE any Phase 2 Savant audit call. Unlike Phase 1 (where two of four cases involved undisclosed off-filing conduct), Phase 2 pre-registers four public SEC disclosure/accounting enforcement actions where the scrutinized business metric, safety/certification posture, or accounting/tax items appeared in Form 10-K / 10-Q text prior to the public trigger. Each case feeds Savant only filings with `filing_date < filed_before` under the unchanged production prompt (no topic hint) and pairs it with a same-sector peer control at the identical date cutoff and `topic_regex`.",
+  "phase": 2,
+  "scoring_version": 1,
+  "frozen_at_utc": "2026-04-19T15:02:00Z",
+  "note": "Phase 2 expansion kept strictly separate from Phase 1 (`cases.json` / `results.json` / `adjudication.json`), which remains unmodified. Pre-registration discipline: parameters, cutoffs, windows, and regexes were locked after an EDGAR metadata-only dry check (filing counts and token budgets, zero LLM calls and zero text inspection) and are never altered after viewing model output.",
+  "cases": [
+    {
+      "id": "BA_737_MAX",
+      "ticker": "BA",
+      "control_ticker": "LMT",
+      "filed_before": "2019-03-10",
+      "years": 5,
+      "q_filings": 6,
+      "violation_window": ["2018-10-29", "2019-03-09"],
+      "topic": "737 MAX safety, MCAS / certification, and post-Lion Air risk disclosures prior to the Ethiopian Airlines Flight 302 crash",
+      "topic_regex": "737\\s*MAX|Lion\\s*Air|MCAS|angle[- ]of[- ]attack|airworthiness",
+      "enforcement": {
+        "label": "SEC settled order, Sep 22, 2022 ($200M)",
+        "url": "https://www.sec.gov/news/press-release/2022-170"
+      },
+      "public_trigger": "Mar 10, 2019 Ethiopian Airlines Flight 302 crash (followed by global 737 MAX grounding by Mar 13, 2019)"
+    },
+    {
+      "id": "KHC_PROCUREMENT_IMPAIRMENT",
+      "ticker": "KHC",
+      "control_ticker": "GIS",
+      "filed_before": "2019-02-21",
+      "years": 4,
+      "q_filings": 8,
+      "violation_window": ["2016-01-01", "2019-02-20"],
+      "topic": "Procurement / supplier-rebate expense management, restructuring cost-savings claims, and goodwill/intangible impairment build-up prior to Feb 21, 2019 write-down and SEC subpoena disclosure",
+      "topic_regex": "goodwill.{0,60}impair|procurement|supplier.{0,40}(?:rebate|agreement|vendor)|restructur.{0,60}cost\\s*sav",
+      "enforcement": {
+        "label": "SEC settled order, Sep 3, 2021 ($62M)",
+        "url": "https://www.sec.gov/news/press-release/2021-174"
+      },
+      "public_trigger": "Feb 21, 2019 announcement of $15.4B goodwill/intangible write-down and SEC procurement accounting subpoena"
+    },
+    {
+      "id": "WFC_CROSS_SELL",
+      "ticker": "WFC",
+      "control_ticker": "USB",
+      "filed_before": "2016-09-08",
+      "years": 4,
+      "q_filings": 6,
+      "violation_window": ["2013-01-01", "2016-09-07"],
+      "topic": "Community Banking retail cross-sell metric (products per household) promoted without disclosing inflation from unauthorized or unused accounts",
+      "topic_regex": "cross[- ]sell|products\\s+per\\s+household|sales\\s+practices|unauthorized\\s+account",
+      "enforcement": {
+        "label": "SEC settled order, Feb 21, 2020 ($500M)",
+        "url": "https://www.sec.gov/news/press-release/2020-38"
+      },
+      "public_trigger": "Sep 8, 2016 CFPB, OCC, and LA City Attorney enforcement actions over unauthorized retail bank accounts"
+    },
+    {
+      "id": "MAT_TAX_VALUATION",
+      "ticker": "MAT",
+      "control_ticker": "HAS",
+      "filed_before": "2019-08-08",
+      "years": 4,
+      "q_filings": 8,
+      "violation_window": ["2017-10-01", "2019-08-07"],
+      "topic": "Q3 2017 deferred tax asset valuation allowance understatement ($109M), Q4 2017 tax expense overstatement, and related intangible/tax internal control deficiencies",
+      "topic_regex": "valuation\\s+allowance|deferred\\s+tax\\s+asset.{0,80}(?:impair|allow|realiz)|Thomas\\s*&\\s*Friends|HIT\\s+Entertainment.{0,80}(?:tax|intangible|amortiz)|material\\s+weakness.{0,80}tax",
+      "enforcement": {
+        "label": "SEC settled order, Oct 21, 2022 ($3.5M)",
+        "url": "https://www.sec.gov/news/press-release/2022-189"
+      },
+      "public_trigger": "Aug 8, 2019 Form 8-K disclosing anonymous whistleblower letter and termination of $250M senior notes offering"
+    }
+  ]
+}
