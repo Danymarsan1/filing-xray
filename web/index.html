@@ -445,6 +445,16 @@
       background: var(--bg);
     }
 
+    .entry-jump-btn.active {
+      border-color: var(--ink);
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .entry-jump-btn.active .valid-dot {
+      color: #4ADE80;
+    }
+
     .cli-bar {
       display: flex;
       flex-wrap: wrap;
@@ -1451,10 +1461,10 @@
   </section>
 
   <main class="page">
-    <!-- START HERE ORIENTATION STRIP -->
-    <nav class="entry-guide" aria-label="Quick start highlights">
+    <!-- KEY FINDINGS ORIENTATION STRIP -->
+    <nav class="entry-guide" aria-label="Key findings highlights">
       <div class="entry-guide-links">
-        <span class="entry-guide-label">Start here →</span>
+        <span class="entry-guide-label">Key findings →</span>
         <button type="button" class="entry-jump-btn" data-quick-ticker="NVDA" data-quick-finding="F01">
           <span class="valid-dot" aria-hidden="true">●</span>
           <span>NVDA F01 · SEC $5.5M order</span>
@@ -1467,9 +1477,6 @@
           <span>TSLA_PROXIES F01 · Tornetta ruling</span>
         </button>
       </div>
-      <button type="button" class="entry-jump-btn" id="entryOpenByokBtn" style="font-family: var(--font-mono); font-size: 12px;">
-        + Audit your own ticker (BYOK)
-      </button>
     </nav>
 
     <!-- ASYMMETRIC MASTHEAD -->
@@ -1872,10 +1879,10 @@
         const opt = document.createElement('option');
         opt.value = a.ticker;
         if (isSectorAudit(a)) {
-          const cohort = Array.isArray(a.tickers) && a.tickers.length > 1
-            ? ` (${a.tickers.join('+')})`
+          const countLabel = Array.isArray(a.tickers) && a.tickers.length > 1
+            ? ` · ${a.tickers.length} cos`
             : '';
-          opt.textContent = `★ ${a.ticker}${cohort} · ${fmtTok(a.prompt_tokens)} tok`;
+          opt.textContent = `★ ${a.ticker}${countLabel} · ${fmtTok(a.prompt_tokens)} tok`;
         } else {
           opt.textContent = `${a.ticker} · ${a.year_start}–${a.year_end} (${fmtTok(a.prompt_tokens)} tok)`;
         }
@@ -2260,11 +2267,22 @@
       });
     }
 
+    function syncEntryGuideActive() {
+      const tk = currentAudit?.ticker || '';
+      document.querySelectorAll('[data-quick-ticker]').forEach((btn) => {
+        const match = btn.getAttribute('data-quick-ticker') === tk
+          && btn.getAttribute('data-quick-finding') === selectedFindingId;
+        btn.classList.toggle('active', match);
+        btn.setAttribute('aria-pressed', String(match));
+      });
+    }
+
     function selectFinding(fid) {
       selectedFindingId = fid;
       renderGraph();
       renderFindingRail();
       renderDetailPane(fid);
+      syncEntryGuideActive();
       syncUrl();
     }
 
@@ -3454,7 +3472,6 @@
       if (open) document.getElementById('drawerTicker').focus();
     };
     toggleBtn.addEventListener('click', () => setDrawer(drawer.classList.contains('hidden')));
-    document.getElementById('entryOpenByokBtn').addEventListener('click', () => setDrawer(true));
     document.getElementById('closeDrawerBtn').addEventListener('click', () => setDrawer(false));
 
     function updateCliPreview() {
