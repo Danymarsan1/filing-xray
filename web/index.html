@@ -959,6 +959,45 @@
 
     .snap-bar strong { color: var(--ink); font-weight: 600; }
 
+    .context-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      padding: 8px 14px;
+      border: 1px dashed var(--border);
+      border-radius: 4px;
+      font-size: 12px;
+      color: var(--ink-2);
+    }
+
+    .context-bar strong { color: var(--ink); font-weight: 600; }
+
+    .tier-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 3px;
+      letter-spacing: 0.02em;
+    }
+
+    .tier-long { color: #065F46; background: #DCFCE7; }
+    .tier-cross { color: #3730A3; background: #E0E7FF; }
+    .tier-local { color: var(--ink-3); background: var(--rail); }
+
+    .validation-box {
+      padding: 10px 14px;
+      border-left: 3px solid #15803D;
+      background: #F0FDF4;
+      border-radius: 0 4px 4px 0;
+      font-size: 12.5px;
+      color: var(--ink-2);
+    }
+
+    .validation-box a { color: #15803D; font-weight: 600; }
+    .validation-note { margin-top: 4px; }
+    .valid-dot { color: #15803D; font-size: 10px; }
+
     .matrix-toolbar {
       padding: 12px 20px;
       border-bottom: 1px solid var(--border);
@@ -1204,10 +1243,10 @@
         <div class="panel-header">
           <h2 class="panel-title">Cross-year disclosure arcs</h2>
           <div class="legend-inline">
-            <span class="legend-item"><span class="swatch" style="background: var(--cat-contradiction);"></span>Contradiction</span>
-            <span class="legend-item"><span class="swatch" style="background: var(--cat-risk);"></span>Silent risk shift</span>
-            <span class="legend-item"><span class="swatch" style="background: var(--cat-timeline);"></span>Timeline slip</span>
-            <span class="legend-item"><span class="swatch" style="background: var(--cat-exposure);"></span>Hidden exposure</span>
+            <span class="legend-item"><span class="swatch" style="background: var(--cat-contradiction);"></span>Statement conflict</span>
+            <span class="legend-item"><span class="swatch" style="background: var(--cat-risk);"></span>Risk-language change</span>
+            <span class="legend-item"><span class="swatch" style="background: var(--cat-timeline);"></span>Target vs. outcome</span>
+            <span class="legend-item"><span class="swatch" style="background: var(--cat-exposure);"></span>Commitment disclosure</span>
           </div>
         </div>
 
@@ -1249,11 +1288,13 @@
           <h2 class="panel-title">Forensic findings</h2>
           <div class="filter-bar" id="findingFilters">
             <button type="button" class="filter-btn active" data-filter="ALL">All</button>
-            <button type="button" class="filter-btn" data-filter="CONTRADICTION">Contradictions</button>
-            <button type="button" class="filter-btn" data-filter="SILENT_RISK_SHIFT">Silent risk shifts</button>
-            <button type="button" class="filter-btn" data-filter="TIMELINE_SLIP">Timeline slips</button>
-            <button type="button" class="filter-btn" data-filter="HIDDEN_EXPOSURE">Hidden exposures</button>
+            <button type="button" class="filter-btn" data-filter="CONTRADICTION">Statement conflicts</button>
+            <button type="button" class="filter-btn" data-filter="SILENT_RISK_SHIFT">Risk-language changes</button>
+            <button type="button" class="filter-btn" data-filter="TIMELINE_SLIP">Target vs. outcome</button>
+            <button type="button" class="filter-btn" data-filter="HIDDEN_EXPOSURE">Commitment disclosures</button>
             <button type="button" class="filter-btn" data-filter="RAG_MISSED">Missed by 64K RAG</button>
+            <button type="button" class="filter-btn" data-filter="LONG_CONTEXT">Evidence &gt; 128K apart, cross-company/form</button>
+            <button type="button" class="filter-btn" data-filter="VALIDATED">Later confirmed by regulator/court</button>
           </div>
         </div>
         <div id="findingsList"></div>
@@ -1312,10 +1353,10 @@
 
   <script>
     const CAT_META = {
-      CONTRADICTION: { label: 'Contradiction', stroke: '#B42318', tagClass: 'tag-contradiction' },
-      SILENT_RISK_SHIFT: { label: 'Silent risk shift', stroke: '#B54708', tagClass: 'tag-risk' },
-      TIMELINE_SLIP: { label: 'Timeline slip', stroke: '#4338CA', tagClass: 'tag-timeline' },
-      HIDDEN_EXPOSURE: { label: 'Hidden exposure', stroke: '#0E7490', tagClass: 'tag-exposure' },
+      CONTRADICTION: { label: 'Statement conflict', stroke: '#B42318', tagClass: 'tag-contradiction' },
+      SILENT_RISK_SHIFT: { label: 'Risk-language change', stroke: '#B54708', tagClass: 'tag-risk' },
+      TIMELINE_SLIP: { label: 'Target vs. outcome', stroke: '#4338CA', tagClass: 'tag-timeline' },
+      HIDDEN_EXPOSURE: { label: 'Commitment disclosure', stroke: '#0E7490', tagClass: 'tag-exposure' },
     };
 
     const DESK_LABELS = {
@@ -1821,14 +1862,14 @@
             stroke-width="${isSel ? 2.5 : 1.25}"
             opacity="${isSel ? 1 : 0.28}"
           >
-            <title>${esc(f.id)}${tickerLabel ? ` (${esc(tickerLabel)})` : ''}: ${esc(f.title)} (${esc(f.timeline_span)})</title>
+            <title>${esc(f.id)}${tickerLabel ? ` (${esc(tickerLabel)})` : ''}: ${esc(ftitle(f))} (${esc(f.timeline_span)})</title>
           </path>
         `;
 
         if (isSel) {
           const labelY = Math.max(8, apexY - 30);
           const maxChars = tickerLabel ? 36 : 48;
-          const shortTitle = `${f.title.slice(0, maxChars)}${f.title.length > maxChars ? '…' : ''}`;
+          const shortTitle = `${ftitle(f).slice(0, maxChars)}${ftitle(f).length > maxChars ? '…' : ''}`;
           const labelText = tickerLabel
             ? `${f.id} · ${tickerLabel} · ${shortTitle}`
             : `${f.id} · ${shortTitle}`;
@@ -1891,7 +1932,7 @@
               <span style="color: ${ci.stroke}; font-weight: 500;">${esc(f.id)} · ${esc(ci.label)}</span>
               <span>${esc(rightMeta)}</span>
             </div>
-            <div class="rail-item-title">${esc(f.title)}</div>
+            <div class="rail-item-title">${f.external_validation ? '<span class="valid-dot" title="Later confirmed by a regulator or court">●</span> ' : ''}${esc(ftitle(f))}</div>
           </button>
         `;
       }).join('');
@@ -2020,6 +2061,50 @@
       `;
     }
 
+    function ftitle(f) {
+      return f.display_title || f.title || '';
+    }
+
+    function modelTitleAttr(f) {
+      return f.display_title ? ` title="Model headline: ${esc(f.title)}"` : '';
+    }
+
+    const TIER_META = {
+      long_context: { label: 'Long-context', cls: 'tier-long', hint: 'Evidence sits more than 128K tokens apart and crosses companies, form types, or 500K+ tokens.' },
+      cross_filing: { label: 'Cross-filing', cls: 'tier-cross', hint: 'Evidence sits more than 128K tokens apart within one company and form type.' },
+      local: { label: 'Local', cls: 'tier-local', hint: 'Evidence sits within 128K tokens; a retrieval window could hold both sides.' },
+    };
+
+    function renderContextStrip(f) {
+      const m = f.context_metrics;
+      if (!m) return '';
+      const t = TIER_META[m.context_tier] || TIER_META.local;
+      const scope = [
+        m.cross_company ? `${m.distinct_tickers.length} companies` : null,
+        `${m.distinct_filings} filings`,
+        (m.distinct_forms || []).join(' + '),
+      ].filter(Boolean).join(' · ');
+      return `
+        <div class="context-bar" title="${esc(t.hint)}">
+          <span class="tier-tag ${t.cls}">${esc(t.label)}</span>
+          <span class="mono">Evidence ~<strong>${fmtTok(m.evidence_span_tokens)}</strong> tokens apart in the packed prompt</span>
+          <span>${esc(scope)}</span>
+        </div>
+      `;
+    }
+
+    function renderValidation(f) {
+      const v = f.external_validation;
+      if (!v) return '';
+      return `
+        <div class="validation-box">
+          <div><strong>Later confirmed by ${v.kind === 'court' ? 'a court' : 'a regulator'}:</strong>
+            <a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.label)} ↗</a></div>
+          <div class="validation-note">${esc(v.note)}</div>
+        </div>
+      `;
+    }
+
     function renderFindingTickerTags(f) {
       const fTickers = getFindingTickers(f);
       if (!isSectorAudit(currentAudit) && fTickers.length <= 1) return '';
@@ -2056,9 +2141,11 @@
             <span class="mono" style="color: var(--ink-3);">${esc(f.timeline_span)}</span>
             ${renderRagMissTag(f)}
           </div>
-          <h3 class="detail-title">${esc(f.id)}. ${esc(f.title)}</h3>
+          <h3 class="detail-title"${modelTitleAttr(f)}>${esc(f.id)}. ${esc(ftitle(f))}</h3>
           <p class="detail-summary">${esc(f.summary)}</p>
         </div>
+        ${renderValidation(f)}
+        ${renderContextStrip(f)}
         ${renderSnapStrip(f.snap_verification)}
         ${renderEvidenceBlock(f.evidence)}
         <p class="rag-note"><strong>Why 64K RAG missed this:</strong> ${esc(f.rag_miss_reason || f.why_rag_misses_this || '')}</p>
@@ -2182,7 +2269,7 @@
               <button type="button" class="drill-chip" data-jump-fid="${esc(f.id)}">
                 <span class="mono" style="color: ${ci.stroke}; font-weight: 600;">${esc(f.id)}</span>
                 ${fTk ? `<span class="mono" style="font-size: 11px; color: var(--ink-3);">${esc(fTk)}</span>` : ''}
-                <span>${esc(f.title)}</span>
+                <span>${esc(ftitle(f))}</span>
               </button>
             `;
           }).join('')
@@ -2417,6 +2504,8 @@
       const el = document.getElementById('findingsList');
       let list = currentAudit.report?.findings || [];
       if (activeFilter === 'RAG_MISSED') list = list.filter((f) => f.caught_by_rag === false);
+      else if (activeFilter === 'LONG_CONTEXT') list = list.filter((f) => f.context_metrics?.context_tier === 'long_context');
+      else if (activeFilter === 'VALIDATED') list = list.filter((f) => Boolean(f.external_validation));
       else if (activeFilter !== 'ALL') list = list.filter((f) => f.category === activeFilter);
 
       el.innerHTML = list.map((f) => {
@@ -2431,9 +2520,11 @@
                 <span class="mono" style="color: var(--ink-3);">${esc(f.timeline_span)}</span>
                 ${renderRagMissTag(f)}
               </div>
-              <h3 class="detail-title">${esc(f.id)}. ${esc(f.title)}</h3>
+              <h3 class="detail-title"${modelTitleAttr(f)}>${esc(f.id)}. ${esc(ftitle(f))}</h3>
               <p class="detail-summary">${esc(f.summary)}</p>
             </div>
+            ${renderValidation(f)}
+            ${renderContextStrip(f)}
             ${renderSnapStrip(f.snap_verification)}
             ${renderEvidenceBlock(f.evidence)}
             <p class="rag-note"><strong>Why 64K RAG missed this:</strong> ${esc(f.rag_miss_reason || f.why_rag_misses_this || '')}</p>
@@ -2559,7 +2650,7 @@
           <tr>
             <td class="mono">${esc(f.id)}</td>
             <td class="col-title">
-              ${esc(f.title)}
+              ${esc(ftitle(f))}
               ${fTickers.length ? `<div class="mono" style="font-size: 11px; font-weight: 400; color: var(--ink-3); margin-top: 2px;">${esc(fTickers.join(' ↔ '))}</div>` : ''}
             </td>
             <td class="mono" style="white-space: nowrap;">${esc(f.timeline_span)}</td>
@@ -2653,7 +2744,9 @@
       for (const f of findings) {
         const ci = catInfo(f.category);
         const fTickers = getFindingTickers(f);
-        lines.push(`### ${f.id}. ${f.title}`);
+        lines.push(`### ${f.id}. ${ftitle(f)}`);
+        if (f.context_metrics) lines.push(`- **Evidence span:** ~${fmtTok(f.context_metrics.evidence_span_tokens)} tokens apart · ${f.context_metrics.distinct_filings} filings · ${(f.context_metrics.distinct_forms || []).join(' + ')}`);
+        if (f.external_validation) lines.push(`- **External validation:** ${f.external_validation.label} (${f.external_validation.url})`);
         lines.push('');
         const metaItems = [
           `**Category:** ${ci.label}`,
