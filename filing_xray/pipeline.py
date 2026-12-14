@@ -797,6 +797,7 @@ def list_saved_audits() -> list[dict[str, Any]]:
                     .get("scorecard", {})
                     .get("rag_recall_pct", None),
                     "snap_decisions": snap_decisions,
+                    "context_summary": d.get("context_summary"),
                 }
             )
         except Exception:

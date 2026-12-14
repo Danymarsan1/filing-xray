@@ -79,6 +79,11 @@ def main() -> None:
     )
     p_rigor.add_argument("--no-snap", action="store_true", help="Skip live Snap 1.3 negative-control API calls")
 
+    sub.add_parser(
+        "annotate",
+        help="Offline: add evidence-span context metrics and the editorial layer (neutral titles, external validation) to every showcase",
+    )
+
     args = parser.parse_args()
 
     if args.command == "audit":
@@ -136,6 +141,19 @@ def main() -> None:
 
     elif args.command == "serve":
         uvicorn.run("filing_xray.server:app", host=args.host, port=args.port, reload=False)
+
+    elif args.command == "annotate":
+        from .context_metrics import annotate_showcases
+        from .pipeline import write_showcase_index
+
+        rows = annotate_showcases()
+        write_showcase_index()
+        print(f"{'Audit':<14}{'Findings':>9}{'Long-ctx':>10}{'Cross-filing':>14}{'Local':>7}{'Median span':>14}{'Max span':>12}")
+        for r in rows:
+            print(
+                f"{r['audit']:<14}{r['findings']:>9}{r['long_context']:>10}{r['cross_filing']:>14}{r['local']:>7}"
+                f"{r['median_span_tokens']:>14,}{r['max_span_tokens']:>12,}"
+            )
 
     elif args.command == "eval-rigor":
         import json
