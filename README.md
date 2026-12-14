@@ -16,7 +16,8 @@ Built for **The Contextmaxxing Competition** by [@subquadratic](https://x.com/su
 2. **Open the largest cross-company finding.** [AI_CONTAGION F01](https://filing-xray.vercel.app/?ticker=AI_CONTAGION&finding=F01): `$329.1B` (MSFT) and `$260B` (ORCL) of uncommenced data-center leases, quoted from two filings that sit **~2.06M tokens apart** in the prompt. Click **SEC.gov ↗** on either quote to read it on sec.gov.
 3. **Check how far apart the evidence is** for every finding: [table below](#how-far-apart-is-the-evidence). 46 of 61 findings are *long-context* (evidence more than 128K tokens apart and crossing companies or form types, or 500K+ apart); only 3 are local.
 4. **Check retrieval can't do it:** [co-retrieval table](#1-deterministic-evidence-co-retrieval-upper-bound-no-llm-judge). 64K/128K retrievers put both sides of a finding in the same window for only `2–4 / 61` findings.
-5. **Re-check everything offline:** `pip install -r requirements.txt && pytest -q` (30 tests, including one that re-checks every committed quote, offset, sec.gov link and span metric).
+5. **See the pre-registered SEC backtest:** [4 enforcement cases, 4 peer controls, blind point-in-time corpora](#point-in-time-sec-enforcement-backtest-pre-registered), including the misses.
+6. **Re-check everything offline:** `pip install -r requirements.txt && pytest -q` (45 tests, including one that re-checks every committed quote, offset, sec.gov link and span metric).
 
 ---
 
@@ -30,6 +31,24 @@ Two showcase findings line up with public records produced independently of this
 | **`TSLA_PROXIES` F01** | 2018 `DEF 14A`: the CEO award was discussed by a Compensation Committee *"all of whom are independent directors"*. 2024 `DEF 14A` (Annex I) reproduces the court's finding that the proxy *"failed to disclose"* members' conflicts. | [Tornetta v. Musk, Del. Ch. Jan. 30, 2024](https://courts.delaware.gov/Opinions/Download.aspx?id=372420) | The second quote is the court's own text, reproduced in a later proxy, which is how it entered the corpus. The Delaware Supreme Court reversed the rescission remedy in Dec. 2025 without adopting a single view on liability. |
 
 These are the only two findings we link to an outside record. The other 59 are verified quotes plus a model inference that still needs a human reader (see [Limitations](#limitations)).
+
+## Point-in-time SEC enforcement backtest (pre-registered)
+
+Could filing-xray have pointed at an issue **before** it became public? We picked four SEC disclosure enforcement cases and fed Savant only the filings filed before the day each issue became public, with the unchanged audit prompt and no hint of the topic. Each case has a peer control with the same cutoff. The cases, cutoffs, topic regex and scoring rule were committed **before any run** ([`data/backtest/cases.json`](data/backtest/cases.json), commit `3d84226`); the runs, the automatic score and a separate manual adjudication are committed as produced.
+
+| Case (SEC action) | Corpus before cutoff | Pre-registered rule | Manual adjudication | Peer control (same rule) |
+| :--- | :--- | :---: | :---: | :---: |
+| **NVDA** crypto-mining demand ([2022, $5.5M](https://www.sec.gov/news/press-release/2022-79)), cutoff 2018-11-15 | 10 filings, `412K` tok | Hit | **Hit** | AMD: miss |
+| **META** third-party data misuse ([2019, $100M](https://www.sec.gov/news/press-release/2019-140)), cutoff 2018-03-16 | 10 filings, `502K` tok | Miss | Miss | GOOGL: miss |
+| **UAA** order pull-forwards ([2021, $9M](https://www.sec.gov/news/press-release/2021-78)), cutoff 2019-11-03 | 19 filings, `673K` tok | Miss | Miss | NKE: miss |
+| **GE** Power estimates & LTC insurance ([2020, $200M](https://www.sec.gov/news/press-release/2020-312)), cutoff 2017-10-20 | 9 filings, `885K` tok | Hit | **Miss** (regex false positive) | HON: miss |
+| **Total** | 8 blind requests, `301K–885K` tok each | **2 / 4** | **1 / 4** | **0 / 4** |
+
+**What it shows.** On NVIDIA, from filings up to Aug 2018 only, the audit tracked crypto from the FY2018 10-K's *"over 90%"* OEM growth attribution to *"$289 million"* of OEM crypto sales and then crypto revenue *"negligible going forward"*, and separately flagged inventory purchase obligations rising from `$1.33B` to `$1.91B` over the same two quarters (`NVDA` F01, F12). That was three months before NVIDIA's Nov 2018 excess-channel-inventory disclosure. Every quote is verified against a pre-cutoff filing ([`data/backtest/runs/`](data/backtest/runs/)).
+
+**What it does not show.** The META and Under Armour violations were facts the companies did *not* put in their filings (Facebook's 2015 knowledge of the misuse; undisclosed order pull-forwards), so a tool that only reads filings has no text to quote, and it did not find them. The GE "hit" is a false positive of our own regex (*"sale of receivables"* in the Appliances divestiture), which we report rather than re-score. The model may also know the later history from pre-training: the cutoff guarantees the evidence predates the public trigger, not that prior knowledge did not steer attention. Four cases is a small sample.
+
+**Takeaway.** filing-xray finds disclosure trajectories that the filings themselves contain, including ones a regulator later acted on. It does not find what was left out of the filings, and we do not claim it does. Reproduce: `python -m filing_xray backtest` (live, ~35 min) or `python -m filing_xray backtest-score` (offline re-score of the committed runs).
 
 ---
 
@@ -190,7 +209,11 @@ python -m filing_xray eval-rigor
 # Offline: recompute evidence-span metrics and apply the editorial layer to every showcase
 python -m filing_xray annotate
 
-# Run unit tests (30 tests, incl. integrity checks on every committed quote)
+# Pre-registered point-in-time SEC enforcement backtest (live), or re-score the committed runs offline
+python -m filing_xray backtest
+python -m filing_xray backtest-score
+
+# Run unit tests (45 tests, incl. integrity checks on every committed quote)
 pytest -v
 ```
 
@@ -205,11 +228,13 @@ filing_xray/
   rag_baseline.py  64K BM25 & 128K 6-query RRF retrieval baselines
   eval_rigor.py    LLM-free co-retrieval, hybrid TF-IDF cosine RRF, external benchmark & negative controls
   context_metrics.py  Evidence-span metrics (token distance in the packed prompt) & editorial layer
+  backtest.py      Point-in-time SEC enforcement backtest: cutoff corpora, blind audits, pre-registered scoring
   pipeline.py      End-to-end audit orchestration
   server.py        FastAPI server & showcase API
 web/index.html     Single-file interactive dashboard
 data/showcase/     5 precomputed verified audits (JSON)
 data/editorial.json  Neutral display titles & external validation links (model output untouched)
+data/backtest/     Pre-registered cases, 8 blind runs, automatic score & separate manual adjudication
 docs/              Screenshots & reproducible rigor_eval.json output
 tests/             Automated unit test suite (pytest)
 ```

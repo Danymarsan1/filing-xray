@@ -1,0 +1,1197 @@
+{
+  "run_id": "UAA_PULL_FORWARD__UAA",
+  "case_id": "UAA_PULL_FORWARD",
+  "is_control": false,
+  "ticker": "UAA",
+  "company_name": "Under Armour, Inc.",
+  "cik": "0001336917",
+  "is_sector_audit": false,
+  "filed_before": "2019-11-03",
+  "generated_at": "2026-12-14T12:57:23.445140+00:00",
+  "filings": [
+    {
+      "doc_id": "UAA_10-K_2015-02-20",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-K",
+      "year": 2014,
+      "filing_date": "2015-02-20",
+      "report_date": "2014-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691715000006/ua-20141231x10k.htm",
+      "chars": 280768,
+      "est_tokens": 59484
+    },
+    {
+      "doc_id": "UAA_10-Q_2015-05-01",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-Q",
+      "year": 2015,
+      "filing_date": "2015-05-01",
+      "report_date": "2015-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691715000022/ua-3312015x10q.htm",
+      "chars": 93545,
+      "est_tokens": 19818
+    },
+    {
+      "doc_id": "UAA_10-Q_2015-08-04",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-Q",
+      "year": 2015,
+      "filing_date": "2015-08-04",
+      "report_date": "2015-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691715000034/ua-6302015form10q.htm",
+      "chars": 109405,
+      "est_tokens": 23179
+    },
+    {
+      "doc_id": "UAA_10-Q_2015-11-04",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-Q",
+      "year": 2015,
+      "filing_date": "2015-11-04",
+      "report_date": "2015-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691715000050/ua-9302015x10q.htm",
+      "chars": 110819,
+      "est_tokens": 23478
+    },
+    {
+      "doc_id": "UAA_10-K_2016-02-22",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-K",
+      "year": 2015,
+      "filing_date": "2016-02-22",
+      "report_date": "2015-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691716000064/ua-20151231x10k.htm",
+      "chars": 301613,
+      "est_tokens": 63901
+    },
+    {
+      "doc_id": "UAA_10-Q_2016-04-29",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-04-29",
+      "report_date": "2016-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691716000077/ua-3312016x10q.htm",
+      "chars": 88115,
+      "est_tokens": 18668
+    },
+    {
+      "doc_id": "UAA_10-Q_2016-08-03",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-08-03",
+      "report_date": "2016-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691716000099/ua-6302016x10q.htm",
+      "chars": 97072,
+      "est_tokens": 20566
+    },
+    {
+      "doc_id": "UAA_10-Q_2016-11-02",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-11-02",
+      "report_date": "2016-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691716000113/ua-9302016x10q.htm",
+      "chars": 94142,
+      "est_tokens": 19945
+    },
+    {
+      "doc_id": "UAA_10-K_2017-02-23",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-K",
+      "year": 2016,
+      "filing_date": "2017-02-23",
+      "report_date": "2016-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691717000017/ua-20161231x10k.htm",
+      "chars": 305299,
+      "est_tokens": 64681
+    },
+    {
+      "doc_id": "UAA_10-Q_2017-05-09",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-05-09",
+      "report_date": "2017-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691717000029/ua-03312017x10q.htm",
+      "chars": 86881,
+      "est_tokens": 18406
+    },
+    {
+      "doc_id": "UAA_10-Q_2017-08-08",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-08-08",
+      "report_date": "2017-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691717000041/ua-06302017x10q.htm",
+      "chars": 103987,
+      "est_tokens": 22031
+    },
+    {
+      "doc_id": "UAA_10-Q_2017-11-09",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-11-09",
+      "report_date": "2017-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691717000049/ua-09302017x10q.htm",
+      "chars": 113377,
+      "est_tokens": 24020
+    },
+    {
+      "doc_id": "UAA_10-K_2018-02-28",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-K",
+      "year": 2017,
+      "filing_date": "2018-02-28",
+      "report_date": "2017-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691718000009/ua-20171231x10k.htm",
+      "chars": 333613,
+      "est_tokens": 70680
+    },
+    {
+      "doc_id": "UAA_10-Q_2018-05-10",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-05-10",
+      "report_date": "2018-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691718000017/ua-03312018x10q.htm",
+      "chars": 108300,
+      "est_tokens": 22944
+    },
+    {
+      "doc_id": "UAA_10-Q_2018-08-03",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-08-03",
+      "report_date": "2018-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691718000040/ua-06302018x10q1.htm",
+      "chars": 124648,
+      "est_tokens": 26408
+    },
+    {
+      "doc_id": "UAA_10-Q_2018-11-05",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-11-05",
+      "report_date": "2018-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691718000056/ua-09302018x10q.htm",
+      "chars": 127772,
+      "est_tokens": 27070
+    },
+    {
+      "doc_id": "UAA_10-K_2019-02-25",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-K",
+      "year": 2018,
+      "filing_date": "2019-02-25",
+      "report_date": "2018-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691719000011/ua-20181231.htm",
+      "chars": 343723,
+      "est_tokens": 72822
+    },
+    {
+      "doc_id": "UAA_10-Q_2019-05-09",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-Q",
+      "year": 2019,
+      "filing_date": "2019-05-09",
+      "report_date": "2019-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691719000037/ua-20190331.htm",
+      "chars": 109764,
+      "est_tokens": 23255
+    },
+    {
+      "doc_id": "UAA_10-Q_2019-08-01",
+      "ticker": "UAA",
+      "company_name": "Under Armour, Inc.",
+      "form": "10-Q",
+      "year": 2019,
+      "filing_date": "2019-08-01",
+      "report_date": "2019-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691719000052/ua-20190630.htm",
+      "chars": 128882,
+      "est_tokens": 27305
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 673276,
+    "cached_tokens": 896,
+    "completion_tokens": 18282,
+    "reasoning_tokens": 12097,
+    "total_tokens": 691558,
+    "latency_seconds": 210.12,
+    "estimated_cost_usd": 0.0764,
+    "cached_followup_cost_usd": 0.0072,
+    "sonnet_equiv_cost_usd": 2.02
+  },
+  "report": {
+    "executive_summary": "Across the 2014-2019 Under Armour filings, the company moved from a high-growth performance brand narrative into a debt-funded Connected Fitness expansion, a dual-class governance experiment, and then a multi-year operational reset. The corpus shows repeated tension between bullish growth language and later North America wholesale weakness, goodwill impairment, customer bankruptcy exposure, and ballooning returns reserves. Governance disclosures also shift from simple founder control to a Class C structure whose stated neutrality was followed by a $59 million settlement and explicit warnings that it could prolong Mr. Plank's voting control.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "CONTRADICTION",
+        "severity": "CRITICAL",
+        "title": "Rapid-growth narrative meets North America wholesale decline",
+        "summary": "The 2014 10-K frames Under Armour as a rapidly expanding operation, but the 2017 10-K records a $202.9 million North America revenue decline driven by lower wholesale demand. This is a cross-year reversal from expansion rhetoric to a restructuring-era admission of core-market weakness.",
+        "why_rag_misses_this": "The optimistic growth statement sits in an early risk-factor discussion, while the reversal appears years later in segment MD&A; top-K retrieval is unlikely to pair those distant passages.",
+        "timeline_span": "2014 -> 2017",
+        "topic": "North America Demand",
+        "tickers_involved": [
+          "UAA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "UAA_10-K_2015-02-20",
+            "ticker": "UAA",
+            "year": 2014,
+            "section": "Item 1A. Risk Factors",
+            "quote": "We have expanded our operations rapidly since our inception and our net revenues have increased to $3,084.4 million in 2014 from $1,063.9 million in 2010.",
+            "interpretation": "Establishes the 2014 self-portrait as a rapidly scaling global business.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 43412,
+            "matched_excerpt": "We have expanded our operations rapidly since our inception and our net revenues have increased to $3,084.4 million in 2014 from $1,063.9 million in 2010.",
+            "context_before": " we may not be able to effectively manage our growth and the increased complexity of a global business and as a result our brand image, net revenues and profitability may decline. ",
+            "context_after": " If our operations continue to grow at a rapid pace, we may experience difficulties in obtaining sufficient raw materials and manufacturing capacity to produce our products, as wel",
+            "context_snippet": " we may not be able to effectively manage our growth and the increased complexity of a global business and as a result our brand image, net revenues and profitability may decline. We have expanded our operations rapidly since our inception and our net revenues have increased to $3,084.4 million in 2014 from $1,063.9 million in 2010. If our operations continue to grow at a rapid pace, we may experience difficulties in obtaining sufficient raw materials and manufacturing capacity to produce our products, as wel",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691715000006/ua-20141231x10k.htm",
+            "filing_date": "2015-02-20",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "UAA_10-K_2018-02-28",
+            "ticker": "UAA",
+            "year": 2017,
+            "section": "Item 7. MD&A - Segment Results of Operations",
+            "quote": "Net revenues in our North America operating segment decreased $202.9 million to $3,802.4 million in 2017 from $4,005.3 million in 2016 primarily due to lower sales in our wholesale channel driven by lower demand.",
+            "interpretation": "Shows the later core-market contraction and wholesale-demand reversal.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 145118,
+            "matched_excerpt": "Net revenues in our North America operating segment decreased $202.9 million to $3,802.4 million in 2017 from $4,005.3 million in 2016 primarily due to lower sales in our wholesale channel driven by lower demand.",
+            "context_before": " 10.9 Intersegment Eliminations — (1,410 ) 1,410 100.0 Total net revenues $ 4,976,553 $ 4,825,335 $ 151,218 3.1 % The increase in total net revenues was driven by the following: • ",
+            "context_after": " • Net revenues in our EMEA operating segment increased $139.4 million to $470.0 million in 2017 from $330.6 million in 2016 primarily due to unit sales growth to wholesale partner",
+            "context_snippet": " 10.9 Intersegment Eliminations — (1,410 ) 1,410 100.0 Total net revenues $ 4,976,553 $ 4,825,335 $ 151,218 3.1 % The increase in total net revenues was driven by the following: • Net revenues in our North America operating segment decreased $202.9 million to $3,802.4 million in 2017 from $4,005.3 million in 2016 primarily due to lower sales in our wholesale channel driven by lower demand. • Net revenues in our EMEA operating segment increased $139.4 million to $470.0 million in 2017 from $330.6 million in 2016 primarily due to unit sales growth to wholesale partner",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691718000009/ua-20171231x10k.htm",
+            "filing_date": "2018-02-28",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 400706,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "UAA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F02",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Connected Fitness goodwill impaired after acquisition build-out",
+        "summary": "Under Armour acquired Connected Fitness platforms and described goodwill as reflecting community and technology synergies, but by 2017 the Connected Fitness reporting unit had all $28.6 million of its goodwill impaired. The exposure was built through acquisitions and then realized in restructuring-driven impairment.",
+        "why_rag_misses_this": "The goodwill rationale is in a 2015 acquisition note, while the impairment conclusion is in a 2017 10-Q note; a RAG system retrieving only the later impairment passage would miss the earlier acquisition premise.",
+        "timeline_span": "2015 -> 2017",
+        "topic": "Connected Fitness",
+        "tickers_involved": [
+          "UAA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "UAA_10-Q_2015-05-01",
+            "ticker": "UAA",
+            "year": 2015,
+            "section": "Note 3. Acquisitions",
+            "quote": "The goodwill recorded as a result of the acquisitions primarily reflects unidentified intangible assets acquired, including operational synergies across the Company, assembled workforces, the value of integrating acquired technologies and engaging and growing the connected fitness community.",
+            "interpretation": "Documents the acquisition-era goodwill thesis around Connected Fitness.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 20444,
+            "matched_excerpt": "The goodwill recorded as a result of the acquisitions primarily reflects unidentified intangible assets acquired, including operational synergies across the Company, assembled workforces, the value of integrating acquired technologies and engaging and growing the connected fitness community.",
+            "context_before": "low models using estimates and assumptions regarding future operations. The Company will amortize the intangible assets on a straight-line basis over their estimated useful lives. ",
+            "context_after": " None of the goodwill is expected to be deductible for tax purposes. 4. Credit Facility and Other Long Term Debt Credit Facility In May 2014, the Company entered into a new unsecur",
+            "context_snippet": "low models using estimates and assumptions regarding future operations. The Company will amortize the intangible assets on a straight-line basis over their estimated useful lives. The goodwill recorded as a result of the acquisitions primarily reflects unidentified intangible assets acquired, including operational synergies across the Company, assembled workforces, the value of integrating acquired technologies and engaging and growing the connected fitness community. None of the goodwill is expected to be deductible for tax purposes. 4. Credit Facility and Other Long Term Debt Credit Facility In May 2014, the Company entered into a new unsecur",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691715000022/ua-3312015x10q.htm",
+            "filing_date": "2015-05-01",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          },
+          {
+            "doc_id": "UAA_10-Q_2017-11-09",
+            "ticker": "UAA",
+            "year": 2017,
+            "section": "Note 3. Restructuring and Impairment",
+            "quote": "The carrying value exceeded the fair value, resulting in an impairment of goodwill. As the excess of the carrying value for the Connected Fitness reporting unit was greater than the goodwill for this reporting unit, all $28.6 million of goodwill was impaired.",
+            "interpretation": "Shows the later full impairment of Connected Fitness goodwill.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 24869,
+            "matched_excerpt": "The carrying value exceeded the fair value, resulting in an impairment of goodwill. As the excess of the carrying value for the Connected Fitness reporting unit was greater than the goodwill for this reporting unit, all $28.6 million of goodwill was impaired.",
+            "context_before": "itness reporting unit. Using updated cash flow projections, the Company calculated the fair value of the Connected Fitness reporting unit based on the discounted cash flows model. ",
+            "context_after": " The summary of the costs incurred during the three and nine months ended September 30, 2017, as well as the Company’s current estimates of the amount expected to be incurred durin",
+            "context_snippet": "itness reporting unit. Using updated cash flow projections, the Company calculated the fair value of the Connected Fitness reporting unit based on the discounted cash flows model. The carrying value exceeded the fair value, resulting in an impairment of goodwill. As the excess of the carrying value for the Connected Fitness reporting unit was greater than the goodwill for this reporting unit, all $28.6 million of goodwill was impaired. The summary of the costs incurred during the three and nine months ended September 30, 2017, as well as the Company’s current estimates of the amount expected to be incurred durin",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691717000049/ua-09302017x10q.htm",
+            "filing_date": "2017-11-09",
+            "form": "10-Q",
+            "period_label": "2017 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 296428,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "UAA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F03",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Debt-funded growth drives interest expense step-up",
+        "summary": "The 2014 10-K describes a new $650 million unsecured credit agreement replacing a smaller revolver. By the 2017 10-K, interest expense had jumped to $34.5 million from $26.4 million, attributed to a net $99.7 million increase in total debt.",
+        "why_rag_misses_this": "The credit-facility expansion is disclosed in liquidity discussion, while the cumulative interest burden surfaces in a later annual MD&A comparison; retrieval must connect financing actions to eventual income-statement pressure.",
+        "timeline_span": "2014 -> 2017",
+        "topic": "Debt & Liquidity",
+        "tickers_involved": [
+          "UAA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "UAA_10-K_2015-02-20",
+            "ticker": "UAA",
+            "year": 2014,
+            "section": "Item 7. MD&A - Credit Facility",
+            "quote": "In May 2014 we entered into a new unsecured $650.0 million credit agreement and terminated our prior $325.0 million revolving credit facility.",
+            "interpretation": "Establishes the larger debt capacity put in place in 2014.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 142396,
+            "matched_excerpt": "In May 2014 we entered into a new unsecured $650.0 million credit agreement and terminated our prior $325.0 million revolving credit facility.",
+            "context_before": " million in 2012. This increase was primarily due to $100.0 million borrowed under our revolving credit facility to partially fund the acquisition of MapMyFitness. Credit Facility ",
+            "context_after": " The credit agreement has a term of five years through May 2019, with permitted extensions under certain circumstances. The credit agreement provides for a committed revolving cred",
+            "context_snippet": " million in 2012. This increase was primarily due to $100.0 million borrowed under our revolving credit facility to partially fund the acquisition of MapMyFitness. Credit Facility In May 2014 we entered into a new unsecured $650.0 million credit agreement and terminated our prior $325.0 million revolving credit facility. The credit agreement has a term of five years through May 2019, with permitted extensions under certain circumstances. The credit agreement provides for a committed revolving cred",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691715000006/ua-20141231x10k.htm",
+            "filing_date": "2015-02-20",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "UAA_10-K_2018-02-28",
+            "ticker": "UAA",
+            "year": 2017,
+            "section": "Item 7. MD&A - Results of Operations",
+            "quote": "Interest expense, net increased $8.1 million to $34.5 million in 2017 from $26.4 million in 2016. This increase was primarily due to interest on the net increase of $99.7 million in total debt outstanding.",
+            "interpretation": "Shows the later earnings drag from the expanded debt stack.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 137806,
+            "matched_excerpt": "Interest expense, net increased $8.1 million to $34.5 million in 2017 from $26.4 million in 2016. This increase was primarily due to interest on the net increase of $99.7 million in total debt outstanding.",
+            "context_before": "m operations for the year ended December 31, 2017 was negatively impacted by $124.0 million of restructuring and impairment charges in connection with the 2017 restructuring plan. ",
+            "context_after": " Other expense, net increased $0.9 million to $3.6 million in 2017 from $2.8 million in 2016. This increase was due to lower net gains on the combined foreign currency exchange rat",
+            "context_snippet": "m operations for the year ended December 31, 2017 was negatively impacted by $124.0 million of restructuring and impairment charges in connection with the 2017 restructuring plan. Interest expense, net increased $8.1 million to $34.5 million in 2017 from $26.4 million in 2016. This increase was primarily due to interest on the net increase of $99.7 million in total debt outstanding. Other expense, net increased $0.9 million to $3.6 million in 2017 from $2.8 million in 2016. This increase was due to lower net gains on the combined foreign currency exchange rat",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691718000009/ua-20171231x10k.htm",
+            "filing_date": "2018-02-28",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 378186,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "UAA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F04",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Inventory build flips from cash drain to cash source",
+        "summary": "In 2015, Under Armour attributed a $193.9 million inventory investment to early deliveries and auto-replenishment. By 2018, the 10-K cites a $332.3 million increase in cash provided by inventory, driven by off-price sales and improved inventory management.",
+        "why_rag_misses_this": "The inventory explanation is buried in operating-cash-flow commentary in different annual filings; a chunk-based retriever would not naturally compare the 2015 build with the 2018 release.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Inventory & Cash Flow",
+        "tickers_involved": [
+          "UAA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "UAA_10-K_2016-02-22",
+            "ticker": "UAA",
+            "year": 2015,
+            "section": "Item 7. MD&A - Operating Activities",
+            "quote": "an increase in inventory investments of $193.9 million primarily due to early deliveries of product to meet key seasonal floor set dates, as well as strategic investments in auto-replenishment products.",
+            "interpretation": "Shows 2015 inventory expansion as a working-capital cash use.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 141242,
+            "matched_excerpt": "an increase in inventory investments of $193.9 million primarily due to early deliveries of product to meet key seasonal floor set dates, as well as strategic investments in auto-replenishment products.",
+            "context_before": "e of $24.5 million year over year. The decrease in cash outflows related to changes in operating assets and liabilities period over period was primarily driven by the following: • ",
+            "context_after": " • a larger increase in accounts receivable of $90.8 million in 2015 as compared to 2014, primarily due to the timing of shipments. Adjustments to net income for non-cash items inc",
+            "context_snippet": "e of $24.5 million year over year. The decrease in cash outflows related to changes in operating assets and liabilities period over period was primarily driven by the following: • an increase in inventory investments of $193.9 million primarily due to early deliveries of product to meet key seasonal floor set dates, as well as strategic investments in auto-replenishment products. • a larger increase in accounts receivable of $90.8 million in 2015 as compared to 2014, primarily due to the timing of shipments. Adjustments to net income for non-cash items inc",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691716000064/ua-20151231x10k.htm",
+            "filing_date": "2016-02-22",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "UAA_10-K_2019-02-25",
+            "ticker": "UAA",
+            "year": 2018,
+            "section": "Item 7. MD&A - Operating Activities",
+            "quote": "an increase in cash provided by inventory of $332.3 million in 2018 as compared to 2017, primarily due to increased sales to our off-price channel and improved inventory management efforts.",
+            "interpretation": "Shows the later reversal where inventory became a major cash source.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 156364,
+            "matched_excerpt": "an increase in cash provided by inventory of $332.3 million in 2018 as compared to 2017, primarily due to increased sales to our off-price channel and improved inventory management efforts.",
+            "context_before": "following: •an increase in cash provided by accounts receivable of $265.9 million in 2018 as compared to 2017, primarily due to timing of shipments within the fourth quarter; and •",
+            "context_after": " 38 This was partially offset by a decrease in net income adjusted for non-cash items of $100.8 million year over year. Cash flows provided by operating activities decreased $129.2",
+            "context_snippet": "following: •an increase in cash provided by accounts receivable of $265.9 million in 2018 as compared to 2017, primarily due to timing of shipments within the fourth quarter; and •an increase in cash provided by inventory of $332.3 million in 2018 as compared to 2017, primarily due to increased sales to our off-price channel and improved inventory management efforts. 38 This was partially offset by a decrease in net income adjusted for non-cash items of $100.8 million year over year. Cash flows provided by operating activities decreased $129.2",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691719000011/ua-20181231.htm",
+            "filing_date": "2019-02-25",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 403504,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "UAA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F05",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Sports Authority receivable risk escalates to liquidation reserve",
+        "summary": "The 2016 10-K flags deteriorating financial condition at wholesale customer The Sports Authority, and the 2016 Q2 10-Q later records a $21.4 million allowance after learning of liquidation rather than a restructuring or sale. This is a cross-filing credit-risk escalation.",
+        "why_rag_misses_this": "The initial warning is in a critical-accounting discussion, while the liquidation charge is in a quarterly allowance note; connecting them requires matching the same customer across filings and periods.",
+        "timeline_span": "2016 -> 2016",
+        "topic": "Customer Credit",
+        "tickers_involved": [
+          "UAA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "UAA_10-K_2016-02-22",
+            "ticker": "UAA",
+            "year": 2016,
+            "section": "Item 7. MD&A - Allowance for Doubtful Accounts",
+            "quote": "Subsequent to December 31, 2015, we became aware of the deteriorating financial condition of one of our wholesale customers, The Sports Authority.",
+            "interpretation": "Flags the customer-specific credit deterioration at year-end 2015.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 162834,
+            "matched_excerpt": "Subsequent to December 31, 2015, we became aware of the deteriorating financial condition of one of our wholesale customers, The Sports Authority.",
+            "context_before": "xpense in the period in which such a determination was made. As of December 31, 2015 and 2014, the allowance for doubtful accounts was $5.9 million and $3.7 million, respectively. ",
+            "context_after": " Our recorded reserve as of year-end materially reflects our best estimate, based on currently available information, of the ultimate recoverability of amounts due from this custom",
+            "context_snippet": "xpense in the period in which such a determination was made. As of December 31, 2015 and 2014, the allowance for doubtful accounts was $5.9 million and $3.7 million, respectively. Subsequent to December 31, 2015, we became aware of the deteriorating financial condition of one of our wholesale customers, The Sports Authority. Our recorded reserve as of year-end materially reflects our best estimate, based on currently available information, of the ultimate recoverability of amounts due from this custom",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691716000064/ua-20151231x10k.htm",
+            "filing_date": "2016-02-22",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "UAA_10-Q_2016-08-03",
+            "ticker": "UAA",
+            "year": 2016,
+            "section": "Note 2. Summary of Significant Accounting Policies - Allowance for Doubtful Accounts",
+            "quote": "the Company became aware of the liquidation of The Sports Authority’s business rather than a restructuring or sale, which had previously been anticipated.",
+            "interpretation": "Shows the later realization that the customer was liquidating.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 15571,
+            "matched_excerpt": "the Company became aware of the liquidation of The Sports Authority’s business rather than a restructuring or sale, which had previously been anticipated.",
+            "context_before": ", 2016, December 31, 2015 and June 30, 2015, the allowance for doubtful accounts was $34.4 million, $5.9 million and $5.1 million, respectively. During the second quarter of 2016, ",
+            "context_after": " Due to this liquidation, the Company recorded an allowance of $21.4 million during the three months ended June 30, 2016. Shipping and Handling Costs The Company charges certain cu",
+            "context_snippet": ", 2016, December 31, 2015 and June 30, 2015, the allowance for doubtful accounts was $34.4 million, $5.9 million and $5.1 million, respectively. During the second quarter of 2016, the Company became aware of the liquidation of The Sports Authority’s business rather than a restructuring or sale, which had previously been anticipated. Due to this liquidation, the Company recorded an allowance of $21.4 million during the three months ended June 30, 2016. Shipping and Handling Costs The Company charges certain cu",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691716000099/ua-6302016x10q.htm",
+            "filing_date": "2016-08-03",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 51531,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "UAA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F06",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Class C neutrality followed by $59 million settlement",
+        "summary": "The 2016 Class C creation was challenged by fiduciary-duty lawsuits, and the 2017 10-K discloses a settlement under which Class C holders received a $59 million dividend. This complicates the initial governance rationale for a non-voting class.",
+        "why_rag_misses_this": "The lawsuit description is in a 2016 quarterly note, while the settlement is in the next annual 10-K; top-K retrieval would not necessarily connect the challenge to its later price tag.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Class C Governance",
+        "tickers_involved": [
+          "UAA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "UAA_10-K_2016-02-22",
+            "ticker": "UAA",
+            "year": 2016,
+            "section": "Note 5. Commitments and Contingencies",
+            "quote": "The lawsuits generally allege that the individual defendants breached their fiduciary duties in connection with approving the creation of the Class C common stock",
+            "interpretation": "Shows the fiduciary challenge to the Class C structure.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 246727,
+            "matched_excerpt": "The lawsuits generally alleged that the individual defendants breached their fiduciary duties in connection with approving the creation of the Class C common stock,",
+            "context_before": " filed in the Circuit Court for Baltimore City, Maryland (the \"Court\"), and were consolidated into one action, In re: Under Armour Shareholder Litigation, Case No. 24-C-15-003240. ",
+            "context_after": " as well as in connection with recommending for approval by stockholders certain governance related changes to the Company’s charter. On October 7, 2015, the Company announced that",
+            "context_snippet": " filed in the Circuit Court for Baltimore City, Maryland (the \"Court\"), and were consolidated into one action, In re: Under Armour Shareholder Litigation, Case No. 24-C-15-003240. The lawsuits generally alleged that the individual defendants breached their fiduciary duties in connection with approving the creation of the Class C common stock, as well as in connection with recommending for approval by stockholders certain governance related changes to the Company’s charter. On October 7, 2015, the Company announced that",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691716000064/ua-20151231x10k.htm",
+            "filing_date": "2016-02-22",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "UAA_10-K_2016-02-22",
+            "ticker": "UAA",
+            "year": 2017,
+            "section": "Note 7. Commitments and Contingencies",
+            "quote": "the Company has agreed to issue additional consideration to the holders of Class C common stock in the form of a dividend with a value of $59 million",
+            "interpretation": "Shows the later settlement payment to Class C holders.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 247415,
+            "matched_excerpt": "the Company has agreed to issue additional consideration to the holders of Class C common stock in the form of a dividend with a value of $59 million",
+            "context_before": "ether to grant final approval of the settlement at hearing on February 29, 2016. Under the terms of the settlement, following the initial distribution of the Class C common stock, ",
+            "context_after": ", which will be payable in the form of the Company’s Class A common stock, Class C common stock, cash or a combination thereof, to be determined at the sole discretion of the Compa",
+            "context_snippet": "ether to grant final approval of the settlement at hearing on February 29, 2016. Under the terms of the settlement, following the initial distribution of the Class C common stock, the Company has agreed to issue additional consideration to the holders of Class C common stock in the form of a dividend with a value of $59 million, which will be payable in the form of the Company’s Class A common stock, Class C common stock, cash or a combination thereof, to be determined at the sole discretion of the Compa",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691716000064/ua-20151231x10k.htm",
+            "filing_date": "2016-02-22",
+            "form": "10-K",
+            "period_label": "FY2015"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 145,
+          "distinct_filings": 1,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "UAA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F07",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "MyFitnessPal acquisition later becomes 150-million-account breach",
+        "summary": "Under Armour acquired MyFitnessPal in 2015 to expand Connected Fitness, but a 2018 10-Q risk disclosure says an unauthorized party acquired data for roughly 150 million user accounts tied to MyFitnessPal. The acquisition-era digital asset became a later data-security exposure.",
+        "why_rag_misses_this": "The acquisition is described in a 2015 quarterly note, while the breach appears in a 2018 quarterly risk factor; the shared MyFitnessPal name is the only bridge across distant filings.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Data Security",
+        "tickers_involved": [
+          "UAA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "UAA_10-Q_2015-05-01",
+            "ticker": "UAA",
+            "year": 2015,
+            "section": "Note 3. Acquisitions",
+            "quote": "On March 17, 2015, the Company acquired 100% of the outstanding equity of MFP, a digital nutrition and connected fitness company, to expand the Under Armour Connected Fitness community.",
+            "interpretation": "Establishes the MyFitnessPal acquisition into Connected Fitness.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 11501,
+            "matched_excerpt": "On March 17, 2015, the Company acquired 100% of the outstanding equity of MyFitnessPal, Inc. (“MFP”), a digital nutrition and connected fitness company. Both companies were acquired to expand the Company’s Connected Fitness community",
+            "context_before": "r all periods presented. On January 5, 2015, the Company acquired 100% of the outstanding equity of Endomondo ApS (“Endomondo”), a Denmark-based digital connected fitness company. ",
+            "context_after": ". The initial purchase price allocation for each acquisition is reflected in the consolidated balance sheet as of March 31, 2015. These purchase price allocations are preliminary, ",
+            "context_snippet": "r all periods presented. On January 5, 2015, the Company acquired 100% of the outstanding equity of Endomondo ApS (“Endomondo”), a Denmark-based digital connected fitness company. On March 17, 2015, the Company acquired 100% of the outstanding equity of MyFitnessPal, Inc. (“MFP”), a digital nutrition and connected fitness company. Both companies were acquired to expand the Company’s Connected Fitness community. The initial purchase price allocation for each acquisition is reflected in the consolidated balance sheet as of March 31, 2015. These purchase price allocations are preliminary, ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691715000022/ua-3312015x10q.htm",
+            "filing_date": "2015-05-01",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          },
+          {
+            "doc_id": "UAA_10-Q_2018-05-10",
+            "ticker": "UAA",
+            "year": 2018,
+            "section": "Part II. Item 1A. Risk Factors",
+            "quote": "During the first quarter of 2018, an unauthorized third party acquired data associated with our Connected Fitness users’ accounts for our MyFitnessPal application and website. Our investigation is ongoing, but indicates that approximately 150 million user accounts were affected by this issue.",
+            "interpretation": "Shows the later large-scale data-security incident involving the acquired platform.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 105664,
+            "matched_excerpt": "During the first quarter of 2018, an unauthorized third party acquired data associated with our Connected Fitness users’ accounts for our MyFitnessPal application and website. Our investigation is ongoing, but indicates that approximately 150 million user accounts were affected by this issue.",
+            "context_before": "ting those risk factors by adding the Risk Factor set forth below. During the first quarter of 2018, we discovered a data security issue related to our Connected Fitness business. ",
+            "context_after": " The investigation indicates that the affected information included usernames, email addresses, and hashed passwords - the majority with the hashing function called bcrypt used to ",
+            "context_snippet": "ting those risk factors by adding the Risk Factor set forth below. During the first quarter of 2018, we discovered a data security issue related to our Connected Fitness business. During the first quarter of 2018, an unauthorized third party acquired data associated with our Connected Fitness users’ accounts for our MyFitnessPal application and website. Our investigation is ongoing, but indicates that approximately 150 million user accounts were affected by this issue. The investigation indicates that the affected information included usernames, email addresses, and hashed passwords - the majority with the hashing function called bcrypt used to ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691718000017/ua-03312018x10q.htm",
+            "filing_date": "2018-05-10",
+            "form": "10-Q",
+            "period_label": "2018 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 410304,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "UAA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F08",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "Tax Act charge moves from provisional to completed accounting",
+        "summary": "The 2017 10-K records a $38.8 million income tax expense from the Tax Act as a provisional estimate. The 2018 10-K then says accounting was complete and resulted in a $1.5 million charge to income tax expense, showing a multi-period measurement slip.",
+        "why_rag_misses_this": "The provisional estimate is in 2017 tax commentary, while the completion and measurement-period adjustments appear in the 2018 annual filing; retrieval would need to compare both tax notes.",
+        "timeline_span": "2017 -> 2018",
+        "topic": "Tax Act",
+        "tickers_involved": [
+          "UAA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "UAA_10-K_2018-02-28",
+            "ticker": "UAA",
+            "year": 2017,
+            "section": "Item 7. MD&A - Provision for income taxes",
+            "quote": "Our provision for income taxes in 2017 included $38.8 million of income tax expense as a result of the Tax Act",
+            "interpretation": "Shows the large provisional 2017 Tax Act charge.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 139014,
+            "matched_excerpt": "Our provision for income taxes in 2017 included $38.8 million of income tax expense as a result of the Tax Act",
+            "context_before": " during the current period. These benefits were offset by the impact of the Tax Act, non-deductible goodwill impairment charges, and the recording of certain valuation allowances. ",
+            "context_after": ", including a $13.9 million charge for our provisional estimate of the transition tax and $24.9 million for the provisional re-measurement of our deferred tax assets for the reduct",
+            "context_snippet": " during the current period. These benefits were offset by the impact of the Tax Act, non-deductible goodwill impairment charges, and the recording of certain valuation allowances. Our provision for income taxes in 2017 included $38.8 million of income tax expense as a result of the Tax Act, including a $13.9 million charge for our provisional estimate of the transition tax and $24.9 million for the provisional re-measurement of our deferred tax assets for the reduct",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691718000009/ua-20171231x10k.htm",
+            "filing_date": "2018-02-28",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "UAA_10-K_2019-02-25",
+            "ticker": "UAA",
+            "year": 2018,
+            "section": "Item 7. MD&A - Results of Operations",
+            "quote": "As of December 31, 2018, we have completed our accounting for the one-time tax effects of the enactment of the Tax Act, which resulted in a $1.5 million charge to income tax expense.",
+            "interpretation": "Shows the later completed accounting and net charge.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 135418,
+            "matched_excerpt": "As of December 31, 2018, we have completed our accounting for the one-time tax effects of the enactment of the Tax Act, which resulted in a $1.5 million charge to income tax expense.",
+            "context_before": "time tax charges due to the US Tax Act. These positive impacts were partially offset by the impact of the decrease in the U.S. federal rate applied to U.S. pre-tax losses in 2018. ",
+            "context_after": " This was comprised of $12.0 million of income tax expense related to the transition tax and $10.5 million of income tax benefit for the re-measurement of deferred tax assets for t",
+            "context_snippet": "time tax charges due to the US Tax Act. These positive impacts were partially offset by the impact of the decrease in the U.S. federal rate applied to U.S. pre-tax losses in 2018. As of December 31, 2018, we have completed our accounting for the one-time tax effects of the enactment of the Tax Act, which resulted in a $1.5 million charge to income tax expense. This was comprised of $12.0 million of income tax expense related to the transition tax and $10.5 million of income tax benefit for the re-measurement of deferred tax assets for t",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691719000011/ua-20181231.htm",
+            "filing_date": "2019-02-25",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 146667,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "UAA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F09",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Repeated immaterial prior-period error revisions",
+        "summary": "The 2015 Q3 10-Q identifies an available-for-sale securities classification error but judges it immaterial. The 2018 Q1 10-Q again identifies an immaterial prior-period error, this time for gross versus net premium-subscription presentation in Connected Fitness, suggesting recurring control/reporting strain.",
+        "why_rag_misses_this": "Each error note is an isolated quarterly footnote; only by scanning multiple 10-Qs does the pattern of immaterial-but-recurring revisions become visible.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Prior-Period Errors",
+        "tickers_involved": [
+          "UAA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "UAA_10-Q_2015-11-04",
+            "ticker": "UAA",
+            "year": 2015,
+            "section": "Note 2. Summary of Significant Accounting Policies",
+            "quote": "The Company identified a prior period error in the classification of available-for-sale securities (“AFS”) for the first and second quarters of 2015. The Company concluded that the error was not material to any of its previously issued financial statements.",
+            "interpretation": "Documents an earlier immaterial classification error.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 12844,
+            "matched_excerpt": "The Company identified a prior period error in the classification of available-for-sale securities (“AFS”) for the first and second quarters of 2015. The Company concluded that the error was not material to any of its previously issued financial statements.",
+            "context_before": "to expand the Under Armour Connected Fitness community. The purchase price allocation for each acquisition is reflected in the consolidated balance sheet as of September 30, 2015. ",
+            "context_after": " The Company has included purchases and sales of AFS for the first six months of 2015 of $41.5 million and $19.4 million, respectively, in its cash flows from investing activities ",
+            "context_snippet": "to expand the Under Armour Connected Fitness community. The purchase price allocation for each acquisition is reflected in the consolidated balance sheet as of September 30, 2015. The Company identified a prior period error in the classification of available-for-sale securities (“AFS”) for the first and second quarters of 2015. The Company concluded that the error was not material to any of its previously issued financial statements. The Company has included purchases and sales of AFS for the first six months of 2015 of $41.5 million and $19.4 million, respectively, in its cash flows from investing activities ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691715000050/ua-9302015x10q.htm",
+            "filing_date": "2015-11-04",
+            "form": "10-Q",
+            "period_label": "2015 Q3"
+          },
+          {
+            "doc_id": "UAA_10-Q_2018-05-10",
+            "ticker": "UAA",
+            "year": 2018,
+            "section": "Note 2. Summary of Significant Accounting Policies",
+            "quote": "The Company identified an immaterial prior period error in the presentation of premium subscriptions in our Connected Fitness reporting segment. Subscription revenue was previously recorded net of any related commission.",
+            "interpretation": "Shows a later immaterial error in the same Connected Fitness area.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 11766,
+            "matched_excerpt": "The Company identified an immaterial prior period error in the presentation of premium subscriptions in our Connected Fitness reporting segment. Subscription revenue was previously recorded net of any related commission.",
+            "context_before": "esults for the three months ended March 31, 2018, are not necessarily indicative of the results to be expected for the year ending December 31, 2018 or any other portions thereof. ",
+            "context_after": " Beginning with the current period, subscription revenue is recorded on a gross basis and the related commission cost is included in selling, general and administrative expense in ",
+            "context_snippet": "esults for the three months ended March 31, 2018, are not necessarily indicative of the results to be expected for the year ending December 31, 2018 or any other portions thereof. The Company identified an immaterial prior period error in the presentation of premium subscriptions in our Connected Fitness reporting segment. Subscription revenue was previously recorded net of any related commission. Beginning with the current period, subscription revenue is recorded on a gross basis and the related commission cost is included in selling, general and administrative expense in ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691718000017/ua-03312018x10q.htm",
+            "filing_date": "2018-05-10",
+            "form": "10-Q",
+            "period_label": "2018 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 346965,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "UAA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F10",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Returns and allowance reserves multiply over four years",
+        "summary": "The 2014 10-K reports $68.9 million of reserves for customer returns, allowances, markdowns and discounts. By 2018, the 10-K reports $301.4 million within customer refund liability, a more than fourfold increase that signals rising channel and returns complexity.",
+        "why_rag_misses_this": "The reserve disclosure moves location and terminology across years, from accounts-receivable offsets to customer refund liability; naive retrieval may not align the 2014 and 2018 passages.",
+        "timeline_span": "2014 -> 2018",
+        "topic": "Returns Reserves",
+        "tickers_involved": [
+          "UAA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "UAA_10-K_2015-02-20",
+            "ticker": "UAA",
+            "year": 2014,
+            "section": "Item 7. MD&A - Critical Accounting Policies - Revenue Recognition",
+            "quote": "As of December 31, 2014 and 2013, there were $68.9 million and $43.8 million, respectively, in reserves for customer returns, allowances, markdowns and discounts.",
+            "interpretation": "Establishes the 2014 reserve base.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 157485,
+            "matched_excerpt": "As of December 31, 2014 and 2013, there were $68.9 million and $43.8 million, respectively, in reserves for customer returns, allowances, markdowns and discounts.",
+            "context_before": "eserves for returns, allowances, markdowns and discounts are recorded as an offset to accounts receivable as settlements are made through offsets to outstanding customer invoices. ",
+            "context_after": " Allowance for Doubtful Accounts We make ongoing estimates relating to the collectability of accounts receivable and maintain an allowance for estimated losses resulting from the i",
+            "context_snippet": "eserves for returns, allowances, markdowns and discounts are recorded as an offset to accounts receivable as settlements are made through offsets to outstanding customer invoices. As of December 31, 2014 and 2013, there were $68.9 million and $43.8 million, respectively, in reserves for customer returns, allowances, markdowns and discounts. Allowance for Doubtful Accounts We make ongoing estimates relating to the collectability of accounts receivable and maintain an allowance for estimated losses resulting from the i",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691715000006/ua-20141231x10k.htm",
+            "filing_date": "2015-02-20",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "UAA_10-K_2019-02-25",
+            "ticker": "UAA",
+            "year": 2018,
+            "section": "Item 7. MD&A - Critical Accounting Policies - Revenue Recognition",
+            "quote": "As of December 31, 2018 there were $301.4 million in reserves for returns, allowances, markdowns and discounts within customer refund liability",
+            "interpretation": "Shows the much larger later reserve presented as a refund liability.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 173304,
+            "matched_excerpt": "As of December 31, 2018 there were $301.4 million in reserves for returns, allowances, markdowns and discounts within customer refund liability",
+            "context_before": "nd liability and the value of inventory associated with reserves for sales returns are included within prepaid expenses and other current assets on the consolidated balance sheet. ",
+            "context_after": " and $113.9 million as the estimated value of inventory associated with the reserves for sales returns within prepaid expenses and other current assets on the consolidated balance ",
+            "context_snippet": "nd liability and the value of inventory associated with reserves for sales returns are included within prepaid expenses and other current assets on the consolidated balance sheet. As of December 31, 2018 there were $301.4 million in reserves for returns, allowances, markdowns and discounts within customer refund liability and $113.9 million as the estimated value of inventory associated with the reserves for sales returns within prepaid expenses and other current assets on the consolidated balance ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691719000011/ua-20181231.htm",
+            "filing_date": "2019-02-25",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 529939,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "UAA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F11",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Channel mix quietly shifts toward direct-to-consumer",
+        "summary": "The 2014 10-K reports wholesale at 67%, direct-to-consumer at 30% and licensing at 3%. The 2018 10-K reports wholesale at 60%, direct-to-consumer at 35%, licensing at 3% and Connected Fitness at 2%, showing a gradual but material distribution mix change.",
+        "why_rag_misses_this": "These percentages appear in separate annual Business sections and are easy to overlook without side-by-side comparison across filings.",
+        "timeline_span": "2014 -> 2018",
+        "topic": "Channel Mix",
+        "tickers_involved": [
+          "UAA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "UAA_10-K_2015-02-20",
+            "ticker": "UAA",
+            "year": 2014,
+            "section": "Item 1. Business - Sales and Distribution",
+            "quote": "In 2014, sales through our wholesale, direct to consumer and licensing channels represented 67%, 30% and 3% of net revenues, respectively.",
+            "interpretation": "Shows the 2014 wholesale-heavy channel mix.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 17365,
+            "matched_excerpt": "In 2014, sales through our wholesale, direct to consumer and licensing channels represented 67%, 30% and 3% of net revenues, respectively.",
+            "context_before": "ity of our brand in our other distribution channels. Through our brand house stores, consumers experience our brand first-hand and have broader access to our performance products. ",
+            "context_after": " We believe the trend toward performance products is global and plan to continue to introduce our products and simple merchandising story to athletes throughout the world. We are i",
+            "context_snippet": "ity of our brand in our other distribution channels. Through our brand house stores, consumers experience our brand first-hand and have broader access to our performance products. In 2014, sales through our wholesale, direct to consumer and licensing channels represented 67%, 30% and 3% of net revenues, respectively. We believe the trend toward performance products is global and plan to continue to introduce our products and simple merchandising story to athletes throughout the world. We are i",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691715000006/ua-20141231x10k.htm",
+            "filing_date": "2015-02-20",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "UAA_10-K_2019-02-25",
+            "ticker": "UAA",
+            "year": 2018,
+            "section": "Item 1. Business - Sales and Distribution",
+            "quote": "In 2018, sales through our wholesale, direct to consumer, licensing and Connected Fitness channels represented 60%, 35%, 3% and 2% of net revenues, respectively.",
+            "interpretation": "Shows the later shift toward DTC and a new Connected Fitness channel.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 16296,
+            "matched_excerpt": "In 2018, sales through our wholesale, direct to consumer, licensing and Connected Fitness channels represented 60%, 35%, 3% and 2% of net revenues, respectively.",
+            "context_before": "other distribution channels. Through our brand house stores, consumers experience the premium full expression of our brand while having broader access to our performance products. ",
+            "context_after": " We believe the trend toward performance products is global and plan to continue to introduce our products and simple merchandising story to athletes throughout the world. We are i",
+            "context_snippet": "other distribution channels. Through our brand house stores, consumers experience the premium full expression of our brand while having broader access to our performance products. In 2018, sales through our wholesale, direct to consumer, licensing and Connected Fitness channels represented 60%, 35%, 3% and 2% of net revenues, respectively. We believe the trend toward performance products is global and plan to continue to introduce our products and simple merchandising story to athletes throughout the world. We are i",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691719000011/ua-20181231.htm",
+            "filing_date": "2019-02-25",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 526361,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "UAA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F12",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Class C structure may prolong founder voting control",
+        "summary": "The 2014 10-K states that Mr. Plank has majority voting control through Class B stock. The 2016 10-K later warns that using Class C shares for equity incentives and acquisition consideration could prolong the duration of his voting control, even though Class C is non-voting.",
+        "why_rag_misses_this": "The founder-control risk is stated simply in 2014, while the Class C prolongation caveat appears two years later in a different governance risk factor; retrieval must connect them.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Voting Control",
+        "tickers_involved": [
+          "UAA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "UAA_10-K_2015-02-20",
+            "ticker": "UAA",
+            "year": 2014,
+            "section": "Item 1A. Risk Factors",
+            "quote": "Mr. Plank has the majority voting control and is able to direct the election of all of the members of our Board of Directors and other matters we submit to a vote of our stockholders.",
+            "interpretation": "Establishes the founder's majority voting control.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 82498,
+            "matched_excerpt": "Mr. Plank has the majority voting control and is able to direct the election of all of the members of our Board of Directors and other matters we submit to a vote of our stockholders.",
+            "context_before": " Stock, or Class B Stock, has 10 votes per share. Our Chairman and Chief Executive Officer, Kevin A. Plank, beneficially owns all outstanding shares of Class B Stock. As a result, ",
+            "context_after": " This concentration of voting control may have various effects including, but not limited to, delaying or preventing a change of control. The Class B Stock automatically converts t",
+            "context_snippet": " Stock, or Class B Stock, has 10 votes per share. Our Chairman and Chief Executive Officer, Kevin A. Plank, beneficially owns all outstanding shares of Class B Stock. As a result, Mr. Plank has the majority voting control and is able to direct the election of all of the members of our Board of Directors and other matters we submit to a vote of our stockholders. This concentration of voting control may have various effects including, but not limited to, delaying or preventing a change of control. The Class B Stock automatically converts t",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691715000006/ua-20141231x10k.htm",
+            "filing_date": "2015-02-20",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "UAA_10-K_2017-02-23",
+            "ticker": "UAA",
+            "year": 2016,
+            "section": "Item 1A. Risk Factors",
+            "quote": "In addition, we utilize shares of our Class C common stock to fund employee equity incentive programs and may do so in connection with future stock-based acquisition transactions, which could prolong the duration of Mr. Plank’s voting control.",
+            "interpretation": "Shows how the non-voting class can indirectly extend voting control.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 94938,
+            "matched_excerpt": "In addition, we utilize shares of our Class C common stock to fund employee equity incentive programs and may do so in connection with future stock-based acquisition transactions, which could prolong the duration of Mr. Plank’s voting control.",
+            "context_before": "ous effects including, but not limited to, delaying or preventing a change of control or allowing us to take action that the majority of our shareholders do not otherwise support. ",
+            "context_after": " ITEM 1B. UNRESOLVED STAFF COMMENTS Not applicable. 19 ITEM 2. PROPERTIES The following includes a summary of the principal properties that we own or lease as of December 31, 2016.",
+            "context_snippet": "ous effects including, but not limited to, delaying or preventing a change of control or allowing us to take action that the majority of our shareholders do not otherwise support. In addition, we utilize shares of our Class C common stock to fund employee equity incentive programs and may do so in connection with future stock-based acquisition transactions, which could prolong the duration of Mr. Plank’s voting control. ITEM 1B. UNRESOLVED STAFF COMMENTS Not applicable. 19 ITEM 2. PROPERTIES The following includes a summary of the principal properties that we own or lease as of December 31, 2016.",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1336917/000133691717000017/ua-20161231x10k.htm",
+            "filing_date": "2017-02-23",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 252327,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "UAA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "Connected Fitness Economics",
+        "trajectory": "Connected Fitness moved from an acquisition-led community strategy to a goodwill-impaired, restructuring-constrained segment that still generated modest revenue growth.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "UAA_10-Q_2015-05-01",
+            "stance": "MFP and Endomondo expand Connected Fitness community"
+          },
+          {
+            "year": 2017,
+            "doc_id": "UAA_10-Q_2017-11-09",
+            "stance": "All Connected Fitness goodwill fully impaired"
+          },
+          {
+            "year": 2018,
+            "doc_id": "UAA_10-K_2019-02-25",
+            "stance": "Segment revenue grows but remains small"
+          }
+        ]
+      },
+      {
+        "theme": "Debt and Liquidity Leverage",
+        "trajectory": "The balance-sheet story shifts from a larger 2014 revolver to 2016 senior notes and then to 2019 prepayment of the term loan as liquidity improved.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "UAA_10-K_2015-02-20",
+            "stance": "New $650 million credit facility replaces prior revolver"
+          },
+          {
+            "year": 2016,
+            "doc_id": "UAA_10-Q_2016-08-03",
+            "stance": "Issues $600 million 3.250% senior notes due 2026"
+          },
+          {
+            "year": 2019,
+            "doc_id": "UAA_10-Q_2019-05-09",
+            "stance": "Prepaid $136.3 million term loan without penalty"
+          }
+        ]
+      },
+      {
+        "theme": "North America and Channel Mix",
+        "trajectory": "North America's share fell as international and direct-to-consumer grew, moving the company from a wholesale-dominated model toward a more balanced but still challenged channel mix.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "UAA_10-K_2015-02-20",
+            "stance": "Wholesale remains 67% while DTC reaches 30%"
+          },
+          {
+            "year": 2016,
+            "doc_id": "UAA_10-K_2017-02-23",
+            "stance": "North America peaks at 83% of revenue"
+          },
+          {
+            "year": 2018,
+            "doc_id": "UAA_10-K_2019-02-25",
+            "stance": "North America falls to 72%, DTC rises"
+          }
+        ]
+      },
+      {
+        "theme": "Governance and Class C",
+        "trajectory": "Governance evolves from straightforward founder control to a non-voting Class C structure that was litigated, settled with a $59 million dividend, and later described as potentially prolonging Mr. Plank's control.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "UAA_10-K_2015-02-20",
+            "stance": "Plank holds majority voting control via Class B"
+          },
+          {
+            "year": 2015,
+            "doc_id": "UAA_10-Q_2015-08-04",
+            "stance": "Board authorizes non-voting Class C stock"
+          },
+          {
+            "year": 2016,
+            "doc_id": "UAA_10-Q_2016-08-03",
+            "stance": "Class C lawsuits challenge fiduciary approval"
+          },
+          {
+            "year": 2017,
+            "doc_id": "UAA_10-K_2018-02-28",
+            "stance": "Settlement adds $59 million Class C dividend"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 24,
+      "verified_quotes": 24,
+      "exact_or_normalized_quotes": 22,
+      "exact_or_normalized_rate_pct": 91.7,
+      "verification_rate_pct": 100.0
+    }
+  }
+}

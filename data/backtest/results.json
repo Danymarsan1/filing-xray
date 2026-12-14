@@ -1,0 +1,136 @@
+{
+  "scoring_version": 1,
+  "case_hits": 2,
+  "cases_run": 4,
+  "control_hits": 0,
+  "controls_run": 4,
+  "runs": [
+    {
+      "run_id": "NVDA_CRYPTO__NVDA",
+      "case_id": "NVDA_CRYPTO",
+      "is_control": false,
+      "ticker": "NVDA",
+      "num_filings": 10,
+      "latest_filing": "2018-08-16",
+      "prompt_tokens": 412221,
+      "findings": 12,
+      "fully_verified_findings": 12,
+      "hit": true,
+      "matches": [
+        {
+          "finding_id": "F01",
+          "title": "Crypto mining flips from OEM growth driver to collapse in two quarters",
+          "window_filings": [
+            "NVDA_10-K_2018-02-28"
+          ]
+        },
+        {
+          "finding_id": "F12",
+          "title": "Inventory purchase obligations up 44% while crypto demand went negligible",
+          "window_filings": [
+            "NVDA_10-K_2018-02-28"
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "NVDA_CRYPTO__CONTROL_AMD",
+      "case_id": "NVDA_CRYPTO",
+      "is_control": true,
+      "ticker": "AMD",
+      "num_filings": 10,
+      "latest_filing": "2018-10-31",
+      "prompt_tokens": 670740,
+      "findings": 12,
+      "fully_verified_findings": 12,
+      "hit": false,
+      "matches": []
+    },
+    {
+      "run_id": "META_DATA_MISUSE__META",
+      "case_id": "META_DATA_MISUSE",
+      "is_control": false,
+      "ticker": "META",
+      "num_filings": 10,
+      "latest_filing": "2018-02-01",
+      "prompt_tokens": 502184,
+      "findings": 11,
+      "fully_verified_findings": 11,
+      "hit": false,
+      "matches": []
+    },
+    {
+      "run_id": "META_DATA_MISUSE__CONTROL_GOOGL",
+      "case_id": "META_DATA_MISUSE",
+      "is_control": true,
+      "ticker": "GOOGL",
+      "num_filings": 9,
+      "latest_filing": "2018-02-06",
+      "prompt_tokens": 419713,
+      "findings": 12,
+      "fully_verified_findings": 12,
+      "hit": false,
+      "matches": []
+    },
+    {
+      "run_id": "UAA_PULL_FORWARD__UAA",
+      "case_id": "UAA_PULL_FORWARD",
+      "is_control": false,
+      "ticker": "UAA",
+      "num_filings": 19,
+      "latest_filing": "2019-08-01",
+      "prompt_tokens": 673276,
+      "findings": 12,
+      "fully_verified_findings": 12,
+      "hit": false,
+      "matches": []
+    },
+    {
+      "run_id": "UAA_PULL_FORWARD__CONTROL_NKE",
+      "case_id": "UAA_PULL_FORWARD",
+      "is_control": true,
+      "ticker": "NKE",
+      "num_filings": 19,
+      "latest_filing": "2019-10-04",
+      "prompt_tokens": 868846,
+      "findings": 12,
+      "fully_verified_findings": 12,
+      "hit": false,
+      "matches": []
+    },
+    {
+      "run_id": "GE_POWER_INSURANCE__GE",
+      "case_id": "GE_POWER_INSURANCE",
+      "is_control": false,
+      "ticker": "GE",
+      "num_filings": 9,
+      "latest_filing": "2017-07-28",
+      "prompt_tokens": 884660,
+      "findings": 11,
+      "fully_verified_findings": 11,
+      "hit": true,
+      "matches": [
+        {
+          "finding_id": "F03",
+          "title": "Appliances sale slipped from Electrolux to Haier",
+          "window_filings": [
+            "GE_10-K_2017-02-24"
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "GE_POWER_INSURANCE__CONTROL_HON",
+      "case_id": "GE_POWER_INSURANCE",
+      "is_control": true,
+      "ticker": "HON",
+      "num_filings": 9,
+      "latest_filing": "2017-07-21",
+      "prompt_tokens": 301464,
+      "findings": 11,
+      "fully_verified_findings": 11,
+      "hit": false,
+      "matches": []
+    }
+  ]
+}

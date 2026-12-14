@@ -1,0 +1,35 @@
+{
+  "_about": "Manual adjudication written AFTER scoring, kept separate from the pre-registered automatic score (results.json), which is not changed. A finding counts as on-topic only if it identifies the issue the SEC later sanctioned, not an adjacent theme.",
+  "adjudicated_case_hits": 1,
+  "adjudicated_control_hits": 0,
+  "runs": {
+    "NVDA_CRYPTO__NVDA": {
+      "rule_hit": true,
+      "on_topic": true,
+      "findings": ["F01", "F12"],
+      "note": "F01 tracks crypto from the FY2018 10-K's '>90% OEM growth' attribution to $289M of OEM crypto sales (Q1 FY2019) and a ~60% OEM decline with crypto revenue 'negligible going forward' (Q2 FY2019). F12 pairs that with inventory purchase obligations rising from $1.33B to $1.91B over the same two quarters, three months before the Nov 15, 2018 excess-channel-inventory disclosure. The SEC order itself concerns undisclosed crypto impact on Gaming in FY2018 10-Qs; the finding surfaces the crypto-demand disclosure area and its reversal, not the Gaming-segment omission."
+    },
+    "GE_POWER_INSURANCE__GE": {
+      "rule_hit": true,
+      "on_topic": false,
+      "findings": ["F03"],
+      "note": "False positive of the pre-registered regex: 'sale of receivables' matched in the Appliances sale to Haier. No finding addresses Power cost-estimate reductions or long-term-care insurance reserves."
+    },
+    "META_DATA_MISUSE__META": {
+      "rule_hit": false,
+      "on_topic": false,
+      "findings": [],
+      "note": "Closest finding F11 (FTC consent decree to WhatsApp data-sharing inquiries) is a generic privacy theme; nothing addresses third-party developer misuse. Expected: the sanctioned fact (Facebook's 2015 knowledge of the misuse) was by definition absent from the filings."
+    },
+    "UAA_PULL_FORWARD__UAA": {
+      "rule_hit": false,
+      "on_topic": false,
+      "findings": [],
+      "note": "Closest finding F01 records the 2017 North America wholesale decline, a later effect, but no finding identifies order pull-forwards. Expected: the pull-forwards were not disclosed, so no filing text describes them."
+    },
+    "NVDA_CRYPTO__CONTROL_AMD": {"rule_hit": false, "on_topic": false, "findings": [], "note": ""},
+    "META_DATA_MISUSE__CONTROL_GOOGL": {"rule_hit": false, "on_topic": false, "findings": [], "note": ""},
+    "UAA_PULL_FORWARD__CONTROL_NKE": {"rule_hit": false, "on_topic": false, "findings": [], "note": ""},
+    "GE_POWER_INSURANCE__CONTROL_HON": {"rule_hit": false, "on_topic": false, "findings": [], "note": ""}
+  }
+}

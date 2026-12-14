@@ -1,0 +1,1024 @@
+{
+  "run_id": "GE_POWER_INSURANCE__CONTROL_HON",
+  "case_id": "GE_POWER_INSURANCE",
+  "is_control": true,
+  "ticker": "HON",
+  "company_name": "HONEYWELL INTERNATIONAL INC",
+  "cik": "0000773840",
+  "is_sector_audit": false,
+  "filed_before": "2017-10-20",
+  "generated_at": "2026-12-14T13:10:28.400913+00:00",
+  "filings": [
+    {
+      "doc_id": "HON_10-K_2015-02-13",
+      "ticker": "HON",
+      "company_name": "HONEYWELL INTERNATIONAL INC",
+      "form": "10-K",
+      "year": 2014,
+      "filing_date": "2015-02-13",
+      "report_date": "2014-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041315000621/c79276_10k.htm",
+      "chars": 259881,
+      "est_tokens": 55059
+    },
+    {
+      "doc_id": "HON_10-Q_2015-10-16",
+      "ticker": "HON",
+      "company_name": "HONEYWELL INTERNATIONAL INC",
+      "form": "10-Q",
+      "year": 2015,
+      "filing_date": "2015-10-16",
+      "report_date": "2015-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041315004011/c82747_10q.htm",
+      "chars": 80486,
+      "est_tokens": 17052
+    },
+    {
+      "doc_id": "HON_10-K_2016-02-12",
+      "ticker": "HON",
+      "company_name": "HONEYWELL INTERNATIONAL INC",
+      "form": "10-K",
+      "year": 2015,
+      "filing_date": "2016-02-12",
+      "report_date": "2015-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041316005457/c83288_10k.htm",
+      "chars": 258691,
+      "est_tokens": 54807
+    },
+    {
+      "doc_id": "HON_10-Q_2016-04-22",
+      "ticker": "HON",
+      "company_name": "HONEYWELL INTERNATIONAL INC",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-04-22",
+      "report_date": "2016-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041316006542/c84644_10q.htm",
+      "chars": 73490,
+      "est_tokens": 15569
+    },
+    {
+      "doc_id": "HON_10-Q_2016-07-22",
+      "ticker": "HON",
+      "company_name": "HONEYWELL INTERNATIONAL INC",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-07-22",
+      "report_date": "2016-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041316007670/c85530_10q.htm",
+      "chars": 95171,
+      "est_tokens": 20163
+    },
+    {
+      "doc_id": "HON_10-Q_2016-10-21",
+      "ticker": "HON",
+      "company_name": "HONEYWELL INTERNATIONAL INC",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-10-21",
+      "report_date": "2016-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041316008530/c86383_10q.htm",
+      "chars": 100417,
+      "est_tokens": 21274
+    },
+    {
+      "doc_id": "HON_10-K_2017-02-10",
+      "ticker": "HON",
+      "company_name": "HONEYWELL INTERNATIONAL INC",
+      "form": "10-K",
+      "year": 2016,
+      "filing_date": "2017-02-10",
+      "report_date": "2016-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041317000391/c86783_10k.htm",
+      "chars": 287679,
+      "est_tokens": 60948
+    },
+    {
+      "doc_id": "HON_10-Q_2017-04-21",
+      "ticker": "HON",
+      "company_name": "HONEYWELL INTERNATIONAL INC",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-04-21",
+      "report_date": "2017-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041317001646/c88130_10q.htm",
+      "chars": 77317,
+      "est_tokens": 16380
+    },
+    {
+      "doc_id": "HON_10-Q_2017-07-21",
+      "ticker": "HON",
+      "company_name": "HONEYWELL INTERNATIONAL INC",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-07-21",
+      "report_date": "2017-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041317002534/c88930_10q.htm",
+      "chars": 89345,
+      "est_tokens": 18929
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 301464,
+    "cached_tokens": 0,
+    "completion_tokens": 21947,
+    "reasoning_tokens": 15770,
+    "total_tokens": 323411,
+    "latency_seconds": 205.17,
+    "estimated_cost_usd": 0.0411,
+    "cached_followup_cost_usd": 0.0035,
+    "sonnet_equiv_cost_usd": 0.9
+  },
+  "report": {
+    "executive_summary": "Honeywell's multi-year filings show a company repeatedly reshaping its portfolio while carrying legacy asbestos and pension exposures that persist long after divestitures. Debt-funded acquisitions and buybacks reversed its net cash position, and segment reporting was recast from three segments to four. Disclosure tone also shifted materially on cybersecurity, oil-price exposure, Iran activity and asbestos trust disputes. Across the corpus, the most forensic signal is not any single filing but the gap between initial estimates and later actual experience.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "NARCO asbestos estimate frozen at minimum for years",
+        "summary": "Since 2014 Honeywell has recorded only the low end of a $743 million to $961 million range for future NARCO asbestos claims. By 2017 the NARCO Trust was operating under a standstill and Honeywell had still made no annual contribution payments. The unchanged $743 million estimate masks the absence of actual trust experience and the unresolved dispute over claim processing.",
+        "why_rag_misses_this": "The range and the later trust dispute sit in different filings, different years and different note sections. Top-K retrieval would surface one asbestos paragraph without connecting the persistent minimum estimate to the standstill.",
+        "timeline_span": "2014 -> 2017",
+        "topic": "Asbestos Legacy",
+        "tickers_involved": [
+          "HON"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HON_10-K_2015-02-13",
+            "ticker": "HON",
+            "year": 2014,
+            "section": "Note 19. Commitments and Contingencies",
+            "quote": "This projection resulted in a range of estimated liability of $743 million to $961 million. We believe that no amount within this range is a better estimate than any other amount and accordingly, we have recorded the minimum amount in the range.",
+            "interpretation": "Honeywell anchored its NARCO future-claim liability to the lowest point of a wide estimate range.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 183989,
+            "matched_excerpt": "This projection resulted in a range of estimated liability of $743 million to $961 million. We believe that no amount within this range is a better estimate than any other amount and accordingly, we have recorded the minimum amount in the range.",
+            "context_before": "nt values contained in the Trust Distribution Procedures, estimated approval rates of claims submitted to the NARCO Trust and epidemiological studies estimating disease instances. ",
+            "context_after": " In light of the uncertainties inherent in making long-term 62 HONEYWELL INTERNATIONAL INC. NOTES TO FINANCIAL STATEMENTS(Continued) (Dollars in millions, except per share amounts",
+            "context_snippet": "nt values contained in the Trust Distribution Procedures, estimated approval rates of claims submitted to the NARCO Trust and epidemiological studies estimating disease instances. This projection resulted in a range of estimated liability of $743 million to $961 million. We believe that no amount within this range is a better estimate than any other amount and accordingly, we have recorded the minimum amount in the range. In light of the uncertainties inherent in making long-term 62 HONEYWELL INTERNATIONAL INC. NOTES TO FINANCIAL STATEMENTS(Continued) (Dollars in millions, except per share amounts",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041315000621/c79276_10k.htm",
+            "filing_date": "2015-02-13",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "HON_10-Q_2017-04-21",
+            "ticker": "HON",
+            "year": 2017,
+            "section": "Note 12. Commitments and Contingencies",
+            "quote": "The parties agreed to dismiss the proceeding without prejudice pursuant to an 18 month Standstill Agreement that expires in October 2017. Claims processing will continue during this period subject to a defined dispute resolution process.",
+            "interpretation": "Three years later the trust was still disputed and operating under a standstill, leaving the $743 million estimate untested.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 38600,
+            "matched_excerpt": "The parties agreed to dismiss the proceeding without prejudice pursuant to an 18 month Standstill Agreement that expires in October 2017. Claims processing will continue during this period subject to a defined dispute resolution process.",
+            "context_before": "utilized. In 2015, Honeywell filed suit against the NARCO Trust in Bankruptcy Court alleging breach of certain provisions of the Trust Agreement and Trust Distribution Procedures. ",
+            "context_after": " As of March 31, 2017, Honeywell has not made any payments to the NARCO Trust for Annual Contribution Claims. Honeywell is also responsible for payments due to claimants pursuant t",
+            "context_snippet": "utilized. In 2015, Honeywell filed suit against the NARCO Trust in Bankruptcy Court alleging breach of certain provisions of the Trust Agreement and Trust Distribution Procedures. The parties agreed to dismiss the proceeding without prejudice pursuant to an 18 month Standstill Agreement that expires in October 2017. Claims processing will continue during this period subject to a defined dispute resolution process. As of March 31, 2017, Honeywell has not made any payments to the NARCO Trust for Annual Contribution Claims. Honeywell is also responsible for payments due to claimants pursuant t",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041317001646/c88130_10q.htm",
+            "filing_date": "2017-04-21",
+            "form": "10-Q",
+            "period_label": "2017 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 214633,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "HON"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F02",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Pension MTM swing: $1.5 billion warning versus $273 million charge",
+        "summary": "In the third quarter of 2016 Honeywell flagged a potential $1.5 billion pension mark-to-market adjustment for the fourth quarter. The full-year 2016 MTM charge was $273 million, but the accounting method remains highly volatile and difficult to forecast. The gap between warning and outcome shows how much of the pension risk is timing-dependent.",
+        "why_rag_misses_this": "The $1.5 billion potential adjustment appears in a 10-Q MD&A while the actual annual MTM charge appears much later in the 10-K critical accounting policy. A RAG system would not naturally reconcile those distant sections.",
+        "timeline_span": "2016 Q3 -> 2016 FY",
+        "topic": "Pension Volatility",
+        "tickers_involved": [
+          "HON"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HON_10-Q_2016-10-21",
+            "ticker": "HON",
+            "year": 2016,
+            "section": "Item 2. MD&A - Liquidity and Capital Resources",
+            "quote": "Based on discount rates and actual asset returns as of September 30, 2016 there is a potential MTM adjustment of approximately $1.5 billion in the fourth quarter of 2016 for our significant pension plans.",
+            "interpretation": "Management itself quantified a very large potential pension charge before year-end.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 90329,
+            "matched_excerpt": "Based on discount rates and actual asset returns as of September 30, 2016 there is a potential MTM adjustment of approximately $1.5 billion in the fourth quarter of 2016 for our significant pension plans.",
+            "context_before": "changes in the discount rate used to value pension obligations each year as of December 31 (measurement date) and the difference between expected and actual return on plan assets. ",
+            "context_after": " The potential MTM adjustment consists of $0.8 billion from U.S. pension plans and $0.7 billion from non-U.S. pension plans. However, as the amount of any actual MTM adjustment is ",
+            "context_snippet": "changes in the discount rate used to value pension obligations each year as of December 31 (measurement date) and the difference between expected and actual return on plan assets. Based on discount rates and actual asset returns as of September 30, 2016 there is a potential MTM adjustment of approximately $1.5 billion in the fourth quarter of 2016 for our significant pension plans. The potential MTM adjustment consists of $0.8 billion from U.S. pension plans and $0.7 billion from non-U.S. pension plans. However, as the amount of any actual MTM adjustment is ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041316008530/c86383_10q.htm",
+            "filing_date": "2016-10-21",
+            "form": "10-Q",
+            "period_label": "2016 Q3"
+          },
+          {
+            "doc_id": "HON_10-K_2017-02-10",
+            "ticker": "HON",
+            "year": 2016,
+            "section": "Item 7. MD&A - Critical Accounting Policies",
+            "quote": "The mark-to-market accounting method results in the potential for volatile and difficult to forecast MTM Adjustments. MTM charges were $273 million, $67 million and $249 million in 2016, 2015 and 2014.",
+            "interpretation": "The actual 2016 charge was far below the earlier potential, but the disclosed volatility remained structural.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 105062,
+            "matched_excerpt": "The mark-to-market accounting method results in the potential for volatile and difficult to forecast MTM Adjustments. MTM charges were $273 million, $67 million and $249 million in 2016, 2015 and 2014.",
+            "context_before": "sses are changes in the discount rate used to value pension obligations as of the measurement date each year and the difference between expected and actual returns on plan assets. ",
+            "context_after": " We determine the expected long-term rate of return on plan assets utilizing historical plan asset returns over varying long-term periods combined with our expectations of future m",
+            "context_snippet": "sses are changes in the discount rate used to value pension obligations as of the measurement date each year and the difference between expected and actual returns on plan assets. The mark-to-market accounting method results in the potential for volatile and difficult to forecast MTM Adjustments. MTM charges were $273 million, $67 million and $249 million in 2016, 2015 and 2014. We determine the expected long-term rate of return on plan assets utilizing historical plan asset returns over varying long-term periods combined with our expectations of future m",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041317000391/c86783_10k.htm",
+            "filing_date": "2017-02-10",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 24476,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "HON"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F03",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "Revenue standard adoption slipped two years",
+        "summary": "Honeywell initially said the new revenue recognition standard was effective for periods beginning after December 15, 2016 and that early adoption was not permitted. A 2015 10-Q then disclosed a one-year deferral to 2017 with early adoption allowed. Later filings continue to describe evaluation and transition-method decisions, pushing practical adoption toward 2018.",
+        "why_rag_misses_this": "The original effective date is buried in a 2014 10-K note, while the deferral appears in a 2015 10-Q and later status updates appear in subsequent filings. Retrieval by topic would return boilerplate without tracking the date changes.",
+        "timeline_span": "2014 -> 2015",
+        "topic": "Revenue Recognition",
+        "tickers_involved": [
+          "HON"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HON_10-K_2015-02-13",
+            "ticker": "HON",
+            "year": 2014,
+            "section": "Note 1. Summary of Significant Accounting Policies",
+            "quote": "The guidance is effective for the interim and annual periods beginning on or after December 15, 2016 (early adoption is not permitted).",
+            "interpretation": "The initial timeline gave Honeywell until 2016 with no early-adoption option.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 127722,
+            "matched_excerpt": "The guidance is effective for the interim and annual periods beginning on or after December 15, 2016 (early adoption is not permitted).",
+            "context_before": ". The guidance also requires enhanced disclosures regarding the nature, amount, timing and uncertainty of revenue and cash flows arising from an entitys contracts with customers. ",
+            "context_after": " The guidance permits the use of either a retrospective or cumulative effect transition method. We have not yet selected a transition method and are currently evaluating the impact",
+            "context_snippet": ". The guidance also requires enhanced disclosures regarding the nature, amount, timing and uncertainty of revenue and cash flows arising from an entitys contracts with customers. The guidance is effective for the interim and annual periods beginning on or after December 15, 2016 (early adoption is not permitted). The guidance permits the use of either a retrospective or cumulative effect transition method. We have not yet selected a transition method and are currently evaluating the impact",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041315000621/c79276_10k.htm",
+            "filing_date": "2015-02-13",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "HON_10-Q_2015-10-16",
+            "ticker": "HON",
+            "year": 2015,
+            "section": "Note 2. Recent Accounting Pronouncements",
+            "quote": "The effective date was deferred for one year to the interim and annual periods beginning on or after December 15, 2017. Early adoption is permitted as of the original effective date – interim and annual periods beginning on or after December 15, 2016.",
+            "interpretation": "One year later the mandatory date had slipped to 2017 and early adoption had become permitted.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 14570,
+            "matched_excerpt": "The effective date was deferred for one year to the interim and annual periods beginning on or after December 15, 2017. Early adoption is permitted as of the original effective date – interim and annual periods beginning on or after December 15, 2016.",
+            "context_before": ". The guidance also requires enhanced disclosures regarding the nature, amount, timing and uncertainty of revenue and cash flows arising from an entity’s contracts with customers. ",
+            "context_after": " The guidance permits the use of either a retrospective or cumulative effect transition method. We have not yet selected a transition method and are currently evaluating the impact",
+            "context_snippet": ". The guidance also requires enhanced disclosures regarding the nature, amount, timing and uncertainty of revenue and cash flows arising from an entity’s contracts with customers. The effective date was deferred for one year to the interim and annual periods beginning on or after December 15, 2017. Early adoption is permitted as of the original effective date – interim and annual periods beginning on or after December 15, 2016. The guidance permits the use of either a retrospective or cumulative effect transition method. We have not yet selected a transition method and are currently evaluating the impact",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041315004011/c82747_10q.htm",
+            "filing_date": "2015-10-16",
+            "form": "10-Q",
+            "period_label": "2015 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 31166,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "HON"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F04",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Cybersecurity risk expands from incidents to customer mandates",
+        "summary": "The 2014 risk factor was largely incident-focused and said no cyber event had been material. By 2016 Honeywell added that customers, including the U.S. government, were imposing cyber standards on its products and that noncompliance could add costs. The disclosure moved from a general threat narrative to a contractual and regulatory compliance exposure.",
+        "why_rag_misses_this": "The relevant sentences sit in annually rewritten Item 1A risk factors that share many boilerplate phrases. A semantic search would return similar cyber paragraphs without highlighting the added customer-mandate and cost language.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Cybersecurity",
+        "tickers_involved": [
+          "HON"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HON_10-K_2015-02-13",
+            "ticker": "HON",
+            "year": 2014,
+            "section": "Item 1A. Risk Factors",
+            "quote": "While we have experienced, and expect to continue to experience, these types of threats and incidents, none of them to date have been material to the Company.",
+            "interpretation": "The 2014 framing emphasized past incidents and their immateriality.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 36302,
+            "matched_excerpt": "While we have experienced, and expect to continue to experience, these types of threats and incidents, none of them to date have been material to the Company.",
+            "context_before": "systems to sophisticated and targeted measures known as advanced persistent threats, directed at the Company, its products, its customers and/or its third party service providers. ",
+            "context_after": " We seek to deploy comprehensive measures to prevent, detect, address and mitigate these threats (including access controls, data encryption, vulnerability assessments, product sof",
+            "context_snippet": "systems to sophisticated and targeted measures known as advanced persistent threats, directed at the Company, its products, its customers and/or its third party service providers. While we have experienced, and expect to continue to experience, these types of threats and incidents, none of them to date have been material to the Company. We seek to deploy comprehensive measures to prevent, detect, address and mitigate these threats (including access controls, data encryption, vulnerability assessments, product sof",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041315000621/c79276_10k.htm",
+            "filing_date": "2015-02-13",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "HON_10-K_2017-02-10",
+            "ticker": "HON",
+            "year": 2016,
+            "section": "Item 1A. Risk Factors",
+            "quote": "Our customers, including the U.S. government, are increasingly requiring cybersecurity protections and mandating cybersecurity standards in our products, and we may incur additional costs to comply with such demands.",
+            "interpretation": "Two years later the risk included customer-imposed standards and additional compliance costs, not just incident exposure.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 39197,
+            "matched_excerpt": "Our customers, including the U.S. government, are increasingly requiring cybersecurity protections and mandating cybersecurity standards in our products, and we may incur additional costs to comply with such demands.",
+            "context_before": "nd targeted measures known as advanced persistent threats, directed at the Company, its products, its customers and/or its third party service providers including cloud providers. ",
+            "context_after": " While we have experienced, and expect to continue to experience, these types of threats and incidents, none of them to date have been material to the Company. We seek to deploy co",
+            "context_snippet": "nd targeted measures known as advanced persistent threats, directed at the Company, its products, its customers and/or its third party service providers including cloud providers. Our customers, including the U.S. government, are increasingly requiring cybersecurity protections and mandating cybersecurity standards in our products, and we may incur additional costs to comply with such demands. While we have experienced, and expect to continue to experience, these types of threats and incidents, none of them to date have been material to the Company. We seek to deploy co",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041317000391/c86783_10k.htm",
+            "filing_date": "2017-02-10",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 185020,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "HON"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F05",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Oil-price exposure moves from pricing to customer capex",
+        "summary": "The 2014 filing described oil exposure mainly through raw-material-linked chemical pricing. The 2015 filing explicitly added that oil and gas price volatility would affect customers' operating levels, capital spending and demand. That is a broader earnings channel than simple pass-through pricing.",
+        "why_rag_misses_this": "Both passages mention oil and appear in similar risk-factor language. Chunk retrieval would not distinguish a pricing pass-through risk from a customer-capital-spending risk.",
+        "timeline_span": "2014 -> 2015",
+        "topic": "Oil and Gas Cycle",
+        "tickers_involved": [
+          "HON"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HON_10-K_2015-02-13",
+            "ticker": "HON",
+            "year": 2014,
+            "section": "Item 1A. Risk Factors",
+            "quote": "Pricing of certain chemical products are driven by raw materials that are correlated to the price of oil, hence revenue could be significantly impacted by volatility in the price of oil.",
+            "interpretation": "In 2014 the oil link was framed primarily as a chemical-product pricing issue.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 24716,
+            "matched_excerpt": "Pricing of certain chemical products are driven by\n6\nraw materials that are correlated to the price of oil, hence revenue could be significantly impacted by volatility in the price of oil.",
+            "context_before": " capital for refinery construction and expansion, raw material demand and supply volatility, and our ability to maximize our facilities production capacity and minimize downtime. ",
+            "context_after": " An increasing percentage of our sales and operations is in non-U.S. jurisdictions and is subject to the economic, political, regulatory, foreign exchange and other risks of intern",
+            "context_snippet": " capital for refinery construction and expansion, raw material demand and supply volatility, and our ability to maximize our facilities production capacity and minimize downtime. Pricing of certain chemical products are driven by 6 raw materials that are correlated to the price of oil, hence revenue could be significantly impacted by volatility in the price of oil. An increasing percentage of our sales and operations is in non-U.S. jurisdictions and is subject to the economic, political, regulatory, foreign exchange and other risks of intern",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041315000621/c79276_10k.htm",
+            "filing_date": "2015-02-13",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "HON_10-K_2016-02-12",
+            "ticker": "HON",
+            "year": 2015,
+            "section": "Item 1A. Risk Factors",
+            "quote": "In particular, the volatility in oil and natural gas prices have and will continue to impact our customers’ operating levels and capital spending and thus demand for our products and services.",
+            "interpretation": "By 2015 Honeywell had added a customer-capex and demand channel, broadening the oil exposure.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 23710,
+            "matched_excerpt": "In particular, the volatility in oil and natural gas prices have and will continue to impact our customers operating levels and capital spending and thus demand for our products and\n6\nservices. Pricing of certain chemical products",
+            "context_before": " capital for refinery construction and expansion, raw material demand and supply volatility, and our ability to maximize our facilities production capacity and minimize downtime. ",
+            "context_after": " are driven by raw materials that are correlated to the price of oil, hence revenue could be significantly impacted by volatility in the price of oil. An increasing percentage of o",
+            "context_snippet": " capital for refinery construction and expansion, raw material demand and supply volatility, and our ability to maximize our facilities production capacity and minimize downtime. In particular, the volatility in oil and natural gas prices have and will continue to impact our customers operating levels and capital spending and thus demand for our products and 6 services. Pricing of certain chemical products are driven by raw materials that are correlated to the price of oil, hence revenue could be significantly impacted by volatility in the price of oil. An increasing percentage of o",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041316005457/c83288_10k.htm",
+            "filing_date": "2016-02-12",
+            "form": "10-K",
+            "period_label": "FY2015"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 72058,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "HON"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F06",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "UAW retiree healthcare exposure estimate shrank as enforcement began",
+        "summary": "The 2015 10-K estimated a $176 million adverse-ruling exposure for pre-2003 UAW retirees. The 2016 10-K reduced that estimate to $129 million, and the 2017 first-quarter filing confirms Honeywell had begun enforcing the CAPS. A lower estimated exposure alongside live enforcement is a material change in a still-pending contingency.",
+        "why_rag_misses_this": "The estimates appear in successive 10-K contingency notes and the enforcement statement appears in a later 10-Q. A short-context system would retrieve only one year's number and miss the downward revision.",
+        "timeline_span": "2015 -> 2017",
+        "topic": "Retiree Healthcare",
+        "tickers_involved": [
+          "HON"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HON_10-K_2016-02-12",
+            "ticker": "HON",
+            "year": 2015,
+            "section": "Note 19. Commitments and Contingencies",
+            "quote": "In the event of an adverse ruling, however, Honeywell’s other postretirement benefits for pre-2003 retirees would increase by approximately $176 million, reflecting the estimated value of these CAPS.",
+            "interpretation": "The 2015 estimate for an adverse UAW ruling was $176 million.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 192430,
+            "matched_excerpt": "In the event of an adverse ruling, however, Honeywells other postretirement benefits for pre-2003 retirees would increase by approximately $176 million, reflecting the estimated value of these CAPS.",
+            "context_before": "be upheld and that its liability for healthcare coverage premiums with respect to the putative class will be limited as negotiated and expressly set forth in the applicable MCBAs. ",
+            "context_after": " In December 2013, the UAW and certain of the plaintiffs filed a motion for partial summary judgment with respect to those retirees who retired after the initial inclusion of the C",
+            "context_snippet": "be upheld and that its liability for healthcare coverage premiums with respect to the putative class will be limited as negotiated and expressly set forth in the applicable MCBAs. In the event of an adverse ruling, however, Honeywells other postretirement benefits for pre-2003 retirees would increase by approximately $176 million, reflecting the estimated value of these CAPS. In December 2013, the UAW and certain of the plaintiffs filed a motion for partial summary judgment with respect to those retirees who retired after the initial inclusion of the C",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041316005457/c83288_10k.htm",
+            "filing_date": "2016-02-12",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "HON_10-K_2017-02-10",
+            "ticker": "HON",
+            "year": 2016,
+            "section": "Note 19. Commitments and Contingencies",
+            "quote": "In the event of an adverse ruling, however, Honeywell’s other postretirement benefits for pre-2003 retirees would increase by approximately $129 million, reflecting the estimated value of these CAPS.",
+            "interpretation": "One year later the same adverse-ruling estimate had fallen by $47 million.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 212058,
+            "matched_excerpt": "In the event of an adverse ruling, however, Honeywell’s other postretirement benefits for pre-2003 retirees would increase by approximately $129 million, reflecting the estimated value of these CAPS.",
+            "context_before": "be upheld and that its liability for healthcare coverage premiums with respect to the putative class will be limited as negotiated and expressly set forth in the applicable MCBAs. ",
+            "context_after": " In December 2013, the UAW and certain of the plaintiffs filed a motion for partial summary judgment with respect to those retirees who retired after the initial inclusion of the C",
+            "context_snippet": "be upheld and that its liability for healthcare coverage premiums with respect to the putative class will be limited as negotiated and expressly set forth in the applicable MCBAs. In the event of an adverse ruling, however, Honeywell’s other postretirement benefits for pre-2003 retirees would increase by approximately $129 million, reflecting the estimated value of these CAPS. In December 2013, the UAW and certain of the plaintiffs filed a motion for partial summary judgment with respect to those retirees who retired after the initial inclusion of the C",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041317000391/c86783_10k.htm",
+            "filing_date": "2017-02-10",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "HON_10-Q_2017-07-21",
+            "ticker": "HON",
+            "year": 2017,
+            "section": "Note 12. Commitments and Contingencies",
+            "quote": "Honeywell began enforcing the CAPS against former employees who retired after the initial inclusion of the CAPS in the 2003 MCBA (the post-2003 retirees) on January 1, 2014.",
+            "interpretation": "The company was already enforcing the cost-sharing provisions while the litigation and estimates continued.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 55213,
+            "matched_excerpt": "Honeywell began enforcing the CAPS against former employees who retired after the initial inclusion of the CAPS in the 2003 MCBA (the post-2003 retirees) on January 1, 2014.",
+            "context_before": "n to contribute toward healthcare coverage for former employees who retired under the MCBAs (CAPS). Honeywell subsequently answered the UAW’s complaint and asserted counterclaims. ",
+            "context_after": " The UAW and certain of the plaintiffs filed a motion for partial summary judgment with respect to the post-2003 retirees, seeking a ruling that the 2003 MCBA did not limit Honeywe",
+            "context_snippet": "n to contribute toward healthcare coverage for former employees who retired under the MCBAs (CAPS). Honeywell subsequently answered the UAW’s complaint and asserted counterclaims. Honeywell began enforcing the CAPS against former employees who retired after the initial inclusion of the CAPS in the 2003 MCBA (the post-2003 retirees) on January 1, 2014. The UAW and certain of the plaintiffs filed a motion for partial summary judgment with respect to the post-2003 retirees, seeking a ruling that the 2003 MCBA did not limit Honeywe",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041317002534/c88930_10q.htm",
+            "filing_date": "2017-07-21",
+            "form": "10-Q",
+            "period_label": "2017 Q2"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 160554,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "HON"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F07",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Debt-funded M&A and buybacks reversed net cash position",
+        "summary": "In 2015 Honeywell increased financing cash flow by $2.374 billion, largely through $3.648 billion of net debt proceeds while it was also buying back stock and paying dividends. In 2016 it issued large euro and dollar notes and used proceeds to repurchase $2.2 billion of older notes and repay commercial paper. The capital-allocation shift turned a historically net-cash profile into a more leveraged one.",
+        "why_rag_mush_this": "The financing cash-flow explanation is in a 10-K MD&A, while the later refinancing narrative is in a different 10-K executive summary. Retrieval by acquisition or buyback topic would not automatically combine them.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Leverage and Capital Allocation",
+        "tickers_involved": [
+          "HON"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HON_10-K_2016-02-12",
+            "ticker": "HON",
+            "year": 2015,
+            "section": "Item 7. MD&A - Liquidity and Capital Resources",
+            "quote": "Cash provided by financing activities increased by $2,374 million primarily due to an increase in the net proceeds from debt issuances of $3,648 million",
+            "interpretation": "2015 financing relied heavily on new debt proceeds.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 72811,
+            "matched_excerpt": "Cash provided by financing activities increased by $2,374 million primarily due to an increase in the net proceeds from debt issuances of $3,648 million",
+            "context_before": "eds of $159 million, primarily from the Friction Materials divestiture, partially offset by a net $659 million decrease in investments, primarily short-term marketable securities. ",
+            "context_after": ", partially offset by an increase in net repurchases of common stock of $1,039 million and an increase in cash dividends paid of $216 million. 2014 compared with 2013 Cash provided",
+            "context_snippet": "eds of $159 million, primarily from the Friction Materials divestiture, partially offset by a net $659 million decrease in investments, primarily short-term marketable securities. Cash provided by financing activities increased by $2,374 million primarily due to an increase in the net proceeds from debt issuances of $3,648 million, partially offset by an increase in net repurchases of common stock of $1,039 million and an increase in cash dividends paid of $216 million. 2014 compared with 2013 Cash provided",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041316005457/c83288_10k.htm",
+            "filing_date": "2016-02-12",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "HON_10-K_2017-02-10",
+            "ticker": "HON",
+            "year": 2016,
+            "section": "Item 7. MD&A - Executive Summary",
+            "quote": "The proceeds from the offerings of Senior Notes were used to repurchase $2,200 million of Senior Notes outstanding, as well as repay outstanding commercial paper.",
+            "interpretation": "2016 activity refinanced and repaid some debt, but the larger balance remained and interest expense was expected to fall only after the refinancing.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 56045,
+            "matched_excerpt": "The proceeds from the offerings of Senior Notes were used to repurchase $2,200 million of Senior Notes outstanding, as well as repay outstanding commercial paper.",
+            "context_before": "s. Honeywell also completed refinancing of long-term debt through the issuance of €4,000 million Senior Notes in February and an additional $4,500 million Senior Notes in October. ",
+            "context_after": " We expect these refinancing activities will reduce our ongoing annual interest expense. CONSOLIDATED RESULTS OF OPERATIONS Net Sales 2016 2015 2014 Net sales $39,302 $38,581 $40,3",
+            "context_snippet": "s. Honeywell also completed refinancing of long-term debt through the issuance of €4,000 million Senior Notes in February and an additional $4,500 million Senior Notes in October. The proceeds from the offerings of Senior Notes were used to repurchase $2,200 million of Senior Notes outstanding, as well as repay outstanding commercial paper. We expect these refinancing activities will reduce our ongoing annual interest expense. CONSOLIDATED RESULTS OF OPERATIONS Net Sales 2016 2015 2014 Net sales $39,302 $38,581 $40,3",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041317000391/c86783_10k.htm",
+            "filing_date": "2017-02-10",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 108583,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "HON"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F08",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Iran disclosures shift from inadvertent transit to licensed revenue",
+        "summary": "The 2015 10-K described an inadvertent shipment that transited Iran. The 2016 10-K disclosed settlements with Iranian counterparties that generated $28.6 million of revenue in the fourth quarter, alongside new licensed sales and service revenue. The disclosure evolved from a compliance mishap to an ongoing, licensed commercial exposure.",
+        "why_rag_misses_this": "The 2015 passage is a one-off Item 9B disclosure and the 2016 passage is a later Item 9B update. A RAG query on Iran would retrieve similar sentences without tracking the transition from inadvertent transit to intentional licensed business.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Iran Sanctions",
+        "tickers_involved": [
+          "HON"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HON_10-K_2016-02-12",
+            "ticker": "HON",
+            "year": 2015,
+            "section": "Item 9B. Other Information",
+            "quote": "The Non-U.S. Subsidiary inadvertently made four ground shipments of low value, non-U.S. items from Turkey to Uzbekistan from December 2013 to March 2014 that transited through Iran",
+            "interpretation": "The 2015 disclosure characterized the Iran activity as inadvertent transshipment.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 235023,
+            "matched_excerpt": "the Non-U.S. Subsidiary) inadvertently made four ground shipments of low value, non-U.S. items from Turkey to Uzbekistan from December 2013 to\n83\nMarch 2014 that transited through Iran",
+            "context_before": "vities, transactions or dealings relating to Iran or with entities or individuals designated pursuant to certain Executive Orders. A non-U.S. wholly-owned subsidiary of Honeywell (",
+            "context_after": " en route to Uzbekistan on trucks operated by a third party transportation vendor (the Vendor) retained by the Non-U.S. Subsidiary. The Non-U.S. Subsidiary hired the Vendor to faci",
+            "context_snippet": "vities, transactions or dealings relating to Iran or with entities or individuals designated pursuant to certain Executive Orders. A non-U.S. wholly-owned subsidiary of Honeywell (the Non-U.S. Subsidiary) inadvertently made four ground shipments of low value, non-U.S. items from Turkey to Uzbekistan from December 2013 to 83 March 2014 that transited through Iran en route to Uzbekistan on trucks operated by a third party transportation vendor (the Vendor) retained by the Non-U.S. Subsidiary. The Non-U.S. Subsidiary hired the Vendor to faci",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041316005457/c83288_10k.htm",
+            "filing_date": "2016-02-12",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "HON_10-K_2017-02-10",
+            "ticker": "HON",
+            "year": 2016,
+            "section": "Item 9B. Other Information",
+            "quote": "Settled outstanding claims with Iranian counterparties under contracts originally entered into in compliance with then-applicable sanctions laws. Revenue in the three months ended December 31, 2016 from these settlements was approximately $28.6 million.",
+            "interpretation": "By 2016 the disclosure involved material settlement revenue and ongoing licensed activity, a very different risk profile.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 255226,
+            "matched_excerpt": "Settled outstanding claims with Iranian counterparties under contracts originally entered into in compliance with then-applicable sanctions laws. Revenue in the three months ended December 31, 2016 from these settlements was approximately $28.6 million.",
+            "context_before": "ember 31, 2016, the UOP business, part of Performance Materials and Technologies, engaged in the following activities related to Iran’s oil, gas and/or petrochemical sectors: 86 · ",
+            "context_after": " · Delivered services to Iranian counterparties pursuant to new and existing contracts, which resulted in revenue of approximately $1.3 million in the three months ended December 3",
+            "context_snippet": "ember 31, 2016, the UOP business, part of Performance Materials and Technologies, engaged in the following activities related to Iran’s oil, gas and/or petrochemical sectors: 86 · Settled outstanding claims with Iranian counterparties under contracts originally entered into in compliance with then-applicable sanctions laws. Revenue in the three months ended December 31, 2016 from these settlements was approximately $28.6 million. · Delivered services to Iranian counterparties pursuant to new and existing contracts, which resulted in revenue of approximately $1.3 million in the three months ended December 3",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041317000391/c86783_10k.htm",
+            "filing_date": "2017-02-10",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 116416,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "HON"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F09",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "UOP slowdown outlasted the expected-to-continue warning",
+        "summary": "In late 2015 Honeywell said UOP gas-processing revenue was hit by a significant customer-project slowdown expected to continue. The downturn persisted through 2016, with UOP sales down 17% for the year. By early 2017 UOP was citing higher gas-processing revenue from an increase in customer projects, showing how long the warned cycle actually lasted.",
+        "why_rag_misses_this": "The original warning, the subsequent annual decline and the later recovery appear in different quarterly and annual filings. A top-K search on UOP would return one period's language without the full duration.",
+        "timeline_span": "2015 -> 2017",
+        "topic": "UOP Cycle",
+        "tickers_involved": [
+          "HON"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HON_10-Q_2015-10-16",
+            "ticker": "HON",
+            "year": 2015,
+            "section": "Item 2. MD&A - Review of Business Segments",
+            "quote": "UOP sales decreased 16% (decreased 15% organic) in the quarter ended September 30, 2015 driven primarily by lower gas processing revenues due to a significant slowdown in customer projects, which is expected to continue",
+            "interpretation": "Management explicitly warned that the UOP project slowdown would persist.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 64978,
+            "matched_excerpt": "UOP sales decreased 16% (decreased 15% organic) in the quarter ended September 30, 2015 driven primarily by lower gas processing revenues due to a significant slowdown in customer projects, which is expected to continue",
+            "context_before": " (PMT) sales decreased in the quarter and nine months ended September 30, 2015 due to decreased organic sales volumes and the unfavorable impact of foreign currency translation. • ",
+            "context_after": ", and decreased equipment and licensing revenues partially offset by increased catalyst revenues. UOP sales decreased 6% (decreased 4% organic) in the nine months ended September 3",
+            "context_snippet": " (PMT) sales decreased in the quarter and nine months ended September 30, 2015 due to decreased organic sales volumes and the unfavorable impact of foreign currency translation. • UOP sales decreased 16% (decreased 15% organic) in the quarter ended September 30, 2015 driven primarily by lower gas processing revenues due to a significant slowdown in customer projects, which is expected to continue, and decreased equipment and licensing revenues partially offset by increased catalyst revenues. UOP sales decreased 6% (decreased 4% organic) in the nine months ended September 3",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041315004011/c82747_10q.htm",
+            "filing_date": "2015-10-16",
+            "form": "10-Q",
+            "period_label": "2015 Q3"
+          },
+          {
+            "doc_id": "HON_10-Q_2017-04-21",
+            "ticker": "HON",
+            "year": 2017,
+            "section": "Item 2. MD&A - Review of Business Segments",
+            "quote": "UOP sales increased by 2% (increased 3% organic) driven primarily by higher gas processing revenues due to an increase in customer projects, partially offset by decreased licensing revenue.",
+            "interpretation": "Eighteen months later the project cycle had finally turned enough to support organic UOP growth.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 62222,
+            "matched_excerpt": "UOP sales increased by 2% (increased 3% organic) driven primarily by higher gas processing revenues due to an increase in customer projects, partially offset by decreased licensing revenue.",
+            "context_before": "e Materials and Technologies sales decreased due to divestitures and the unfavorable impact of foreign currency translation, partially offset by growth in organic sales volumes. • ",
+            "context_after": " • Process Solutions sales decreased by 1% (flat organic) driven primarily by decreased revenues in projects and lower field product sales, partially offset by higher revenue in so",
+            "context_snippet": "e Materials and Technologies sales decreased due to divestitures and the unfavorable impact of foreign currency translation, partially offset by growth in organic sales volumes. • UOP sales increased by 2% (increased 3% organic) driven primarily by higher gas processing revenues due to an increase in customer projects, partially offset by decreased licensing revenue. • Process Solutions sales decreased by 1% (flat organic) driven primarily by decreased revenues in projects and lower field product sales, partially offset by higher revenue in so",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041317001646/c88130_10q.htm",
+            "filing_date": "2017-04-21",
+            "form": "10-Q",
+            "period_label": "2017 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 189713,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "HON"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F10",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "OEM incentives flip from Aerospace tailwind to headwind",
+        "summary": "In 2015 Honeywell described Aerospace sales as helped by a decrease in OEM incentives, largely to air transport and regional aviation manufacturers. In 2016 it described Aerospace sales as hurt by higher OEM incentives. The same program moved from a reported tailwind to a reported headwind within two years.",
+        "why_rag_misses_this": "The two statements are in annual MD&A sections with similar Aerospace sales wording. Chunk retrieval would not identify the directional reversal in OEM incentives.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Aerospace OEM Incentives",
+        "tickers_involved": [
+          "HON"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HON_10-K_2016-02-12",
+            "ticker": "HON",
+            "year": 2015,
+            "section": "Item 7. MD&A - Review of Business Segments",
+            "quote": "Aerospace sales decreased primarily due to the unfavorable impact from foreign currency translation and the Friction Materials divestiture, partially offset by an increase in organic sales",
+            "interpretation": "The 2015 narrative had a partial offset from organic sales and a decrease in OEM incentives.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 58192,
+            "matched_excerpt": "Aerospace sales decreased primarily due to the unfavorable impact from foreign currency translation and the Friction Materials divestiture, partially offset by an increase in organic sales",
+            "context_before": " % 2 % 8 % Foreign currency translation (3 )% (4 )%   Acquisitions, divestitures and other, net (1 )% 6 % (3 )% (6 )% Total % Change (2 )% 10 % (1 )% 2 % 2015 compared with 2014 ",
+            "context_after": ", as discussed below, and a decrease in incentives predominantly to air transport and regional aviation original equipment manufacturers (OEM Incentives).  Commercial Original Equ",
+            "context_snippet": " % 2 % 8 % Foreign currency translation (3 )% (4 )%   Acquisitions, divestitures and other, net (1 )% 6 % (3 )% (6 )% Total % Change (2 )% 10 % (1 )% 2 % 2015 compared with 2014 Aerospace sales decreased primarily due to the unfavorable impact from foreign currency translation and the Friction Materials divestiture, partially offset by an increase in organic sales, as discussed below, and a decrease in incentives predominantly to air transport and regional aviation original equipment manufacturers (OEM Incentives).  Commercial Original Equ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041316005457/c83288_10k.htm",
+            "filing_date": "2016-02-12",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "HON_10-K_2017-02-10",
+            "ticker": "HON",
+            "year": 2016,
+            "section": "Item 7. MD&A - Review of Business Segments",
+            "quote": "Aerospace sales decreased primarily due to higher incentives to original equipment manufacturers (OEM Incentives), a decrease in organic sales volumes and the Honeywell Technology Solutions Inc. divestiture",
+            "interpretation": "By 2016 higher OEM incentives had become a primary negative driver of Aerospace sales.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 66558,
+            "matched_excerpt": "Aerospace sales decreased primarily due to higher incentives to original equipment manufacturers (OEM Incentives), a decrease in organic sales volumes and the Honeywell Technology Solutions Inc. divestiture",
+            "context_before": ")% (6 )% 2% 8% Foreign currency translation - (1 )% (3 )% (4 )% Acquisitions, divestitures and other, net - - (1 )% 6% Total % Change (3 )% (7 )% (2 )% 10% 2016 compared with 2015 ",
+            "context_after": ", which was partially offset by growth from acquisitions. · Commercial Original Equipment sales decreased by 13% (decreased 12% organic) primarily due to higher OEM incentives and ",
+            "context_snippet": ")% (6 )% 2% 8% Foreign currency translation - (1 )% (3 )% (4 )% Acquisitions, divestitures and other, net - - (1 )% 6% Total % Change (3 )% (7 )% (2 )% 10% 2016 compared with 2015 Aerospace sales decreased primarily due to higher incentives to original equipment manufacturers (OEM Incentives), a decrease in organic sales volumes and the Honeywell Technology Solutions Inc. divestiture, which was partially offset by growth from acquisitions. · Commercial Original Equipment sales decreased by 13% (decreased 12% organic) primarily due to higher OEM incentives and ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041317000391/c86783_10k.htm",
+            "filing_date": "2017-02-10",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 113908,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "HON"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F11",
+        "category": "CONTRADICTION",
+        "severity": "MEDIUM",
+        "title": "Tax-rate guidance missed by 1.7 points",
+        "summary": "The 2015 10-K guided investors to a 2016 effective tax rate of approximately 26.5%. The 2016 10-K reported a 24.8% rate and attributed the 1.6-point decrease versus 2015 primarily to excess tax benefits from employee share-based payments. The miss was favorable, but it shows how much of the rate was driven by a discrete stock-compensation tax item.",
+        "why_rag_misses_this": "Guidance appears in one annual MD&A and the explanation of the actual rate appears in the next annual report and tax note. A RAG query on tax rate would likely retrieve only one of the two periods.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Tax Rate",
+        "tickers_involved": [
+          "HON"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HON_10-K_2016-02-12",
+            "ticker": "HON",
+            "year": 2015,
+            "section": "Item 7. MD&A - Consolidated Results of Operations",
+            "quote": "The Company currently expects the effective tax rate for 2016 to be approximately 26.5%. The effective tax rate can vary from quarter to quarter due to unusual or infrequently occurring items",
+            "interpretation": "Management set a 26.5% expectation for 2016 with a standard caveat about variability.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 52634,
+            "matched_excerpt": "The Company currently expects the effective tax rate for 2016 to be approximately 26.5%. The effective tax rate can vary from quarter to quarter due to unusual or infrequently occurring items",
+            "context_before": " than the U.S. statutory rate of 35% primarily due to lower tax rates on non-U.S. earnings, the vast majority of which we intend to permanently reinvest outside the United States. ",
+            "context_after": ", the resolution of income tax audits, changes in tax laws or other items such as pension mark-to-market adjustments. Net Income Attributable to Honeywell 2015 2014 2013 Net income",
+            "context_snippet": " than the U.S. statutory rate of 35% primarily due to lower tax rates on non-U.S. earnings, the vast majority of which we intend to permanently reinvest outside the United States. The Company currently expects the effective tax rate for 2016 to be approximately 26.5%. The effective tax rate can vary from quarter to quarter due to unusual or infrequently occurring items, the resolution of income tax audits, changes in tax laws or other items such as pension mark-to-market adjustments. Net Income Attributable to Honeywell 2015 2014 2013 Net income",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041316005457/c83288_10k.htm",
+            "filing_date": "2016-02-12",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "HON_10-K_2017-02-10",
+            "ticker": "HON",
+            "year": 2016,
+            "section": "Note 5. Income Taxes",
+            "quote": "The effective tax rate decreased by 1.6 percentage points in 2016 compared to 2015. The decrease was primarily attributable to excess tax benefits from employee share-based payments",
+            "interpretation": "The actual 24.8% rate was well below guidance and driven by a share-based tax benefit rather than ordinary operations.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 152890,
+            "matched_excerpt": "The effective tax rate decreased by 1.6 percentage points in 2016 compared to 2015. The decrease was primarily attributable to excess tax benefits from employee share-based payments",
+            "context_before": "ves for tax contingencies 1.2 0.7 (0.2 ) Employee share-based payments (2.0 ) - - All other items—net (0.6 ) 0.4 (1.0 ) 24.8% 26.4% 25.6% (1) Net of changes in valuation allowance ",
+            "context_after": " arising from adoption of the FASB’s amended guidance related to employee share-based payment accounting, partially offset by increased tax reserves in various jurisdictions and lo",
+            "context_snippet": "ves for tax contingencies 1.2 0.7 (0.2 ) Employee share-based payments (2.0 ) - - All other items—net (0.6 ) 0.4 (1.0 ) 24.8% 26.4% 25.6% (1) Net of changes in valuation allowance The effective tax rate decreased by 1.6 percentage points in 2016 compared to 2015. The decrease was primarily attributable to excess tax benefits from employee share-based payments arising from adoption of the FASB’s amended guidance related to employee share-based payment accounting, partially offset by increased tax reserves in various jurisdictions and lo",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/773840/000093041317000391/c86783_10k.htm",
+            "filing_date": "2017-02-10",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 133376,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "HON"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "Portfolio Reshaping and Segment Reporting",
+        "trajectory": "Honeywell moved from a three-segment conglomerate to four segments after splitting ACS and spinning off AdvanSix, while repeatedly recasting prior-period segment data.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "HON_10-K_2015-02-13",
+            "stance": "Three segments: Aerospace, ACS and PMT"
+          },
+          {
+            "year": 2016,
+            "doc_id": "HON_10-Q_2016-07-22",
+            "stance": "ACS to split into HBT and SPS"
+          },
+          {
+            "year": 2016,
+            "doc_id": "HON_10-K_2017-02-10",
+            "stance": "Four segments after AdvanSix spin-off"
+          }
+        ]
+      },
+      {
+        "theme": "Pension De-risking and MTM Volatility",
+        "trajectory": "Honeywell progressively closed U.S. pension entry, froze pay, changed discount methodology, and kept a 7.75% expected return despite volatile MTM charges.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "HON_10-K_2015-02-13",
+            "stance": "New U.S. hires excluded from defined benefit plans"
+          },
+          {
+            "year": 2015,
+            "doc_id": "HON_10-K_2016-02-12",
+            "stance": "Final average pay frozen; yield-curve discount method adopted"
+          },
+          {
+            "year": 2016,
+            "doc_id": "HON_10-K_2017-02-10",
+            "stance": "Actual 10% return but $273M MTM charge"
+          }
+        ]
+      },
+      {
+        "theme": "Asbestos and Legacy Liabilities",
+        "trajectory": "NARCO Trust and Bendix claims remained material long after the businesses were sold, with estimates anchored to minimum ranges and trust disputes.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "HON_10-K_2015-02-13",
+            "stance": "NARCO future claims minimum $743M range"
+          },
+          {
+            "year": 2015,
+            "doc_id": "HON_10-K_2016-02-12",
+            "stance": "Bendix sold, but asbestos liabilities retained"
+          },
+          {
+            "year": 2017,
+            "doc_id": "HON_10-Q_2017-04-21",
+            "stance": "NARCO Trust standstill; no annual payments"
+          }
+        ]
+      },
+      {
+        "theme": "Iran Exposure and Compliance",
+        "trajectory": "Iran disclosure evolved from an inadvertent 2013-2014 transshipment to ongoing General License H sales and claim settlements.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "HON_10-K_2016-02-12",
+            "stance": "Inadvertent Turkey-Uzbekistan shipments transited through Iran"
+          },
+          {
+            "year": 2016,
+            "doc_id": "HON_10-K_2017-02-10",
+            "stance": "General License H sales and $28.6M settlements"
+          },
+          {
+            "year": 2017,
+            "doc_id": "HON_10-Q_2017-04-21",
+            "stance": "Licensed UOP services revenue continues in 2017"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 23,
+      "verified_quotes": 23,
+      "exact_or_normalized_quotes": 19,
+      "exact_or_normalized_rate_pct": 82.6,
+      "verification_rate_pct": 100.0
+    }
+  }
+}

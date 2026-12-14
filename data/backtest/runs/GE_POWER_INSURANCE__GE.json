@@ -1,0 +1,1002 @@
+{
+  "run_id": "GE_POWER_INSURANCE__GE",
+  "case_id": "GE_POWER_INSURANCE",
+  "is_control": false,
+  "ticker": "GE",
+  "company_name": "GENERAL ELECTRIC CO",
+  "cik": "0000040545",
+  "is_sector_audit": false,
+  "filed_before": "2017-10-20",
+  "generated_at": "2026-12-14T13:07:02.173258+00:00",
+  "filings": [
+    {
+      "doc_id": "GE_10-K_2015-02-27",
+      "ticker": "GE",
+      "company_name": "GENERAL ELECTRIC CO",
+      "form": "10-K",
+      "year": 2015,
+      "filing_date": "2015-02-27",
+      "report_date": "2015-02-27",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+      "chars": 645545,
+      "est_tokens": 136768
+    },
+    {
+      "doc_id": "GE_10-Q_2015-11-02",
+      "ticker": "GE",
+      "company_name": "GENERAL ELECTRIC CO",
+      "form": "10-Q",
+      "year": 2015,
+      "filing_date": "2015-11-02",
+      "report_date": "2015-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000114/ge10q3q15.htm",
+      "chars": 295051,
+      "est_tokens": 62510
+    },
+    {
+      "doc_id": "GE_10-K_2016-02-26",
+      "ticker": "GE",
+      "company_name": "GENERAL ELECTRIC CO",
+      "form": "10-K",
+      "year": 2015,
+      "filing_date": "2016-02-26",
+      "report_date": "2015-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054516000145/ge10k2015.htm",
+      "chars": 628924,
+      "est_tokens": 133246
+    },
+    {
+      "doc_id": "GE_10-Q_2016-05-04",
+      "ticker": "GE",
+      "company_name": "GENERAL ELECTRIC CO",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-05-04",
+      "report_date": "2016-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054516000152/ge10q1q2016.htm",
+      "chars": 243248,
+      "est_tokens": 51535
+    },
+    {
+      "doc_id": "GE_10-Q_2016-08-01",
+      "ticker": "GE",
+      "company_name": "GENERAL ELECTRIC CO",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-08-01",
+      "report_date": "2016-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054516000174/ge10q2q16.htm",
+      "chars": 312842,
+      "est_tokens": 66280
+    },
+    {
+      "doc_id": "GE_10-Q_2016-11-02",
+      "ticker": "GE",
+      "company_name": "GENERAL ELECTRIC CO",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-11-02",
+      "report_date": "2016-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054516000195/ge10q3q16.htm",
+      "chars": 339010,
+      "est_tokens": 71824
+    },
+    {
+      "doc_id": "GE_10-K_2017-02-24",
+      "ticker": "GE",
+      "company_name": "GENERAL ELECTRIC CO",
+      "form": "10-K",
+      "year": 2016,
+      "filing_date": "2017-02-24",
+      "report_date": "2016-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+      "chars": 668608,
+      "est_tokens": 141654
+    },
+    {
+      "doc_id": "GE_10-Q_2017-05-05",
+      "ticker": "GE",
+      "company_name": "GENERAL ELECTRIC CO",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-05-05",
+      "report_date": "2017-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000028/ge10q1q2017.htm",
+      "chars": 259148,
+      "est_tokens": 54904
+    },
+    {
+      "doc_id": "GE_10-Q_2017-07-28",
+      "ticker": "GE",
+      "company_name": "GENERAL ELECTRIC CO",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-07-28",
+      "report_date": "2017-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000053/ge2q201710-q.htm",
+      "chars": 285612,
+      "est_tokens": 60511
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 884660,
+    "cached_tokens": 0,
+    "completion_tokens": 26032,
+    "reasoning_tokens": 19803,
+    "total_tokens": 910692,
+    "latency_seconds": 375.92,
+    "estimated_cost_usd": 0.1015,
+    "cached_followup_cost_usd": 0.0093,
+    "sonnet_equiv_cost_usd": 2.65
+  },
+  "report": {
+    "executive_summary": "Across the 2014-2017 filings, GE reverses its financial-services strategy from shrinking GE Capital toward a $300 billion ENI target to exiting most of it, while completing the Synchrony split-off and eventually obtaining rescission of GE Capital's nonbank SIFI designation. The same period shows the Alstom acquisition moving from a 2015 target to a completed deal whose purchase accounting was still being reset into 2016, even as the Appliances sale slipped from Electrolux to Haier. Pension underfunding widened from $15.8 billion in 2014 to $19.1 billion in 2016, and near-miss goodwill valuations migrated across reporting units, leaving several estimates still provisional by 2017.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "CONTRADICTION",
+        "severity": "CRITICAL",
+        "title": "GE Capital strategy reversed from $300B target to full exit",
+        "summary": "In 2014 GE framed GE Capital as a portfolio to be shrunk toward less than $300 billion of ENI while retaining a focused finance company. By 2015 it announced the GE Capital Exit Plan to sell most of GE Capital's assets, a far larger reversal than the earlier shrink-to-target strategy.",
+        "why_rag_misses_this": "The earlier target sits in a GE Capital MD&A discussion, while the reversal is in a later filing's exit-plan section, so top-K retrieval is unlikely to pair the two strategy statements.",
+        "timeline_span": "2014 -> 2015",
+        "topic": "GE Capital strategy",
+        "tickers_involved": [
+          "GE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GE_10-K_2015-02-27",
+            "ticker": "GE",
+            "year": 2014,
+            "section": "Item 7. MD&A – GE Capital",
+            "quote": "We have communicated our goal of reducing GE Capital's ENI, excluding liquidity, most recently targeting a balance of less than $300 billion. ENI is a metric used by us to measure the total capital we have invested in our financial services business.",
+            "interpretation": "GE was still managing GE Capital as a smaller but retained finance portfolio with a sub-$300 billion ENI target.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 73685,
+            "matched_excerpt": "We have communicated our goal of reducing GE Capital's ENI, excluding liquidity, most recently targeting a balance of less than $300 billion. ENI is a metric used by us to measure the total capital we have invested in our financial services business.",
+            "context_before": "ends $1.0 billion Total $3.0 billion * Non-GAAP Financial Measure GE 2014 FORM 10-K 53 MD&A SEGMENT OPERATIONS | GE CAPITAL SIGNIFICANT TRENDS & DEVELOPMENTS ENDING NET INVESTMENT ",
+            "context_after": " GE Capital's ENI (excluding liquidity) was $363 billion at December 31, 2014. To achieve this goal, we are more aggressively focusing our businesses on selective financial service",
+            "context_snippet": "ends $1.0 billion Total $3.0 billion * Non-GAAP Financial Measure GE 2014 FORM 10-K 53 MD&A SEGMENT OPERATIONS | GE CAPITAL SIGNIFICANT TRENDS & DEVELOPMENTS ENDING NET INVESTMENT We have communicated our goal of reducing GE Capital's ENI, excluding liquidity, most recently targeting a balance of less than $300 billion. ENI is a metric used by us to measure the total capital we have invested in our financial services business. GE Capital's ENI (excluding liquidity) was $363 billion at December 31, 2014. To achieve this goal, we are more aggressively focusing our businesses on selective financial service",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+            "filing_date": "2015-02-27",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GE_10-K_2016-02-26",
+            "ticker": "GE",
+            "year": 2015,
+            "section": "Item 7. MD&A – The GE Capital Exit Plan",
+            "quote": "On April 10, 2015, the Company announced a plan (the GE Capital Exit Plan) to create a simple, more valuable company by reducing the size of its financial services businesses through the sale of most of the assets of GE Capital",
+            "interpretation": "One year later the strategy had become a sale of most GE Capital assets, not merely a reduction toward a retained portfolio.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 9351,
+            "matched_excerpt": "On April 10, 2015, the Company announced a plan (the GE Capital Exit Plan) to create a simple, more valuable company by reducing the size of its financial services businesses through the sale of most of the assets of GE Capital",
+            "context_before": "rovided in the Segment Operations section within the Management's Discussion and Analysis of Financial Condition and Results of Operations (MD&A) section. THE GE CAPITAL EXIT PLAN ",
+            "context_after": " and aligning a smaller GE Capital with GE's industrial growth. We expect GE Capital to release approximately $35 billion in dividends to GE (subject to regulatory approval) as a r",
+            "context_snippet": "rovided in the Segment Operations section within the Management's Discussion and Analysis of Financial Condition and Results of Operations (MD&A) section. THE GE CAPITAL EXIT PLAN On April 10, 2015, the Company announced a plan (the GE Capital Exit Plan) to create a simple, more valuable company by reducing the size of its financial services businesses through the sale of most of the assets of GE Capital and aligning a smaller GE Capital with GE's industrial growth. We expect GE Capital to release approximately $35 billion in dividends to GE (subject to regulatory approval) as a r",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054516000145/ge10k2015.htm",
+            "filing_date": "2016-02-26",
+            "form": "10-K",
+            "period_label": "FY2015"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 185807,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GE"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F02",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "CRITICAL",
+        "title": "Pension underfunding widened $15.8B to $19.1B",
+        "summary": "The GE Pension Plan's underfunding more than tripled versus 2013 and then kept growing, reaching $19.1 billion by 2016 while the unfunded Supplementary Pension Plan added a $6.5 billion PBO. This is a multi-year funding exposure that sits outside headline segment profit.",
+        "why_rag_misses_this": "The 2014 figure appears in postretirement MD&A, while the 2016 figure is repeated in Risk Factors and the pension note, so chunk retrieval may not connect the trend across sections and years.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Pension funding",
+        "tickers_involved": [
+          "GE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GE_10-K_2015-02-27",
+            "ticker": "GE",
+            "year": 2014,
+            "section": "Item 7. MD&A – Postretirement Benefit Plans",
+            "quote": "The GE Pension Plan was underfunded by $15.8 billion at the end of 2014 as compared to $4.7 billion at December 31, 2013.",
+            "interpretation": "Underfunding had already jumped by $11.1 billion in one year, largely on discount-rate and mortality effects.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 101122,
+            "matched_excerpt": "The GE Pension Plan was underfunded by $15.8 billion at the end of 2014 as compared to $4.7 billion at December 31, 2013.",
+            "context_before": "ill be about $1.7 billion in 2015. The expected increase in operating pension costs is attributable primarily to the effects of lower discount rates and new mortality assumptions. ",
+            "context_after": " The GE Supplementary Pension Plan, which is an unfunded plan, had projected benefit obligations (PBO) of $6.6 billion and $5.2 billion at December 31, 2014 and 2013, respectively.",
+            "context_snippet": "ill be about $1.7 billion in 2015. The expected increase in operating pension costs is attributable primarily to the effects of lower discount rates and new mortality assumptions. The GE Pension Plan was underfunded by $15.8 billion at the end of 2014 as compared to $4.7 billion at December 31, 2013. The GE Supplementary Pension Plan, which is an unfunded plan, had projected benefit obligations (PBO) of $6.6 billion and $5.2 billion at December 31, 2014 and 2013, respectively.",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+            "filing_date": "2015-02-27",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GE_10-K_2017-02-24",
+            "ticker": "GE",
+            "year": 2016,
+            "section": "Item 1A. Risk Factors",
+            "quote": "At the end of 2016, the GE Pension Plan was underfunded, on a GAAP basis, by $19.1 billion, and the GE Supplementary Pension Plan, an unfunded plan, had a projected benefit obligation of $6.5 billion.",
+            "interpretation": "Two years later the main plan deficit was larger and the unfunded supplementary obligation had become a separate $6.5 billion exposure.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 322827,
+            "matched_excerpt": "At the end of 2016, the GE Pension Plan was underfunded, on a GAAP basis, by $19.1 billion, and the GE Supplementary Pension Plan, an unfunded plan, had a projected benefit obligation of $6.5 billion.",
+            "context_before": "n on the plan assets. In addition, we are required to make an annual measurement of plan assets and liabilities, which may result in a significant reduction or increase to equity. ",
+            "context_after": " Although GAAP expense and pension funding contributions are not directly related, key economic factors that affect GAAP expense would also likely affect the amount of cash we woul",
+            "context_snippet": "n on the plan assets. In addition, we are required to make an annual measurement of plan assets and liabilities, which may result in a significant reduction or increase to equity. At the end of 2016, the GE Pension Plan was underfunded, on a GAAP basis, by $19.1 billion, and the GE Supplementary Pension Plan, an unfunded plan, had a projected benefit obligation of $6.5 billion. Although GAAP expense and pension funding contributions are not directly related, key economic factors that affect GAAP expense would also likely affect the amount of cash we woul",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+            "filing_date": "2017-02-24",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 569613,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GE"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F03",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "Appliances sale slipped from Electrolux to Haier",
+        "summary": "GE announced a $3.3 billion Electrolux sale in 2014 and targeted mid-2015 closing. The deal was later terminated after antitrust opposition, and GE ultimately sold Appliances to Haier in 2016 for $5.6 billion of proceeds.",
+        "why_rag_misses_this": "The original target is buried in a segment trend discussion, the termination appears in a later segment note, and the Haier completion appears in another year's MD&A, making a cross-year timeline hard to reconstruct with top-K chunks.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Appliances divestiture",
+        "tickers_involved": [
+          "GE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GE_10-K_2015-02-27",
+            "ticker": "GE",
+            "year": 2014,
+            "section": "Item 7. MD&A – Appliances & Lighting",
+            "quote": "During the third quarter of 2014, GE signed an agreement to sell its Appliances business to Electrolux for $3.3 billion. The transaction has been approved by the boards of directors of GE and Electrolux and remains subject to customary closing conditions and regulatory approvals",
+            "interpretation": "GE presented a signed $3.3 billion Electrolux deal with an expected mid-2015 close.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 68536,
+            "matched_excerpt": "During the third quarter of 2014, GE signed an agreement to sell its Appliances business to Electrolux for $3.3 billion. The transaction has been approved by the boards of directors of GE and Electrolux and remains subject to customary closing conditions and regulatory approvals",
+            "context_before": "T OPERATIONS | APPLIANCES & LIGHTING OPERATIONAL OVERVIEW (Dollar in billions) 2014 GEOGRAPHIC REVENUES: $8.4 BILLION 2014 SUB-SEGMENT REVENUES SIGNIFICANT TRENDS & DEVELOPMENTS  ",
+            "context_after": ", and is targeted to close in mid-2015.  While the demand in the professional non-LED market segment is slowing, there is a strong global shift to energy efficient lighting includ",
+            "context_snippet": "T OPERATIONS | APPLIANCES & LIGHTING OPERATIONAL OVERVIEW (Dollar in billions) 2014 GEOGRAPHIC REVENUES: $8.4 BILLION 2014 SUB-SEGMENT REVENUES SIGNIFICANT TRENDS & DEVELOPMENTS  During the third quarter of 2014, GE signed an agreement to sell its Appliances business to Electrolux for $3.3 billion. The transaction has been approved by the boards of directors of GE and Electrolux and remains subject to customary closing conditions and regulatory approvals, and is targeted to close in mid-2015.  While the demand in the professional non-LED market segment is slowing, there is a strong global shift to energy efficient lighting includ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+            "filing_date": "2015-02-27",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GE_10-K_2017-02-24",
+            "ticker": "GE",
+            "year": 2016,
+            "section": "Item 7. MD&A – Sale of Appliances",
+            "quote": "On June 6, 2016, we completed the sale for proceeds of $5.6 billion (including $0.8 billion from the sale of receivables originated in our Appliances business and sold from GE Capital to Haier)",
+            "interpretation": "The transaction ultimately closed about a year later than the original target and with a different buyer and higher proceeds.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 54649,
+            "matched_excerpt": "On June 6, 2016, we completed the sale for proceeds of $5.6 billion (including $0.8 billion from the sale of receivables originated in our Appliances business and sold from GE Capital to Haier)",
+            "context_before": "ly in the segment revenues and profit walks that follow. SALE OF APPLIANCES On January 15, 2016, we announced the signing of an agreement to sell our Appliances business to Haier. ",
+            "context_after": " and recognized an after-tax gain of $1.8 billion in 2016. GE 2016 FORM 10-K 34 SUMMARY OF OPERATING SEGMENTS General Electric Company and consolidated affiliates (In millions) 201",
+            "context_snippet": "ly in the segment revenues and profit walks that follow. SALE OF APPLIANCES On January 15, 2016, we announced the signing of an agreement to sell our Appliances business to Haier. On June 6, 2016, we completed the sale for proceeds of $5.6 billion (including $0.8 billion from the sale of receivables originated in our Appliances business and sold from GE Capital to Haier) and recognized an after-tax gain of $1.8 billion in 2016. GE 2016 FORM 10-K 34 SUMMARY OF OPERATING SEGMENTS General Electric Company and consolidated affiliates (In millions) 201",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+            "filing_date": "2017-02-24",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 519700,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GE"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F04",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Oil & Gas shifted from price uncertainty to profit collapse",
+        "summary": "The 2014 filing described relatively lower oil prices as an uncertain challenge for customer capex. By 2016 the same segment was reporting a market-driven profit decline from lower core volume across all sub-segments, despite restructuring actions.",
+        "why_rag_misses_this": "The initial language is a brief trends bullet in one year's segment section, while the later damage appears in a different year's segment profit walk, so retrieval must bridge distant sections and a change in tone.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Oil & Gas cycle",
+        "tickers_involved": [
+          "GE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GE_10-K_2015-02-27",
+            "ticker": "GE",
+            "year": 2014,
+            "section": "Item 7. MD&A – Oil & Gas",
+            "quote": "Relatively lower oil prices leading to reductions in customers' forecasted capital expenditures create industry challenges, the effects of which are uncertain.",
+            "interpretation": "In 2014 GE framed lower oil prices as an uncertain headwind, not yet a realized earnings collapse.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 42114,
+            "matched_excerpt": "Relatively lower oil prices leading to reductions in customers' forecasted capital expenditures create industry challenges, the effects of which are uncertain.",
+            "context_before": "ing provider of artificial lift technologies for the oil and gas industry and a manufacturer of gears, for $3.3 billion. Revenues for Lufkin are included in the D&S sub-segment.  ",
+            "context_after": "  We are impacted by volatility in foreign currency exchange rates mainly due to a high concentration of non-U.S. dollar denominated business as well as long-term contracts denomi",
+            "context_snippet": "ing provider of artificial lift technologies for the oil and gas industry and a manufacturer of gears, for $3.3 billion. Revenues for Lufkin are included in the D&S sub-segment.  Relatively lower oil prices leading to reductions in customers' forecasted capital expenditures create industry challenges, the effects of which are uncertain.  We are impacted by volatility in foreign currency exchange rates mainly due to a high concentration of non-U.S. dollar denominated business as well as long-term contracts denomi",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+            "filing_date": "2015-02-27",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GE_10-K_2017-02-24",
+            "ticker": "GE",
+            "year": 2016,
+            "section": "Item 7. MD&A – Oil & Gas",
+            "quote": "The decrease in profit was primarily market driven, mainly due to lower core volume across all sub-segments due to lower oil prices, which, despite the effects of restructuring actions, drove lower cost productivity.",
+            "interpretation": "By 2016 the risk had materialized into broad volume and productivity damage across the segment.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 80365,
+            "matched_excerpt": "The decrease in profit was primarily market driven, mainly due to lower core volume across all sub-segments due to lower oil prices, which, despite the effects of restructuring actions, drove lower cost productivity.",
+            "context_before": "ts of a stronger U.S. dollar, and lower other income, including negative foreign exchange transactional hedge impacts, partially offset by the effects of the Alstom acquisition. · ",
+            "context_after": " Profit was also adversely impacted by unfavorable foreign exchange transactional hedge impacts in the year. These decreases were partially offset by material deflation. Operating ",
+            "context_snippet": "ts of a stronger U.S. dollar, and lower other income, including negative foreign exchange transactional hedge impacts, partially offset by the effects of the Alstom acquisition. · The decrease in profit was primarily market driven, mainly due to lower core volume across all sub-segments due to lower oil prices, which, despite the effects of restructuring actions, drove lower cost productivity. Profit was also adversely impacted by unfavorable foreign exchange transactional hedge impacts in the year. These decreases were partially offset by material deflation. Operating ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+            "filing_date": "2017-02-24",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 530746,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GE"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F05",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "WMC reserves fell while DOJ FIRREA probe emerged",
+        "summary": "WMC's reported mortgage repurchase claims were $12.9 billion at 2014 and later fell as settlements reduced exposure, yet a U.S. Department of Justice FIRREA investigation into WMC's pre-2008 mortgage activity appeared in the 2016 filing. The shrinking reserve narrative therefore coexisted with a newly disclosed governmental exposure.",
+        "why_rag_misses_this": "The claim balance is in a discontinued-operations note, while the DOJ investigation appears in a later Legal Proceedings discussion, so a chunk-based system may see the declining reserve without the new investigation.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "WMC mortgage exposure",
+        "tickers_involved": [
+          "GE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GE_10-K_2015-02-27",
+            "ticker": "GE",
+            "year": 2014,
+            "section": "Note 2. Assets and Liabilities of Businesses Held for Sale and Discontinued Operations",
+            "quote": "such claims consisted of $3,694 million of individual claims generally submitted before the filing of a lawsuit (compared to $5,643 million at December 31, 2013) and $9,225 million of additional claims asserted against WMC in litigation without making a prior claim",
+            "interpretation": "WMC faced a large, quantified repurchase-claim inventory at 2014.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 406341,
+            "matched_excerpt": "such claims consisted of $3,694 million of individual claims generally submitted before the filing of a lawsuit (compared to $5,643 million at December 31, 2013) and $9,225 million of additional claims asserted against WMC in litigation without making a prior claim",
+            "context_before": "from WMC for alleged breaches of representations and warranties on mortgage loans that serve as collateral for residential mortgage-backed securities (RMBS). At December 31, 2014, ",
+            "context_after": " (Litigation Claims) (compared to $6,780 million at December 31, 2013). The total amount of these claims, $12,919 million, reflects the purchase price or unpaid principal balances ",
+            "context_snippet": "from WMC for alleged breaches of representations and warranties on mortgage loans that serve as collateral for residential mortgage-backed securities (RMBS). At December 31, 2014, such claims consisted of $3,694 million of individual claims generally submitted before the filing of a lawsuit (compared to $5,643 million at December 31, 2013) and $9,225 million of additional claims asserted against WMC in litigation without making a prior claim (Litigation Claims) (compared to $6,780 million at December 31, 2013). The total amount of these claims, $12,919 million, reflects the purchase price or unpaid principal balances ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+            "filing_date": "2015-02-27",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GE_10-K_2017-02-24",
+            "ticker": "GE",
+            "year": 2016,
+            "section": "Item 3. Legal Proceedings / Note 23",
+            "quote": "the Civil Division of the U.S. Department of Justice is investigating potential violations of the Financial Institutions Reform, Recovery, and Enforcement Act of 1989 (FIRREA) by WMC and its affiliates arising out of the origination, purchase or sale of residential mortgage loans",
+            "interpretation": "A governmental investigation added a new, less quantifiable exposure even as private claims and reserves were being worked down.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 337040,
+            "matched_excerpt": "the Civil Division of the U.S. Department of Justice is investigating potential violations of the Financial Institutions Reform, Recovery, and Enforcement Act of 1989 (FIRREA) by WMC and its affiliates arising out of the origination, purchase or sale of residential mortgage loans",
+            "context_before": "d of time preceding RFC's filing for bankruptcy protection in May 2012. In December 2015, we learned that, as part of continuing industry-wide investigation of subprime mortgages, ",
+            "context_after": " between January 1, 2005 and December 31, 2007. The Justice Department subsequently issued subpoenas to WMC and GE Capital, and we are cooperating with the Justice Department's inv",
+            "context_snippet": "d of time preceding RFC's filing for bankruptcy protection in May 2012. In December 2015, we learned that, as part of continuing industry-wide investigation of subprime mortgages, the Civil Division of the U.S. Department of Justice is investigating potential violations of the Financial Institutions Reform, Recovery, and Enforcement Act of 1989 (FIRREA) by WMC and its affiliates arising out of the origination, purchase or sale of residential mortgage loans between January 1, 2005 and December 31, 2007. The Justice Department subsequently issued subpoenas to WMC and GE Capital, and we are cooperating with the Justice Department's inv",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+            "filing_date": "2017-02-24",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 507959,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GE"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F06",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Goodwill cushion migrated from Power Conversion to EFS",
+        "summary": "In 2014 the only highlighted near-miss was Power Conversion, with fair value about 10% above carrying value. By 2016 the warned reporting unit had shifted to Energy Financial Services, where the cushion had narrowed to roughly 2%, showing how impairment risk migrated across the portfolio.",
+        "why_rag_misses_this": "Each near-miss is a single sentence in a different year's goodwill note, and the named reporting unit changes, so top-K retrieval is unlikely to surface the migration without full-corpus comparison.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Goodwill headroom",
+        "tickers_involved": [
+          "GE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GE_10-K_2015-02-27",
+            "ticker": "GE",
+            "year": 2014,
+            "section": "Item 7. MD&A – Critical Accounting Estimates, Goodwill",
+            "quote": "Within our Energy Management operating segment, the Power Conversion reporting unit was determined to have a fair value in excess of its carrying value by approximately 10%.",
+            "interpretation": "Power Conversion was the 2014 goodwill weak spot, with a double-digit percentage cushion.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 184939,
+            "matched_excerpt": "Within our Energy Management operating segment, the Power Conversion reporting unit was determined to have a fair value in excess of its carrying value by approximately 10%.",
+            "context_before": " reporting units passed step one of our annual impairment testing, we identified one reporting unit for which the fair value was not substantially in excess of its carrying value. ",
+            "context_after": " The goodwill associated with the Power Conversion reporting unit was $1.5 billion at December 31, 2014, representing approximately 2% of our total goodwill. While the goodwill of ",
+            "context_snippet": " reporting units passed step one of our annual impairment testing, we identified one reporting unit for which the fair value was not substantially in excess of its carrying value. Within our Energy Management operating segment, the Power Conversion reporting unit was determined to have a fair value in excess of its carrying value by approximately 10%. The goodwill associated with the Power Conversion reporting unit was $1.5 billion at December 31, 2014, representing approximately 2% of our total goodwill. While the goodwill of ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+            "filing_date": "2015-02-27",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GE_10-K_2017-02-24",
+            "ticker": "GE",
+            "year": 2016,
+            "section": "Note 8. Acquisitions, Goodwill and Other Intangible Assets",
+            "quote": "Due to the continuation of depressed oil and natural gas prices, the fair value of our Energy Financial Services reporting unit, within our Capital operating segment, continues to be impacted and was in excess of its carrying value by approximately 2%.",
+            "interpretation": "By 2016 the thin-margin goodwill risk had moved to EFS and the cushion was much smaller.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 461917,
+            "matched_excerpt": "Due to the continuation of depressed oil and natural gas prices, the fair value of our Energy Financial Services reporting unit, within our Capital operating segment, continues to be impacted and was in excess of its carrying value by approximately 2%.",
+            "context_before": " units passed step one of our annual impairment testing in 2016, we identified four reporting units for which the fair value was not substantially in excess of its carrying value. ",
+            "context_after": " Based on the results of the step one testing, we further substantiated our Energy Financial Services goodwill balance by performing the second step analysis in which the implied f",
+            "context_snippet": " units passed step one of our annual impairment testing in 2016, we identified four reporting units for which the fair value was not substantially in excess of its carrying value. Due to the continuation of depressed oil and natural gas prices, the fair value of our Energy Financial Services reporting unit, within our Capital operating segment, continues to be impacted and was in excess of its carrying value by approximately 2%. Based on the results of the step one testing, we further substantiated our Energy Financial Services goodwill balance by performing the second step analysis in which the implied f",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+            "filing_date": "2017-02-24",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 581324,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GE"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F07",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Alstom legal reserves rose $990M after close",
+        "summary": "The initial Alstom purchase accounting showed $13.5 billion of goodwill and $4.1 billion of amortizable intangibles with a $3.6 billion noncontrolling interest. Later adjustments included a $990 million increase to legal reserves, revealing legacy liabilities that were not visible in the initial headline allocation.",
+        "why_rag_misses_this": "The initial allocation is in a 2015 acquisition note, while the legal-reserve adjustment is buried in a 2016 purchase-accounting update, so retrieval must link the two distant notes.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Alstom legacy liabilities",
+        "tickers_involved": [
+          "GE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GE_10-K_2016-02-26",
+            "ticker": "GE",
+            "year": 2015,
+            "section": "Note 8. Acquisitions, Goodwill and Other Intangible Assets",
+            "quote": "The preliminary purchase price allocation resulted in approximately $13,500 million of goodwill and $4,065 million of amortizable intangible assets. The preliminary fair value of the associated non-controlling interest is approximately $3,600 million",
+            "interpretation": "The first Alstom allocation presented large goodwill and intangibles with a sizeable NCI but did not yet quantify the legal-reserve overhang.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 449952,
+            "matched_excerpt": "The preliminary purchase price allocation resulted in approximately $13,500 million of goodwill and $4,065 million of amortizable intangible assets. The preliminary fair value of the associated non-controlling interest is approximately $3,600 million",
+            "context_before": "fair value of the acquired businesses, including a preliminary valuation of non-controlling interest, at the time of close was approximately $13,700 million, net of cash acquired. ",
+            "context_after": ", which consists of approximately $2,900 million for Alstom's redeemable non-controlling interest in the three joint ventures (presented separately from total equity in the consoli",
+            "context_snippet": "fair value of the acquired businesses, including a preliminary valuation of non-controlling interest, at the time of close was approximately $13,700 million, net of cash acquired. The preliminary purchase price allocation resulted in approximately $13,500 million of goodwill and $4,065 million of amortizable intangible assets. The preliminary fair value of the associated non-controlling interest is approximately $3,600 million, which consists of approximately $2,900 million for Alstom's redeemable non-controlling interest in the three joint ventures (presented separately from total equity in the consoli",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054516000145/ge10k2015.htm",
+            "filing_date": "2016-02-26",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GE_10-K_2017-02-24",
+            "ticker": "GE",
+            "year": 2016,
+            "section": "Note 8. Acquisitions, Goodwill and Other Intangible Assets",
+            "quote": "increases to legal reserves of $990 million, a reduction in the book value of aged accounts receivable of $175 million and other project related costs such as warranty provisions and liquidating damages of $665 million.",
+            "interpretation": "Subsequent purchase-accounting work exposed nearly $1 billion of additional legal reserves plus other project costs.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 455462,
+            "matched_excerpt": "increases to legal reserves of $990 million, a reduction in the book value of aged accounts receivable of $175 million and other project related costs such as warranty provisions and liquidating damages of $665 million.",
+            "context_before": "n the book value of assets sold to Ansaldo of $405 million, adjustments to the fair value of derivative contracts of $335 million, decreases in inventory balances of $130 million, ",
+            "context_after": " In addition, the fair value of all other noncontrolling interests decreased by $55 million. See Note 23 for further information about legal reserves for Alstom legacy matters. In ",
+            "context_snippet": "n the book value of assets sold to Ansaldo of $405 million, adjustments to the fair value of derivative contracts of $335 million, decreases in inventory balances of $130 million, increases to legal reserves of $990 million, a reduction in the book value of aged accounts receivable of $175 million and other project related costs such as warranty provisions and liquidating damages of $665 million. In addition, the fair value of all other noncontrolling interests decreased by $55 million. See Note 23 for further information about legal reserves for Alstom legacy matters. In ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+            "filing_date": "2017-02-24",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 324372,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GE"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F08",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "Alstom close and purchase accounting stretched to 2016",
+        "summary": "The 2014 filing said the Alstom transaction was still subject to regulatory approvals and targeted to close in 2015. It closed on November 2, 2015, but the purchase accounting continued to move through 2016, with goodwill ultimately adjusted to $17.3 billion.",
+        "why_rag_misses_this": "The original target is in a 2014 segment discussion, the closing appears in 2015, and the final purchase-accounting reset is in the 2016 filing, requiring a long-range timeline that chunk retrieval may not assemble.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Alstom execution",
+        "tickers_involved": [
+          "GE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GE_10-K_2015-02-27",
+            "ticker": "GE",
+            "year": 2014,
+            "section": "Item 7. MD&A – Power & Water",
+            "quote": "The proposed transaction continues to be subject to regulatory approvals. The transaction is targeted to close in 2015. The acquisition and alliances will impact our Power & Water and Energy Management segments.",
+            "interpretation": "In 2014 GE expected Alstom to close in 2015 and framed the impact as still prospective.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 30200,
+            "matched_excerpt": "The proposed transaction continues to be subject to regulatory approvals. The transaction is targeted to close in 2015. The acquisition and alliances will impact our Power & Water and Energy Management segments.",
+            "context_before": " at closing. In exchange for this funding, Alstom has agreed to extend the trademark licensing of the Alstom name from 5 years to 25 years as well as other contractual amendments. ",
+            "context_after": " GE 2014 FORM 10-K 30 MD&A SEGMENT OPERATIONS SUMMARY OF OPERATING SEGMENTS General Electric Company and consolidated affiliates (In millions) 2014 2013 2012 2011 2010 Revenues Pow",
+            "context_snippet": " at closing. In exchange for this funding, Alstom has agreed to extend the trademark licensing of the Alstom name from 5 years to 25 years as well as other contractual amendments. The proposed transaction continues to be subject to regulatory approvals. The transaction is targeted to close in 2015. The acquisition and alliances will impact our Power & Water and Energy Management segments. GE 2014 FORM 10-K 30 MD&A SEGMENT OPERATIONS SUMMARY OF OPERATING SEGMENTS General Electric Company and consolidated affiliates (In millions) 2014 2013 2012 2011 2010 Revenues Pow",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+            "filing_date": "2015-02-27",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GE_10-K_2017-02-24",
+            "ticker": "GE",
+            "year": 2016,
+            "section": "Item 7. MD&A – Alstom Acquisition",
+            "quote": "As of the end of 2016, the amount of goodwill, intangible assets and unfavorable customer contract liabilities recognized was adjusted to approximately $17.3 billion, $4.4 billion, and $2.7 billion, respectively.",
+            "interpretation": "A year after closing, the Alstom purchase price allocation was still being materially adjusted, with goodwill up from the initial $13.5 billion.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 53111,
+            "matched_excerpt": "As of the end of 2016, the amount of goodwill, intangible assets and unfavorable customer contract liabilities recognized was adjusted to approximately $17.3 billion, $4.4 billion, and $2.7 billion, respectively.",
+            "context_before": "angible assets, and $1.1 billion of unfavorable customer contract liabilities. The preliminary fair value of the associated noncontrolling interest was approximately $3.6 billion. ",
+            "context_after": " The adjustments reflected revisions in estimates primarily related to cash flows and other valuation assumptions for customer contracts, increases to legal reserves, and other fai",
+            "context_snippet": "angible assets, and $1.1 billion of unfavorable customer contract liabilities. The preliminary fair value of the associated noncontrolling interest was approximately $3.6 billion. As of the end of 2016, the amount of goodwill, intangible assets and unfavorable customer contract liabilities recognized was adjusted to approximately $17.3 billion, $4.4 billion, and $2.7 billion, respectively. The adjustments reflected revisions in estimates primarily related to cash flows and other valuation assumptions for customer contracts, increases to legal reserves, and other fai",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+            "filing_date": "2017-02-24",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 527496,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GE"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F09",
+        "category": "CONTRADICTION",
+        "severity": "MEDIUM",
+        "title": "Tax-rate warning contradicted by negative 2016 ETR",
+        "summary": "The 2014 filing warned that losing a U.S. tax deferral provision would make GE's effective tax rate increase significantly after 2015. The 2016 filing instead reported a negative consolidated tax rate of (5.1)%, driven by repatriation, Alstom integration and foreign tax credit planning.",
+        "why_rag_misses_this": "The warning is a conditional tax-law risk in one 10-K, while the later outcome is an effective-tax-rate discussion in another, so a RAG system may retrieve the warning without the offsetting actual result.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Tax rate",
+        "tickers_involved": [
+          "GE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GE_10-K_2015-02-27",
+            "ticker": "GE",
+            "year": 2014,
+            "section": "Item 7. MD&A – Income Taxes",
+            "quote": "In the event the provision is not extended after 2014, the current U.S. tax imposed on active financial services income earned outside the United States would increase, making it more difficult for U.S. financial services companies to compete in global markets.",
+            "interpretation": "GE explicitly tied expiring tax deferral to higher U.S. tax costs for its financial-services income.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 493104,
+            "matched_excerpt": "In the event the provision is not extended after 2014, the current U.S. tax imposed on active financial services income earned outside the United States would increase, making it more difficult for U.S. financial services companies to compete in global markets.",
+            "context_before": " The provision also had been scheduled to expire and had been extended by Congress on seven previous occasions, but there can be no assurance that it will continue to be extended. ",
+            "context_after": " If this provision is not extended, we expect our effective tax rate to increase significantly after 2015. RECONCILIATION OF U.S. FEDERAL STATUTORY INCOME TAX RATE TO ACTUAL INCOME",
+            "context_snippet": " The provision also had been scheduled to expire and had been extended by Congress on seven previous occasions, but there can be no assurance that it will continue to be extended. In the event the provision is not extended after 2014, the current U.S. tax imposed on active financial services income earned outside the United States would increase, making it more difficult for U.S. financial services companies to compete in global markets. If this provision is not extended, we expect our effective tax rate to increase significantly after 2015. RECONCILIATION OF U.S. FEDERAL STATUTORY INCOME TAX RATE TO ACTUAL INCOME",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+            "filing_date": "2015-02-27",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GE_10-K_2017-02-24",
+            "ticker": "GE",
+            "year": 2016,
+            "section": "Item 7. MD&A – Income Taxes",
+            "quote": "The consolidated income tax rate for 2016 was (5.1)%. The effective tax rate was negative largely because of increased tax benefits from global operations including benefits from the repatriation of GE non-U.S. earnings",
+            "interpretation": "The actual 2016 rate was a net benefit rather than the significant increase the 2014 filing warned about.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 142462,
+            "matched_excerpt": "The consolidated income tax rate for 2016 was (5.1)%. The effective tax rate was negative largely because of increased tax benefits from global operations including benefits from the repatriation of GE non-U.S. earnings",
+            "context_before": "RATE (ETR) PROVISION (BENEFIT) FOR INCOME TAXES CASH INCOME TAXES PAID(a) (a) Includes taxes paid related to discontinued operations. GE 2016 FORM 10-K 71 2016 – 2015 COMMENTARY · ",
+            "context_after": ", benefits of integrating our existing services business with Alstom's services business and foreign tax credit planning at GE Capital to reduce the tax cost of anticipated repatri",
+            "context_snippet": "RATE (ETR) PROVISION (BENEFIT) FOR INCOME TAXES CASH INCOME TAXES PAID(a) (a) Includes taxes paid related to discontinued operations. GE 2016 FORM 10-K 71 2016 – 2015 COMMENTARY · The consolidated income tax rate for 2016 was (5.1)%. The effective tax rate was negative largely because of increased tax benefits from global operations including benefits from the repatriation of GE non-U.S. earnings, benefits of integrating our existing services business with Alstom's services business and foreign tax credit planning at GE Capital to reduce the tax cost of anticipated repatri",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+            "filing_date": "2017-02-24",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 448353,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GE"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F10",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "SIFI designation reversed after GE Capital exit",
+        "summary": "GE Capital entered the corpus as a nonbank SIFI subject to stricter Federal Reserve prudential standards. After the exit plan and asset sales, GE requested rescission in March 2016 and the FSOC rescinded the designation in June 2016, reversing the regulatory posture described two years earlier.",
+        "why_rag_misses_this": "The 2014 designation discussion sits in GE Capital's regulatory overview, while the rescission is a brief later-year update, so top-K retrieval may not connect the before-and-after regulatory status.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "SIFI regulation",
+        "tickers_involved": [
+          "GE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GE_10-K_2015-02-27",
+            "ticker": "GE",
+            "year": 2014,
+            "section": "Item 7. MD&A – GE Capital",
+            "quote": "In 2013, the U.S. Financial Stability Oversight Council (FSOC) designated GECC as a nonbank systemically important financial institution (nonbank SIFI) under the Dodd-Frank Wall Street Reform and Consumer Protection Act",
+            "interpretation": "At 2014 GE Capital was formally designated a nonbank SIFI and described as facing stricter prudential standards.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 72879,
+            "matched_excerpt": "In 2013, the U.S. Financial Stability Oversight Council (FSOC) designated GECC as a nonbank systemically important financial institution (nonbank SIFI) under the Dodd-Frank Wall Street Reform and Consumer Protection Act",
+            "context_before": "ith manufacturers and insurance and reinsurance companies. GECC is a regulated savings and loan holding company under U.S. law, subject to Federal Reserve Board (FRB) supervision. ",
+            "context_after": " (See Regulations and Supervision for additional information). GE 2014 FORM 10-K 52 MD&A SEGMENT OPERATIONS | GE CAPITAL OPERATIONAL OVERVIEW (Dollars in billions) 2014 GEOGRAPHIC ",
+            "context_snippet": "ith manufacturers and insurance and reinsurance companies. GECC is a regulated savings and loan holding company under U.S. law, subject to Federal Reserve Board (FRB) supervision. In 2013, the U.S. Financial Stability Oversight Council (FSOC) designated GECC as a nonbank systemically important financial institution (nonbank SIFI) under the Dodd-Frank Wall Street Reform and Consumer Protection Act (See Regulations and Supervision for additional information). GE 2014 FORM 10-K 52 MD&A SEGMENT OPERATIONS | GE CAPITAL OPERATIONAL OVERVIEW (Dollars in billions) 2014 GEOGRAPHIC ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+            "filing_date": "2015-02-27",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GE_10-K_2017-02-24",
+            "ticker": "GE",
+            "year": 2016,
+            "section": "Item 7. MD&A – GE Capital",
+            "quote": "On March 31, 2016, GE filed its request to the Financial Stability Oversight Council (FSOC) for rescission of GE Capital's designation as a nonbank Systemically Important Financial Institution (SIFI). On June 28, 2016, the FSOC rescinded GE Capital's designation as a nonbank SIFI.",
+            "interpretation": "The designation had been removed by June 2016, reversing the 2014 regulatory status.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 46310,
+            "matched_excerpt": "On March 31, 2016, GE filed its request to the Financial Stability Oversight Council (FSOC) for rescission of GE Capital's designation as a nonbank Systemically Important Financial Institution (SIFI). On June 28, 2016, the FSOC rescinded GE Capital's designation as a nonbank SIFI.",
+            "context_before": " Due to anticipated tax benefits and gains, we do not expect total after-tax charges through the completion of the GE Capital Exit Plan to exceed our initial $23 billion estimate. ",
+            "context_after": " SALES AGREEMENTS During 2016, GE signed agreements to sell approximately $40 billion of ENI, excluding liquidity (as originally reported at December 31, 2014), of which approximat",
+            "context_snippet": " Due to anticipated tax benefits and gains, we do not expect total after-tax charges through the completion of the GE Capital Exit Plan to exceed our initial $23 billion estimate. On March 31, 2016, GE filed its request to the Financial Stability Oversight Council (FSOC) for rescission of GE Capital's designation as a nonbank Systemically Important Financial Institution (SIFI). On June 28, 2016, the FSOC rescinded GE Capital's designation as a nonbank SIFI. SALES AGREEMENTS During 2016, GE signed agreements to sell approximately $40 billion of ENI, excluding liquidity (as originally reported at December 31, 2014), of which approximat",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+            "filing_date": "2017-02-24",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 517013,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GE"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F11",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "MEDIUM",
+        "title": "Revenue-recognition charge estimate remained provisional",
+        "summary": "The 2016 10-K estimated an approximately $4 billion non-cash charge to 2016 retained earnings from adopting the new revenue standard and quantified a lower 2016 EPS. By mid-2017 GE was still saying it would refine those initial estimates, so the earnings exposure remained open.",
+        "why_rag_misses_this": "The initial estimate is in a 2016 10-K accounting-standard discussion, while the later caveat is a short sentence in a 2017 quarterly filing, so chunk retrieval may surface one but not the follow-up.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Revenue recognition",
+        "tickers_involved": [
+          "GE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GE_10-K_2017-02-24",
+            "ticker": "GE",
+            "year": 2016,
+            "section": "Item 7. MD&A – New Accounting Standards, ASU 2014-09",
+            "quote": "Based on our assessment and best estimates to date, we expect a non-cash charge to our January 1, 2016 retained earnings balance of approximately $4 billion.",
+            "interpretation": "GE quantified a sizeable non-cash retained-earnings hit from the revenue standard.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 232117,
+            "matched_excerpt": "Based on our assessment and best estimates to date, we expect a non-cash charge to our January 1, 2016 retained earnings balance of approximately $4 billion.",
+            "context_before": "18. When we report our 2018 results, the comparative results for 2017 and 2016 will be updated to reflect the application of the requirements of the new standard to these periods. ",
+            "context_after": " We estimate that the charge will comprise approximately $1 billion related to commercial aircraft engines and $3 billion related primarily to our Services businesses (predominatel",
+            "context_snippet": "18. When we report our 2018 results, the comparative results for 2017 and 2016 will be updated to reflect the application of the requirements of the new standard to these periods. Based on our assessment and best estimates to date, we expect a non-cash charge to our January 1, 2016 retained earnings balance of approximately $4 billion. We estimate that the charge will comprise approximately $1 billion related to commercial aircraft engines and $3 billion related primarily to our Services businesses (predominatel",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+            "filing_date": "2017-02-24",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "GE_10-Q_2017-07-28",
+            "ticker": "GE",
+            "year": 2017,
+            "section": "Item 2. MD&A – Other Items, ASU 2014-09",
+            "quote": "As we continue to work through the implementation effort required to adopt the standard, we will continue to refine these initial estimates.",
+            "interpretation": "Six months later the estimate was still explicitly subject to refinement, leaving the exposure unresolved.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 107557,
+            "matched_excerpt": "As we continue to work through the implementation effort required to adopt the standard, we will continue to refine these initial estimates.",
+            "context_before": "imated change to our 2016 reported earnings per share and the expected impact to 2018 earnings per share. These estimates are based on many variables, which are subject to change. ",
+            "context_after": " 46 2017 2Q FORM 10-Q MD&A OTHER ITEMS GE DIGITAL GE Digital's activities are focused on assisting in the market development of our digital product offerings through software desig",
+            "context_snippet": "imated change to our 2016 reported earnings per share and the expected impact to 2018 earnings per share. These estimates are based on many variables, which are subject to change. As we continue to work through the implementation effort required to adopt the standard, we will continue to refine these initial estimates. 46 2017 2Q FORM 10-Q MD&A OTHER ITEMS GE DIGITAL GE Digital's activities are focused on assisting in the market development of our digital product offerings through software desig",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000053/ge2q201710-q.htm",
+            "filing_date": "2017-07-28",
+            "form": "10-Q",
+            "period_label": "2017 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 170328,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "GE"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "Financial-services footprint and regulation",
+        "trajectory": "GE moved from managing GE Capital as a smaller regulated finance portfolio to exiting most of it, splitting off Synchrony, and securing rescission of the nonbank SIFI designation.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "GE_10-K_2015-02-27",
+            "stance": "Targeted ENI below $300 billion; SIFI supervision"
+          },
+          {
+            "year": 2015,
+            "doc_id": "GE_10-K_2016-02-26",
+            "stance": "Announced exit plan to sell most assets"
+          },
+          {
+            "year": 2016,
+            "doc_id": "GE_10-K_2017-02-24",
+            "stance": "Exit substantially complete; nonbank SIFI designation rescinded"
+          }
+        ]
+      },
+      {
+        "theme": "Pension and postretirement funding",
+        "trajectory": "Pension underfunding widened across the corpus, from $15.8 billion in 2014 to $19.1 billion in 2016, with cash contributions returning to the GE Pension Plan in 2017.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "GE_10-K_2015-02-27",
+            "stance": "GE Pension Plan underfunded $15.8 billion"
+          },
+          {
+            "year": 2015,
+            "doc_id": "GE_10-K_2016-02-26",
+            "stance": "Deficit rose to $16.9 billion"
+          },
+          {
+            "year": 2016,
+            "doc_id": "GE_10-K_2017-02-24",
+            "stance": "Underfunded $19.1 billion; 2017 contribution planned"
+          }
+        ]
+      },
+      {
+        "theme": "Portfolio reshaping: Alstom, Appliances and Oil & Gas",
+        "trajectory": "Alstom moved from a 2015 target to a completed but repeatedly repriced purchase accounting exercise, Appliances slipped from Electrolux to Haier, and Oil & Gas went from a price headwind to a severe downturn that preceded the Baker Hughes combination.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "GE_10-K_2015-02-27",
+            "stance": "Alstom pending; Appliances $3.3B Electrolux"
+          },
+          {
+            "year": 2015,
+            "doc_id": "GE_10-K_2016-02-26",
+            "stance": "Alstom closed; Appliances Electrolux deal terminated"
+          },
+          {
+            "year": 2016,
+            "doc_id": "GE_10-K_2017-02-24",
+            "stance": "Alstom finalized; Appliances sold to Haier"
+          }
+        ]
+      },
+      {
+        "theme": "Accounting estimates and goodwill headroom",
+        "trajectory": "Goodwill near-miss risk migrated from Power Conversion to Energy Financial Services while revenue-recognition adoption remained provisional, showing that key accounting cushions and estimates were not stable across years.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "GE_10-K_2015-02-27",
+            "stance": "Power Conversion only 10% above carrying value"
+          },
+          {
+            "year": 2016,
+            "doc_id": "GE_10-K_2017-02-24",
+            "stance": "EFS cushion narrowed to 2%; revenue standard pending"
+          },
+          {
+            "year": 2017,
+            "doc_id": "GE_10-Q_2017-07-28",
+            "stance": "Revenue standard estimates still being refined"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 22,
+      "verified_quotes": 22,
+      "exact_or_normalized_quotes": 22,
+      "exact_or_normalized_rate_pct": 100.0,
+      "verification_rate_pct": 100.0
+    }
+  }
+}

@@ -149,3 +149,21 @@ def test_filed_before_cutoff_excludes_later_filings_and_reads_archived_10qs(
     assert "2017-08-23" in dates  # archived 10-Q was picked up
     assert "2017-03-01" in dates  # archived 10-K was picked up
     assert "2018-11-20" not in dates and "2019-01-10" not in dates
+
+
+def test_committed_runs_rescore_to_committed_results_and_adjudication() -> None:
+    base = ROOT / "data" / "backtest"
+    if not (base / "results.json").exists():
+        pytest.skip("no committed backtest runs")
+    committed = json.loads((base / "results.json").read_text(encoding="utf-8"))
+    fresh = score_all()
+    assert fresh == committed, "results.json is stale; run `python -m filing_xray backtest-score`"
+    adj = json.loads((base / "adjudication.json").read_text(encoding="utf-8"))
+    for r in fresh["runs"]:
+        a = adj["runs"][r["run_id"]]
+        assert a["rule_hit"] == r["hit"]
+        assert not a["on_topic"] or a["rule_hit"], "an adjudicated hit must also satisfy the pre-registered rule"
+    cases = [adj["runs"][r["run_id"]] for r in fresh["runs"] if not r["is_control"]]
+    controls = [adj["runs"][r["run_id"]] for r in fresh["runs"] if r["is_control"]]
+    assert adj["adjudicated_case_hits"] == sum(a["on_topic"] for a in cases)
+    assert adj["adjudicated_control_hits"] == sum(a["on_topic"] for a in controls)

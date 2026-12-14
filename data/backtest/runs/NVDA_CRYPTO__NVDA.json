@@ -1,0 +1,1380 @@
+{
+  "run_id": "NVDA_CRYPTO__NVDA",
+  "case_id": "NVDA_CRYPTO",
+  "is_control": false,
+  "ticker": "NVDA",
+  "company_name": "NVIDIA CORP",
+  "cik": "0001045810",
+  "is_sector_audit": false,
+  "filed_before": "2018-11-15",
+  "generated_at": "2026-12-14T12:33:35.599329+00:00",
+  "filings": [
+    {
+      "doc_id": "NVDA_10-K_2015-03-12",
+      "ticker": "NVDA",
+      "company_name": "NVIDIA CORP",
+      "form": "10-K",
+      "year": 2015,
+      "filing_date": "2015-03-12",
+      "report_date": "2015-01-25",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+      "chars": 303733,
+      "est_tokens": 64350
+    },
+    {
+      "doc_id": "NVDA_10-K_2016-03-17",
+      "ticker": "NVDA",
+      "company_name": "NVIDIA CORP",
+      "form": "10-K",
+      "year": 2016,
+      "filing_date": "2016-03-17",
+      "report_date": "2016-01-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+      "chars": 317841,
+      "est_tokens": 67339
+    },
+    {
+      "doc_id": "NVDA_10-Q_2016-11-22",
+      "ticker": "NVDA",
+      "company_name": "NVIDIA CORP",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-11-22",
+      "report_date": "2016-10-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000353/nvda2017q310q.htm",
+      "chars": 130950,
+      "est_tokens": 27743
+    },
+    {
+      "doc_id": "NVDA_10-K_2017-03-01",
+      "ticker": "NVDA",
+      "company_name": "NVIDIA CORP",
+      "form": "10-K",
+      "year": 2017,
+      "filing_date": "2017-03-01",
+      "report_date": "2017-01-29",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581017000027/nvda-2017x10k.htm",
+      "chars": 317995,
+      "est_tokens": 67371
+    },
+    {
+      "doc_id": "NVDA_10-Q_2017-05-23",
+      "ticker": "NVDA",
+      "company_name": "NVIDIA CORP",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-05-23",
+      "report_date": "2017-04-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581017000075/nvda2018q110q.htm",
+      "chars": 96503,
+      "est_tokens": 20445
+    },
+    {
+      "doc_id": "NVDA_10-Q_2017-08-23",
+      "ticker": "NVDA",
+      "company_name": "NVIDIA CORP",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-08-23",
+      "report_date": "2017-07-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581017000123/nvda2018q210q.htm",
+      "chars": 104572,
+      "est_tokens": 22155
+    },
+    {
+      "doc_id": "NVDA_10-Q_2017-11-21",
+      "ticker": "NVDA",
+      "company_name": "NVIDIA CORP",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-11-21",
+      "report_date": "2017-10-29",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581017000172/nvda2018q310q.htm",
+      "chars": 103242,
+      "est_tokens": 21873
+    },
+    {
+      "doc_id": "NVDA_10-K_2018-02-28",
+      "ticker": "NVDA",
+      "company_name": "NVIDIA CORP",
+      "form": "10-K",
+      "year": 2018,
+      "filing_date": "2018-02-28",
+      "report_date": "2018-01-28",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+      "chars": 288799,
+      "est_tokens": 61186
+    },
+    {
+      "doc_id": "NVDA_10-Q_2018-05-22",
+      "ticker": "NVDA",
+      "company_name": "NVIDIA CORP",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-05-22",
+      "report_date": "2018-04-29",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000080/nvda2019q110q.htm",
+      "chars": 91404,
+      "est_tokens": 19365
+    },
+    {
+      "doc_id": "NVDA_10-Q_2018-08-16",
+      "ticker": "NVDA",
+      "company_name": "NVIDIA CORP",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-08-16",
+      "report_date": "2018-07-29",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000114/nvda2019q210q.htm",
+      "chars": 95444,
+      "est_tokens": 20221
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 412221,
+    "cached_tokens": 0,
+    "completion_tokens": 30644,
+    "reasoning_tokens": 22325,
+    "total_tokens": 442865,
+    "latency_seconds": 284.72,
+    "estimated_cost_usd": 0.0565,
+    "cached_followup_cost_usd": 0.0046,
+    "sonnet_equiv_cost_usd": 1.24
+  },
+  "report": {
+    "executive_summary": "Across 2015-2018 NVIDIA re-labelled itself from a visual computing company into an AI platform company, and the financial mix followed: revenue rose from $4.68 billion to $9.71 billion, gross margin from 55.5% to 59.9% (64.5% by Q1 FY2019), and Datacenter from $317 million to $1.93 billion. The convertibles that dominated the capital structure in FY2015 were nearly fully unwound by FY2018, but the unhedged warrant leg was settled by delivering roughly 58 million shares, and buybacks later executed at more than ten times the FY2015 average price. Intel licensing, a flat $264 million a year, expired in Q1 FY2018 with no replacement, while excess tax benefits from stock-based compensation helped push the effective tax rate down to 4.7%. Inventory purchase obligations rose from $1.33 billion to $1.91 billion in the two quarters during which cryptocurrency-driven GPU demand collapsed.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Crypto mining flips from OEM growth driver to collapse in two quarters",
+        "summary": "The FY2018 10-K credited mainstream PC OEM GPU growth of over 90% to cryptocurrency mining, and Q1 FY2019 booked $289 million of OEM crypto GPU sales. By Q2 FY2019 the same business reported PC OEM revenue down almost 60% on lower crypto demand and said crypto revenue would be negligible going forward.",
+        "why_rag_misses_this": "The reversal is split between an annual revenue discussion and two separate quarterly MD&A sections, each locally coherent, so top-K retrieval returns only one side of the swing.",
+        "timeline_span": "2018 -> 2019",
+        "topic": "Crypto Demand",
+        "tickers_involved": [
+          "NVDA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NVDA_10-K_2018-02-28",
+            "ticker": "NVDA",
+            "year": 2018,
+            "section": "Item 7. MD&A - Revenue by Reportable Segments, GPU Business",
+            "quote": "Revenue from GeForce GPU products for mainstream PC OEMs increased by over 90% due primarily to strong demand for GPU products targeted for cryptocurrency mining.",
+            "interpretation": "FY2018 disclosure frames cryptocurrency mining as a primary driver of OEM GPU growth.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 129295,
+            "matched_excerpt": "Revenue from GeForce GPU products for mainstream PC OEMs increased by over 90% due primarily to strong demand for GPU products targeted for cryptocurrency mining.",
+            "context_before": "ization platforms. Revenue from Quadro GPUs for professional visualization increased by 12% due primarily to higher sales in both high end desktop and mobile workstation products. ",
+            "context_after": " GPU business revenue increased by 39% in fiscal year 2017 compared to fiscal year 2016. This increase was primarily due to increased revenue from our GeForce GPU gaming and datace",
+            "context_snippet": "ization platforms. Revenue from Quadro GPUs for professional visualization increased by 12% due primarily to higher sales in both high end desktop and mobile workstation products. Revenue from GeForce GPU products for mainstream PC OEMs increased by over 90% due primarily to strong demand for GPU products targeted for cryptocurrency mining. GPU business revenue increased by 39% in fiscal year 2017 compared to fiscal year 2016. This increase was primarily due to increased revenue from our GeForce GPU gaming and datace",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+            "filing_date": "2018-02-28",
+            "form": "10-K",
+            "period_label": "FY2018"
+          },
+          {
+            "doc_id": "NVDA_10-Q_2018-05-22",
+            "ticker": "NVDA",
+            "year": 2019,
+            "section": "Item 2. MD&A - First Quarter of Fiscal Year 2019 Summary",
+            "quote": "OEM sales included $289 million related to GPUs for cryptocurrency mining.",
+            "interpretation": "One quarter later crypto GPUs are quantified at $289 million, showing the peak dependency.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 64181,
+            "matched_excerpt": "OEM sales included $289 million related to GPUs for cryptocurrency mining.",
+            "context_before": "cture, including NVIDIA Tesla V100, new DGX systems, and HPC design wins. Professional visualization revenue was $251 million, up 22% from a year earlier and down 1% sequentially. ",
+            "context_after": " Tegra processor business revenue, which includes SOC modules for the Nintendo Switch gaming console, was $442 million, up 33% from a year ago and down 2% sequentially. Also includ",
+            "context_snippet": "cture, including NVIDIA Tesla V100, new DGX systems, and HPC design wins. Professional visualization revenue was $251 million, up 22% from a year earlier and down 1% sequentially. OEM sales included $289 million related to GPUs for cryptocurrency mining. Tegra processor business revenue, which includes SOC modules for the Nintendo Switch gaming console, was $442 million, up 33% from a year ago and down 2% sequentially. Also includ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000080/nvda2019q110q.htm",
+            "filing_date": "2018-05-22",
+            "form": "10-Q",
+            "period_label": "2018 Q2"
+          },
+          {
+            "doc_id": "NVDA_10-Q_2018-08-16",
+            "ticker": "NVDA",
+            "year": 2019,
+            "section": "Item 2. MD&A - Revenue by Reportable Segments, GPU Business",
+            "quote": "Our PC OEM revenue decreased by almost 60% driven by lower demand for GPU products targeted for use in cryptocurrency mining.",
+            "interpretation": "The next quarter reverses the FY2018 narrative, with crypto demand evaporating.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 72400,
+            "matched_excerpt": "Our PC OEM revenue decreased by almost 60% driven by lower demand for GPU products targeted for use in cryptocurrency mining.",
+            "context_before": "DIA Tesla V100 and DGX systems. Revenue from Quadro GPUs for professional visualization increased 20% due primarily to higher sales across desktop and mobile workstation products. ",
+            "context_after": " GPU business revenue increased by 57% for the first half of fiscal year 2019 compared to the first half of fiscal year 2018. This increase was due primarily to almost 60% growth i",
+            "context_snippet": "DIA Tesla V100 and DGX systems. Revenue from Quadro GPUs for professional visualization increased 20% due primarily to higher sales across desktop and mobile workstation products. Our PC OEM revenue decreased by almost 60% driven by lower demand for GPU products targeted for use in cryptocurrency mining. GPU business revenue increased by 57% for the first half of fiscal year 2019 compared to the first half of fiscal year 2018. This increase was due primarily to almost 60% growth i",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000114/nvda2019q210q.htm",
+            "filing_date": "2018-08-16",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          },
+          {
+            "doc_id": "NVDA_10-Q_2018-08-16",
+            "ticker": "NVDA",
+            "year": 2019,
+            "section": "Item 2. MD&A - Second Quarter of Fiscal Year 2019 Summary",
+            "quote": "Cryptocurrency-related revenue included in OEM was $18 million, and we expect it to be negligible going forward.",
+            "interpretation": "Crypto revenue falls from $289 million to $18 million with no forward expectation of recovery.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 65802,
+            "matched_excerpt": "Cryptocurrency-related revenue included in OEM was $18 million, and we expect it to be negligible going forward.",
+            "context_before": "DIA Tesla V100 and DGX systems. OEM and IP revenue was $116 million, down 54% from a year ago and down 70% sequentially, driven by lower demand for GPUs for cryptocurrency mining. ",
+            "context_after": " Tegra Processor business revenue - which includes Automotive, SOC modules for the Nintendo Switch gaming console, and other embedded Tegra platforms - was $467 million, up 40% fro",
+            "context_snippet": "DIA Tesla V100 and DGX systems. OEM and IP revenue was $116 million, down 54% from a year ago and down 70% sequentially, driven by lower demand for GPUs for cryptocurrency mining. Cryptocurrency-related revenue included in OEM was $18 million, and we expect it to be negligible going forward. Tegra Processor business revenue - which includes Automotive, SOC modules for the Nintendo Switch gaming console, and other embedded Tegra platforms - was $467 million, up 40% fro",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000114/nvda2019q210q.htm",
+            "filing_date": "2018-08-16",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          }
+        ],
+        "verified_count": 4,
+        "total_evidence": 4,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 68659,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F02",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Icera: $271M of goodwill outlives the business it was bought for",
+        "summary": "Icera was acquired in 2011 for $352.2 million of cash and carried $271.2 million of goodwill. In 2015 management announced the wind-down of Icera modem operations and booked $131 million of restructuring in FY2016, yet the goodwill line for Icera still appears at $271 million in the FY2018 goodwill rollforward with no impairment recorded.",
+        "why_rag_misses_this": "The acquisition footnote sits in FY2015 Selected Financial Data, the wind-down in the FY2016 MD&A, and the goodwill rollforward in later notes; no single chunk contains both the write-off event and the surviving asset.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Goodwill Impairment",
+        "tickers_involved": [
+          "NVDA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NVDA_10-K_2015-03-12",
+            "ticker": "NVDA",
+            "year": 2015,
+            "section": "Item 6. Selected Financial Data, footnote E",
+            "quote": "On June 10, 2011, we completed the acquisition of Icera, Inc. for total cash consideration of $352.2 million, and recorded goodwill of $271.2 million.",
+            "interpretation": "Establishes the size of the Icera goodwill asset created by the acquisition.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 90681,
+            "matched_excerpt": "On June 10, 2011, we completed the acquisition of Icera, Inc. for total cash consideration of $352.2 million, and recorded goodwill of $271.2 million.",
+            "context_before": " to 8.5 cents per share, or 34 cents on an annual basis. (D) On December 2, 2013, we issued $1.5 billion aggregate principal amount of 1.00% Convertible Senior Notes due 2018. (E) ",
+            "context_after": " 25 ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS The following discussion and analysis of our financial condition and results of op",
+            "context_snippet": " to 8.5 cents per share, or 34 cents on an annual basis. (D) On December 2, 2013, we issued $1.5 billion aggregate principal amount of 1.00% Convertible Senior Notes due 2018. (E) On June 10, 2011, we completed the acquisition of Icera, Inc. for total cash consideration of $352.2 million, and recorded goodwill of $271.2 million. 25 ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS The following discussion and analysis of our financial condition and results of op",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+            "filing_date": "2015-03-12",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "NVDA_10-K_2016-03-17",
+            "ticker": "NVDA",
+            "year": 2016,
+            "section": "Item 7. MD&A - Restructuring and Other Charges",
+            "quote": "In May 2015, we announced our intent to wind down our Icera modem operations and that we were open to a sale of the technology or operations.",
+            "interpretation": "The business supporting the goodwill is formally being wound down.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 138409,
+            "matched_excerpt": "In May 2015, we announced our intent to wind down our Icera modem operations and that we were open to a sale of the technology or operations.",
+            "context_before": "ese increases were a decrease in outside professional fees of $9 million as well as more favorable international taxes and government subsidies. 37 Restructuring and Other Charges ",
+            "context_after": " We pursued the sale of Icera’s technology and operations but were unable to identify a viable buyer with genuine interest. As a result, we began the wind-down of Icera modem opera",
+            "context_snippet": "ese increases were a decrease in outside professional fees of $9 million as well as more favorable international taxes and government subsidies. 37 Restructuring and Other Charges In May 2015, we announced our intent to wind down our Icera modem operations and that we were open to a sale of the technology or operations. We pursued the sale of Icera’s technology and operations but were unable to identify a viable buyer with genuine interest. As a result, we began the wind-down of Icera modem opera",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+            "filing_date": "2016-03-17",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "NVDA_10-K_2016-03-17",
+            "ticker": "NVDA",
+            "year": 2016,
+            "section": "Item 7. MD&A - Restructuring and Other Charges",
+            "quote": "Our operating expenses for fiscal year 2016 included $131 million of restructuring and other charges, as follows:",
+            "interpretation": "Substantial restructuring cost is taken through operating expense rather than against the related goodwill.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 138960,
+            "matched_excerpt": "Our operating expenses for fiscal year 2016 included $131 million of restructuring and other charges, as follows:",
+            "context_before": "he wind-down of Icera modem operations allows for continued investment in strategic growth areas, including our growth initiatives of deep learning, self-driving cars, and gaming. ",
+            "context_after": " Year Ended January 31, 2016 (In millions) Employee severance and related costs $ 82 Tax subsidy impairment 17 Fixed assets impairment 18 Facilities and related costs 9 Other exit ",
+            "context_snippet": "he wind-down of Icera modem operations allows for continued investment in strategic growth areas, including our growth initiatives of deep learning, self-driving cars, and gaming. Our operating expenses for fiscal year 2016 included $131 million of restructuring and other charges, as follows: Year Ended January 31, 2016 (In millions) Employee severance and related costs $ 82 Tax subsidy impairment 17 Fixed assets impairment 18 Facilities and related costs 9 Other exit ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+            "filing_date": "2016-03-17",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 74659,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F03",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Tegra goodwill cushion: 21% headroom becomes 'significantly exceeded'",
+        "summary": "The FY2015 impairment test disclosed only a 21% cushion for the Tegra reporting unit and warned that a decline could trigger a write-down. One year later the disclosure states both reporting units significantly exceeded carrying value, quietly deleting the sensitivity caution without any impairment having changed the underlying economics.",
+        "why_rag_misses_this": "The sensitivity sentence lives deep in the goodwill policy discussion of two annual reports and changes by a few words; retrieval rarely pulls both years' wording for comparison.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Goodwill Headroom",
+        "tickers_involved": [
+          "NVDA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NVDA_10-K_2015-03-12",
+            "ticker": "NVDA",
+            "year": 2015,
+            "section": "Item 7. MD&A - Critical Accounting Policies, Goodwill",
+            "quote": "The fair value of our GPU reporting unit significantly exceeded its carrying value and the fair value of our Tegra Processor reporting unit exceeded its carrying value by 21%.",
+            "interpretation": "FY2015 discloses a thin, quantified cushion for the Tegra unit.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 112741,
+            "matched_excerpt": "The fair value of our GPU reporting unit significantly exceeded its carrying value and the fair value of our Tegra Processor reporting unit exceeded its carrying value by 21%.",
+            "context_before": "uld impact our future estimates of the fair value of our reporting units. During the fourth quarter of fiscal year 2015, we concluded that there was no impairment of our goodwill. ",
+            "context_after": " As such, even if we applied a hypothetical 10% decrease to the fair value of each reporting unit, it still would not have resulted in the fair value of our reporting units being l",
+            "context_snippet": "uld impact our future estimates of the fair value of our reporting units. During the fourth quarter of fiscal year 2015, we concluded that there was no impairment of our goodwill. The fair value of our GPU reporting unit significantly exceeded its carrying value and the fair value of our Tegra Processor reporting unit exceeded its carrying value by 21%. As such, even if we applied a hypothetical 10% decrease to the fair value of each reporting unit, it still would not have resulted in the fair value of our reporting units being l",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+            "filing_date": "2015-03-12",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "NVDA_10-K_2016-03-17",
+            "ticker": "NVDA",
+            "year": 2016,
+            "section": "Item 7. MD&A - Critical Accounting Policies, Goodwill",
+            "quote": "The fair values of our GPU and Tegra Processor reporting units significantly exceeded their respective carrying values.",
+            "interpretation": "FY2016 drops the numeric cushion and asserts a much stronger position, removing the earlier caution.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 119722,
+            "matched_excerpt": "The fair values of our GPU and Tegra Processor reporting units significantly exceeded their respective carrying values.",
+            "context_before": " impact our future estimates of the fair value of our reporting units. 31 During the fourth quarter of fiscal year 2016, we concluded that there was no impairment of our goodwill. ",
+            "context_after": " As such, even the application of a hypothetical 10% decrease to the fair value of each reporting unit would not have resulted in the fair value of either reporting unit being less",
+            "context_snippet": " impact our future estimates of the fair value of our reporting units. 31 During the fourth quarter of fiscal year 2016, we concluded that there was no impairment of our goodwill. The fair values of our GPU and Tegra Processor reporting units significantly exceeded their respective carrying values. As such, even the application of a hypothetical 10% decrease to the fair value of each reporting unit would not have resulted in the fair value of either reporting unit being less",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+            "filing_date": "2016-03-17",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 65910,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F04",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "Headquarters build-to-suit date slips, then is bought out for $335M",
+        "summary": "The Santa Clara headquarters was targeted for completion in Q4 FY2018 in the FY2016 filing, restated as Q3 FY2018 in the Q2 FY2018 10-Q, and then in January 2018 the company terminated the off-balance-sheet lease financing and purchased the property outright for $335 million. A new 750,000 square foot building was subsequently started with completion pushed to FY2022.",
+        "why_rag_misses_this": "Completion dates appear as isolated phrases in Item 2, the lease note and the MD&A across filings; only a full-corpus read exposes the drift and the change in financing form.",
+        "timeline_span": "2016 -> 2019",
+        "topic": "Campus Construction",
+        "tickers_involved": [
+          "NVDA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NVDA_10-K_2016-03-17",
+            "ticker": "NVDA",
+            "year": 2016,
+            "section": "Item 2. Properties",
+            "quote": "During fiscal year 2016, we began to construct a new headquarters building in Santa Clara, California, which is currently targeted for completion in the fourth quarter of fiscal year 2018.",
+            "interpretation": "Initial guidance puts completion in Q4 FY2018.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 83632,
+            "matched_excerpt": "During fiscal year 2016, we began to construct a new headquarters building in Santa Clara, California, which is currently targeted for completion in the fourth quarter of fiscal year 2018.",
+            "context_before": "lifornia. It includes eight leased commercial buildings totaling 896,565 square feet and real property that we own, which consists of six commercial buildings on 36 acres of land. ",
+            "context_after": " In addition, we also lease datacenter space in Santa Clara. Outside of Santa Clara, we lease space in Austin, Texas and a number of regional facilities in other U.S. locations, wh",
+            "context_snippet": "lifornia. It includes eight leased commercial buildings totaling 896,565 square feet and real property that we own, which consists of six commercial buildings on 36 acres of land. During fiscal year 2016, we began to construct a new headquarters building in Santa Clara, California, which is currently targeted for completion in the fourth quarter of fiscal year 2018. In addition, we also lease datacenter space in Santa Clara. Outside of Santa Clara, we lease space in Austin, Texas and a number of regional facilities in other U.S. locations, wh",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+            "filing_date": "2016-03-17",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "NVDA_10-Q_2017-08-23",
+            "ticker": "NVDA",
+            "year": 2018,
+            "section": "Note 12 - Commitments and Contingencies",
+            "quote": "In fiscal year 2016, we began to construct a new headquarters building in Santa Clara, California, which is currently targeted for completion in the third quarter of fiscal year 2018.",
+            "interpretation": "Two quarters later the target has moved forward to Q3 FY2018.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 47352,
+            "matched_excerpt": "In fiscal year 2016, we began to construct a new headquarters building in Santa Clara, California, which is currently targeted for completion in the third quarter of fiscal year 2018.",
+            "context_before": "00 1,000 Unamortized debt discount and issuance costs (16 ) (17 ) Net carrying amount $ 1,984 $ 1,983 Note 12 - Commitments and Contingencies Operating Lease Financing Arrangement ",
+            "context_after": " We are financing this construction under an off-balance sheet, build-to-suit operating lease arrangement. As a part of this arrangement, we leased the real property we own where t",
+            "context_snippet": "00 1,000 Unamortized debt discount and issuance costs (16 ) (17 ) Net carrying amount $ 1,984 $ 1,983 Note 12 - Commitments and Contingencies Operating Lease Financing Arrangement In fiscal year 2016, we began to construct a new headquarters building in Santa Clara, California, which is currently targeted for completion in the third quarter of fiscal year 2018. We are financing this construction under an off-balance sheet, build-to-suit operating lease arrangement. As a part of this arrangement, we leased the real property we own where t",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581017000123/nvda2018q210q.htm",
+            "filing_date": "2017-08-23",
+            "form": "10-Q",
+            "period_label": "2017 Q3"
+          },
+          {
+            "doc_id": "NVDA_10-K_2018-02-28",
+            "ticker": "NVDA",
+            "year": 2018,
+            "section": "Item 7. MD&A - Liquidity and Capital Resources, Off-Balance Sheet Arrangements",
+            "quote": "In January 2018, we terminated the off-balance sheet, build-to-suit operating lease financing arrangement related to our new Santa Clara campus building and exercised our option to purchase the property for $335 million",
+            "interpretation": "The off-balance-sheet structure is unwound and the building is brought on balance sheet.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 149174,
+            "matched_excerpt": "In January 2018, we terminated the off-balance sheet, build-to-suit operating lease financing arrangement related to our new Santa Clara campus building and exercised our option to purchase the property for $335 million",
+            "context_before": "ipated cash flows from operations will be sufficient to meet our operating and capital expenditure requirements for at least the next twelve months. Off-Balance Sheet Arrangements ",
+            "context_after": ", which was recorded in Property and equipment, net, in our Consolidated Balance Sheet. Refer to Note 12 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 o",
+            "context_snippet": "ipated cash flows from operations will be sufficient to meet our operating and capital expenditure requirements for at least the next twelve months. Off-Balance Sheet Arrangements In January 2018, we terminated the off-balance sheet, build-to-suit operating lease financing arrangement related to our new Santa Clara campus building and exercised our option to purchase the property for $335 million, which was recorded in Property and equipment, net, in our Consolidated Balance Sheet. Refer to Note 12 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 o",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+            "filing_date": "2018-02-28",
+            "form": "10-K",
+            "period_label": "FY2018"
+          },
+          {
+            "doc_id": "NVDA_10-Q_2018-05-22",
+            "ticker": "NVDA",
+            "year": 2019,
+            "section": "Item 2. MD&A - Operating Capital and Capital Expenditure Requirements",
+            "quote": "In the second quarter of fiscal 2019, we intend to begin construction on a 750,000 square foot building on our Santa Clara campus.",
+            "interpretation": "A new, larger construction phase begins immediately after the prior one is bought out.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 80299,
+            "matched_excerpt": "In the second quarter of fiscal 2019, we intend to begin construction on a 750,000 square foot building on our Santa Clara campus.",
+            "context_before": "ogram, we can issue up to $575 million in commercial paper. As of April 29, 2018, there was no commercial paper outstanding. Operating Capital and Capital Expenditure Requirements ",
+            "context_after": " We believe that our existing cash balances and anticipated cash flows from operations will be sufficient to meet our operating requirements for at least the next twelve months. Of",
+            "context_snippet": "ogram, we can issue up to $575 million in commercial paper. As of April 29, 2018, there was no commercial paper outstanding. Operating Capital and Capital Expenditure Requirements In the second quarter of fiscal 2019, we intend to begin construction on a 750,000 square foot building on our Santa Clara campus. We believe that our existing cash balances and anticipated cash flows from operations will be sufficient to meet our operating requirements for at least the next twelve months. Of",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000080/nvda2019q110q.htm",
+            "filing_date": "2018-05-22",
+            "form": "10-Q",
+            "period_label": "2018 Q2"
+          }
+        ],
+        "verified_count": 4,
+        "total_evidence": 4,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 287976,
+          "distinct_filings": 4,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F05",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Warrant overhang settled with 58M shares rather than cash",
+        "summary": "The 75 million warrants sold alongside the convertible notes were disclosed as an automatic-exercise dilution risk for 2019. They were terminated early in two agreements that delivered 48 million shares in FY2018 and a further 10 million shares in Q2 FY2019, while the note hedges covered only the notes, so the warrant leg was paid in equity.",
+        "why_rag_misses_this": "The dilution warning sits in risk factors of early filings while the termination mechanics appear in debt and equity notes years later, so no single retrieval window links the exposure to its settlement.",
+        "timeline_span": "2016 -> 2019",
+        "topic": "Warrant Dilution",
+        "tickers_involved": [
+          "NVDA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NVDA_10-K_2016-03-17",
+            "ticker": "NVDA",
+            "year": 2016,
+            "section": "Item 1A. Risk Factors",
+            "quote": "The warrants issued concurrently with our 1.00% Notes will be deemed to be automatically exercised on certain dates between March 2019 and June 2019, unless the warrant holder notifies us otherwise.",
+            "interpretation": "Establishes a future automatic equity settlement of the warrant leg.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 80642,
+            "matched_excerpt": "The warrants issued concurrently with our 1.00% Notes will be deemed to be automatically exercised on certain dates between March 2019 and June 2019, unless the warrant holder notifies us otherwise.",
+            "context_before": "tions, investments and other general corporate purposes. The exercise of warrants associated with our 1.00% Notes would dilute the ownership interest of our existing shareholders. ",
+            "context_after": " Any issuance by us of shares upon exercise of the warrants will dilute the ownership interest of our existing shareholders. Any sales in the public market by the warrant holder of",
+            "context_snippet": "tions, investments and other general corporate purposes. The exercise of warrants associated with our 1.00% Notes would dilute the ownership interest of our existing shareholders. The warrants issued concurrently with our 1.00% Notes will be deemed to be automatically exercised on certain dates between March 2019 and June 2019, unless the warrant holder notifies us otherwise. Any issuance by us of shares upon exercise of the warrants will dilute the ownership interest of our existing shareholders. Any sales in the public market by the warrant holder of",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+            "filing_date": "2016-03-17",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "NVDA_10-K_2017-03-01",
+            "ticker": "NVDA",
+            "year": 2017,
+            "section": "Note 3 - Net Income Per Share",
+            "quote": "On December 12, 2016, we entered into an agreement with a counterparty bank to terminate 63 million of the 75 million Warrants outstanding.",
+            "interpretation": "The first termination removes most of the warrant overhang ahead of schedule.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 232159,
+            "matched_excerpt": "On December 12, 2016, we entered into an agreement with a counterparty bank to terminate 63 million of the 75 million Warrants outstanding.",
+            "context_before": "onversion of the Convertible Notes, the shares delivered to us under the Note Hedges will offset the dilutive effect of the shares that we would issue under the Convertible Notes. ",
+            "context_after": " In consideration for the termination of these Warrants, we delivered a total of 48 million shares of common stock to the counterparty bank, the amount of which was determined each",
+            "context_snippet": "onversion of the Convertible Notes, the shares delivered to us under the Note Hedges will offset the dilutive effect of the shares that we would issue under the Convertible Notes. On December 12, 2016, we entered into an agreement with a counterparty bank to terminate 63 million of the 75 million Warrants outstanding. In consideration for the termination of these Warrants, we delivered a total of 48 million shares of common stock to the counterparty bank, the amount of which was determined each",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581017000027/nvda-2017x10k.htm",
+            "filing_date": "2017-03-01",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "NVDA_10-K_2018-02-28",
+            "ticker": "NVDA",
+            "year": 2018,
+            "section": "Note 11 - Debt, Note Hedges and Warrants",
+            "quote": "In fiscal year 2018, we entered into a second agreement to terminate the remaining 12 million warrants outstanding and delivered a total of 10 million shares of common stock.",
+            "interpretation": "The remaining warrants are also settled in shares, completing the dilution.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 245489,
+            "matched_excerpt": "In fiscal year 2018, we entered into a second agreement to terminate the remaining 12 million warrants outstanding and delivered a total of 10 million shares of common stock.",
+            "context_before": "arrant transaction, or the Warrants. In fiscal year 2017, we entered into an agreement to terminate 63 million warrants and delivered a total of 48 million shares of common stock. ",
+            "context_after": " Therefore, no warrants were outstanding as of January 28, 2018. Revolving Credit Facility In fiscal year 2017, we entered into a credit agreement, or the Credit Agreement, under w",
+            "context_snippet": "arrant transaction, or the Warrants. In fiscal year 2017, we entered into an agreement to terminate 63 million warrants and delivered a total of 48 million shares of common stock. In fiscal year 2018, we entered into a second agreement to terminate the remaining 12 million warrants outstanding and delivered a total of 10 million shares of common stock. Therefore, no warrants were outstanding as of January 28, 2018. Revolving Credit Facility In fiscal year 2017, we entered into a credit agreement, or the Credit Agreement, under w",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+            "filing_date": "2018-02-28",
+            "form": "10-K",
+            "period_label": "FY2018"
+          },
+          {
+            "doc_id": "NVDA_10-K_2017-03-01",
+            "ticker": "NVDA",
+            "year": 2017,
+            "section": "Item 1A. Risk Factors",
+            "quote": "When the average trading price of our common stock for a fiscal quarter exceeds the adjusted strike price of the Warrants, the number of diluted weighted average shares used in our net income per share calculation increases, which dilutes our net income per share.",
+            "interpretation": "Confirms the warrants were dilutive to EPS precisely as the stock re-rated.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 84627,
+            "matched_excerpt": "When the average trading price of our common stock for a fiscal quarter exceeds the adjusted strike price of the Warrants, the number of diluted weighted average shares used in our net income per share calculation increases, which dilutes our net income per share.",
+            "context_before": "e Notes, or the Warrants, dilute our net income per share and the settlement or eventual exercise of the Warrants would dilute the ownership interest of our existing shareholders. ",
+            "context_after": " Any issuance by us of shares upon exercise or any other settlement of the Warrants may dilute the ownership interest of our existing shareholders. In December 2016, we entered int",
+            "context_snippet": "e Notes, or the Warrants, dilute our net income per share and the settlement or eventual exercise of the Warrants would dilute the ownership interest of our existing shareholders. When the average trading price of our common stock for a fiscal quarter exceeds the adjusted strike price of the Warrants, the number of diluted weighted average shares used in our net income per share calculation increases, which dilutes our net income per share. Any issuance by us of shares upon exercise or any other settlement of the Warrants may dilute the ownership interest of our existing shareholders. In December 2016, we entered int",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581017000027/nvda-2017x10k.htm",
+            "filing_date": "2017-03-01",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 4,
+        "total_evidence": 4,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 262340,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F06",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Effective tax rate falls from 16.5% to 4.7% on SBC windfalls",
+        "summary": "The FY2015 disclosure attributes the sub-35% rate mainly to low-tax foreign jurisdictions and the R&D credit. By FY2017 and FY2018 the dominant new driver is excess tax benefits from stock-based compensation, $82 million and $197 million respectively, taking the effective rate to 12.5% and then 4.7% before the statutory rate cut kept it near 5% in Q1 FY2019.",
+        "why_rag_misses_this": "The rate drivers are dispersed across tax notes, equity notes and MD&A in four filings, and each year's explanation is locally complete without reference to the prior composition.",
+        "timeline_span": "2015 -> 2019",
+        "topic": "Tax Rate",
+        "tickers_involved": [
+          "NVDA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NVDA_10-K_2015-03-12",
+            "ticker": "NVDA",
+            "year": 2015,
+            "section": "Item 7. MD&A - Income Taxes",
+            "quote": "Our effective tax rate on income before tax for the fiscal years was lower than the United States federal statutory rate of 35%",
+            "interpretation": "Baseline framing: the low rate is explained by foreign mix and credits.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 134679,
+            "matched_excerpt": "Our effective tax rate on income before tax for the fiscal years was lower than the United States federal statutory rate of 35%",
+            "context_before": "primarily due to an increase in the amount of earnings subject to United States tax in fiscal year 2015 and a higher percentage of research tax credit benefit in fiscal year 2014. ",
+            "context_after": " due to income earned in jurisdictions, including British Virgin Islands, Hong Kong, China, Taiwan and United Kingdom, where the tax rate is lower, favorable recognition of the U.S",
+            "context_snippet": "primarily due to an increase in the amount of earnings subject to United States tax in fiscal year 2015 and a higher percentage of research tax credit benefit in fiscal year 2014. Our effective tax rate on income before tax for the fiscal years was lower than the United States federal statutory rate of 35% due to income earned in jurisdictions, including British Virgin Islands, Hong Kong, China, Taiwan and United Kingdom, where the tax rate is lower, favorable recognition of the U.S",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+            "filing_date": "2015-03-12",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "NVDA_10-K_2017-03-01",
+            "ticker": "NVDA",
+            "year": 2017,
+            "section": "Note 1 - Recently Adopted Accounting Pronouncement",
+            "quote": "We recorded an excess tax benefit from stock-based compensation within income tax expense, rather than in APIC, of $82 million for fiscal year 2017.",
+            "interpretation": "A new, non-operating tax benefit begins flowing through the income tax line.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 214024,
+            "matched_excerpt": "We recorded an excess tax benefit from stock-based compensation within income tax expense, rather than in APIC, of $82 million for fiscal year 2017.",
+            "context_before": "uidance in the third quarter of fiscal year 2017, which required us to reflect any adjustments as of February 1, 2016. Early adoption of this guidance resulted in the following: • ",
+            "context_after": " • We recorded a cumulative-effect adjustment as of February 1, 2016 to increase retained earnings by $353 million, with a corresponding increase to deferred tax assets, to recogni",
+            "context_snippet": "uidance in the third quarter of fiscal year 2017, which required us to reflect any adjustments as of February 1, 2016. Early adoption of this guidance resulted in the following: • We recorded an excess tax benefit from stock-based compensation within income tax expense, rather than in APIC, of $82 million for fiscal year 2017. • We recorded a cumulative-effect adjustment as of February 1, 2016 to increase retained earnings by $353 million, with a corresponding increase to deferred tax assets, to recogni",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581017000027/nvda-2017x10k.htm",
+            "filing_date": "2017-03-01",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "NVDA_10-K_2018-02-28",
+            "ticker": "NVDA",
+            "year": 2018,
+            "section": "Note 13 - Income Taxes",
+            "quote": "The total related excess tax benefit recognized for fiscal year 2018 and 2017 was $197 million and $82 million, respectively.",
+            "interpretation": "The SBC tax benefit more than doubles, materially flattering the FY2018 rate of 4.7%.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 255990,
+            "matched_excerpt": "The total related excess tax benefit recognized for fiscal year 2018 and 2017 was $197 million and $82 million, respectively.",
+            "context_before": "k-based compensation effective February 1, 2016, which required the excess tax benefit to be reflected in our provision for income taxes rather than in additional paid-in-capital. ",
+            "context_after": " (2) We recognized a provisional tax benefit of $133 million, which was included as a component of income tax expense. The tax effect of temporary differences that gives rise to si",
+            "context_snippet": "k-based compensation effective February 1, 2016, which required the excess tax benefit to be reflected in our provision for income taxes rather than in additional paid-in-capital. The total related excess tax benefit recognized for fiscal year 2018 and 2017 was $197 million and $82 million, respectively. (2) We recognized a provisional tax benefit of $133 million, which was included as a component of income tax expense. The tax effect of temporary differences that gives rise to si",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+            "filing_date": "2018-02-28",
+            "form": "10-K",
+            "period_label": "FY2018"
+          },
+          {
+            "doc_id": "NVDA_10-Q_2018-05-22",
+            "ticker": "NVDA",
+            "year": 2019,
+            "section": "Note 5 - Income Taxes",
+            "quote": "The decrease in our effective tax rate in the first quarter of fiscal year 2019 as compared to the same period in the prior fiscal year is primarily due to a decrease in the U.S. statutory tax rate from 35% to 21%, partially offset by a decrease in the impact of tax benefits from stock-based compensation.",
+            "interpretation": "Shows the rate is now jointly driven by statute and by volatile SBC benefits.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 25173,
+            "matched_excerpt": "The decrease in our effective tax rate in the first quarter of fiscal year 2019 as compared to the same period in the prior fiscal year is primarily due to a decrease in the U.S. statutory tax rate from 35% to 21%, partially offset by a decrease in the impact of tax benefits from stock-based compensation.",
+            "context_before": "rs 2019 and 2018, respectively. Income tax expense as a percentage of income before income tax was 5.1% and 5.5% for the first quarter of fiscal years 2019 and 2018, respectively. ",
+            "context_after": " 11 NVIDIA CORPORATION AND SUBSIDIARIES NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS (Continued) (Unaudited) Our effective tax rates for the first quarter of fiscal years 2",
+            "context_snippet": "rs 2019 and 2018, respectively. Income tax expense as a percentage of income before income tax was 5.1% and 5.5% for the first quarter of fiscal years 2019 and 2018, respectively. The decrease in our effective tax rate in the first quarter of fiscal year 2019 as compared to the same period in the prior fiscal year is primarily due to a decrease in the U.S. statutory tax rate from 35% to 21%, partially offset by a decrease in the impact of tax benefits from stock-based compensation. 11 NVIDIA CORPORATION AND SUBSIDIARIES NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS (Continued) (Unaudited) Our effective tax rates for the first quarter of fiscal years 2",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000080/nvda2019q110q.htm",
+            "filing_date": "2018-05-22",
+            "form": "10-Q",
+            "period_label": "2018 Q2"
+          }
+        ],
+        "verified_count": 4,
+        "total_evidence": 4,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 329913,
+          "distinct_filings": 4,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F07",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Transition tax: $401M MD&A estimate versus $971M recorded provisionally",
+        "summary": "The FY2018 MD&A estimates the one-time transition tax at $401 million payable over eight installments, while the tax note of the same filing records a provisional transition tax liability of $971 million netted against released deferred taxes. Subsequent quarters report the long-term portion at $369 million and then $337 million, and the company still expects a further discrete benefit from proposed regulations.",
+        "why_rag_misses_this": "The two numbers sit in different sections of one long filing and then reappear as partial balance-sheet captions in later 10-Qs, so a chunk-based retriever never aligns them.",
+        "timeline_span": "2018 -> 2019",
+        "topic": "Transition Tax",
+        "tickers_involved": [
+          "NVDA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NVDA_10-K_2018-02-28",
+            "ticker": "NVDA",
+            "year": 2018,
+            "section": "Item 7. MD&A - Liquidity",
+            "quote": "Our reasonable estimate of the one-time transition tax that resulted from enactment of the TCJA is $401 million, which will be payable in eight annual installments.",
+            "interpretation": "MD&A presents $401 million as the transition tax estimate.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 146181,
+            "matched_excerpt": "Our reasonable estimate of the one-time transition tax that resulted from enactment of the TCJA is $401 million, which will be payable in eight annual installments.",
+            "context_before": "additional information. The recent TCJA that was signed into law in December 2017 subjects U.S. companies to a one-time transition tax on certain earnings of foreign subsidiaries. ",
+            "context_after": " Accordingly, substantially all of our cash, cash equivalents and marketable securities held outside of the United States as of January 28, 2018 will now be available for use in th",
+            "context_snippet": "additional information. The recent TCJA that was signed into law in December 2017 subjects U.S. companies to a one-time transition tax on certain earnings of foreign subsidiaries. Our reasonable estimate of the one-time transition tax that resulted from enactment of the TCJA is $401 million, which will be payable in eight annual installments. Accordingly, substantially all of our cash, cash equivalents and marketable securities held outside of the United States as of January 28, 2018 will now be available for use in th",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+            "filing_date": "2018-02-28",
+            "form": "10-K",
+            "period_label": "FY2018"
+          },
+          {
+            "doc_id": "NVDA_10-K_2018-02-28",
+            "ticker": "NVDA",
+            "year": 2018,
+            "section": "Note 13 - Income Taxes",
+            "quote": "We recorded a provisional one-time transition tax liability of $971 million and released the previously accrued deferred tax liabilities of $1.15 billion, resulting in a net decrease to income tax expense of $176 million.",
+            "interpretation": "The note shows a liability over twice the MD&A figure, offset by released deferred taxes.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 259067,
+            "matched_excerpt": "We recorded a provisional one-time transition tax liability of $971 million and released the previously accrued deferred tax liabilities of $1.15 billion, resulting in a net decrease to income tax expense of $176 million.",
+            "context_before": "e transition tax is based on the post-1986 earnings and profits, or E&P, of our foreign subsidiaries. We had previously accrued deferred taxes on a portion of these same earnings. ",
+            "context_after": " We have reasonably estimated, but not yet completed, the calculation of the total post-1986 E&P for our foreign subsidiaries. Our calculation of the transition tax may change with",
+            "context_snippet": "e transition tax is based on the post-1986 earnings and profits, or E&P, of our foreign subsidiaries. We had previously accrued deferred taxes on a portion of these same earnings. We recorded a provisional one-time transition tax liability of $971 million and released the previously accrued deferred tax liabilities of $1.15 billion, resulting in a net decrease to income tax expense of $176 million. We have reasonably estimated, but not yet completed, the calculation of the total post-1986 E&P for our foreign subsidiaries. Our calculation of the transition tax may change with",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+            "filing_date": "2018-02-28",
+            "form": "10-K",
+            "period_label": "FY2018"
+          },
+          {
+            "doc_id": "NVDA_10-Q_2018-05-22",
+            "ticker": "NVDA",
+            "year": 2019,
+            "section": "Note 9 - Balance Sheet Components",
+            "quote": "As of April 29, 2018, represents the long-term portion of the one-time transition tax payable of $369 million, as well as unrecognized tax benefits of $184 million and related interest and penalties of $16 million.",
+            "interpretation": "The following quarter reports a long-term transition tax payable materially below both earlier numbers.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 36256,
+            "matched_excerpt": "As of April 29, 2018, represents the long-term portion of the one-time transition tax payable of $369 million, as well as unrecognized tax benefits of $184 million and related interest and penalties of $16 million.",
+            "context_before": "9 Deferred income tax liability 19 18 Employee benefits liability 18 12 Deferred revenue (2) 18 15 Deferred rent 12 9 Other 15 19 Total other long-term liabilities $ 651 $ 632 (1) ",
+            "context_after": " (2) Deferred revenue primarily includes deferrals related to license and development arrangements and PCS. Note 10 - Derivative Financial Instruments We enter into foreign currenc",
+            "context_snippet": "9 Deferred income tax liability 19 18 Employee benefits liability 18 12 Deferred revenue (2) 18 15 Deferred rent 12 9 Other 15 19 Total other long-term liabilities $ 651 $ 632 (1) As of April 29, 2018, represents the long-term portion of the one-time transition tax payable of $369 million, as well as unrecognized tax benefits of $184 million and related interest and penalties of $16 million. (2) Deferred revenue primarily includes deferrals related to license and development arrangements and PCS. Note 10 - Derivative Financial Instruments We enter into foreign currenc",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000080/nvda2019q110q.htm",
+            "filing_date": "2018-05-22",
+            "form": "10-Q",
+            "period_label": "2018 Q2"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 37978,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F08",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Market taxonomy rewritten from Enterprise/HPC to ProViz/Datacenter",
+        "summary": "FY2015 described four markets as Gaming, Enterprise, HPC & Cloud and Automotive. From FY2016 onward the same company describes Gaming, Professional Visualization, Datacenter and Automotive with no bridge, restatement or mapping of prior-year market revenue, so Quadro, Tesla and GRID revenue was redistributed under new labels between filings.",
+        "why_rag_misses_this": "Each filing's market list is internally consistent; only comparing consecutive annual reports reveals that the categories were renamed rather than the business restructured.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Segment Labels",
+        "tickers_involved": [
+          "NVDA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NVDA_10-K_2015-03-12",
+            "ticker": "NVDA",
+            "year": 2015,
+            "section": "Item 1. Business",
+            "quote": "NVIDIA-branded products and services are visual computing platforms that address four large markets: Gaming, Enterprise, High Performance Computing (HPC) & Cloud, and Automotive.",
+            "interpretation": "FY2015 defines the market set as Gaming, Enterprise, HPC & Cloud and Automotive.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 9740,
+            "matched_excerpt": "NVIDIA-branded products and services are visual computing platforms that address four large markets: Gaming, Enterprise, High Performance Computing (HPC) & Cloud, and Automotive.",
+            "context_before": "l has three elements: creating NVIDIA-branded products and services, offering our processors to original equipment manufacturers, or OEMs, and licensing our intellectual property. ",
+            "context_after": " From our inception, we have been known for bringing computer information to life through computer graphics. Our invention of the GPU introduced the world to the power of programma",
+            "context_snippet": "l has three elements: creating NVIDIA-branded products and services, offering our processors to original equipment manufacturers, or OEMs, and licensing our intellectual property. NVIDIA-branded products and services are visual computing platforms that address four large markets: Gaming, Enterprise, High Performance Computing (HPC) & Cloud, and Automotive. From our inception, we have been known for bringing computer information to life through computer graphics. Our invention of the GPU introduced the world to the power of programma",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+            "filing_date": "2015-03-12",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "NVDA_10-K_2016-03-17",
+            "ticker": "NVDA",
+            "year": 2016,
+            "section": "Item 1. Business",
+            "quote": "NVIDIA has transformed into a specialized platform company that targets four large markets - Gaming, Professional Visualization, Datacenter and Automotive - where visual computing is essential and valued.",
+            "interpretation": "One year later two of the four markets are renamed and no reconciliation is given.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 9682,
+            "matched_excerpt": "NVIDIA has transformed into a specialized platform company that targets four large markets - Gaming, Professional Visualization, Datacenter and Automotive - where visual computing is essential and valued.",
+            "context_before": "cilitate creativity and discovery, and power breakthroughs in new areas like artificial intelligence, virtual reality and autonomous cars. Beginning as a PC graphics chip company, ",
+            "context_after": " We are focused on delivering value through PC, mobile and cloud architectures. Our vertical integration enables us to bring together hardware, system software, programmable algori",
+            "context_snippet": "cilitate creativity and discovery, and power breakthroughs in new areas like artificial intelligence, virtual reality and autonomous cars. Beginning as a PC graphics chip company, NVIDIA has transformed into a specialized platform company that targets four large markets - Gaming, Professional Visualization, Datacenter and Automotive - where visual computing is essential and valued. We are focused on delivering value through PC, mobile and cloud architectures. Our vertical integration enables us to bring together hardware, system software, programmable algori",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+            "filing_date": "2016-03-17",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 64419,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F09",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Trade/export risk language hardens as non-US revenue reaches 80%",
+        "summary": "Non-US revenue rose from 75% in FY2015 to 79-80% by FY2017-FY2018 and 79% in Q1 FY2019, with manufacturing concentrated in Taiwan, China and Korea. Over the same period the generic tariff bullet became an explicit reference to deemed export restrictions plus geopolitical-change language, while the company's own cash remained heavily offshore until tax reform.",
+        "why_rag_misses_this": "The percentage and the export-risk wording are buried in boilerplate risk factors that are near-identical year to year; a retriever returns the latest copy only and never diffs the wording.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "China & Tariffs",
+        "tickers_involved": [
+          "NVDA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NVDA_10-K_2015-03-12",
+            "ticker": "NVDA",
+            "year": 2015,
+            "section": "Item 1A. Risk Factors - International operations",
+            "quote": "Revenue from sales to customers outside of the United States and Other Americas accounted for 75% of total revenue for both fiscal year 2015 and 2014 and 74% of total revenue for fiscal year 2013.",
+            "interpretation": "Establishes the 2015 baseline of foreign revenue dependence.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 62102,
+            "matched_excerpt": "Revenue from sales to customers outside of the United States and Other Americas accounted for 75% of total revenue for both fiscal year 2015 and 2014 and 74% of total revenue for fiscal year 2013.",
+            "context_before": "ocated outside of the United States and Other Americas. We also generate a significant portion of our revenue from sales to customers outside the United States and Other Americas. ",
+            "context_after": " The global nature of our business subjects us to a number of risks and uncertainties, including: • international economic and political conditions, such as political tensions betw",
+            "context_snippet": "ocated outside of the United States and Other Americas. We also generate a significant portion of our revenue from sales to customers outside the United States and Other Americas. Revenue from sales to customers outside of the United States and Other Americas accounted for 75% of total revenue for both fiscal year 2015 and 2014 and 74% of total revenue for fiscal year 2013. The global nature of our business subjects us to a number of risks and uncertainties, including: • international economic and political conditions, such as political tensions betw",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+            "filing_date": "2015-03-12",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "NVDA_10-K_2018-02-28",
+            "ticker": "NVDA",
+            "year": 2018,
+            "section": "Item 1A. Risk Factors - International operations",
+            "quote": "Revenue from sales outside of the United States and Other Americas accounted for 79%, 80%, and 79% of total revenue for fiscal years 2018, 2017, and 2016, respectively.",
+            "interpretation": "Foreign revenue share has risen and stayed above 79% for three years.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 71385,
+            "matched_excerpt": "Revenue from sales outside of the United States and Other Americas accounted for 79%, 80%, and 79% of total revenue for fiscal years 2018, 2017, and 2016, respectively.",
+            "context_before": "ird parties located outside of the United States and Other Americas. We also generate a significant portion of our revenue from sales outside the United States and Other Americas. ",
+            "context_after": " Additionally, as of January 28, 2018, approximately 47% of our employees were located outside of the United States. The global nature of our business subjects us to a number of ri",
+            "context_snippet": "ird parties located outside of the United States and Other Americas. We also generate a significant portion of our revenue from sales outside the United States and Other Americas. Revenue from sales outside of the United States and Other Americas accounted for 79%, 80%, and 79% of total revenue for fiscal years 2018, 2017, and 2016, respectively. Additionally, as of January 28, 2018, approximately 47% of our employees were located outside of the United States. The global nature of our business subjects us to a number of ri",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+            "filing_date": "2018-02-28",
+            "form": "10-K",
+            "period_label": "FY2018"
+          },
+          {
+            "doc_id": "NVDA_10-K_2018-02-28",
+            "ticker": "NVDA",
+            "year": 2018,
+            "section": "Item 1A. Risk Factors - International operations",
+            "quote": "exporting or importing issues related to export or import restrictions, including deemed export restrictions, tariffs, quotas and other trade barriers and restrictions",
+            "interpretation": "The 2018 risk bullet adds deemed export restrictions absent from the 2015 language.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 72462,
+            "matched_excerpt": "exporting or importing issues related to export or import restrictions, including deemed export restrictions, tariffs, quotas and other trade barriers and restrictions",
+            "context_before": "standards and practices, including business practices that we are prohibited from engaging in by the Foreign Corrupt Practices Act and other anticorruption laws and regulations; • ",
+            "context_after": "; 15 • disruptions of capital and trading markets and currency fluctuations; and • increased costs due to imposition of climate change regulations, such as carbon taxes, fuel or en",
+            "context_snippet": "standards and practices, including business practices that we are prohibited from engaging in by the Foreign Corrupt Practices Act and other anticorruption laws and regulations; • exporting or importing issues related to export or import restrictions, including deemed export restrictions, tariffs, quotas and other trade barriers and restrictions; 15 • disruptions of capital and trading markets and currency fluctuations; and • increased costs due to imposition of climate change regulations, such as carbon taxes, fuel or en",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+            "filing_date": "2018-02-28",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 294041,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F10",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "Intel cash collected in 2016, revenue stretched into Q1 FY2018, then zero",
+        "summary": "License revenue was a flat $264 million a year from FY2013 through FY2017, with the last $200 million cash payment received in January 2016 but recognized into Q1 FY2018. The FY2016 risk factor had already warned about replacing Intel licensing revenue, and the FY2018 10-K confirms the agreement concluded in Q1 FY2018 with the All Other segment falling to $43 million and then zero.",
+        "why_rag_misses_this": "The cash-to-revenue lag is described in one sentence of the FY2015 MD&A, the cliff warning in a FY2016 risk factor, and the end date in the FY2018 MD&A; each is a separate retrieval target.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Intel Licensing",
+        "tickers_involved": [
+          "NVDA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NVDA_10-K_2015-03-12",
+            "ticker": "NVDA",
+            "year": 2015,
+            "section": "Item 1A. Risk Factors - IP licensing",
+            "quote": "The final $200.0 million payment under this agreement is scheduled to be received in January 2016, and recognized as revenue into the first quarter of fiscal year 2018.",
+            "interpretation": "Cash and revenue recognition are separated by more than two years.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 44771,
+            "matched_excerpt": "The final $200.0 million payment under this agreement is scheduled to be received in January 2016, and recognized as revenue into the first quarter of fiscal year 2018.",
+            "context_before": "r existing license agreements. In January 2011, we entered into a patent cross licensing agreement under which Intel agreed to pay us an aggregate of $1.50 billion over six years. ",
+            "context_after": " If we are unable to enter into new licensing agreements or renew our existing agreements, and these agreements are not offset by other growth in income, our financial results may ",
+            "context_snippet": "r existing license agreements. In January 2011, we entered into a patent cross licensing agreement under which Intel agreed to pay us an aggregate of $1.50 billion over six years. The final $200.0 million payment under this agreement is scheduled to be received in January 2016, and recognized as revenue into the first quarter of fiscal year 2018. If we are unable to enter into new licensing agreements or renew our existing agreements, and these agreements are not offset by other growth in income, our financial results may ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+            "filing_date": "2015-03-12",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "NVDA_10-K_2016-03-17",
+            "ticker": "NVDA",
+            "year": 2016,
+            "section": "Item 1A. Risk Factors",
+            "quote": "If we do not replace our Intel licensing revenues, our financial results may be adversely affected.",
+            "interpretation": "Management itself flags the coming revenue gap.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 47135,
+            "matched_excerpt": "If we do not replace our Intel licensing revenues, our financial results may be adversely affected.",
+            "context_before": "rtunities or meet competitive challenges. If we are unable to successfully establish new offerings in light of the competitive environment, our results of operations could suffer. ",
+            "context_after": " In January 2011, we entered into a patent cross licensing agreement under which Intel agreed to pay us an aggregate of $1.50 billion over six years. The final $200 million payment",
+            "context_snippet": "rtunities or meet competitive challenges. If we are unable to successfully establish new offerings in light of the competitive environment, our results of operations could suffer. If we do not replace our Intel licensing revenues, our financial results may be adversely affected. In January 2011, we entered into a patent cross licensing agreement under which Intel agreed to pay us an aggregate of $1.50 billion over six years. The final $200 million payment",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+            "filing_date": "2016-03-17",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "NVDA_10-K_2018-02-28",
+            "ticker": "NVDA",
+            "year": 2018,
+            "section": "Item 7. MD&A - Revenue by Reportable Segments, All Other",
+            "quote": "Revenue from our patent license agreement with Intel concluded in the first quarter of fiscal year 2018.",
+            "interpretation": "Confirms the $264 million annual stream ended with no disclosed replacement.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 107338,
+            "matched_excerpt": "Revenue from our patent license agreement with Intel concluded in the first quarter of fiscal year 2018.",
+            "context_before": "revenue of $558 million, which was up 15% from a year earlier, incorporating infotainment modules, production DRIVE PX platforms, and development agreements for self-driving cars. ",
+            "context_after": " Gross margin for fiscal year 2018 was 59.9%, compared with 58.8% a year earlier, reflecting a favorable shift in mix, the growth of our GeForce gaming GPUs, and the growth of our ",
+            "context_snippet": "revenue of $558 million, which was up 15% from a year earlier, incorporating infotainment modules, production DRIVE PX platforms, and development agreements for self-driving cars. Revenue from our patent license agreement with Intel concluded in the first quarter of fiscal year 2018. Gross margin for fiscal year 2018 was 59.9%, compared with 58.8% a year earlier, reflecting a favorable shift in mix, the growth of our GeForce gaming GPUs, and the growth of our ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+            "filing_date": "2018-02-28",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 305102,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F11",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "MEDIUM",
+        "title": "Buyback economics deteriorate: $18 per share in FY2015 versus about $218 in Q1 FY2019",
+        "summary": "FY2015 repurchases retired 44.4 million shares for $813.6 million, roughly $18 per share. In Q1 FY2019 the company retired only 3 million shares for $655 million, roughly $218 per share, with further purchases at $150-$180 in Q2 FY2019, so each dollar of capital return removed far fewer shares as the stock re-rated.",
+        "why_rag_missess_this": "Share counts and dollar amounts are reported separately in each period's equity note without per-share economics, so the deterioration is only visible when the years are combined.",
+        "timeline_span": "2015 -> 2019",
+        "topic": "Capital Return",
+        "tickers_involved": [
+          "NVDA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NVDA_10-K_2015-03-12",
+            "ticker": "NVDA",
+            "year": 2015,
+            "section": "Item 7. MD&A - Capital Return to Shareholders",
+            "quote": "During fiscal year 2015, we repurchased 44.4 million shares of our common stock for $813.6 million and paid $186.5 million in cash dividends.",
+            "interpretation": "Early buybacks were large in share count at a low average price.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 96835,
+            "matched_excerpt": "During fiscal year 2015, we repurchased 44.4 million shares of our common stock for $813.6 million and paid $186.5 million in cash dividends.",
+            "context_before": "ith infotainment systems powered by NVIDIA, including the BMW i8 and i3, the Volkswagen Golf and Passat, and the Honda Civic, Civic Tourer and CR-V. Capital Return to Shareholders ",
+            "context_after": " As a result, we returned $1.00 billion to shareholders during fiscal year 2015 in the form of share repurchases and dividend payments. On November 6, 2014 we announced our intenti",
+            "context_snippet": "ith infotainment systems powered by NVIDIA, including the BMW i8 and i3, the Volkswagen Golf and Passat, and the Honda Civic, Civic Tourer and CR-V. Capital Return to Shareholders During fiscal year 2015, we repurchased 44.4 million shares of our common stock for $813.6 million and paid $186.5 million in cash dividends. As a result, we returned $1.00 billion to shareholders during fiscal year 2015 in the form of share repurchases and dividend payments. On November 6, 2014 we announced our intenti",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+            "filing_date": "2015-03-12",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "NVDA_10-Q_2018-05-22",
+            "ticker": "NVDA",
+            "year": 2019,
+            "section": "Note 14 - Shareholders' Equity",
+            "quote": "During the first quarter of fiscal year 2019, we repurchased a total of 3 million shares for $655 million and paid $91 million in cash dividends to our shareholders.",
+            "interpretation": "Later buybacks cost roughly twelve times more per share for a fraction of the shares.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 52231,
+            "matched_excerpt": "During the first quarter of fiscal year 2019, we repurchased a total of 3 million shares for $655 million and paid $91 million in cash dividends to our shareholders.",
+            "context_before": "NCIAL STATEMENTS (Continued) (Unaudited) Note 14 - Shareholders’ Equity Capital Return Program Beginning August 2004, our Board of Directors authorized us to repurchase our stock. ",
+            "context_after": " Through April 29, 2018, we have repurchased an aggregate of 254 million shares under our share repurchase program for a total cost of $6.16 billion. All shares delivered from thes",
+            "context_snippet": "NCIAL STATEMENTS (Continued) (Unaudited) Note 14 - Shareholders’ Equity Capital Return Program Beginning August 2004, our Board of Directors authorized us to repurchase our stock. During the first quarter of fiscal year 2019, we repurchased a total of 3 million shares for $655 million and paid $91 million in cash dividends to our shareholders. Through April 29, 2018, we have repurchased an aggregate of 254 million shares under our share repurchase program for a total cost of $6.16 billion. All shares delivered from thes",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000080/nvda2019q110q.htm",
+            "filing_date": "2018-05-22",
+            "form": "10-Q",
+            "period_label": "2018 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 343664,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F12",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Inventory purchase obligations up 44% while crypto demand went negligible",
+        "summary": "Outstanding inventory purchase obligations rose from $1.33 billion at FY2018 year-end to $1.69 billion in Q1 FY2019 and $1.91 billion in Q2 FY2019, with inventories climbing from $796 million to $1.09 billion. This build occurred exactly as cryptocurrency-driven GPU demand collapsed and management said crypto revenue would be negligible going forward.",
+        "why_rag_misses_this": "Purchase obligations are a single line in each commitment note and crypto commentary sits in the MD&A; the cross-year build only becomes a risk when both are read together.",
+        "timeline_span": "2018 -> 2019",
+        "topic": "Inventory Risk",
+        "tickers_involved": [
+          "NVDA"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NVDA_10-K_2018-02-28",
+            "ticker": "NVDA",
+            "year": 2018,
+            "section": "Note 12 - Commitments and Contingencies",
+            "quote": "As of January 28, 2018, we had outstanding inventory purchase obligations totaling $1.33 billion.",
+            "interpretation": "Baseline non-cancelable inventory commitments at year-end.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 246786,
+            "matched_excerpt": "As of January 28, 2018, we had outstanding inventory purchase obligations totaling $1.33 billion.",
+            "context_before": "e up to $575 million in commercial paper. As of January 28, 2018, there was no commercial paper outstanding. Note 12 - Commitments and Contingencies Inventory Purchase Obligations ",
+            "context_after": " Capital Purchase Obligations As of January 28, 2018, we had outstanding capital purchase obligations totaling $135 million. Lease Obligations Our headquarters complex is located i",
+            "context_snippet": "e up to $575 million in commercial paper. As of January 28, 2018, there was no commercial paper outstanding. Note 12 - Commitments and Contingencies Inventory Purchase Obligations As of January 28, 2018, we had outstanding inventory purchase obligations totaling $1.33 billion. Capital Purchase Obligations As of January 28, 2018, we had outstanding capital purchase obligations totaling $135 million. Lease Obligations Our headquarters complex is located i",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+            "filing_date": "2018-02-28",
+            "form": "10-K",
+            "period_label": "FY2018"
+          },
+          {
+            "doc_id": "NVDA_10-Q_2018-05-22",
+            "ticker": "NVDA",
+            "year": 2019,
+            "section": "Note 9 - Balance Sheet Components",
+            "quote": "As of April 29, 2018, we had outstanding inventory purchase obligations totaling $1.69 billion.",
+            "interpretation": "Commitments jump 27% in one quarter.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 35099,
+            "matched_excerpt": "As of April 29, 2018, we had outstanding inventory purchase obligations totaling $1.69 billion.",
+            "context_before": "s are as follows: April 29, January 28, 2018 2018 Inventories: (In millions) Raw materials $ 214 $ 227 Work in-process 254 192 Finished goods 329 377 Total inventories $ 797 $ 796 ",
+            "context_after": " April 29, January 28, 2018 2018 Accrued and Other Current Liabilities: (In millions) Customer program accruals $ 182 $ 181 Accrued payroll and related expenses 94 172 Deferred rev",
+            "context_snippet": "s are as follows: April 29, January 28, 2018 2018 Inventories: (In millions) Raw materials $ 214 $ 227 Work in-process 254 192 Finished goods 329 377 Total inventories $ 797 $ 796 As of April 29, 2018, we had outstanding inventory purchase obligations totaling $1.69 billion. April 29, January 28, 2018 2018 Accrued and Other Current Liabilities: (In millions) Customer program accruals $ 182 $ 181 Accrued payroll and related expenses 94 172 Deferred rev",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000080/nvda2019q110q.htm",
+            "filing_date": "2018-05-22",
+            "form": "10-Q",
+            "period_label": "2018 Q2"
+          },
+          {
+            "doc_id": "NVDA_10-Q_2018-08-16",
+            "ticker": "NVDA",
+            "year": 2019,
+            "section": "Note 9 - Balance Sheet Components",
+            "quote": "As of July 29, 2018, we had outstanding inventory purchase obligations totaling $1.91 billion.",
+            "interpretation": "Commitments reach $1.91 billion, 44% above year-end.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 37109,
+            "matched_excerpt": "As of July 29, 2018, we had outstanding inventory purchase obligations totaling $1.91 billion.",
+            "context_before": " are as follows: July 29, January 28, 2018 2018 Inventories: (In millions) Raw materials $ 421 $ 227 Work in-process 266 192 Finished goods 403 377 Total inventories $ 1,090 $ 796 ",
+            "context_after": " July 29, January 28, 2018 2018 Accrued and Other Current Liabilities: (In millions) Customer program accruals $ 248 $ 181 Accrued payroll and related expenses 170 172 Deferred rev",
+            "context_snippet": " are as follows: July 29, January 28, 2018 2018 Inventories: (In millions) Raw materials $ 421 $ 227 Work in-process 266 192 Finished goods 403 377 Total inventories $ 1,090 $ 796 As of July 29, 2018, we had outstanding inventory purchase obligations totaling $1.91 billion. July 29, January 28, 2018 2018 Accrued and Other Current Liabilities: (In millions) Customer program accruals $ 248 $ 181 Accrued payroll and related expenses 170 172 Deferred rev",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000114/nvda2019q210q.htm",
+            "filing_date": "2018-08-16",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          },
+          {
+            "doc_id": "NVDA_10-Q_2018-08-16",
+            "ticker": "NVDA",
+            "year": 2019,
+            "section": "Item 2. MD&A - Second Quarter of Fiscal Year 2019 Summary",
+            "quote": "Cryptocurrency-related revenue included in OEM was $18 million, and we expect it to be negligible going forward.",
+            "interpretation": "The demand behind part of that inventory build is disappearing.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 65802,
+            "matched_excerpt": "Cryptocurrency-related revenue included in OEM was $18 million, and we expect it to be negligible going forward.",
+            "context_before": "DIA Tesla V100 and DGX systems. OEM and IP revenue was $116 million, down 54% from a year ago and down 70% sequentially, driven by lower demand for GPUs for cryptocurrency mining. ",
+            "context_after": " Tegra Processor business revenue - which includes Automotive, SOC modules for the Nintendo Switch gaming console, and other embedded Tegra platforms - was $467 million, up 40% fro",
+            "context_snippet": "DIA Tesla V100 and DGX systems. OEM and IP revenue was $116 million, down 54% from a year ago and down 70% sequentially, driven by lower demand for GPUs for cryptocurrency mining. Cryptocurrency-related revenue included in OEM was $18 million, and we expect it to be negligible going forward. Tegra Processor business revenue - which includes Automotive, SOC modules for the Nintendo Switch gaming console, and other embedded Tegra platforms - was $467 million, up 40% fro",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000114/nvda2019q210q.htm",
+            "filing_date": "2018-08-16",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          }
+        ],
+        "verified_count": 4,
+        "total_evidence": 4,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 42369,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "Identity: Visual Computing to AI Platform",
+        "trajectory": "From a graphics-first company describing generic markets to an AI platform company monetizing CUDA, DGX and DRIVE across the same unified architecture.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "NVDA_10-K_2015-03-12",
+            "stance": "Visual computing leader; Enterprise and HPC markets"
+          },
+          {
+            "year": 2016,
+            "doc_id": "NVDA_10-K_2016-03-17",
+            "stance": "Specialized platform company; ProViz and Datacenter"
+          },
+          {
+            "year": 2017,
+            "doc_id": "NVDA_10-K_2017-03-01",
+            "stance": "AI named the revolutionary core field"
+          },
+          {
+            "year": 2018,
+            "doc_id": "NVDA_10-K_2018-02-28",
+            "stance": "GPU as AI 'computer brain' at VR/HPC/AI"
+          }
+        ]
+      },
+      {
+        "theme": "Gross Margin and Product Mix",
+        "trajectory": "Margin expanded about nine points from FY2015 to Q1 FY2019 as the mix moved from PC OEM and Tegra losses toward high-end gaming GPUs and datacenter.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "NVDA_10-K_2015-03-12",
+            "stance": "55.5%; GPU mix offsets lower Tegra margins"
+          },
+          {
+            "year": 2016,
+            "doc_id": "NVDA_10-K_2016-03-17",
+            "stance": "56.1%; richer GPU mix, Tegra drag"
+          },
+          {
+            "year": 2017,
+            "doc_id": "NVDA_10-K_2017-03-01",
+            "stance": "58.8%; gaming and datacenter growth"
+          },
+          {
+            "year": 2018,
+            "doc_id": "NVDA_10-K_2018-02-28",
+            "stance": "59.9%; Intel license concluded"
+          },
+          {
+            "year": 2019,
+            "doc_id": "NVDA_10-Q_2018-05-22",
+            "stance": "64.5%; favorable GPU mix shift"
+          }
+        ]
+      },
+      {
+        "theme": "Tegra: From Smartphones to Automotive and Gaming",
+        "trajectory": "Tegra shrank as OEM smartphone and tablet sales were abandoned, then re-expanded on automotive infotainment, self-driving development and Nintendo Switch SOC modules.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "NVDA_10-K_2015-03-12",
+            "stance": "$579M; SHIELD and automotive emphasis"
+          },
+          {
+            "year": 2016,
+            "doc_id": "NVDA_10-K_2016-03-17",
+            "stance": "$559M; OEM mobile exit, auto up 75%"
+          },
+          {
+            "year": 2017,
+            "doc_id": "NVDA_10-K_2017-03-01",
+            "stance": "$824M; automotive and gaming services"
+          },
+          {
+            "year": 2018,
+            "doc_id": "NVDA_10-K_2018-02-28",
+            "stance": "$1,534M; Switch SOCs and automotive"
+          }
+        ]
+      },
+      {
+        "theme": "Capital Structure, Dilution and Capital Return",
+        "trajectory": "A heavily convertible-financed balance sheet was unwound into equity issuance, then replaced with senior notes while capital return shifted from large low-priced buybacks to small high-priced ones.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "NVDA_10-K_2015-03-12",
+            "stance": "$1.5B converts; 563M diluted shares"
+          },
+          {
+            "year": 2017,
+            "doc_id": "NVDA_10-K_2017-03-01",
+            "stance": "75M warrants dilutive; $2B senior notes"
+          },
+          {
+            "year": 2018,
+            "doc_id": "NVDA_10-K_2018-02-28",
+            "stance": "Converts down to $15M; warrants settled"
+          },
+          {
+            "year": 2019,
+            "doc_id": "NVDA_10-Q_2018-08-16",
+            "stance": "Buybacks at $150+; 626M diluted shares"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 38,
+      "verified_quotes": 38,
+      "exact_or_normalized_quotes": 38,
+      "exact_or_normalized_rate_pct": 100.0,
+      "verification_rate_pct": 100.0
+    }
+  }
+}

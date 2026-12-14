@@ -1,0 +1,1092 @@
+{
+  "run_id": "META_DATA_MISUSE__CONTROL_GOOGL",
+  "case_id": "META_DATA_MISUSE",
+  "is_control": true,
+  "ticker": "GOOGL",
+  "company_name": "Alphabet Inc.",
+  "cik": "0001652044",
+  "is_sector_audit": false,
+  "filed_before": "2018-03-16",
+  "generated_at": "2026-12-14T12:53:52.137933+00:00",
+  "filings": [
+    {
+      "doc_id": "GOOGL_10-K_2016-02-11",
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "form": "10-K",
+      "year": 2015,
+      "filing_date": "2016-02-11",
+      "report_date": "2015-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm",
+      "chars": 377746,
+      "est_tokens": 80030
+    },
+    {
+      "doc_id": "GOOGL_10-Q_2016-05-03",
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-05-03",
+      "report_date": "2016-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000021/goog10-qq12016.htm",
+      "chars": 134649,
+      "est_tokens": 28527
+    },
+    {
+      "doc_id": "GOOGL_10-Q_2016-08-04",
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-08-04",
+      "report_date": "2016-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000032/goog10-qq22016.htm",
+      "chars": 143011,
+      "est_tokens": 30298
+    },
+    {
+      "doc_id": "GOOGL_10-Q_2016-11-03",
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-11-03",
+      "report_date": "2016-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000038/goog10-qq32016.htm",
+      "chars": 142923,
+      "est_tokens": 30280
+    },
+    {
+      "doc_id": "GOOGL_10-K_2017-02-03",
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "form": "10-K",
+      "year": 2016,
+      "filing_date": "2017-02-03",
+      "report_date": "2016-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204417000008/goog10-kq42016.htm",
+      "chars": 322680,
+      "est_tokens": 68364
+    },
+    {
+      "doc_id": "GOOGL_10-Q_2017-05-02",
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-05-02",
+      "report_date": "2017-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204417000014/goog10-qq12017.htm",
+      "chars": 134026,
+      "est_tokens": 28395
+    },
+    {
+      "doc_id": "GOOGL_10-Q_2017-07-25",
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-07-25",
+      "report_date": "2017-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204417000026/goog10-qq22017.htm",
+      "chars": 145049,
+      "est_tokens": 30730
+    },
+    {
+      "doc_id": "GOOGL_10-Q_2017-10-27",
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-10-27",
+      "report_date": "2017-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204417000042/goog10-qq32017.htm",
+      "chars": 145335,
+      "est_tokens": 30791
+    },
+    {
+      "doc_id": "GOOGL_10-K_2018-02-06",
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "form": "10-K",
+      "year": 2017,
+      "filing_date": "2018-02-06",
+      "report_date": "2017-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+      "chars": 324101,
+      "est_tokens": 68665
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 419713,
+    "cached_tokens": 419584,
+    "completion_tokens": 25324,
+    "reasoning_tokens": 18510,
+    "total_tokens": 445037,
+    "latency_seconds": 281.08,
+    "estimated_cost_usd": 0.0169,
+    "cached_followup_cost_usd": 0.0047,
+    "sonnet_equiv_cost_usd": 1.26
+  },
+  "report": {
+    "executive_summary": "Across Alphabet's 2015-2017 filings, the most consequential cross-year arc is tax: management moved from permanent reinvestment of foreign earnings to a $10.2 billion Tax Act transition tax and a 53.4% 2017 effective rate. The EC antitrust thread escalates from a 2015 shopping Statement of Objections to a €2.42 billion fine accrued in 2017, while monetization pressure reverses as aggregate TAC rates rise after 2015. Other Bets, RSU compensation, buybacks and purchase commitments all scale materially faster than the 2015 disclosures implied, and the cash-flow hedge position swings from a $375 million accumulated gain to a $187 million accumulated loss.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "CONTRADICTION",
+        "severity": "CRITICAL",
+        "title": "Tax Act Shatters Permanent-Reinvestment Stance With $10.2B Transition Tax",
+        "summary": "The 2015 10-K asserted that foreign earnings were permanently reinvested and that no U.S. tax had been provided. By 2017, the Tax Act imposed a one-time transition tax and $10.2 billion of provisional expense, pushing the effective tax rate to 53.4%.",
+        "why_rag_misses_this": "The contradiction sits between a 2015 income-tax policy note and a 2017 Tax Act note; top-K retrieval would likely return only one year's tax language.",
+        "timeline_span": "2015 -> 2017",
+        "topic": "Foreign Tax Exposure",
+        "tickers_involved": [
+          "GOOGL"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-K_2016-02-11",
+            "ticker": "GOOGL",
+            "year": 2015,
+            "section": "Note 15. Income Taxes",
+            "quote": "We have not provided U.S. income taxes and foreign withholding taxes on the undistributed earnings of foreign subsidiaries as of December 31, 2015 because we intend to permanently reinvest such earnings outside the U.S.",
+            "interpretation": "The 2015 position was that foreign earnings would stay indefinitely outside the U.S. and no related U.S. tax liability was recognized.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 336594,
+            "matched_excerpt": "We have not provided U.S. income taxes and foreign withholding taxes on the undistributed earnings of foreign subsidiaries as of December 31, 2015 because we intend to permanently reinvest such earnings outside the U.S.",
+            "context_before": "oreign jurisdictions with statutory tax rates lower than the federal statutory tax rate. Substantially all of the income from foreign operations was earned by an Irish subsidiary. ",
+            "context_after": " If these foreign earnings were to be repatriated in the future, the related U.S. tax liability may be reduced by any foreign income taxes previously paid on these earnings. As of ",
+            "context_snippet": "oreign jurisdictions with statutory tax rates lower than the federal statutory tax rate. Substantially all of the income from foreign operations was earned by an Irish subsidiary. We have not provided U.S. income taxes and foreign withholding taxes on the undistributed earnings of foreign subsidiaries as of December 31, 2015 because we intend to permanently reinvest such earnings outside the U.S. If these foreign earnings were to be repatriated in the future, the related U.S. tax liability may be reduced by any foreign income taxes previously paid on these earnings. As of ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm",
+            "filing_date": "2016-02-11",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "ticker": "GOOGL",
+            "year": 2017,
+            "section": "Note 14. Income Taxes",
+            "quote": "We recorded a provisional amount for our one-time transitional tax liability and income tax expense of $10.2 billion. We have recorded provisional amounts based on estimates of the effects of the Tax Act",
+            "interpretation": "The 2017 filing recognizes a $10.2 billion transition tax, directly undermining the 2015 permanent-reinvestment assertion.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 294455,
+            "matched_excerpt": "We recorded a provisional amount for our one-time transitional tax liability and income tax expense of $10.2 billion. We have recorded provisional amounts based on estimates of the effects of the Tax Act",
+            "context_before": "bsidiary earnings not previously subject to U.S. income tax at a rate of 15.5% to the extent of foreign cash and certain other net current assets and 8% on the remaining earnings. ",
+            "context_after": " as the analysis requires significant data from our foreign subsidiaries that is not regularly collected or analyzed. Deferred tax effects The Tax Act reduces the U.S. statutory ta",
+            "context_snippet": "bsidiary earnings not previously subject to U.S. income tax at a rate of 15.5% to the extent of foreign cash and certain other net current assets and 8% on the remaining earnings. We recorded a provisional amount for our one-time transitional tax liability and income tax expense of $10.2 billion. We have recorded provisional amounts based on estimates of the effects of the Tax Act as the analysis requires significant data from our foreign subsidiaries that is not regularly collected or analyzed. Deferred tax effects The Tax Act reduces the U.S. statutory ta",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 319144,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GOOGL"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F02",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "EC Shopping Probe Escalates From SO to €2.42B Fine",
+        "summary": "The 2015 10-K described only a Statement of Objections in the EC shopping-search investigation. The 2017 10-K records a €2.42 billion infringement decision, an appeal, and an accrued fine that includes foreign exchange and interest.",
+        "why_rag_misses_this": "The milestone is split across a 2015 legal note and a 2017 legal note and balance-sheet accrual; retrieval of one passage would miss the escalation.",
+        "timeline_span": "2015 -> 2017",
+        "topic": "EC Antitrust",
+        "tickers_involved": [
+          "GOOGL"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-K_2016-02-11",
+            "ticker": "GOOGL",
+            "year": 2015,
+            "section": "Note 11. Commitments and Contingencies - Legal Matters",
+            "quote": "On April 15, 2015, the EC issued a Statement of Objections (SO) regarding the display and ranking of shopping search results.",
+            "interpretation": "As of 2015, the EC matter was an investigation at the statement-of-objections stage, with no fine recorded.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 306134,
+            "matched_excerpt": "On April 15, 2015, the EC issued a Statement of\n83\nAlphabet Inc. and Google Inc.\nObjections (SO) regarding the display and ranking of shopping search results.",
+            "context_before": "vestigations On November 30, 2010, the European Commission's (EC) Directorate General for Competition opened an investigation into various antitrust-related complaints against us. ",
+            "context_after": " The EC also opened a formal investigation into Android. We responded to the SO on August 27, 2015 and will continue to cooperate with the EC. The Comision Nacional de Defensa de l",
+            "context_snippet": "vestigations On November 30, 2010, the European Commission's (EC) Directorate General for Competition opened an investigation into various antitrust-related complaints against us. On April 15, 2015, the EC issued a Statement of 83 Alphabet Inc. and Google Inc. Objections (SO) regarding the display and ranking of shopping search results. The EC also opened a formal investigation into Android. We responded to the SO on August 27, 2015 and will continue to cooperate with the EC. The Comision Nacional de Defensa de l",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm",
+            "filing_date": "2016-02-11",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "ticker": "GOOGL",
+            "year": 2017,
+            "section": "Note 10. Commitments and Contingencies - Legal Matters",
+            "quote": "On June 27, 2017, the EC announced its decision that certain actions taken by Google regarding its display and ranking of shopping search results and ads infringed European competition law.",
+            "interpretation": "The 2017 filing confirms an adverse infringement decision, a €2.42 billion fine, and a later appeal.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 272515,
+            "matched_excerpt": "On June 27, 2017, the EC announced its decision that certain actions taken by Google regarding its display and ranking of shopping search results and ads infringed European competition law.",
+            "context_before": "ranking of shopping search results and ads, to which we responded on August 27, 2015. On July 14, 2016, the EC issued a Supplementary SO regarding shopping search results and ads. ",
+            "context_after": " The EC decision imposed a €2.42 billion (approximately $2.74 billion as of June 27, 2017) fine. On September 11, 2017, we appealed the EC decision and on September 27, 2017, we im",
+            "context_snippet": "ranking of shopping search results and ads, to which we responded on August 27, 2015. On July 14, 2016, the EC issued a Supplementary SO regarding shopping search results and ads. On June 27, 2017, the EC announced its decision that certain actions taken by Google regarding its display and ranking of shopping search results and ads infringed European competition law. The EC decision imposed a €2.42 billion (approximately $2.74 billion as of June 27, 2017) fine. On September 11, 2017, we appealed the EC decision and on September 27, 2017, we im",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "ticker": "GOOGL",
+            "year": 2017,
+            "section": "Note 10. Commitments and Contingencies - Legal Matters",
+            "quote": "The fine is included in accrued expenses and other current liabilities on our Consolidated Balance Sheets as we provided bank guarantees in lieu of a cash payment for the fine.",
+            "interpretation": "The fine was accrued as a current liability even though Alphabet used bank guarantees rather than cash payment.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 273070,
+            "matched_excerpt": "The fine is included in accrued expenses and other current liabilities on our Consolidated Balance Sheets as we provided bank guarantees in lieu of a cash payment for the fine.",
+            "context_before": "ted product changes to bring shopping ads into compliance with the EC's decision. We recognized a charge of approximately $2.74 billion for the fine in the second quarter of 2017. ",
+            "context_after": " On April 20, 2016, the EC issued an SO regarding certain Android distribution practices. On July 14, 2016, the EC issued an SO regarding the syndication of AdSense for Search. We ",
+            "context_snippet": "ted product changes to bring shopping ads into compliance with the EC's decision. We recognized a charge of approximately $2.74 billion for the fine in the second quarter of 2017. The fine is included in accrued expenses and other current liabilities on our Consolidated Balance Sheets as we provided bank guarantees in lieu of a cash payment for the fine. On April 20, 2016, the EC issued an SO regarding certain Android distribution practices. On July 14, 2016, the EC issued an SO regarding the syndication of AdSense for Search. We ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 321066,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GOOGL"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F03",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "TAC Rate Reverses From 2015 Tailwind to 2017 Margin Drag",
+        "summary": "In 2015, Alphabet attributed a falling aggregate TAC rate to favorable revenue mix. By 2017, Google-properties TAC had risen sharply on partner agreements and mobile search, and the aggregate TAC rate was 22.7%, reversing the prior narrative.",
+        "why_rag_misses_this": "The evidence is in separate MD&A tables three years apart; a single passage would show either the 2015 tailwind or the 2017 headwind, not the reversal.",
+        "timeline_span": "2015 -> 2017",
+        "topic": "TAC Monetization",
+        "tickers_involved": [
+          "GOOGL"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-K_2017-02-03",
+            "ticker": "GOOGL",
+            "year": 2015,
+            "section": "Item 7. MD&A - Cost of Revenues",
+            "quote": "The decrease in aggregate TAC rate from 2014 to 2015 was primarily a result of a shift of mix from Google Network Members' properties revenue to Google properties revenue.",
+            "interpretation": "In 2015, TAC rate pressure was moving favorably because of revenue mix.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 133041,
+            "matched_excerpt": "The decrease in aggregate TAC rate from 2014 to 2015 was primarily a result of a shift of mix from Google Network Members' properties revenue to Google properties revenue.",
+            "context_before": "n impairment charge of $378 million recognized in 2014 related to a patent licensing royalty asset acquired in connection with the Motorola acquisition that did not recur in 2015. ",
+            "context_after": " We expect cost of revenues to increase in dollar amount and as a percentage of total revenues in 2017 and future periods based on a number of factors, including the following: • T",
+            "context_snippet": "n impairment charge of $378 million recognized in 2014 related to a patent licensing royalty asset acquired in connection with the Motorola acquisition that did not recur in 2015. The decrease in aggregate TAC rate from 2014 to 2015 was primarily a result of a shift of mix from Google Network Members' properties revenue to Google properties revenue. We expect cost of revenues to increase in dollar amount and as a percentage of total revenues in 2017 and future periods based on a number of factors, including the following: • T",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204417000008/goog10-kq42016.htm",
+            "filing_date": "2017-02-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "ticker": "GOOGL",
+            "year": 2017,
+            "section": "Item 7. MD&A - Cost of Revenues",
+            "quote": "The increase in the Google properties TAC rate was driven by changes in partner agreements and the ongoing shift to mobile, which carries higher TAC because more mobile searches are channeled through paid access points.",
+            "interpretation": "By 2017, mobile mix and partner terms had become a direct upward driver of TAC rates and margin pressure.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 142426,
+            "matched_excerpt": "The increase in the Google properties TAC rate was driven by changes in partner agreements and the ongoing shift to mobile, which carries higher TAC because more mobile searches are channeled through paid access points.",
+            "context_before": " and the associated TAC rate. The increase in TAC to Google Network Members was a result of an increase in Google Network Members' properties revenues and the associated TAC rate. ",
+            "context_after": " The increase in the Network Members TAC rate was driven by the continued underlying shift in advertising buying from our traditional network business to programmatic advertising b",
+            "context_snippet": " and the associated TAC rate. The increase in TAC to Google Network Members was a result of an increase in Google Network Members' properties revenues and the associated TAC rate. The increase in the Google properties TAC rate was driven by changes in partner agreements and the ongoing shift to mobile, which carries higher TAC because more mobile searches are channeled through paid access points. The increase in the Network Members TAC rate was driven by the continued underlying shift in advertising buying from our traditional network business to programmatic advertising b",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 160596,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GOOGL"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F04",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Key-Person Risk Drops Eric Schmidt From Named Executives",
+        "summary": "The 2015 risk-factor heading named Larry, Sergey, Eric, and Sundar as key-person dependencies. The 2017 filing names Larry, Sergey, and Sundar in the corresponding discussion but no longer names Eric, a subtle governance and succession signal.",
+        "why_rag_misses_this": "The change is a wording deletion inside a repeated risk factor; short-context retrieval would treat the boilerplate as unchanged.",
+        "timeline_span": "2015 -> 2017",
+        "topic": "Key-Person Risk",
+        "tickers_involved": [
+          "GOOGL"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-K_2016-02-11",
+            "ticker": "GOOGL",
+            "year": 2015,
+            "section": "Item 1A. Risk Factors",
+            "quote": "If we were to lose the services of Larry, Sergey, Eric, Sundar, or other key personnel, we may not be able to execute our business strategy.",
+            "interpretation": "The 2015 risk factor explicitly grouped Eric Schmidt with the other named critical executives.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 77472,
+            "matched_excerpt": "If we were to lose the services of Larry, Sergey, Eric, Sundar, or other key personnel, we may not be able to execute our business strategy.",
+            "context_before": "asonality of our business. As our growth rate has slowed, the cyclicality and seasonality in our business has become more pronounced and caused our operating results to fluctuate. ",
+            "context_after": " Our future success depends in a large part upon the continued service of key members of our senior management team. In particular, Larry Page and Sergey Brin are critical to the o",
+            "context_snippet": "asonality of our business. As our growth rate has slowed, the cyclicality and seasonality in our business has become more pronounced and caused our operating results to fluctuate. If we were to lose the services of Larry, Sergey, Eric, Sundar, or other key personnel, we may not be able to execute our business strategy. Our future success depends in a large part upon the continued service of key members of our senior management team. In particular, Larry Page and Sergey Brin are critical to the o",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm",
+            "filing_date": "2016-02-11",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "ticker": "GOOGL",
+            "year": 2017,
+            "section": "Item 1A. Risk Factors",
+            "quote": "In particular, Larry Page and Sergey Brin are critical to the overall management of Alphabet and its subsidiaries, and they, along with Sundar Pichai, the Chief Executive Officer of Google, play an important role in the development of our technology.",
+            "interpretation": "The 2017 version narrows the named key-person group and omits Eric Schmidt entirely.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 82617,
+            "matched_excerpt": "In particular, Larry Page and Sergey Brin are critical to the overall management of Alphabet and its subsidiaries, and they, along with Sundar Pichai, the Chief Executive Officer of Google, play an important role in the development of our technology.",
+            "context_before": "personnel, we may not be able to execute our business strategy. Our future success depends in a large part upon the continued service of key members of our senior management team. ",
+            "context_after": " They also play a key role in maintaining our culture and setting our strategic direction. All of our executive officers and key employees are at-will employees, and we do not main",
+            "context_snippet": "personnel, we may not be able to execute our business strategy. Our future success depends in a large part upon the continued service of key members of our senior management team. In particular, Larry Page and Sergey Brin are critical to the overall management of Alphabet and its subsidiaries, and they, along with Sundar Pichai, the Chief Executive Officer of Google, play an important role in the development of our technology. They also play a key role in maintaining our culture and setting our strategic direction. All of our executive officers and key employees are at-will employees, and we do not main",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 329161,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GOOGL"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F05",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Competitive Set Expands Into Cloud and Digital Assistants",
+        "summary": "The 2015 competition language centered on ad networks and platforms. By 2017, the risk factor explicitly includes enterprise cloud providers and digital assistant providers, extending Alphabet's competitive exposure beyond advertising.",
+        "why_rag_misses_this": "The added competitor categories sit inside a long, mostly boilerplate risk factor; retrieval of one year would not reveal the newly added categories.",
+        "timeline_span": "2015 -> 2017",
+        "topic": "Competitive Landscape",
+        "tickers_involved": [
+          "GOOGL"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-K_2016-02-11",
+            "ticker": "GOOGL",
+            "year": 2015,
+            "section": "Item 1. Business - Competition",
+            "quote": "Other online advertising platforms and networks, including Criteo, AppNexus, and Facebook, that compete for advertisers with AdWords, our primary auction-based advertising program.",
+            "interpretation": "The 2015 competitor list focused on advertising platforms and networks.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 25798,
+            "matched_excerpt": "Other online advertising platforms and networks, including Criteo, AppNexus, and Facebook, that compete for advertisers with AdWords, our primary auction-based advertising program.",
+            "context_before": "s of advertising, such as television, radio, newspapers, magazines, billboards, and yellow pages. Our advertisers typically advertise in multiple media, both online and offline. • ",
+            "context_after": " • Other operating systems and mobile device companies. • Providers of online products and services that provide answers, information, and services. A number of our online products",
+            "context_snippet": "s of advertising, such as television, radio, newspapers, magazines, billboards, and yellow pages. Our advertisers typically advertise in multiple media, both online and offline. • Other online advertising platforms and networks, including Criteo, AppNexus, and Facebook, that compete for advertisers with AdWords, our primary auction-based advertising program. • Other operating systems and mobile device companies. • Providers of online products and services that provide answers, information, and services. A number of our online products",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm",
+            "filing_date": "2016-02-11",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GOOGL_10-K_2017-02-03",
+            "ticker": "GOOGL",
+            "year": 2017,
+            "section": "Item 1A. Risk Factors",
+            "quote": "companies that design, manufacture, and market consumer electronic products; providers of enterprise cloud services and digital video services; and digital assistant providers.",
+            "interpretation": "The 2017 filing adds enterprise cloud services and digital assistant providers as competitive threats.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 31634,
+            "matched_excerpt": "companies that design, manufacture, and market consumer electronic products; providers of enterprise cloud services and digital video services; and digital assistant providers.",
+            "context_before": "earch engines and information services; vertical search engines and e-commerce websites; social networks; other forms of advertising and online advertising platforms and networks; ",
+            "context_after": " Our current and potential domestic and international competitors range from large and established companies to emerging start-ups. Some large companies have longer operating histo",
+            "context_snippet": "earch engines and information services; vertical search engines and e-commerce websites; social networks; other forms of advertising and online advertising platforms and networks; companies that design, manufacture, and market consumer electronic products; providers of enterprise cloud services and digital video services; and digital assistant providers. Our current and potential domestic and international competitors range from large and established companies to emerging start-ups. Some large companies have longer operating histo",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204417000008/goog10-kq42016.htm",
+            "filing_date": "2017-02-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 170700,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GOOGL"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F06",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Purchase Obligations Quadruple to $7.2B by 2017",
+        "summary": "Non-cancelable purchase obligations rose from $1.7 billion at the end of 2015 to $7.2 billion at the end of 2017, driven by data-center build-outs, digital media content licensing, and inventory. The 2015 disclosure gave little indication of the scale of the later commitment.",
+        "why_rag_misses_this": "The comparison requires pulling the purchase-obligation note from two annual filings and noticing a dollar figure change within similar boilerplate.",
+        "timeline_span": "2015 -> 2017",
+        "topic": "Supply Commitments",
+        "tickers_involved": [
+          "GOOGL"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-K_2016-02-11",
+            "ticker": "GOOGL",
+            "year": 2015,
+            "section": "Note 11. Commitments and Contingencies - Purchase Obligations",
+            "quote": "As of December 31, 2015, we had $1.7 billion of other non-cancelable contractual obligations, primarily related to data center operations and facility build-outs, video and other content licensing revenue sharing arrangements, as well as certain inventory purchase commitments.",
+            "interpretation": "At year-end 2015, the disclosed non-cancelable purchase obligations totaled only $1.7 billion.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 303873,
+            "matched_excerpt": "As of December 31, 2015, we had $1.7 billion of other non-cancelable contractual obligations, primarily related to data center operations and facility build-outs, video and other content licensing revenue sharing arrangements, as well as certain inventory purchase commitments.",
+            "context_before": "able above. Rent expense under operating leases, including co-location arrangements, was $465 million, $570 million, and $734 million in 2013, 2014, and 2015. Purchase Obligations ",
+            "context_after": " Letters of Credit As of December 31, 2015, we had unused letters of credit for $752 million. Indemnifications In the normal course of business, to facilitate transactions in our s",
+            "context_snippet": "able above. Rent expense under operating leases, including co-location arrangements, was $465 million, $570 million, and $734 million in 2013, 2014, and 2015. Purchase Obligations As of December 31, 2015, we had $1.7 billion of other non-cancelable contractual obligations, primarily related to data center operations and facility build-outs, video and other content licensing revenue sharing arrangements, as well as certain inventory purchase commitments. Letters of Credit As of December 31, 2015, we had unused letters of credit for $752 million. Indemnifications In the normal course of business, to facilitate transactions in our s",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm",
+            "filing_date": "2016-02-11",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "ticker": "GOOGL",
+            "year": 2017,
+            "section": "Note 10. Commitments and Contingencies - Purchase Obligations",
+            "quote": "As of December 31, 2017, we had $7.2 billion of other non-cancelable contractual obligations, primarily related to data center operations and build-outs, digital media content licensing, and purchases of inventory.",
+            "interpretation": "By year-end 2017, the same category had grown roughly fourfold to $7.2 billion.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 270300,
+            "matched_excerpt": "As of December 31, 2017, we had $7.2 billion of other non-cancelable contractual obligations, primarily related to data center operations and build-outs, digital media content licensing, and purchases of inventory.",
+            "context_before": "017. Rent expense under operating leases was $734 million, $897 million, and $1.1 billion for the years ended December 31, 2015, 2016, and 2017, respectively. Purchase Obligations ",
+            "context_after": " Indemnifications In the normal course of business, to facilitate transactions in our services and products, we indemnify certain parties, including advertisers, Google Network Mem",
+            "context_snippet": "017. Rent expense under operating leases was $734 million, $897 million, and $1.1 billion for the years ended December 31, 2015, 2016, and 2017, respectively. Purchase Obligations As of December 31, 2017, we had $7.2 billion of other non-cancelable contractual obligations, primarily related to data center operations and build-outs, digital media content licensing, and purchases of inventory. Indemnifications In the normal course of business, to facilitate transactions in our services and products, we indemnify certain parties, including advertisers, Google Network Mem",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 320958,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GOOGL"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F07",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "MEDIUM",
+        "title": "Cash-Flow Hedge AOCI Flips From Gain to Expected Loss",
+        "summary": "The cash-flow hedge position moved from a $375 million accumulated gain at the end of 2015, with $293 million expected to be reclassified into earnings, to a $187 million accumulated loss at the end of 2017, with $219 million expected to be reclassified as a loss.",
+        "why_rag_miss_this": "The swing is visible only by comparing hedge notes in two 10-K filings; the 2017 expected reclassification loss has the opposite sign from 2015.",
+        "timeline_span": "2015 -> 2017",
+        "topic": "FX Hedging",
+        "tickers_involved": [
+          "GOOGL"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-K_2016-02-11",
+            "ticker": "GOOGL",
+            "year": 2015,
+            "section": "Note 2. Financial Instruments - Cash Flow Hedges",
+            "quote": "As of December 31, 2015, the effective portion of our cash flow hedges before tax effect was $375 million, of which $293 million is expected to be reclassified from AOCI into earnings within the next 12 months.",
+            "interpretation": "At year-end 2015, the hedge book was in a net gain position and was expected to contribute a positive reclassification.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 261204,
+            "matched_excerpt": "As of December 31, 2015, the effective portion of our cash flow hedges before tax effect was $375 million, of which $293 million is expected to be reclassified from AOCI into earnings within the next 12 months.",
+            "context_before": "ess. We record the premium paid or time value of an option on the date of purchase as an asset. Thereafter, we recognize changes to this time value in other income (expense), net. ",
+            "context_after": " Fair Value Hedges We use forward contracts designated as fair value hedges to hedge foreign currency risks for our investments denominated in currencies other than the U.S. dollar",
+            "context_snippet": "ess. We record the premium paid or time value of an option on the date of purchase as an asset. Thereafter, we recognize changes to this time value in other income (expense), net. As of December 31, 2015, the effective portion of our cash flow hedges before tax effect was $375 million, of which $293 million is expected to be reclassified from AOCI into earnings within the next 12 months. Fair Value Hedges We use forward contracts designated as fair value hedges to hedge foreign currency risks for our investments denominated in currencies other than the U.S. dollar",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm",
+            "filing_date": "2016-02-11",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "ticker": "GOOGL",
+            "year": 2017,
+            "section": "Note 3. Financial Instruments - Cash Flow Hedges",
+            "quote": "As of December 31, 2017, the effective portion of our cash flow hedges before tax effect was a net accumulated loss of $187 million, of which a net loss of $219 million is expected to be reclassified from AOCI into earnings within the next 12 months.",
+            "interpretation": "By year-end 2017, the position had flipped to a net accumulated loss with a larger expected loss reclassification.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 241162,
+            "matched_excerpt": "As of December 31, 2017, the effective portion of our cash flow hedges before tax effect was a net accumulated loss of $187 million, of which a net loss of $219 million is expected to be reclassified from AOCI into earnings within the next 12 months.",
+            "context_before": "exclude the change in the forward points and time value from our assessment of hedge effectiveness. We recognize changes of the excluded components in other income (expense), net. ",
+            "context_after": " Fair Value Hedges We use forward contracts designated as fair value hedges to hedge foreign currency risks for our investments denominated in currencies other than the U.S. dollar",
+            "context_snippet": "exclude the change in the forward points and time value from our assessment of hedge effectiveness. We recognize changes of the excluded components in other income (expense), net. As of December 31, 2017, the effective portion of our cash flow hedges before tax effect was a net accumulated loss of $187 million, of which a net loss of $219 million is expected to be reclassified from AOCI into earnings within the next 12 months. Fair Value Hedges We use forward contracts designated as fair value hedges to hedge foreign currency risks for our investments denominated in currencies other than the U.S. dollar",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 323825,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GOOGL"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F08",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "MEDIUM",
+        "title": "Buyback Authorization Escalates From $5.1B to $15.6B",
+        "summary": "The repurchase authorization grew from $5.099 billion plus about 514 thousand shares in 2015, to $7.019 billion in October 2016, and then an additional $8.590 billion in January 2018. This represents a rapid escalation in capital-return commitments.",
+        "why_rag_misses_this": "The authorizations are disclosed in different annual filings and in risk-factor boilerplate; only a cross-year comparison reveals the cumulative scale.",
+        "timeline_span": "2015 -> 2017",
+        "topic": "Capital Returns",
+        "tickers_involved": [
+          "GOOGL"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-K_2016-02-11",
+            "ticker": "GOOGL",
+            "year": 2015,
+            "section": "Item 1A. Risk Factors",
+            "quote": "In October 2015, our board of directors authorized our company to repurchase up to $5,099,019,513.59 of our Class C capital stock and in January 2016, our board of directors authorized our Company to repurchase an additional amount of approximately 514 thousand shares.",
+            "interpretation": "The initial 2015 authorization was $5.099 billion plus a small share-based increment.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 86449,
+            "matched_excerpt": "In October 2015, our board of directors authorized our company to repurchase up to $5,099,019,513.59 of our Class C capital stock and in January 2016, our board of directors authorized our Company to repurchase an additional amount of approximately 514 thousand shares.",
+            "context_before": "ck repurchase program will enhance long-term stockholder value, and stock repurchases could increase the volatility of the price of our stock and could diminish our cash reserves. ",
+            "context_after": " The repurchase program does not have an expiration date. Although our board of directors has authorized a stock repurchase program, the share repurchase program does not obligate ",
+            "context_snippet": "ck repurchase program will enhance long-term stockholder value, and stock repurchases could increase the volatility of the price of our stock and could diminish our cash reserves. In October 2015, our board of directors authorized our company to repurchase up to $5,099,019,513.59 of our Class C capital stock and in January 2016, our board of directors authorized our Company to repurchase an additional amount of approximately 514 thousand shares. The repurchase program does not have an expiration date. Although our board of directors has authorized a stock repurchase program, the share repurchase program does not obligate ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm",
+            "filing_date": "2016-02-11",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "ticker": "GOOGL",
+            "year": 2017,
+            "section": "Item 1A. Risk Factors",
+            "quote": "In October 2016, our board of directors authorized our company to repurchase up to $7,019,340,976.83 of our Class C capital stock. In January 2018, our board of directors authorized the repurchase of up to an additional$8,589,869,056 of our Class C capital stock.",
+            "interpretation": "By early 2018, total authorized repurchases had escalated to roughly $15.6 billion.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 93429,
+            "matched_excerpt": "In October 2016, our board of directors authorized our company to repurchase up to $7,019,340,976.83 of our Class C capital stock. In January 2018, our board of directors authorized the repurchase of up to an additional$8,589,869,056 of our Class C capital stock.",
+            "context_before": "re repurchase program will enhance long-term stockholder value, and share repurchases could increase the volatility of the price of our stock and could diminish our cash reserves. ",
+            "context_after": " The repurchase program does not have an expiration date. The share repurchase program, authorized by our board of directors, does not obligate Alphabet to repurchase any specific ",
+            "context_snippet": "re repurchase program will enhance long-term stockholder value, and share repurchases could increase the volatility of the price of our stock and could diminish our cash reserves. In October 2016, our board of directors authorized our company to repurchase up to $7,019,340,976.83 of our Class C capital stock. In January 2018, our board of directors authorized the repurchase of up to an additional$8,589,869,056 of our Class C capital stock. The repurchase program does not have an expiration date. The share repurchase program, authorized by our board of directors, does not obligate Alphabet to repurchase any specific ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 329550,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GOOGL"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F09",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Unrecognized RSU Cost Jumps to $12.9B by 2017",
+        "summary": "In 2015, Alphabet estimated $5.3 billion of equity-settled stock compensation in 2016 and $5.8 billion thereafter. By 2017, unrecognized compensation cost for unvested employee RSUs had reached $12.9 billion, more than double the earlier run-rate framing.",
+        "why_rag_misses_this": "The 2015 estimate and the 2017 unrecognized-cost balance appear in different sections of different filings; retrieval of one would not expose the magnitude shift.",
+        "timeline_span": "2015 -> 2017",
+        "topic": "Equity Compensation",
+        "tickers_involved": [
+          "GOOGL"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-K_2016-02-11",
+            "ticker": "GOOGL",
+            "year": 2015,
+            "section": "Item 7. MD&A - Stock-Based Compensation",
+            "quote": "We estimate equity settled stock-based compensation expense to be approximately $5.3 billion in 2016 and $5.8 billion thereafter related to stock awards outstanding as of December 31, 2015.",
+            "interpretation": "The 2015 disclosure framed future equity compensation at roughly $5-6 billion annually.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 147990,
+            "matched_excerpt": "We estimate equity settled stock-based compensation expense to be approximately $5.3 billion in 2016 and $5.8 billion thereafter related to stock awards outstanding as of December 31, 2015.",
+            "context_before": "mpensation expense associated with awards ultimately settled in cash of $0 million, $0 million, and $50 million in the years ended December 31, 2013, 2014, and 2015, respectively. ",
+            "context_after": " This estimate does not include expenses to be recognized related to stock-based awards granted after December 31, 2015. If forfeiture rates are different from what we have anticip",
+            "context_snippet": "mpensation expense associated with awards ultimately settled in cash of $0 million, $0 million, and $50 million in the years ended December 31, 2013, 2014, and 2015, respectively. We estimate equity settled stock-based compensation expense to be approximately $5.3 billion in 2016 and $5.8 billion thereafter related to stock awards outstanding as of December 31, 2015. This estimate does not include expenses to be recognized related to stock-based awards granted after December 31, 2015. If forfeiture rates are different from what we have anticip",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm",
+            "filing_date": "2016-02-11",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "ticker": "GOOGL",
+            "year": 2017,
+            "section": "Note 13. Compensation Plans",
+            "quote": "As of December 31, 2017, there was $12.9 billion of unrecognized compensation cost related to unvested employee RSUs. This amount is expected to be recognized over a weighted-average period of 2.4 years.",
+            "interpretation": "The 2017 unrecognized RSU cost of $12.9 billion shows a substantially larger equity-compensation overhang than the 2015 estimate implied.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 291395,
+            "matched_excerpt": "As of December 31, 2017, there was $12.9 billion of unrecognized compensation cost related to unvested employee RSUs. This amount is expected to be recognized over a weighted-average period of 2.4 years.",
+            "context_before": "air value of RSUs, as of their respective vesting dates, during the years ended December 31, 2015, 2016, and 2017 were $6.9 billion, $9.0 billion, and $11.3 billion, respectively. ",
+            "context_after": " 401(k) Plans We have two 401(k) Savings Plans that qualify as deferred salary arrangements under Section 401(k) of the Internal Revenue Code. Under these 401(k) Plans, matching co",
+            "context_snippet": "air value of RSUs, as of their respective vesting dates, during the years ended December 31, 2015, 2016, and 2017 were $6.9 billion, $9.0 billion, and $11.3 billion, respectively. As of December 31, 2017, there was $12.9 billion of unrecognized compensation cost related to unvested employee RSUs. This amount is expected to be recognized over a weighted-average period of 2.4 years. 401(k) Plans We have two 401(k) Savings Plans that qualify as deferred salary arrangements under Section 401(k) of the Internal Revenue Code. Under these 401(k) Plans, matching co",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 358454,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GOOGL"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F10",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "MEDIUM",
+        "title": "Verily's Temasek Sale Turns $800M Into Paid-In Capital",
+        "summary": "The 2016 10-K disclosed Temasek's $800 million commitment to buy a non-controlling Verily interest as a subsequent event. The 2017 10-K shows the deal closed, with $722 million booked to additional paid-in capital and only $78 million to noncontrolling interest.",
+        "why_rag_misses_this": "The initial commitment and the final accounting are in consecutive annual filings; a single document shows either the promise or the allocation, not both.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Other Bets Financing",
+        "tickers_involved": [
+          "GOOGL"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-K_2017-02-03",
+            "ticker": "GOOGL",
+            "year": 2016,
+            "section": "Note 16. Subsequent Event",
+            "quote": "In January 2017, Temasek, a Singapore-based investment company, signed a binding commitment to purchase a non-controlling interest in Verily for an aggregate of $800 million in cash.",
+            "interpretation": "At the 2016 filing date, the Verily transaction was only a binding commitment disclosed after year-end.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 150689,
+            "matched_excerpt": "In January 2017, Temasek, a Singapore-based investment company, signed a binding commitment to purchase a non-controlling interest in Verily for an aggregate of $800 million in cash.",
+            "context_before": "ment opportunities, through open market purchases or privately negotiated transactions, including through Rule 10b5-1 plans. No shares were repurchased in 2016 under this program. ",
+            "context_after": " We closed the first tranche of the investment in February 2017 and anticipate closing the second and final tranche upon completion of certain terms in the second half of 2017. The",
+            "context_snippet": "ment opportunities, through open market purchases or privately negotiated transactions, including through Rule 10b5-1 plans. No shares were repurchased in 2016 under this program. In January 2017, Temasek, a Singapore-based investment company, signed a binding commitment to purchase a non-controlling interest in Verily for an aggregate of $800 million in cash. We closed the first tranche of the investment in February 2017 and anticipate closing the second and final tranche upon completion of certain terms in the second half of 2017. The",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204417000008/goog10-kq42016.htm",
+            "filing_date": "2017-02-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "ticker": "GOOGL",
+            "year": 2017,
+            "section": "Note 5. Variable Interest Entities (VIEs) - Verily",
+            "quote": "Of the $800 million received, $78 million was recorded as noncontrolling interest and $722 million was recorded as additional paid-in capital.",
+            "interpretation": "The closed transaction was accounted for almost entirely as paid-in capital, with only a small noncontrolling-interest balance.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 253848,
+            "matched_excerpt": "Of the $800 million received, $78 million was recorded as noncontrolling interest and $722 million was recorded as additional paid-in capital.",
+            "context_before": "che of the investment closed in July 2017 and we received the remaining $320 million. The transaction is accounted for as an equity transaction and no gain or loss was recognized. ",
+            "context_after": " Noncontrolling interest and net loss attributable to noncontrolling interest were not separately presented on our consolidated financial statements as of and for the year ended De",
+            "context_snippet": "che of the investment closed in July 2017 and we received the remaining $320 million. The transaction is accounted for as an equity transaction and no gain or loss was recognized. Of the $800 million received, $78 million was recorded as noncontrolling interest and $722 million was recorded as additional paid-in capital. Noncontrolling interest and net loss attributable to noncontrolling interest were not separately presented on our consolidated financial statements as of and for the year ended De",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 180463,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GOOGL"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F11",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "Android Antitrust SO Remains Unresolved a Year Later",
+        "summary": "The April 2016 EC Statement of Objections on Android distribution was met with a promise to respond later that year. The 2017 10-K shows that by year-end 2017 Alphabet was still responding to EC information requests, with no loss estimate possible.",
+        "why_rag_misses_this": "The passage of time is encoded in repeated legal-language updates across a 10-Q and a later 10-K; top-K retrieval sees similar sentences but not the unresolved duration.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Android Antitrust",
+        "tickers_involved": [
+          "GOOGL"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-Q_2016-05-03",
+            "ticker": "GOOGL",
+            "year": 2016,
+            "section": "Note 9. Contingencies - Antitrust Investigations",
+            "quote": "On April 20, 2016, the EC issued an SO regarding certain Android distribution practices. We will respond to the SO later this year and will continue to cooperate with the EC.",
+            "interpretation": "In early 2016, Alphabet framed the Android SO as a matter it would respond to later that year.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 62053,
+            "matched_excerpt": "On April 20, 2016, the EC issued an SO regarding certain Android distribution practices. We will respond to the SO later this year and will continue to cooperate with the EC.",
+            "context_before": "d ranking of shopping search results. The EC also opened a formal investigation into Android. We responded to the SO on August 27, 2015 and will continue to cooperate with the EC. ",
+            "context_after": " The Comision Nacional de Defensa de la Competencia in Argentina, the Competition Commission of India (CCI), Brazil's Council for Economic Defense (CADE), and the Federal Antimonop",
+            "context_snippet": "d ranking of shopping search results. The EC also opened a formal investigation into Android. We responded to the SO on August 27, 2015 and will continue to cooperate with the EC. On April 20, 2016, the EC issued an SO regarding certain Android distribution practices. We will respond to the SO later this year and will continue to cooperate with the EC. The Comision Nacional de Defensa de la Competencia in Argentina, the Competition Commission of India (CCI), Brazil's Council for Economic Defense (CADE), and the Federal Antimonop",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000021/goog10-qq12016.htm",
+            "filing_date": "2016-05-03",
+            "form": "10-Q",
+            "period_label": "2016 Q1"
+          },
+          {
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "ticker": "GOOGL",
+            "year": 2017,
+            "section": "Note 10. Commitments and Contingencies - Antitrust Investigations",
+            "quote": "On April 20, 2016, the EC issued an SO regarding certain Android distribution practices. On July 14, 2016, the EC issued an SO regarding the syndication of AdSense for Search. We responded to the SOs and continue to respond to the EC's informational requests.",
+            "interpretation": "By the 2017 10-K, the Android matter was still open and Alphabet was still responding to EC requests.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 273247,
+            "matched_excerpt": "On April 20, 2016, the EC issued an SO regarding certain Android distribution practices. On July 14, 2016, the EC issued an SO regarding the syndication of AdSense for Search. We responded to the SOs and continue to respond to the EC's informational requests.",
+            "context_before": "7. The fine is included in accrued expenses and other current liabilities on our Consolidated Balance Sheets as we provided bank guarantees in lieu of a cash payment for the fine. ",
+            "context_after": " There is significant uncertainty as to the outcomes of these investigations; however, adverse decisions could result in fines and directives to alter or terminate certain conduct.",
+            "context_snippet": "7. The fine is included in accrued expenses and other current liabilities on our Consolidated Balance Sheets as we provided bank guarantees in lieu of a cash payment for the fine. On April 20, 2016, the EC issued an SO regarding certain Android distribution practices. On July 14, 2016, the EC issued an SO regarding the syndication of AdSense for Search. We responded to the SOs and continue to respond to the EC's informational requests. There is significant uncertainty as to the outcomes of these investigations; however, adverse decisions could result in fines and directives to alter or terminate certain conduct.",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 292703,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "GOOGL"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F12",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "Oracle Copyright Case Slips From Trial to Appeal",
+        "summary": "The 2016 first-quarter 10-Q said the Oracle Java copyright trial was scheduled to begin on May 9, 2016. The 2017 10-K reports that Google won judgment in June 2016, post-trial motions were decided for Google, and Oracle had appealed.",
+        "why_rag_misses_this": "The outcome is spread between a pretrial 10-Q and a later annual legal note; retrieval of either alone would miss the path from scheduled trial to appeal.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Oracle Litigation",
+        "tickers_involved": [
+          "GOOGL"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-Q_2016-05-03",
+            "ticker": "GOOGL",
+            "year": 2016,
+            "section": "Note 9. Contingencies - Patent and Intellectual Property Claims",
+            "quote": "A trial is scheduled to begin on May 9, 2016 regarding Google's defenses to copyright infringement and Oracle's claims for damages and injunctive relief.",
+            "interpretation": "As of the first-quarter 2016 10-Q, the Oracle matter was heading to trial with damages and injunctive relief at issue.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 65259,
+            "matched_excerpt": "A trial is scheduled to begin on May 9, 2016 regarding Google's defenses to copyright infringement and Oracle's claims\n22\nAlphabet Inc.\nfor damages and injunctive relief.",
+            "context_before": "uit against Google in the Northern District of California, alleging that Google's Android infringes Oracle's copyrights related to certain Java application programming interfaces. ",
+            "context_after": " We believe this lawsuit is without merit and are defending ourselves vigorously. Given the nature of this case, we are unable to estimate the reasonably possible loss or range of ",
+            "context_snippet": "uit against Google in the Northern District of California, alleging that Google's Android infringes Oracle's copyrights related to certain Java application programming interfaces. A trial is scheduled to begin on May 9, 2016 regarding Google's defenses to copyright infringement and Oracle's claims 22 Alphabet Inc. for damages and injunctive relief. We believe this lawsuit is without merit and are defending ourselves vigorously. Given the nature of this case, we are unable to estimate the reasonably possible loss or range of ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000021/goog10-qq12016.htm",
+            "filing_date": "2016-05-03",
+            "form": "10-Q",
+            "period_label": "2016 Q1"
+          },
+          {
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "ticker": "GOOGL",
+            "year": 2017,
+            "section": "Note 10. Commitments and Contingencies - Patent and Intellectual Property Claims",
+            "quote": "After trial, final judgment was entered by the district court in favor of Google on June 8, 2016, and the court decided post-trial motions in favor of Google. Oracle has appealed.",
+            "interpretation": "The 2017 filing shows that Google won at the district court but the case remained unresolved on Oracle's appeal.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 276305,
+            "matched_excerpt": "After trial, final judgment was entered by the district court in favor of Google on June 8, 2016, and the court decided post-trial motions in favor of Google. Oracle has appealed.",
+            "context_before": "e in the Northern District of California, alleging that Google's Android operating system infringes Oracle's copyrights related to certain Java application programming interfaces. ",
+            "context_after": " We believe this lawsuit is without merit and are defending ourselves vigorously. Given the nature of this case, we are unable to estimate the reasonably possible loss or range of ",
+            "context_snippet": "e in the Northern District of California, alleging that Google's Android operating system infringes Oracle's copyrights related to certain Java application programming interfaces. After trial, final judgment was entered by the district court in favor of Google on June 8, 2016, and the court decided post-trial motions in favor of Google. Oracle has appealed. We believe this lawsuit is without merit and are defending ourselves vigorously. Given the nature of this case, we are unable to estimate the reasonably possible loss or range of ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 292672,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "GOOGL"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "Foreign Earnings and Tax",
+        "trajectory": "Alphabet moved from asserting indefinite reinvestment of foreign earnings to recognizing a $10.2 billion Tax Act transition tax and a 53.4% effective tax rate.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "GOOGL_10-K_2016-02-11",
+            "stance": "Foreign earnings permanently reinvested; no U.S. tax provided"
+          },
+          {
+            "year": 2016,
+            "doc_id": "GOOGL_10-K_2017-02-03",
+            "stance": "$60.7B unrecorded U.S. tax on foreign earnings"
+          },
+          {
+            "year": 2017,
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "stance": "Tax Act imposes $10.2B transition tax"
+          }
+        ]
+      },
+      {
+        "theme": "Antitrust and EC Regulatory Risk",
+        "trajectory": "The EC matters expanded from a 2015 shopping-search Statement of Objections to a paid €2.42 billion fine by 2017, with additional Android and AdSense investigations still pending.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "GOOGL_10-K_2016-02-11",
+            "stance": "EC shopping SO issued; cooperation continues"
+          },
+          {
+            "year": 2016,
+            "doc_id": "GOOGL_10-Q_2016-05-03",
+            "stance": "EC Android SO adds new antitrust front"
+          },
+          {
+            "year": 2017,
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "stance": "€2.42B EC fine accrued; Google appeals"
+          }
+        ]
+      },
+      {
+        "theme": "Monetization and Traffic Acquisition Costs",
+        "trajectory": "TAC moved from a 2015 tailwind attributed to revenue mix to a 2017 headwind driven by mobile search, partner agreements, and programmatic buying.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "GOOGL_10-K_2016-02-11",
+            "stance": "Aggregate TAC rate falls on revenue mix"
+          },
+          {
+            "year": 2016,
+            "doc_id": "GOOGL_10-K_2017-02-03",
+            "stance": "Aggregate TAC rate roughly flat at 21.2%"
+          },
+          {
+            "year": 2017,
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "stance": "TAC rate rises on mobile and programmatic"
+          }
+        ]
+      },
+      {
+        "theme": "Other Bets Scale and Losses",
+        "trajectory": "Other Bets revenues grew from $448 million in 2015 to $1.203 billion in 2017, but operating losses stayed above $3.3 billion each year, showing persistent cash burn alongside scaling revenue.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "GOOGL_10-K_2016-02-11",
+            "stance": "Other Bets revenue $448M; operating loss $3.567B"
+          },
+          {
+            "year": 2016,
+            "doc_id": "GOOGL_10-K_2017-02-03",
+            "stance": "Other Bets revenue $809M; operating loss $3.578B"
+          },
+          {
+            "year": 2017,
+            "doc_id": "GOOGL_10-K_2018-02-06",
+            "stance": "Other Bets revenue $1.203B; operating loss $3.355B"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 25,
+      "verified_quotes": 25,
+      "exact_or_normalized_quotes": 23,
+      "exact_or_normalized_rate_pct": 92.0,
+      "verification_rate_pct": 100.0
+    }
+  }
+}

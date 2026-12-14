@@ -1,0 +1,1199 @@
+{
+  "run_id": "UAA_PULL_FORWARD__CONTROL_NKE",
+  "case_id": "UAA_PULL_FORWARD",
+  "is_control": true,
+  "ticker": "NKE",
+  "company_name": "NIKE, Inc.",
+  "cik": "0000320187",
+  "is_sector_audit": false,
+  "filed_before": "2019-11-03",
+  "generated_at": "2026-12-14T13:00:45.027746+00:00",
+  "filings": [
+    {
+      "doc_id": "NKE_10-Q_2015-04-07",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-Q",
+      "year": 2015,
+      "filing_date": "2015-04-07",
+      "report_date": "2015-02-28",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000044/nke-2282015x10q.htm",
+      "chars": 166626,
+      "est_tokens": 35302
+    },
+    {
+      "doc_id": "NKE_10-K_2015-07-23",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-K",
+      "year": 2015,
+      "filing_date": "2015-07-23",
+      "report_date": "2015-05-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000113/nke-5312015x10k.htm",
+      "chars": 380466,
+      "est_tokens": 80607
+    },
+    {
+      "doc_id": "NKE_10-Q_2015-10-06",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-Q",
+      "year": 2015,
+      "filing_date": "2015-10-06",
+      "report_date": "2015-08-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000208/nke-8312015x10q.htm",
+      "chars": 139863,
+      "est_tokens": 29631
+    },
+    {
+      "doc_id": "NKE_10-Q_2016-01-06",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-Q",
+      "year": 2015,
+      "filing_date": "2016-01-06",
+      "report_date": "2015-11-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018716000242/nke-11302015x10q.htm",
+      "chars": 175554,
+      "est_tokens": 37193
+    },
+    {
+      "doc_id": "NKE_10-Q_2016-04-05",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-04-05",
+      "report_date": "2016-02-29",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018716000264/nke-2292016x10q.htm",
+      "chars": 181441,
+      "est_tokens": 38440
+    },
+    {
+      "doc_id": "NKE_10-K_2016-07-21",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-K",
+      "year": 2016,
+      "filing_date": "2016-07-21",
+      "report_date": "2016-05-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018716000336/nke-5312016x10k.htm",
+      "chars": 377280,
+      "est_tokens": 79932
+    },
+    {
+      "doc_id": "NKE_10-Q_2016-10-11",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-10-11",
+      "report_date": "2016-08-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018716000381/nke-8312016x10q.htm",
+      "chars": 134969,
+      "est_tokens": 28595
+    },
+    {
+      "doc_id": "NKE_10-Q_2017-01-05",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2017-01-05",
+      "report_date": "2016-11-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018717000003/nke-11302016x10q.htm",
+      "chars": 167337,
+      "est_tokens": 35452
+    },
+    {
+      "doc_id": "NKE_10-Q_2017-04-04",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-04-04",
+      "report_date": "2017-02-28",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018717000031/nke-02282017x10q.htm",
+      "chars": 166606,
+      "est_tokens": 35297
+    },
+    {
+      "doc_id": "NKE_10-K_2017-07-20",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-K",
+      "year": 2017,
+      "filing_date": "2017-07-20",
+      "report_date": "2017-05-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018717000090/nke-5312017x10k.htm",
+      "chars": 371076,
+      "est_tokens": 78617
+    },
+    {
+      "doc_id": "NKE_10-Q_2017-10-06",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-10-06",
+      "report_date": "2017-08-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018717000184/nke-08312017x10q.htm",
+      "chars": 129144,
+      "est_tokens": 27361
+    },
+    {
+      "doc_id": "NKE_10-Q_2018-01-05",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2018-01-05",
+      "report_date": "2017-11-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018718000007/nke-11302017x10q.htm",
+      "chars": 151444,
+      "est_tokens": 32085
+    },
+    {
+      "doc_id": "NKE_10-Q_2018-04-05",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-04-05",
+      "report_date": "2018-02-28",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018718000041/nke-02282018x10q.htm",
+      "chars": 156247,
+      "est_tokens": 33103
+    },
+    {
+      "doc_id": "NKE_10-K_2018-07-25",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-K",
+      "year": 2018,
+      "filing_date": "2018-07-25",
+      "report_date": "2018-05-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018718000142/nke-5312018x10k.htm",
+      "chars": 361665,
+      "est_tokens": 76623
+    },
+    {
+      "doc_id": "NKE_10-Q_2018-10-05",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-10-05",
+      "report_date": "2018-08-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018718000213/nke-08312018x10q.htm",
+      "chars": 136385,
+      "est_tokens": 28895
+    },
+    {
+      "doc_id": "NKE_10-Q_2019-01-08",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2019-01-08",
+      "report_date": "2018-11-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018719000007/nke-11302018x10q.htm",
+      "chars": 159860,
+      "est_tokens": 33868
+    },
+    {
+      "doc_id": "NKE_10-Q_2019-04-04",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-Q",
+      "year": 2019,
+      "filing_date": "2019-04-04",
+      "report_date": "2019-02-28",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018719000030/nke-02282019x10q.htm",
+      "chars": 164525,
+      "est_tokens": 34856
+    },
+    {
+      "doc_id": "NKE_10-K_2019-07-23",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-K",
+      "year": 2019,
+      "filing_date": "2019-07-23",
+      "report_date": "2019-05-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018719000051/nke-531201910k.htm",
+      "chars": 346675,
+      "est_tokens": 73448
+    },
+    {
+      "doc_id": "NKE_10-Q_2019-10-04",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "form": "10-Q",
+      "year": 2019,
+      "filing_date": "2019-10-04",
+      "report_date": "2019-08-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018719000071/nke-831201910q.htm",
+      "chars": 114606,
+      "est_tokens": 24280
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 868846,
+    "cached_tokens": 0,
+    "completion_tokens": 20583,
+    "reasoning_tokens": 14104,
+    "total_tokens": 889429,
+    "latency_seconds": 200.33,
+    "estimated_cost_usd": 0.0972,
+    "cached_followup_cost_usd": 0.0092,
+    "sonnet_equiv_cost_usd": 2.61
+  },
+  "report": {
+    "executive_summary": "Across the 2015-2019 filing corpus, NIKE moved from wholesale/futures-order disclosure toward a digital-led NIKE Direct model, while foreign currency translation and derivative collateral became recurring earnings and liquidity swing factors. A foreign tax credit dispute escalated from a $31 million proposed deficiency to $254 million before resolution, and U.S. tax reform later produced a $2.03 billion provisional charge. Revenue-recognition and lease adoptions slipped across multiple filing years, buyback authorizations rose from $8 billion to $15 billion, and credit capacity expanded from $1 billion to as much as $3 billion.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Futures orders lost predictive value as business model evolved",
+        "summary": "In 2015 NIKE still presented futures orders as a headline operating metric, but by 2019 it explicitly warned that futures were less correlated with revenue. The shift matters because the old backlog signal was being replaced by at-once, DTC and digital demand that the filings disclose less cleanly.",
+        "why_rag_misses_this": "A short-context retriever would surface the 2015 futures table or the 2019 caution separately, but would not connect the same metric across five years of changing disclosure language.",
+        "timeline_span": "2015 -> 2019",
+        "topic": "Futures Orders",
+        "tickers_involved": [
+          "NKE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NKE_10-Q_2015-04-07",
+            "ticker": "NKE",
+            "year": 2015,
+            "section": "Item 2. MD&A - Futures Orders",
+            "quote": "Futures orders for NIKE Brand footwear and apparel scheduled for delivery from March 2015 through July 2015 totaled $11.2 billion and were 2% higher than the orders reported for the comparable prior year period.",
+            "interpretation": "NIKE used futures orders in 2015 as a prominent forward-looking demand indicator.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 81742,
+            "matched_excerpt": "Futures orders for NIKE Brand footwear and apparel scheduled for delivery from March 2015 through July 2015 totaled $11.2 billion and were 2% higher than the orders reported for the comparable prior year period.",
+            "context_before": " third quarter and first nine months of fiscal 2015, respectively, compared to 19% and 14% for the third quarter and first nine months of fiscal 2014, respectively. Futures Orders ",
+            "context_after": " The U.S. Dollar futures orders amount is calculated based upon our internal forecast of the currency exchange rates under which our revenues will be translated during this period.",
+            "context_snippet": " third quarter and first nine months of fiscal 2015, respectively, compared to 19% and 14% for the third quarter and first nine months of fiscal 2014, respectively. Futures Orders Futures orders for NIKE Brand footwear and apparel scheduled for delivery from March 2015 through July 2015 totaled $11.2 billion and were 2% higher than the orders reported for the comparable prior year period. The U.S. Dollar futures orders amount is calculated based upon our internal forecast of the currency exchange rates under which our revenues will be translated during this period.",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000044/nke-2282015x10q.htm",
+            "filing_date": "2015-04-07",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          },
+          {
+            "doc_id": "NKE_10-K_2017-07-20",
+            "ticker": "NKE",
+            "year": 2019,
+            "section": "Item 1. Business - Orders",
+            "quote": "Reported futures orders are not necessarily indicative of our expectation of revenues for this period and have become less correlated due to our evolving business model.",
+            "interpretation": "By 2019 NIKE had publicly downgraded the reliability of the metric it had emphasized earlier.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 18456,
+            "matched_excerpt": "Reported futures orders are not necessarily indicative of our expectation of revenues for this period and have become less correlated due to our evolving business model.",
+            "context_before": ". Dollar futures orders amount is calculated based upon our internal forecast of the actual currency exchange rates under which our revenues will be translated during this period. ",
+            "context_after": " This is due to year-over-year changes in shipment timing, changes in the mix of orders between futures and orders with shorter lead times, and because the fulfillment of certain o",
+            "context_snippet": ". Dollar futures orders amount is calculated based upon our internal forecast of the actual currency exchange rates under which our revenues will be translated during this period. Reported futures orders are not necessarily indicative of our expectation of revenues for this period and have become less correlated due to our evolving business model. This is due to year-over-year changes in shipment timing, changes in the mix of orders between futures and orders with shorter lead times, and because the fulfillment of certain o",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018717000090/nke-5312017x10k.htm",
+            "filing_date": "2017-07-20",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 387776,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NKE"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F02",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "FX translation losses escalated from millions to billions",
+        "summary": "Foreign currency translation moved from a $375 million quarterly revenue detriment in the 2015 10-Q to a $1.236 billion annual detriment in fiscal 2019. The later filing also shows a $832 million benefit in fiscal 2018, underscoring how volatile the translation exposure had become.",
+        "why_rag_misses_this": "The 2015 and 2019 figures sit in different sections and periods, so top-K retrieval is unlikely to align them into one exposure trajectory.",
+        "timeline_span": "2015 -> 2019",
+        "topic": "FX Translation",
+        "tickers_involved": [
+          "NKE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NKE_10-Q_2015-04-07",
+            "ticker": "NKE",
+            "year": 2015,
+            "section": "Item 2. MD&A - Foreign Currency Exposures",
+            "quote": "The impact of foreign exchange rate fluctuations on the translation of our consolidated Revenues was a detriment of approximately $375 million and $91 million for the three months ended February 28, 2015 and 2014, respectively.",
+            "interpretation": "In 2015 FX translation was already a material quarterly revenue headwind.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 136095,
+            "matched_excerpt": "The impact of foreign exchange rate fluctuations on the translation of our consolidated Revenues was a detriment of approximately $375 million and $91 million for the three months ended February 28, 2015 and 2014, respectively.",
+            "context_before": "s of Income, a weaker U.S. Dollar in relation to foreign functional currencies benefits our consolidated earnings whereas a stronger U.S. Dollar reduces our consolidated earnings. ",
+            "context_after": " The impact of foreign exchange rate fluctuations on the translation of our Income before income taxes was a detriment of approximately $73 million and $12 million for the three mo",
+            "context_snippet": "s of Income, a weaker U.S. Dollar in relation to foreign functional currencies benefits our consolidated earnings whereas a stronger U.S. Dollar reduces our consolidated earnings. The impact of foreign exchange rate fluctuations on the translation of our consolidated Revenues was a detriment of approximately $375 million and $91 million for the three months ended February 28, 2015 and 2014, respectively. The impact of foreign exchange rate fluctuations on the translation of our Income before income taxes was a detriment of approximately $73 million and $12 million for the three mo",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000044/nke-2282015x10q.htm",
+            "filing_date": "2015-04-07",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          },
+          {
+            "doc_id": "NKE_10-K_2019-07-23",
+            "ticker": "NKE",
+            "year": 2019,
+            "section": "Item 7. MD&A - Translational Exposures",
+            "quote": "The impact of foreign exchange rate fluctuations on the translation of our consolidated Revenues was a detriment of approximately $1,236 million, a benefit of approximately $832 million and a detriment of approximately $542 million for the years ended May 31, 2019, 2018 and 2017, respectively.",
+            "interpretation": "The annual figures show FX translation had grown into a billion-dollar swing factor by 2019.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 164454,
+            "matched_excerpt": "The impact of foreign exchange rate fluctuations on the translation of our consolidated Revenues was a detriment of approximately $1,236 million, a benefit of approximately $832 million and a detriment of approximately $542 million for the years ended May 31, 2019, 2018 and 2017, respectively.",
+            "context_before": "s of Income, a weaker U.S. Dollar in relation to foreign functional currencies benefits our consolidated earnings whereas a stronger U.S. Dollar reduces our consolidated earnings. ",
+            "context_after": " The impact of foreign exchange rate fluctuations on the translation of our Income before income taxes was a detriment of approximately $233 million, a benefit of approximately $17",
+            "context_snippet": "s of Income, a weaker U.S. Dollar in relation to foreign functional currencies benefits our consolidated earnings whereas a stronger U.S. Dollar reduces our consolidated earnings. The impact of foreign exchange rate fluctuations on the translation of our consolidated Revenues was a detriment of approximately $1,236 million, a benefit of approximately $832 million and a detriment of approximately $542 million for the years ended May 31, 2019, 2018 and 2017, respectively. The impact of foreign exchange rate fluctuations on the translation of our Income before income taxes was a detriment of approximately $233 million, a benefit of approximately $17",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018719000051/nke-531201910k.htm",
+            "filing_date": "2019-07-23",
+            "form": "10-K",
+            "period_label": "FY2019"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 753255,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NKE"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F03",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Derivative collateral swung from asset to cash drain",
+        "summary": "NIKE reported $769 million of cash collateral received from hedging counterparties in the 2015 10-Q, but by the 2018 10-Q it described posting $273 million of net cash collateral in a comparable period. This is a liquidity exposure embedded inside hedging activity rather than a headline operating line.",
+        "why_rag_misses_this": "Collateral disclosures are scattered between accrued liabilities, cash-flow discussion and derivative notes; a RAG system would rarely connect a 2015 received-collateral note to a 2018 posted-collateral note.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Hedge Collateral",
+        "tickers_involved": [
+          "NKE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NKE_10-Q_2015-04-07",
+            "ticker": "NKE",
+            "year": 2015,
+            "section": "Item 2. MD&A - Liquidity and Capital Resources",
+            "quote": "Included in Cash and equivalents as of February 28, 2015 was $769 million of cash collateral received from counterparties as a result of hedging activity.",
+            "interpretation": "In 2015 hedging collateral was a sizable cash asset received from counterparties.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 145714,
+            "matched_excerpt": "Included in Cash and equivalents as of February 28, 2015 was $769 million of cash collateral received from counterparties as a result of hedging activity.",
+            "context_before": " respectively. As of February 28, 2015, we had cash, cash equivalents and short-term investments totaling $5.4 billion, of which $3.5 billion was held by our foreign subsidiaries. ",
+            "context_after": " Cash equivalents and short-term investments consist primarily of deposits held at major banks, money market funds, commercial paper, corporate notes, U.S. Treasury obligations, U.",
+            "context_snippet": " respectively. As of February 28, 2015, we had cash, cash equivalents and short-term investments totaling $5.4 billion, of which $3.5 billion was held by our foreign subsidiaries. Included in Cash and equivalents as of February 28, 2015 was $769 million of cash collateral received from counterparties as a result of hedging activity. Cash equivalents and short-term investments consist primarily of deposits held at major banks, money market funds, commercial paper, corporate notes, U.S. Treasury obligations, U.",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000044/nke-2282015x10q.htm",
+            "filing_date": "2015-04-07",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          },
+          {
+            "doc_id": "NKE_10-Q_2018-10-05",
+            "ticker": "NKE",
+            "year": 2018,
+            "section": "Item 2. MD&A - Liquidity and Capital Resources",
+            "quote": "During the first three months of fiscal 2019, we received cash collateral of $8 million, as compared to posting net cash collateral of $273 million during the first three months of fiscal 2018.",
+            "interpretation": "By fiscal 2018 the same hedging program required NIKE to post cash collateral, reversing the 2015 liquidity benefit.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 114003,
+            "matched_excerpt": "During the first three months of fiscal 2019, we received cash collateral of $8 million, as compared to posting net cash collateral of $273 million during the first three months of fiscal 2018.",
+            "context_before": "532 for fiscal 2018. The net change in working capital was partly impacted by the net change in cash collateral with derivative counterparties as a result of hedging transactions. ",
+            "context_after": " Refer to the Credit Risk section of Note 9 — Risk Management and Derivatives for additional detail. Also impacting the change in working capital was a $193 million increase in Acc",
+            "context_snippet": "532 for fiscal 2018. The net change in working capital was partly impacted by the net change in cash collateral with derivative counterparties as a result of hedging transactions. During the first three months of fiscal 2019, we received cash collateral of $8 million, as compared to posting net cash collateral of $273 million during the first three months of fiscal 2018. Refer to the Credit Risk section of Note 9 — Risk Management and Derivatives for additional detail. Also impacting the change in working capital was a $193 million increase in Acc",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018718000213/nke-08312018x10q.htm",
+            "filing_date": "2018-10-05",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 642664,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NKE"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F04",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Foreign tax credit deficiency grew from $31M to $254M",
+        "summary": "The 2015 10-Q described a $31 million proposed IRS deficiency for fiscal 2011 related to foreign tax credits. A later 2018 10-Q disclosed statutory notices for fiscal 2011 and 2012 totaling $254 million, showing the dispute had expanded by more than eight times.",
+        "why_rag_misses_this": "The two disclosures occur in different tax notes and different years; only a full-corpus comparison reveals the escalation from a single-year notice to a multi-year total.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Tax Dispute",
+        "tickers_involved": [
+          "NKE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NKE_10-Q_2015-04-07",
+            "ticker": "NKE",
+            "year": 2015,
+            "section": "Note 5. Income Taxes",
+            "quote": "During the current period, the IRS issued a statutory notice of deficiency for fiscal 2011 proposing an increase in tax of $31 million, subject to interest, related to the foreign tax credit matter.",
+            "interpretation": "The initial disclosed exposure was a $31 million proposed increase for fiscal 2011.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 32790,
+            "matched_excerpt": "During the current period, the IRS issued a statutory notice of deficiency for fiscal 2011 proposing an increase in tax of $31 million, subject to interest, related to the foreign tax credit matter.",
+            "context_before": " 2012 through 2014 tax years. The Company has closed all U.S. federal income tax matters through fiscal 2011, with the exception of the validation of foreign tax credits utilized. ",
+            "context_after": " This notice also reported a decrease in foreign tax credit carryovers for fiscal 2010 and 2011. The Company does not expect the outcome of this matter to have a material impact on",
+            "context_snippet": " 2012 through 2014 tax years. The Company has closed all U.S. federal income tax matters through fiscal 2011, with the exception of the validation of foreign tax credits utilized. During the current period, the IRS issued a statutory notice of deficiency for fiscal 2011 proposing an increase in tax of $31 million, subject to interest, related to the foreign tax credit matter. This notice also reported a decrease in foreign tax credit carryovers for fiscal 2010 and 2011. The Company does not expect the outcome of this matter to have a material impact on",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000044/nke-2282015x10q.htm",
+            "filing_date": "2015-04-07",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          },
+          {
+            "doc_id": "NKE_10-K_2017-07-20",
+            "ticker": "NKE",
+            "year": 2018,
+            "section": "Note 5. Income Taxes",
+            "quote": "As previously disclosed, the Company received statutory notices of deficiency for fiscal 2011 and fiscal 2012 proposing a total increase in tax of $254 million, subject to interest, related to a foreign tax credit matter.",
+            "interpretation": "The later filing shows the same matter had expanded to a $254 million total across two fiscal years.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 303127,
+            "matched_excerpt": "As previously disclosed, the Company received statutory notices of deficiency from the IRS for fiscal 2011 and fiscal 2012 proposing a total increase in tax of $254 million, subject to interest, related to a foreign tax credit matter.",
+            "context_before": "171 million and $209 million, respectively (excluding federal benefit). The Company is subject to taxation in the United States as well as various state and foreign jurisdictions. ",
+            "context_after": " The Company contested these deficiencies by filing petitions with the U.S Tax Court. During the three months ended August 31, 2016, the Company reached a resolution with the IRS o",
+            "context_snippet": "171 million and $209 million, respectively (excluding federal benefit). The Company is subject to taxation in the United States as well as various state and foreign jurisdictions. As previously disclosed, the Company received statutory notices of deficiency from the IRS for fiscal 2011 and fiscal 2012 proposing a total increase in tax of $254 million, subject to interest, related to a foreign tax credit matter. The Company contested these deficiencies by filing petitions with the U.S Tax Court. During the three months ended August 31, 2016, the Company reached a resolution with the IRS o",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018717000090/nke-5312017x10k.htm",
+            "filing_date": "2017-07-20",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 458459,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NKE"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F05",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "Revenue recognition adoption slipped two years",
+        "summary": "The 2015 10-Q said the new revenue standard was effective June 1, 2017 and early adoption was not permitted. The 2019 10-K confirms NIKE actually adopted it in the first quarter of fiscal 2019, with a June 1, 2018 cumulative adjustment.",
+        "why_rag_misses_this": "The original effective date and the eventual adoption appear in different years and different note formulations; retrieval alone would not flag the two-year slip.",
+        "timeline_span": "2015 -> 2019",
+        "topic": "Revenue Recognition",
+        "tickers_involved": [
+          "NKE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NKE_10-Q_2015-04-07",
+            "ticker": "NKE",
+            "year": 2015,
+            "section": "Note 1. Summary of Significant Accounting Policies",
+            "quote": "The new guidance is effective for the Company beginning June 1, 2017 and early adoption is not permitted. The Company is currently evaluating the effect the guidance will have on the Consolidated Financial Statements.",
+            "interpretation": "NIKE initially expected to adopt the revenue standard on June 1, 2017.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 19951,
+            "matched_excerpt": "The new guidance is effective for the Company beginning June 1, 2017 and early adoption is not permitted. The Company is currently evaluating the effect the guidance will have on the Consolidated Financial Statements.",
+            "context_before": "ransfer of promised goods or services to customers in an amount that reflects the consideration to which the entity expects to be entitled in exchange for those goods or services. ",
+            "context_after": " NOTE 2 — Inventories Inventory balances of $4,246 million and $3,947 million at February 28, 2015 and May 31, 2014, respectively, were substantially all finished goods. 10 NOTE 3 ",
+            "context_snippet": "ransfer of promised goods or services to customers in an amount that reflects the consideration to which the entity expects to be entitled in exchange for those goods or services. The new guidance is effective for the Company beginning June 1, 2017 and early adoption is not permitted. The Company is currently evaluating the effect the guidance will have on the Consolidated Financial Statements. NOTE 2 — Inventories Inventory balances of $4,246 million and $3,947 million at February 28, 2015 and May 31, 2014, respectively, were substantially all finished goods. 10 NOTE 3 ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000044/nke-2282015x10q.htm",
+            "filing_date": "2015-04-07",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          },
+          {
+            "doc_id": "NKE_10-K_2019-07-23",
+            "ticker": "NKE",
+            "year": 2019,
+            "section": "Note 1. Summary of Significant Accounting Policies",
+            "quote": "The Company adopted this standard using a modified retrospective approach in the first quarter of fiscal 2019 with the cumulative effect of initially applying the standard recognized in Retained earnings at June 1, 2018.",
+            "interpretation": "Actual adoption occurred one year later than the 2015 filing had indicated.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 251991,
+            "matched_excerpt": "The Company adopted this standard using a modified retrospective approach in the first quarter of fiscal 2019 with the cumulative effect of initially applying the standard recognized in Retained earnings at June 1, 2018.",
+            "context_before": "those goods or services. In addition, Topic 606 requires disclosures of the nature, amount, timing and uncertainty of revenue and cash flows arising from contracts with customers. ",
+            "context_after": " Comparative prior period information has not been adjusted and continues to be reported in accordance with previous revenue recognition guidance in Topic 605. The Company has appl",
+            "context_snippet": "those goods or services. In addition, Topic 606 requires disclosures of the nature, amount, timing and uncertainty of revenue and cash flows arising from contracts with customers. The Company adopted this standard using a modified retrospective approach in the first quarter of fiscal 2019 with the cumulative effect of initially applying the standard recognized in Retained earnings at June 1, 2018. Comparative prior period information has not been adjusted and continues to be reported in accordance with previous revenue recognition guidance in Topic 605. The Company has appl",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018719000051/nke-531201910k.htm",
+            "filing_date": "2019-07-23",
+            "form": "10-K",
+            "period_label": "FY2019"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 796408,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NKE"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F06",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Recurring immaterial revisions masked equity misstatement",
+        "summary": "NIKE disclosed cash-flow misclassification revisions in the 2015 10-Q and later, in the 2018 10-K, a $2.9 billion revision between capital in excess of stated value and retained earnings. Both were characterized as immaterial, but the later revision was large in magnitude.",
+        "why_rag_misses_this": "Each revision is buried in a different note and dismissed as immaterial; connecting them requires seeing a pattern across separate filings rather than retrieving one chunk.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Accounting Revisions",
+        "tickers_involved": [
+          "NKE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NKE_10-Q_2015-04-07",
+            "ticker": "NKE",
+            "year": 2015,
+            "section": "Note 1. Summary of Significant Accounting Policies",
+            "quote": "During the third quarter of fiscal 2015, management determined it had incorrectly reflected unrealized gains and losses from re-measurement of non-functional currency intercompany balances between certain of its foreign wholly-owned subsidiaries in its Consolidated Statements of Cash Flows.",
+            "interpretation": "In 2015 NIKE disclosed a prior-period cash-flow misclassification revision.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 9996,
+            "matched_excerpt": "During the third quarter of fiscal 2015, management determined it had incorrectly reflected unrealized gains and losses from re-measurement of non-functional currency intercompany balances between certain of its foreign wholly-owned subsidiaries in its Consolidated Statements of Cash Flows.",
+            "context_before": "ily indicative of results to be expected for the entire year. Reclassifications Certain prior year amounts have been reclassified to conform to fiscal 2015 presentation. Revisions ",
+            "context_after": " These unrealized gains and losses should have been classified as non-cash reconciling items from Net income to Cash provided by operations, but were instead reported on the Effect",
+            "context_snippet": "ily indicative of results to be expected for the entire year. Reclassifications Certain prior year amounts have been reclassified to conform to fiscal 2015 presentation. Revisions During the third quarter of fiscal 2015, management determined it had incorrectly reflected unrealized gains and losses from re-measurement of non-functional currency intercompany balances between certain of its foreign wholly-owned subsidiaries in its Consolidated Statements of Cash Flows. These unrealized gains and losses should have been classified as non-cash reconciling items from Net income to Cash provided by operations, but were instead reported on the Effect",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000044/nke-2282015x10q.htm",
+            "filing_date": "2015-04-07",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          },
+          {
+            "doc_id": "NKE_10-K_2018-07-25",
+            "ticker": "NKE",
+            "year": 2018,
+            "section": "Note 1. Summary of Significant Accounting Policies",
+            "quote": "During the fourth quarter of fiscal 2018, management identified a misstatement related to the historical allocation of repurchases of Class B Common stock between Capital in excess of stated value and Retained earnings.",
+            "interpretation": "The 2018 revision shows another prior-period correction, this time affecting billions in equity classification.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 244059,
+            "matched_excerpt": "During the fourth quarter of fiscal 2018, management identified a misstatement related to the historical allocation of repurchases of Class B Common stock between Capital in excess of stated value and Retained earnings.",
+            "context_before": "the changes in the Company’s operating structure, which became effective on June 1, 2017. Refer to Note 17 — Operating Segments and Related Information for additional information. ",
+            "context_after": " The Company assessed the materiality of these misstatements on prior period financial statements in accordance with U.S. Securities and Exchange Commission Staff Accounting Bullet",
+            "context_snippet": "the changes in the Company’s operating structure, which became effective on June 1, 2017. Refer to Note 17 — Operating Segments and Related Information for additional information. During the fourth quarter of fiscal 2018, management identified a misstatement related to the historical allocation of repurchases of Class B Common stock between Capital in excess of stated value and Retained earnings. The Company assessed the materiality of these misstatements on prior period financial statements in accordance with U.S. Securities and Exchange Commission Staff Accounting Bullet",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018718000142/nke-5312018x10k.htm",
+            "filing_date": "2018-07-25",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 622267,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NKE"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F07",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Direct-to-consumer mix rose as North America comps turned negative",
+        "summary": "DTC grew from roughly 23% of NIKE Brand revenues in 2015 to roughly 32% in 2019, but the 2019 10-K also shows North America comparable store sales declining 3%. The mix shift was strategically intended, yet it coincided with weaker physical-store productivity.",
+        "why_rag_misses_this": "The mix percentage and the later comparable-store decline appear in different years and different segment discussions; a RAG system would retrieve one without the other.",
+        "timeline_span": "2015 -> 2019",
+        "topic": "DTC Mix",
+        "tickers_involved": [
+          "NKE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NKE_10-Q_2015-04-07",
+            "ticker": "NKE",
+            "year": 2015,
+            "section": "Item 2. MD&A - Revenues",
+            "quote": "For the third quarter and first nine months of fiscal 2015, DTC revenues represented approximately 24% and 23% of our total NIKE Brand revenues, respectively, compared to 21% and 20% in the third quarter and first nine months of fiscal 2014, respectively.",
+            "interpretation": "In 2015 DTC was already growing but remained under a quarter of NIKE Brand revenues.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 80295,
+            "matched_excerpt": "For the third quarter and first nine months of fiscal 2015, DTC revenues represented approximately 24% and 23% of our total NIKE Brand revenues, respectively, compared to 21% and 20% in the third quarter and first nine months of fiscal 2014, respectively.",
+            "context_before": "rand DTC distribution in each of our geographies. Our NIKE Brand DTC operations include NIKE-owned in-line and factory stores, as well as online sales through NIKE-owned websites. ",
+            "context_after": " On a currency neutral basis, DTC revenues grew 29% in the third quarter, driven by strong comparable store sales growth of 16%, online sales growth and the addition of new stores.",
+            "context_snippet": "rand DTC distribution in each of our geographies. Our NIKE Brand DTC operations include NIKE-owned in-line and factory stores, as well as online sales through NIKE-owned websites. For the third quarter and first nine months of fiscal 2015, DTC revenues represented approximately 24% and 23% of our total NIKE Brand revenues, respectively, compared to 21% and 20% in the third quarter and first nine months of fiscal 2014, respectively. On a currency neutral basis, DTC revenues grew 29% in the third quarter, driven by strong comparable store sales growth of 16%, online sales growth and the addition of new stores.",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000044/nke-2282015x10q.htm",
+            "filing_date": "2015-04-07",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          },
+          {
+            "doc_id": "NKE_10-K_2019-07-23",
+            "ticker": "NKE",
+            "year": 2019,
+            "section": "Item 7. MD&A - North America",
+            "quote": "NIKE Direct revenues increased 7% for fiscal 2019 as strong digital commerce sales growth of 29% and the addition of new stores more than offset a 3% decline in comparable store sales.",
+            "interpretation": "By 2019 NIKE Direct growth depended on digital and new stores while comparable store sales were shrinking in North America.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 139286,
+            "matched_excerpt": "NIKE Direct revenues increased 7% for fiscal 2019 as strong digital commerce sales growth of 29% and the addition of new stores more than offset a 3% decline in comparable store sales.",
+            "context_before": "ng digital. FISCAL 2019 COMPARED TO FISCAL 2018 On a currency-neutral basis, North America revenues increased 7%, driven by growth in nearly all key categories, led by Sportswear. ",
+            "context_after": " The decline in comparable store sales was primarily due to higher sales in NIKE Brand in-line stores being more than offset by declines in NIKE Brand Factory Stores (\"NFS\"), as gr",
+            "context_snippet": "ng digital. FISCAL 2019 COMPARED TO FISCAL 2018 On a currency-neutral basis, North America revenues increased 7%, driven by growth in nearly all key categories, led by Sportswear. NIKE Direct revenues increased 7% for fiscal 2019 as strong digital commerce sales growth of 29% and the addition of new stores more than offset a 3% decline in comparable store sales. The decline in comparable store sales was primarily due to higher sales in NIKE Brand in-line stores being more than offset by declines in NIKE Brand Factory Stores (\"NFS\"), as gr",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018719000051/nke-531201910k.htm",
+            "filing_date": "2019-07-23",
+            "form": "10-K",
+            "period_label": "FY2019"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 759745,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NKE"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F08",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "China became a larger revenue and risk concentration",
+        "summary": "Greater China was a strong growth driver in 2015, and by fiscal 2019 it was a $6.2 billion revenue segment growing 24% currency-neutral. The concentration matters because later filings also flag trade-policy and tariff uncertainty affecting China-sourced products and sales.",
+        "why_rag_misses_this": "The growth disclosures are in segment sections while trade risk sits in risk factors; only cross-section synthesis shows that China was simultaneously a bigger growth engine and a bigger policy exposure.",
+        "timeline_span": "2015 -> 2019",
+        "topic": "China Exposure",
+        "tickers_involved": [
+          "NKE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NKE_10-Q_2015-04-07",
+            "ticker": "NKE",
+            "year": 2015,
+            "section": "Item 2. MD&A - Greater China",
+            "quote": "Excluding changes in currency exchange rates, Greater China revenue growth for the third quarter and first nine months of fiscal 2015 was driven by strong results in our Sportswear, Basketball and Running categories.",
+            "interpretation": "In 2015 Greater China was already a meaningful growth geography.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 109850,
+            "matched_excerpt": "Excluding changes in currency exchange rates, Greater China revenue growth for the third quarter and first nine months of fiscal 2015 was driven by strong results in our Sportswear, Basketball and Running categories.",
+            "context_before": " Consumer 222 152 46 % 51 % 587 397 48 % 50 % TOTAL REVENUES $ 801 $ 697 15 % 17 % $ 2,238 $ 1,900 18 % 19 % EARNINGS BEFORE INTEREST AND TAXES $ 251 $ 234 7 % $ 727 $ 601 21 % 29 ",
+            "context_after": " These increases were partially offset by declines in other categories, most notably Men's Training. DTC revenues grew 51% and 50% in the third quarter and first nine months of fis",
+            "context_snippet": " Consumer 222 152 46 % 51 % 587 397 48 % 50 % TOTAL REVENUES $ 801 $ 697 15 % 17 % $ 2,238 $ 1,900 18 % 19 % EARNINGS BEFORE INTEREST AND TAXES $ 251 $ 234 7 % $ 727 $ 601 21 % 29 Excluding changes in currency exchange rates, Greater China revenue growth for the third quarter and first nine months of fiscal 2015 was driven by strong results in our Sportswear, Basketball and Running categories. These increases were partially offset by declines in other categories, most notably Men's Training. DTC revenues grew 51% and 50% in the third quarter and first nine months of fis",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000044/nke-2282015x10q.htm",
+            "filing_date": "2015-04-07",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          },
+          {
+            "doc_id": "NKE_10-K_2019-07-23",
+            "ticker": "NKE",
+            "year": 2019,
+            "section": "Item 7. MD&A - Greater China",
+            "quote": "On a currency-neutral basis, Greater China revenues for fiscal 2019 increased 24%, driven by higher revenues in nearly all key categories, led by Sportswear, the Jordan Brand and NIKE Basketball.",
+            "interpretation": "By 2019 Greater China had become a much larger and faster-growing concentration within the portfolio.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 144599,
+            "matched_excerpt": "On a currency-neutral basis, Greater China revenues for fiscal 2019 increased 24%, driven by higher revenues in nearly all key categories, led by Sportswear, the Jordan Brand and NIKE Basketball.",
+            "context_before": "1,463 31 % 27 % TOTAL REVENUES $ 6,208 $ 5,134 21 % 24 % $ 4,237 21 % 18 % EARNINGS BEFORE INTEREST AND TAXES $ 2,376 $ 1,807 31 % $ 1,507 20 % FISCAL 2019 COMPARED TO FISCAL 2018 ",
+            "context_after": " NIKE Direct revenues increased 33%, driven by strong digital commerce sales growth of 47%, comparable store sales growth of 23% and the addition of new stores. Currency-neutral fo",
+            "context_snippet": "1,463 31 % 27 % TOTAL REVENUES $ 6,208 $ 5,134 21 % 24 % $ 4,237 21 % 18 % EARNINGS BEFORE INTEREST AND TAXES $ 2,376 $ 1,807 31 % $ 1,507 20 % FISCAL 2019 COMPARED TO FISCAL 2018 On a currency-neutral basis, Greater China revenues for fiscal 2019 increased 24%, driven by higher revenues in nearly all key categories, led by Sportswear, the Jordan Brand and NIKE Basketball. NIKE Direct revenues increased 33%, driven by strong digital commerce sales growth of 47%, comparable store sales growth of 23% and the addition of new stores. Currency-neutral fo",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018719000051/nke-531201910k.htm",
+            "filing_date": "2019-07-23",
+            "form": "10-K",
+            "period_label": "FY2019"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 754609,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NKE"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F09",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Trade policy stance shifted from TPP optimism to tariff risk",
+        "summary": "The 2015 10-K framed the Trans-Pacific Partnership as a chance to reduce customs duties on NIKE imports. The 2018 10-K instead warned that new U.S. tariffs or penalties on imported goods could negatively affect NIKE, reversing the earlier tone.",
+        "why_rag_misses_this": "The TPP comment and the tariff warning are in different years and different risk sections; a similarity search would not naturally pair an optimistic 2015 policy note with a later risk disclosure.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Trade Policy",
+        "tickers_involved": [
+          "NKE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NKE_10-K_2015-07-23",
+            "ticker": "NKE",
+            "year": 2015,
+            "section": "Item 1. Business - International Operations and Trade",
+            "quote": "If ultimately passed, the TPP has the potential to reduce or eliminate high rates of customs duties for imports into the United States",
+            "interpretation": "The 2015 filing presented trade liberalization as a favorable potential outcome for NIKE.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 27817,
+            "matched_excerpt": "If ultimately passed, the TPP has the potential to reduce or eliminate high rates of customs duties for imports into the United States",
+            "context_before": "r of regional and bilateral free trade agreements. The passage of Trade Promotion Authority in the United States will enable the conclusion of the Trans-Pacific Partnership (TPP). ",
+            "context_after": " of NIKE products sourced from TPP countries (primarily footwear and apparel from Vietnam and apparel from Malaysia). Similarly, the European Union is close to concluding a free tr",
+            "context_snippet": "r of regional and bilateral free trade agreements. The passage of Trade Promotion Authority in the United States will enable the conclusion of the Trans-Pacific Partnership (TPP). If ultimately passed, the TPP has the potential to reduce or eliminate high rates of customs duties for imports into the United States of NIKE products sourced from TPP countries (primarily footwear and apparel from Vietnam and apparel from Malaysia). Similarly, the European Union is close to concluding a free tr",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000113/nke-5312015x10k.htm",
+            "filing_date": "2015-07-23",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "NKE_10-K_2018-07-25",
+            "ticker": "NKE",
+            "year": 2018,
+            "section": "Item 1. Business - International Operations and Trade",
+            "quote": "Changes in U.S. trade policies, including new and potential tariffs or penalties on imported goods, may negatively affect U.S. corporations with production activities outside the U.S., including NIKE.",
+            "interpretation": "By 2018 the same trade-policy area was framed as a downside risk rather than an opportunity.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 24483,
+            "matched_excerpt": "Changes in U.S. trade policies, including new and potential tariffs or penalties on imported goods, may negatively affect U.S. corporations with production activities outside the U.S., including NIKE.",
+            "context_before": " affect our industry. We are also monitoring for and advocating against other impediments that may limit or delay customs clearance for imports of footwear, apparel and equipment. ",
+            "context_after": " There have also been discussions and commentary regarding retaliatory actions by countries affected by the new tariffs and other changes in U.S. trade policy, and certain foreign ",
+            "context_snippet": " affect our industry. We are also monitoring for and advocating against other impediments that may limit or delay customs clearance for imports of footwear, apparel and equipment. Changes in U.S. trade policies, including new and potential tariffs or penalties on imported goods, may negatively affect U.S. corporations with production activities outside the U.S., including NIKE. There have also been discussions and commentary regarding retaliatory actions by countries affected by the new tariffs and other changes in U.S. trade policy, and certain foreign ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018718000142/nke-5312018x10k.htm",
+            "filing_date": "2018-07-25",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 536587,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NKE"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F10",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Credit backstop expanded from $1B to $3B",
+        "summary": "In 2015 NIKE disclosed a $1 billion committed credit facility with an option to $1.5 billion. By October 2019 it had a $2 billion facility with an option to $3 billion, showing a quiet doubling of the liquidity backstop.",
+        "why_rag_misses_this": "Credit-facility disclosures are routine and spread across liquidity sections; a top-K retriever would not flag the capacity change across four years.",
+        "timeline_span": "2015 -> 2019",
+        "topic": "Credit Facility",
+        "tickers_involved": [
+          "NKE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NKE_10-Q_2015-04-07",
+            "ticker": "NKE",
+            "year": 2015,
+            "section": "Item 2. MD&A - Capital Resources",
+            "quote": "On November 1, 2011, we entered into a committed credit facility agreement with a syndicate of banks which provides for up to $1 billion of borrowings with the option to increase borrowings to $1.5 billion with lender approval.",
+            "interpretation": "The 2015 backstop was $1 billion, expandable to $1.5 billion.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 143446,
+            "matched_excerpt": "On November 1, 2011, we entered into a committed credit facility agreement with a syndicate of banks which provides for up to $1 billion of borrowings with the option to increase borrowings to $1.5 billion with lender approval.",
+            "context_before": "n May 1, 2043. Interest on the senior notes is payable semi-annually on May 1 and November 1 of each year. The issuance resulted in gross proceeds before expenses of $998 million. ",
+            "context_after": " The facility matures November 1, 2017. As of and for the period ended February 28, 2015, we had no amounts outstanding under our committed credit facility. We currently have long-",
+            "context_snippet": "n May 1, 2043. Interest on the senior notes is payable semi-annually on May 1 and November 1 of each year. The issuance resulted in gross proceeds before expenses of $998 million. On November 1, 2011, we entered into a committed credit facility agreement with a syndicate of banks which provides for up to $1 billion of borrowings with the option to increase borrowings to $1.5 billion with lender approval. The facility matures November 1, 2017. As of and for the period ended February 28, 2015, we had no amounts outstanding under our committed credit facility. We currently have long-",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000044/nke-2282015x10q.htm",
+            "filing_date": "2015-04-07",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          },
+          {
+            "doc_id": "NKE_10-Q_2019-10-04",
+            "ticker": "NKE",
+            "year": 2019,
+            "section": "Note 5. Short-Term Borrowings and Credit Lines",
+            "quote": "On August 16, 2019, the Company entered into a committed credit facility agreement with a syndicate of banks which provides for up to $2 billion of borrowings, with the option to increase borrowings up to $3 billion in total upon lender approval.",
+            "interpretation": "The 2019 facility doubled the committed capacity and raised the maximum option to $3 billion.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 21798,
+            "matched_excerpt": "On August 16, 2019, the Company entered into a committed credit facility agreement with a syndicate of banks which provides for up to $2 billion of borrowings, with the option to increase borrowings up to $3 billion in total upon lender approval.",
+            "context_before": "d average rate of 2.10%. No borrowings were outstanding at May 31, 2019. These borrowings are included within Notes payable on the Unaudited Condensed Consolidated Balance Sheets. ",
+            "context_after": " The facility matures on August 16, 2024, with a one year extension option prior to any anniversary of the closing date, provided that in no event shall it extend beyond August 16,",
+            "context_snippet": "d average rate of 2.10%. No borrowings were outstanding at May 31, 2019. These borrowings are included within Notes payable on the Unaudited Condensed Consolidated Balance Sheets. On August 16, 2019, the Company entered into a committed credit facility agreement with a syndicate of banks which provides for up to $2 billion of borrowings, with the option to increase borrowings up to $3 billion in total upon lender approval. The facility matures on August 16, 2024, with a one year extension option prior to any anniversary of the closing date, provided that in no event shall it extend beyond August 16,",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018719000071/nke-831201910q.htm",
+            "filing_date": "2019-10-04",
+            "form": "10-Q",
+            "period_label": "2019 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 795003,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NKE"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F11",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "Port congestion inventory problem persisted into next fiscal year",
+        "summary": "The 2015 10-Q blamed West Coast port congestion for reduced revenue growth and higher inventories. A 2016 10-Q then said North America inventories were still elevated because of supply chain challenges dating back to that same congestion.",
+        "why_rag_misses_this": "The 2015 and 2016 discussions are separate quarterly narratives; only cross-year comparison reveals that the issue was not resolved within the original fiscal year.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Supply Chain",
+        "tickers_involved": [
+          "NKE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NKE_10-Q_2015-04-07",
+            "ticker": "NKE",
+            "year": 2015,
+            "section": "Item 2. MD&A - North America",
+            "quote": "During the third quarter, our North America business was affected by congestion at ports on the West Coast of the United States, which affected the Company's supply chain, reducing revenue growth and increasing inventories.",
+            "interpretation": "In early 2015 NIKE attributed North America inventory pressure to West Coast port congestion.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 96172,
+            "matched_excerpt": "During the third quarter, our North America business was affected by congestion at ports on the West Coast of the United States, which affected the Company's supply chain, reducing revenue growth and increasing inventories.",
+            "context_before": " revenues for the third quarter and first nine months of fiscal 2015 increased 6% and 11%, respectively, driven by growth in most key categories, led by Basketball and Sportswear. ",
+            "context_after": " On a constant currency basis, DTC revenue grew 15% for the third quarter as a result of strong online sales growth, comparable store sales growth of 7% and the addition of new sto",
+            "context_snippet": " revenues for the third quarter and first nine months of fiscal 2015 increased 6% and 11%, respectively, driven by growth in most key categories, led by Basketball and Sportswear. During the third quarter, our North America business was affected by congestion at ports on the West Coast of the United States, which affected the Company's supply chain, reducing revenue growth and increasing inventories. On a constant currency basis, DTC revenue grew 15% for the third quarter as a result of strong online sales growth, comparable store sales growth of 7% and the addition of new sto",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000044/nke-2282015x10q.htm",
+            "filing_date": "2015-04-07",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          },
+          {
+            "doc_id": "NKE_10-Q_2016-04-05",
+            "ticker": "NKE",
+            "year": 2016,
+            "section": "Item 2. MD&A - North America",
+            "quote": "Inventories in North America remain somewhat elevated as of the third quarter due to supply chain challenges we have experienced dating back to the congestion at the ports on the West Coast of the United States in the prior year",
+            "interpretation": "A year later the same congestion was still cited as a cause of elevated inventories.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 105641,
+            "matched_excerpt": "Inventories in North America remain somewhat elevated as of the third quarter due to supply chain challenges we have experienced dating back to the congestion at the ports on the West Coast of the United States in the prior year",
+            "context_before": "ing overhead remained flat as a percent of revenue, as increased investments to support DTC growth and higher bad debt expense were offset by lower performance-based compensation. ",
+            "context_after": " and continuing through our expansion of capacity and implementation of new capabilities in our distribution centers in Memphis, Tennessee. However, our supply chain challenges are",
+            "context_snippet": "ing overhead remained flat as a percent of revenue, as increased investments to support DTC growth and higher bad debt expense were offset by lower performance-based compensation. Inventories in North America remain somewhat elevated as of the third quarter due to supply chain challenges we have experienced dating back to the congestion at the ports on the West Coast of the United States in the prior year and continuing through our expansion of capacity and implementation of new capabilities in our distribution centers in Memphis, Tennessee. However, our supply chain challenges are",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018716000264/nke-2292016x10q.htm",
+            "filing_date": "2016-04-05",
+            "form": "10-Q",
+            "period_label": "2016 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 185065,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NKE"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F12",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Buyback authorization escalated from $8B to $15B",
+        "summary": "The 2015 10-Q describes repurchases under an $8 billion four-year program. The 2019 10-K says NIKE had moved to a new four-year, $15 billion program after completing the earlier one, nearly doubling the capital-return commitment.",
+        "why_rag_misses_this": "Repurchase disclosures are repetitive across filings; a RAG system would retrieve the latest table but not compare the program size across years.",
+        "timeline_span": "2015 -> 2019",
+        "topic": "Share Repurchases",
+        "tickers_involved": [
+          "NKE"
+        ],
+        "evidence": [
+          {
+            "doc_id": "NKE_10-Q_2015-04-07",
+            "ticker": "NKE",
+            "year": 2015,
+            "section": "Item 2. MD&A - Liquidity and Capital Resources",
+            "quote": "During the first nine months of fiscal 2015, we purchased 22.2 million shares of NIKE Class B Common Stock for $1,855 million (an average price of $83.52 per share)",
+            "interpretation": "The 2015 repurchases were executed under the $8 billion program disclosed in the same filing.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 141955,
+            "matched_excerpt": "During the first nine months of fiscal 2015, we purchased 22.2 million shares of NIKE Class B Common Stock for $1,855 million (an average price of $83.52 per share)",
+            "context_before": " activities was primarily driven by increased common stock repurchases and dividends paid in the first nine months of fiscal 2015 compared to the first nine months of fiscal 2014. ",
+            "context_after": " as part of our four-year, $8 billion share repurchase program approved by the Board of Directors in September 2012. As of the end of the third quarter of fiscal 2015, we had repur",
+            "context_snippet": " activities was primarily driven by increased common stock repurchases and dividends paid in the first nine months of fiscal 2015 compared to the first nine months of fiscal 2014. During the first nine months of fiscal 2015, we purchased 22.2 million shares of NIKE Class B Common Stock for $1,855 million (an average price of $83.52 per share) as part of our four-year, $8 billion share repurchase program approved by the Board of Directors in September 2012. As of the end of the third quarter of fiscal 2015, we had repur",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000044/nke-2282015x10q.htm",
+            "filing_date": "2015-04-07",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          },
+          {
+            "doc_id": "NKE_10-K_2019-07-23",
+            "ticker": "NKE",
+            "year": 2019,
+            "section": "Item 7. MD&A - Liquidity and Capital Resources",
+            "quote": "Immediately following the completion of this program, we began repurchasing shares under the new four-year, $15 billion program authorized by our Board of Directors in June 2018.",
+            "interpretation": "By 2019 NIKE had replaced the $8 billion authorization with a $15 billion program.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 170545,
+            "matched_excerpt": "Immediately following the completion of this program, we began repurchasing shares under the new four-year, $15 billion program authorized by our Board of Directors in June 2018.",
+            "context_before": "authorized by our Board of Directors in November 2015. Throughout this program we purchased a total of 192.1 million shares for $12 billion (an average price of $62.47 per share). ",
+            "context_after": " As of May 31, 2019, we had repurchased 11.6 million shares at a cost of $986 million (an average price of $84.72 per share) under this new program. We continue to expect funding o",
+            "context_snippet": "authorized by our Board of Directors in November 2015. Throughout this program we purchased a total of 192.1 million shares for $12 billion (an average price of $62.47 per share). Immediately following the completion of this program, we began repurchasing shares under the new four-year, $15 billion program authorized by our Board of Directors in June 2018. As of May 31, 2019, we had repurchased 11.6 million shares at a cost of $986 million (an average price of $84.72 per share) under this new program. We continue to expect funding o",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018719000051/nke-531201910k.htm",
+            "filing_date": "2019-07-23",
+            "form": "10-K",
+            "period_label": "FY2019"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 753304,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NKE"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "Digital & DTC Mix",
+        "trajectory": "NIKE Direct rose from roughly a quarter of NIKE Brand revenues in 2015 to roughly a third by 2019, with digital commerce increasingly driving growth while North America comparable store sales weakened.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "NKE_10-Q_2015-04-07",
+            "stance": "DTC 23% of brand; comps strong"
+          },
+          {
+            "year": 2017,
+            "doc_id": "NKE_10-K_2017-07-20",
+            "stance": "DTC 28%; digital 24% of DTC"
+          },
+          {
+            "year": 2019,
+            "doc_id": "NKE_10-K_2019-07-23",
+            "stance": "DTC 32%; North America comps down 3%"
+          }
+        ]
+      },
+      {
+        "theme": "Foreign Currency & Hedging",
+        "trajectory": "FX translation moved from a several-hundred-million quarterly item in 2015 to a $1.2 billion annual revenue detriment in 2019, while derivative collateral flipped between cash received and cash posted.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "NKE_10-Q_2015-04-07",
+            "stance": "$375M FX detriment; $769M collateral received"
+          },
+          {
+            "year": 2018,
+            "doc_id": "NKE_10-Q_2018-10-05",
+            "stance": "$273M net collateral posted; FX losses"
+          },
+          {
+            "year": 2019,
+            "doc_id": "NKE_10-K_2019-07-23",
+            "stance": "$1.236B translation detriment; hedging collateral swings"
+          }
+        ]
+      },
+      {
+        "theme": "Tax Controversy & Reform",
+        "trajectory": "A foreign tax credit dispute grew from a $31 million proposed deficiency to $254 million before resolution, after which U.S. tax reform generated a $2.03 billion provisional charge.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "NKE_10-Q_2015-04-07",
+            "stance": "$31M IRS deficiency proposed"
+          },
+          {
+            "year": 2018,
+            "doc_id": "NKE_10-Q_2018-10-05",
+            "stance": "$254M total deficiency; later resolved"
+          },
+          {
+            "year": 2019,
+            "doc_id": "NKE_10-K_2019-07-23",
+            "stance": "Tax Act charge; effective rate 16.1%"
+          }
+        ]
+      },
+      {
+        "theme": "Capital Returns & Liquidity",
+        "trajectory": "Buyback authorization quadrupled from $8 billion to $15 billion, credit capacity rose from $1 billion to as much as $3 billion, and commercial paper became a recurring liquidity tool.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "NKE_10-Q_2015-04-07",
+            "stance": "$8B buyback; $1B credit facility"
+          },
+          {
+            "year": 2018,
+            "doc_id": "NKE_10-K_2018-07-25",
+            "stance": "$12B buyback; $2B facility"
+          },
+          {
+            "year": 2019,
+            "doc_id": "NKE_10-Q_2019-10-04",
+            "stance": "$15B buyback; $3B facility option"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 24,
+      "verified_quotes": 24,
+      "exact_or_normalized_quotes": 23,
+      "exact_or_normalized_rate_pct": 95.8,
+      "verification_rate_pct": 100.0
+    }
+  }
+}

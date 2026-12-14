@@ -1,0 +1,1089 @@
+{
+  "run_id": "NVDA_CRYPTO__CONTROL_AMD",
+  "case_id": "NVDA_CRYPTO",
+  "is_control": true,
+  "ticker": "AMD",
+  "company_name": "ADVANCED MICRO DEVICES INC",
+  "cik": "0000002488",
+  "is_sector_audit": false,
+  "filed_before": "2018-11-15",
+  "generated_at": "2026-12-14T12:38:17.584855+00:00",
+  "filings": [
+    {
+      "doc_id": "AMD_10-K_2015-02-19",
+      "ticker": "AMD",
+      "company_name": "ADVANCED MICRO DEVICES INC",
+      "form": "10-K",
+      "year": 2014,
+      "filing_date": "2015-02-19",
+      "report_date": "2014-12-27",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312515054362/d871455d10k.htm",
+      "chars": 421954,
+      "est_tokens": 89397
+    },
+    {
+      "doc_id": "AMD_10-K_2016-02-18",
+      "ticker": "AMD",
+      "company_name": "ADVANCED MICRO DEVICES INC",
+      "form": "10-K",
+      "year": 2015,
+      "filing_date": "2016-02-18",
+      "report_date": "2015-12-26",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248816000111/amd-12262015x10k.htm",
+      "chars": 435339,
+      "est_tokens": 92232
+    },
+    {
+      "doc_id": "AMD_10-K_2017-02-21",
+      "ticker": "AMD",
+      "company_name": "ADVANCED MICRO DEVICES INC",
+      "form": "10-K",
+      "year": 2016,
+      "filing_date": "2017-02-21",
+      "report_date": "2016-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248817000043/amd-12312016x10k.htm",
+      "chars": 465746,
+      "est_tokens": 98675
+    },
+    {
+      "doc_id": "AMD_10-Q_2017-05-08",
+      "ticker": "AMD",
+      "company_name": "ADVANCED MICRO DEVICES INC",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-05-08",
+      "report_date": "2017-04-01",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248817000107/amd0401201710q.htm",
+      "chars": 218793,
+      "est_tokens": 46354
+    },
+    {
+      "doc_id": "AMD_10-Q_2017-08-03",
+      "ticker": "AMD",
+      "company_name": "ADVANCED MICRO DEVICES INC",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-08-03",
+      "report_date": "2017-07-01",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248817000156/amd0701201710q.htm",
+      "chars": 241390,
+      "est_tokens": 51141
+    },
+    {
+      "doc_id": "AMD_10-Q_2017-11-02",
+      "ticker": "AMD",
+      "company_name": "ADVANCED MICRO DEVICES INC",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-11-02",
+      "report_date": "2017-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248817000227/amd0930201710q.htm",
+      "chars": 247898,
+      "est_tokens": 52520
+    },
+    {
+      "doc_id": "AMD_10-K_2018-02-27",
+      "ticker": "AMD",
+      "company_name": "ADVANCED MICRO DEVICES INC",
+      "form": "10-K",
+      "year": 2017,
+      "filing_date": "2018-02-27",
+      "report_date": "2017-12-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000042/amd-12302017x10k.htm",
+      "chars": 489316,
+      "est_tokens": 103668
+    },
+    {
+      "doc_id": "AMD_10-Q_2018-05-03",
+      "ticker": "AMD",
+      "company_name": "ADVANCED MICRO DEVICES INC",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-05-03",
+      "report_date": "2018-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000068/amd0331201810q.htm",
+      "chars": 225163,
+      "est_tokens": 47704
+    },
+    {
+      "doc_id": "AMD_10-Q_2018-08-02",
+      "ticker": "AMD",
+      "company_name": "ADVANCED MICRO DEVICES INC",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-08-02",
+      "report_date": "2018-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000128/amd0630201810q.htm",
+      "chars": 237113,
+      "est_tokens": 50235
+    },
+    {
+      "doc_id": "AMD_10-Q_2018-10-31",
+      "ticker": "AMD",
+      "company_name": "ADVANCED MICRO DEVICES INC",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-10-31",
+      "report_date": "2018-09-29",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000189/amd0929201810q.htm",
+      "chars": 230245,
+      "est_tokens": 48780
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 670740,
+    "cached_tokens": 0,
+    "completion_tokens": 26419,
+    "reasoning_tokens": 19574,
+    "total_tokens": 697159,
+    "latency_seconds": 280.69,
+    "estimated_cost_usd": 0.0803,
+    "cached_followup_cost_usd": 0.0072,
+    "sonnet_equiv_cost_usd": 2.01
+  },
+  "report": {
+    "executive_summary": "AMD spent this corpus fighting for survival, then staged one of the sharpest semiconductor turnarounds in the record: debt and wafer commitments peaked while equity went negative in 2015, then Ryzen/EPYC launches, GF renegotiations, China IP licensing and convertible-note gains rebuilt liquidity. The most consequential cross-year story is GLOBALFOUNDRIES: exclusivity and take-or-pay targets were locked in through amendments and a warrant to AMD's largest shareholder, only for GF to shelve 7nm in 2018 and force a TSMC pivot. Beneath the recovery, the 2017 restatement under ASC 606, the persistent deferred-tax valuation allowance and the ballooning in-the-money convertible overhang show how much reported improvement depended on accounting timing and capital-structure engineering.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "CRITICAL",
+        "title": "GF 7nm Collaboration Vaporized Within Eighteen Months",
+        "summary": "AMD's 2016 10-K presented the Sixth Amendment as securing a five-year GF framework, including 7nm technology collaboration and a limited waiver for 14nm/7nm products. By Q3 2018, GF had indefinitely shelved its 7nm FinFET program, and AMD quietly shifted its 7nm portfolio to TSMC while saying it was merely 'in discussion' with GF to modify the WSA. The dependency did not disappear; it migrated to a new foundry and an unresolved WSA.",
+        "why_rag_misses_this": "The 7nm commitment sits in a 2016 note on GLOBALFOUNDRIES, while the collapse appears only in a 2018 quarterly note; top-K retrieval around either filing would not surface the pair as a contradiction.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Foundry Dependence",
+        "tickers_involved": [
+          "AMD"
+        ],
+        "evidence": [
+          {
+            "doc_id": "AMD_10-K_2017-02-21",
+            "ticker": "AMD",
+            "year": 2016,
+            "section": "Note 3: GLOBALFOUNDRIES",
+            "quote": "The Company and GF also agreed to establish a comprehensive framework for technology collaboration for the 7nm technology node. The Sixth Amendment also provides the Company a limited waiver with rights to contract with another wafer foundry",
+            "interpretation": "AMD disclosed a 7nm collaboration framework with GF alongside a narrow waiver for alternative foundry sourcing.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 190230,
+            "matched_excerpt": "and GF agreed to establish a comprehensive framework for technology collaboration for the 7nm technology node.\nThe Sixth Amendment also provides us a limited waiver with rights to contract with another wafer foundry",
+            "context_before": "ain terms of the WSA applicable to wafers for our microprocessor, graphics processor and semi-custom products for a five-year period from January 1, 2016 to December 31, 2020. AMD ",
+            "context_after": " with respect to certain products in the 14nm and 7nm technology nodes and gives us greater flexibility in sourcing foundry services across our product portfolio. In consideration ",
+            "context_snippet": "ain terms of the WSA applicable to wafers for our microprocessor, graphics processor and semi-custom products for a five-year period from January 1, 2016 to December 31, 2020. AMD and GF agreed to establish a comprehensive framework for technology collaboration for the 7nm technology node. The Sixth Amendment also provides us a limited waiver with rights to contract with another wafer foundry with respect to certain products in the 14nm and 7nm technology nodes and gives us greater flexibility in sourcing foundry services across our product portfolio. In consideration ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248817000043/amd-12312016x10k.htm",
+            "filing_date": "2017-02-21",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "AMD_10-Q_2018-10-31",
+            "ticker": "AMD",
+            "year": 2018,
+            "section": "Note 2: GLOBALFOUNDRIES",
+            "quote": "On August 27, 2018, GF announced that it was putting its 7nm FinFET program on hold indefinitely. The Company is presently focusing the breadth of its 7nm product portfolio on Taiwan Semiconductor Co., Ltd.",
+            "interpretation": "The 7nm collaboration framework was effectively abandoned and AMD's leading-edge roadmap moved to TSMC.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 31932,
+            "matched_excerpt": "On August 27, 2018, GF announced that it was putting its 7nm FinFET program on hold indefinitely. The Company is presently focusing the breadth of its 7nm product portfolio on Taiwan Semiconductor Co., Ltd.",
+            "context_before": "chased during 2016 and established a framework to agree on annual wafer pricing for the years 2017 to 2020. The Company and GF have agreed on pricing for wafer purchases for 2018. ",
+            "context_after": "’s (TSMC) 7nm process. The Company is in discussion with GF to modify the WSA to align with GF’s new business strategy. The Company’s total purchases from GF related to wafer manuf",
+            "context_snippet": "chased during 2016 and established a framework to agree on annual wafer pricing for the years 2017 to 2020. The Company and GF have agreed on pricing for wafer purchases for 2018. On August 27, 2018, GF announced that it was putting its 7nm FinFET program on hold indefinitely. The Company is presently focusing the breadth of its 7nm product portfolio on Taiwan Semiconductor Co., Ltd.’s (TSMC) 7nm process. The Company is in discussion with GF to modify the WSA to align with GF’s new business strategy. The Company’s total purchases from GF related to wafer manuf",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000189/amd0929201810q.htm",
+            "filing_date": "2018-10-31",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 417326,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "AMD"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F02",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "$340 Million WSA Charge Hidden Inside a Warrant to Mubadala",
+        "summary": "In 2014 AMD was still negotiating a fifth WSA amendment and stressing that GF purchases would remain material. The 2016 Sixth Amendment then produced a $340 million cost-of-sales charge: $100 million cash to GF plus $240 million for a warrant issued to West Coast Hitech, a Mubadala subsidiary. That structure converted a foundry negotiation into both a P&L hit and potential dilution for AMD's largest related-party shareholder.",
+        "why_rag_misses_this": "The 2014 language is a routine risk-factor sentence, while the $340 million warrant valuation is buried in a later note; only cross-document comparison reveals the full economic price of the amendment.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "WSA Economics",
+        "tickers_involved": [
+          "AMD"
+        ],
+        "evidence": [
+          {
+            "doc_id": "AMD_10-K_2015-02-19",
+            "ticker": "AMD",
+            "year": 2014,
+            "section": "Item 1A. Risk Factors",
+            "quote": "We are currently in the process of negotiating a fifth amendment to the WSA, and we expect that our future purchases from GF will continue to be material.",
+            "interpretation": "AMD framed the GF relationship as a continuing material purchase obligation under negotiation.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 75356,
+            "matched_excerpt": "We are currently in the process of negotiating a fifth amendment to the WSA, and we expect that our future purchases from GF will continue to be material.",
+            "context_before": " may commit to purchase from GF, we could have excess inventory or higher inventory unit costs, both of which will adversely impact our gross margin and our results of operations. ",
+            "context_after": " If we do not successfully conclude our negotiations, it could have a material adverse impact on our gross margin and our results of operations. In addition, GF has relied on Mubad",
+            "context_snippet": " may commit to purchase from GF, we could have excess inventory or higher inventory unit costs, both of which will adversely impact our gross margin and our results of operations. We are currently in the process of negotiating a fifth amendment to the WSA, and we expect that our future purchases from GF will continue to be material. If we do not successfully conclude our negotiations, it could have a material adverse impact on our gross margin and our results of operations. In addition, GF has relied on Mubad",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312515054362/d871455d10k.htm",
+            "filing_date": "2015-02-19",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "AMD_10-K_2017-02-21",
+            "ticker": "AMD",
+            "year": 2016,
+            "section": "Note 3: GLOBALFOUNDRIES",
+            "quote": "During 2016, the Company recorded a charge of $340 million, consisting of the $100 million payment under the Sixth Amendment and the $240 million value of the warrant under the Warrant Agreement issued in consideration of the Sixth Amendment.",
+            "interpretation": "The eventual amendment carried a $340 million charge, most of it non-cash warrant value granted to a related party.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 316711,
+            "matched_excerpt": "During 2016, the Company recorded a charge of $340 million, consisting of the $100 million payment under the Sixth Amendment and the $240 million value of the warrant under the Warrant Agreement issued in consideration of the Sixth Amendment.",
+            "context_before": " other entities directly and indirectly owned by Mubadala or its subsidiaries, an aggregate of more than 19.99% of the Company’s outstanding capital stock after any such exercise. ",
+            "context_after": " The warrant, which was recorded as additional paid-in capital, was valued using the Black-Scholes Model, which considers the assumptions of 47.1% implied volatility and 0.99% risk",
+            "context_snippet": " other entities directly and indirectly owned by Mubadala or its subsidiaries, an aggregate of more than 19.99% of the Company’s outstanding capital stock after any such exercise. During 2016, the Company recorded a charge of $340 million, consisting of the $100 million payment under the Sixth Amendment and the $240 million value of the warrant under the Warrant Agreement issued in consideration of the Sixth Amendment. The warrant, which was recorded as additional paid-in capital, was valued using the Black-Scholes Model, which considers the assumptions of 47.1% implied volatility and 0.99% risk",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248817000043/amd-12312016x10k.htm",
+            "filing_date": "2017-02-21",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 232926,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "AMD"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F03",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Multi-Billion Wafer Take-or-Pay Obligations Survived the Pivot",
+        "summary": "The WSA's minimum wafer purchase obligations were $3.3 billion for 2017-2020 at the end of 2016 and still $2.8 billion for 2018-2020 at the end of 2017, even as AMD's actual GF purchases fell from $1.0 billion in 2014 to $0.7 billion in 2016. These are contractual minimums, not forecasts, and the 2018 GF 7nm hold makes the mismatch between committed volumes and achievable leading-edge supply more acute.",
+        "why_rag_misses_this": "The numbers appear in separate annual notes to contractual obligations; a query about 7nm or foundry risk would not retrieve the minimum-purchase tables without explicit cross-year linkage.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Wafer Commitments",
+        "tickers_involved": [
+          "AMD"
+        ],
+        "evidence": [
+          {
+            "doc_id": "AMD_10-K_2017-02-21",
+            "ticker": "AMD",
+            "year": 2016,
+            "section": "Item 7. MD&A - Obligations to GF",
+            "quote": "As of December 31, 2016, our minimum wafer purchase obligations for the years 2017 through 2020 are approximately $3.3 billion.",
+            "interpretation": "AMD entered 2017 with roughly $3.3 billion of contractual wafer minimums through 2020.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 260891,
+            "matched_excerpt": "As of December 31, 2016, our minimum wafer purchase obligations for the years 2017 through 2020 are approximately $3.3 billion.",
+            "context_before": "hird parties, excluding our wafer purchase commitments to GF under the WSA. As of December 31, 2016, total non-cancelable purchase obligations were $447 million. Obligations to GF ",
+            "context_after": " We cannot meaningfully quantify or estimate our future purchase obligations to GF beyond this amount but expect that our future purchases from GF will continue to be material. Off",
+            "context_snippet": "hird parties, excluding our wafer purchase commitments to GF under the WSA. As of December 31, 2016, total non-cancelable purchase obligations were $447 million. Obligations to GF As of December 31, 2016, our minimum wafer purchase obligations for the years 2017 through 2020 are approximately $3.3 billion. We cannot meaningfully quantify or estimate our future purchase obligations to GF beyond this amount but expect that our future purchases from GF will continue to be material. Off",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248817000043/amd-12312016x10k.htm",
+            "filing_date": "2017-02-21",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "AMD_10-K_2018-02-27",
+            "ticker": "AMD",
+            "year": 2017,
+            "section": "Item 7. MD&A - Obligations to GF",
+            "quote": "As of December 30, 2017, our minimum wafer purchase obligations for the years 2018 through 2020 are approximately $2.8 billion.",
+            "interpretation": "One year later, the remaining minimums were still $2.8 billion despite GF's deteriorating leading-edge position.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 267929,
+            "matched_excerpt": "As of December 30, 2017, our minimum wafer purchase obligations for the years 2018 through 2020 are approximately $2.8 billion.",
+            "context_before": "ird parties, excluding our wafer purchase commitments to GF under the WSA. As of December 30, 2017, total non-cancellable purchase obligations were $513 million. Obligations to GF ",
+            "context_after": " We cannot meaningfully quantify or estimate our future purchase obligations to GF beyond this amount but expect that our future purchases from GF will continue to be material. Off",
+            "context_snippet": "ird parties, excluding our wafer purchase commitments to GF under the WSA. As of December 30, 2017, total non-cancellable purchase obligations were $513 million. Obligations to GF As of December 30, 2017, our minimum wafer purchase obligations for the years 2018 through 2020 are approximately $2.8 billion. We cannot meaningfully quantify or estimate our future purchase obligations to GF beyond this amount but expect that our future purchases from GF will continue to be material. Off",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000042/amd-12302017x10k.htm",
+            "filing_date": "2018-02-27",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 250505,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "AMD"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F04",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Goodwill Impairment Wiped Out a Reporting Unit, Then Vanished",
+        "summary": "AMD recorded a $233 million goodwill impairment in 2014 that eliminated the entire Computing and Graphics goodwill balance, after having said in 2013 that every reporting unit's fair value exceeded carrying value. In 2016 and 2017 it then reported no goodwill impairment at all, with the remaining goodwill attributed to Enterprise, Embedded and Semi-Custom. The swing captures how quickly the PC-era valuation assumptions reversed and how the surviving goodwill was concentrated in the semi-custom console business.",
+        "why_rag_misses_this": "The 2013 conclusion, the 2014 impairment and the later clean tests are in separate annual reports and different notes; chunk retrieval around any one year cannot show the sequence.",
+        "timeline_span": "2014 -> 2017",
+        "topic": "Goodwill Quality",
+        "tickers_involved": [
+          "AMD"
+        ],
+        "evidence": [
+          {
+            "doc_id": "AMD_10-K_2015-02-19",
+            "ticker": "AMD",
+            "year": 2014,
+            "section": "Item 1A. Risk Factors",
+            "quote": "we concluded that the carrying amount of goodwill assigned to our Computing and Graphics reporting unit exceeded its estimated fair value, and accordingly, we recorded a goodwill impairment charge of $233 million",
+            "interpretation": "The 2014 test eliminated all goodwill within Computing and Graphics.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 108178,
+            "matched_excerpt": "we concluded that the carrying amount of goodwill assigned to our Computing and Graphics reporting unit exceeded its estimated fair value, and accordingly, we recorded a goodwill impairment charge of $233 million",
+            "context_before": "l impairment analysis as of the first day of the fourth quarter of each year. Based on the annual goodwill impairment analysis that we conducted during the fourth quarter of 2014, ",
+            "context_after": ", which represented the entire goodwill balance within this reporting unit. Subsequent to our annual goodwill impairment analysis, we monitor for any events or changes in circumsta",
+            "context_snippet": "l impairment analysis as of the first day of the fourth quarter of each year. Based on the annual goodwill impairment analysis that we conducted during the fourth quarter of 2014, we concluded that the carrying amount of goodwill assigned to our Computing and Graphics reporting unit exceeded its estimated fair value, and accordingly, we recorded a goodwill impairment charge of $233 million, which represented the entire goodwill balance within this reporting unit. Subsequent to our annual goodwill impairment analysis, we monitor for any events or changes in circumsta",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312515054362/d871455d10k.htm",
+            "filing_date": "2015-02-19",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "AMD_10-K_2018-02-27",
+            "ticker": "AMD",
+            "year": 2017,
+            "section": "Note 7: Goodwill and Acquired Intangible Assets",
+            "quote": "In the fourth quarters of 2017 and 2016, the Company conducted its annual impairment tests of goodwill. The Company determined that the estimated fair value exceeded the carrying value of the reporting units, indicating that there was no goodwill impairment with respect to these reporting units.",
+            "interpretation": "Three years later, AMD reported no impairment and a stable $289 million goodwill balance in the remaining unit.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 334561,
+            "matched_excerpt": "In the fourth quarters of 2017 and 2016, the Company conducted its annual impairment tests of goodwill. The Company determined that the estimated fair value exceeded the carrying value of the reporting units, indicating that there was no goodwill impairment with respect to these reporting units.",
+            "context_before": "her current assets included goodwill of $42 million. During 2016, the formation of ATMP JV was completed and the actual goodwill assigned to ATMP JV was approximately $31 million. ",
+            "context_after": " Acquisition-Related Intangible Assets As a part of the Company’s strategy to simplify and sharpen its investment focus, the Company decided to exit the dense server systems busine",
+            "context_snippet": "her current assets included goodwill of $42 million. During 2016, the formation of ATMP JV was completed and the actual goodwill assigned to ATMP JV was approximately $31 million. In the fourth quarters of 2017 and 2016, the Company conducted its annual impairment tests of goodwill. The Company determined that the estimated fair value exceeded the carrying value of the reporting units, indicating that there was no goodwill impairment with respect to these reporting units. Acquisition-Related Intangible Assets As a part of the Company’s strategy to simplify and sharpen its investment focus, the Company decided to exit the dense server systems busine",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000042/amd-12302017x10k.htm",
+            "filing_date": "2018-02-27",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 478768,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "AMD"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F05",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "ASC 606 Retroactively Turned 2017 Net Income into a Loss",
+        "summary": "AMD's fiscal 2017 10-K reported $43 million of net income and $0.04 diluted EPS, but its own Note 19 disclosed that applying ASC 606 retroactively would have produced a $33 million net loss and $(0.03) EPS. The 2018 Q1 10-Q then formally adopted the standard retrospectively, restating prior periods. The gap shows that a meaningful part of the 2017 profit was revenue-timing dependent, particularly semi-custom and distributor sales.",
+        "why_rag_misses_this": "The restatement table is in a late note of the 2017 10-K and the formal adoption appears in a 2018 quarterly filing; a top-K system would not connect the two representations of the same fiscal year.",
+        "timeline_span": "2017 -> 2018",
+        "topic": "Revenue Recognition",
+        "tickers_involved": [
+          "AMD"
+        ],
+        "evidence": [
+          {
+            "doc_id": "AMD_10-K_2018-02-27",
+            "ticker": "AMD",
+            "year": 2017,
+            "section": "Note 19: Impact to Reported Results of the Adoption of ASC 606",
+            "quote": "The most significant impacts of the adoption of ASC 606 to the Company relate to: (1) the acceleration of revenue recognition for sales of custom products subject to a non-cancellable customer purchase order, (2) the acceleration of revenue recognition for sales to distributors",
+            "interpretation": "AMD identified semi-custom production and distributor sell-in as the key timing drivers of the new standard.",
+            "verified": true,
+            "match_type": "normalized",
+            "char_offset": 430839,
+            "matched_excerpt": "The most significant impacts of the adoption of ASC 606 to the Company relate to (1) the acceleration of revenue recognition for sales of custom products subject to a non-cancellable customer purchase order, (2) the acceleration of revenue recognition for sales to distributors",
+            "context_before": "iscussed in Note 2, the Company elected to adopt ASC 606, using the full retrospective method, which requires retrospective application of the standard to prior reporting periods. ",
+            "context_after": ", and (3) the timing and financial statement classification of certain development and intellectual property licensing agreements. Custom products which are associated with the Com",
+            "context_snippet": "iscussed in Note 2, the Company elected to adopt ASC 606, using the full retrospective method, which requires retrospective application of the standard to prior reporting periods. The most significant impacts of the adoption of ASC 606 to the Company relate to (1) the acceleration of revenue recognition for sales of custom products subject to a non-cancellable customer purchase order, (2) the acceleration of revenue recognition for sales to distributors, and (3) the timing and financial statement classification of certain development and intellectual property licensing agreements. Custom products which are associated with the Com",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000042/amd-12302017x10k.htm",
+            "filing_date": "2018-02-27",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "AMD_10-Q_2018-05-03",
+            "ticker": "AMD",
+            "year": 2018,
+            "section": "Note 1: Basis of Presentation and Significant Accounting Policies",
+            "quote": "The Company adopted the new standard in the first quarter of its fiscal 2018, using the full retrospective method, which required the Company to adjust prior reporting periods presented.",
+            "interpretation": "The 2018 adoption retrospectively re-presented 2017, confirming the earlier $43 million profit was not the post-ASC 606 figure.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 15514,
+            "matched_excerpt": "The Company adopted the new standard in the first quarter of its fiscal 2018, using the full retrospective method, which required the Company to adjust prior reporting periods presented.",
+            "context_before": "s. The FASB has issued several amendments to the new standard, including clarification on accounting for licenses of intellectual property and identifying performance obligations. ",
+            "context_after": " The Company implemented internal controls and key system functionality to enable the preparation of financial information on adoption. The most significant impacts of the adoption",
+            "context_snippet": "s. The FASB has issued several amendments to the new standard, including clarification on accounting for licenses of intellectual property and identifying performance obligations. The Company adopted the new standard in the first quarter of its fiscal 2018, using the full retrospective method, which required the Company to adjust prior reporting periods presented. The Company implemented internal controls and key system functionality to enable the preparation of financial information on adoption. The most significant impacts of the adoption",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000068/amd0331201810q.htm",
+            "filing_date": "2018-05-03",
+            "form": "10-Q",
+            "period_label": "2018 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 15756,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "AMD"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F06",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Convertible Notes Grew From $229 Million to $2.3 Billion In-the-Money",
+        "summary": "The 2.125% convertible notes issued in 2016 became deeply in-the-money as AMD's stock rose: the if-converted excess over principal was $229 million at year-end 2017 but $2.3 billion by Q3 2018. AMD repeatedly said it intended to settle in shares, and the notes kept re-entering convertible windows each quarter. This is a latent dilution and capital-structure exposure that the debt principal alone does not show.",
+        "why_rag_misses_this": "Each conversion-period note contains only a point-in-time if-converted value; seeing the exponential growth requires chaining several quarterly and annual filings.",
+        "timeline_span": "2017 -> 2018",
+        "topic": "Convertible Dilution",
+        "tickers_involved": [
+          "AMD"
+        ],
+        "evidence": [
+          {
+            "doc_id": "AMD_10-K_2018-02-27",
+            "ticker": "AMD",
+            "year": 2017,
+            "section": "Note 11: Debt and Other Obligations",
+            "quote": "on December 29, 2017, the last business day of 2017, the if-converted value of the 2.125% Notes exceeded its principal amount by approximately $229 million",
+            "interpretation": "At the end of 2017 the conversion option was modestly in the money.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 365923,
+            "matched_excerpt": "on December 29, 2017, the last business day of 2017, the if-converted value of the 2.125% Notes exceeded its principal amount by approximately $229 million",
+            "context_before": "ty issuance costs. As of December 30, 2017, the remaining life of the 2.125% Notes was approximately 105 months. Based on the closing price of the Company’s common stock of $10.28 ",
+            "context_after": ". The effective interest rate of the liability component of the 2.125% Notes is 8%. This interest rate was based on the interest rates of similar liabilities at the time of issuanc",
+            "context_snippet": "ty issuance costs. As of December 30, 2017, the remaining life of the 2.125% Notes was approximately 105 months. Based on the closing price of the Company’s common stock of $10.28 on December 29, 2017, the last business day of 2017, the if-converted value of the 2.125% Notes exceeded its principal amount by approximately $229 million. The effective interest rate of the liability component of the 2.125% Notes is 8%. This interest rate was based on the interest rates of similar liabilities at the time of issuanc",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000042/amd-12302017x10k.htm",
+            "filing_date": "2018-02-27",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "AMD_10-Q_2018-10-31",
+            "ticker": "AMD",
+            "year": 2018,
+            "section": "Note 6: Debt and Secured Revolving Line of Credit",
+            "quote": "on September 28, 2018, the last trading day of the third quarter of 2018, the if-converted value of the 2.125% Notes exceeded its principal amount by approximately $2,303 million",
+            "interpretation": "Nine months later the conversion value had grown tenfold, creating a $2.3 billion dilution overhang.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 48306,
+            "matched_excerpt": "on September 28, 2018, the last trading day of the third quarter of 2018, the if-converted value of the 2.125% Notes exceeded its principal amount by approximately $2,303 million",
+            "context_before": "ty issuance costs. As of September 29, 2018, the remaining life of the 2.125% Notes was approximately 96 months. Based on the closing price of the Company’s common stock of $30.89 ",
+            "context_after": ". The effective interest rate of the liability component of the 2.125% Notes is 8%. This interest rate was based on the interest rates of similar liabilities at the time of issuanc",
+            "context_snippet": "ty issuance costs. As of September 29, 2018, the remaining life of the 2.125% Notes was approximately 96 months. Based on the closing price of the Company’s common stock of $30.89 on September 28, 2018, the last trading day of the third quarter of 2018, the if-converted value of the 2.125% Notes exceeded its principal amount by approximately $2,303 million. The effective interest rate of the liability component of the 2.125% Notes is 8%. This interest rate was based on the interest rates of similar liabilities at the time of issuanc",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000189/amd0929201810q.htm",
+            "filing_date": "2018-10-31",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 134558,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "AMD"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F07",
+        "category": "CONTRADICTION",
+        "severity": "MEDIUM",
+        "title": "SeaMicro Was Marketed as Core Product, Then Exited Within a Year",
+        "summary": "The 2014 10-K still listed SeaMicro dense servers and Freedom Fabric storage as current products in AMD's Enterprise, Embedded and Semi-Custom offering. By the 2016 10-K, AMD had exited the dense server systems business entirely, recording a $76 million charge in 2015, most of it a $62 million intangible impairment. The acquisition had been justified as a growth platform, but its technology was written off after only a few years.",
+        "why_rag_misses_this": "The product description and the later exit charge sit in different annual reports and different sections; a query on dense servers from one year would not retrieve the write-off from another.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Portfolio Pruning",
+        "tickers_involved": [
+          "AMD"
+        ],
+        "evidence": [
+          {
+            "doc_id": "AMD_10-K_2015-02-19",
+            "ticker": "AMD",
+            "year": 2014,
+            "section": "Item 1. Business - Dense Server Systems",
+            "quote": "Our dense server products currently include the SeaMicro SM15000™ server, as well as the SeaMicro Freedom™ Fabric Storage series of storage enclosures.",
+            "interpretation": "SeaMicro was still presented as a live product family in the 2014 filing.",
+            "verified": true,
+            "match_type": "normalized",
+            "char_offset": 40095,
+            "matched_excerpt": "Our dense server products currently include the SeaMicro SM15000 server, as well as the SeaMicro Freedom Fabric Storage series of storage enclosures.",
+            "context_before": "r Systems. In addition, to offering microprocessors for servers, we offer dense server systems, designed to reduce power consumption and improve space efficiency for data centers. ",
+            "context_after": " SeaMicro dense servers incorporate our proprietary fabric technology, the Freedom supercomputer fabric, which interconnects hundreds of card-sized motherboards, eliminating top-o",
+            "context_snippet": "r Systems. In addition, to offering microprocessors for servers, we offer dense server systems, designed to reduce power consumption and improve space efficiency for data centers. Our dense server products currently include the SeaMicro SM15000 server, as well as the SeaMicro Freedom Fabric Storage series of storage enclosures. SeaMicro dense servers incorporate our proprietary fabric technology, the Freedom supercomputer fabric, which interconnects hundreds of card-sized motherboards, eliminating top-o",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312515054362/d871455d10k.htm",
+            "filing_date": "2015-02-19",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "AMD_10-K_2017-02-21",
+            "ticker": "AMD",
+            "year": 2016,
+            "section": "Item 7. MD&A - Dense Server Systems Business Exit",
+            "quote": "As a part of our strategy to simplify and sharpen our investment focus, we exited the dense server systems business, formerly SeaMicro, in the first quarter of 2015.",
+            "interpretation": "The business was exited the following year, reversing the 2014 product narrative.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 228825,
+            "matched_excerpt": "As a part of our strategy to simplify and sharpen our investment focus, we exited the dense server systems business, formerly SeaMicro, in the first quarter of 2015.",
+            "context_before": "December 26, 2015 $ 5 $ 15 $ 20 Charges (reversals), net (2 ) (7 ) (9 ) Cash payments (1 ) (6 ) (7 ) Balance as of December 31, 2016 $ 2 $ 2 $ 4 Dense Server Systems Business Exit ",
+            "context_after": " As a result, we recorded a charge of $76 million in “Restructuring and other special charges, net” on our consolidated statements of operations during 2015. This charge consisted ",
+            "context_snippet": "December 26, 2015 $ 5 $ 15 $ 20 Charges (reversals), net (2 ) (7 ) (9 ) Cash payments (1 ) (6 ) (7 ) Balance as of December 31, 2016 $ 2 $ 2 $ 4 Dense Server Systems Business Exit As a part of our strategy to simplify and sharpen our investment focus, we exited the dense server systems business, formerly SeaMicro, in the first quarter of 2015. As a result, we recorded a charge of $76 million in “Restructuring and other special charges, net” on our consolidated statements of operations during 2015. This charge consisted ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248817000043/amd-12312016x10k.htm",
+            "filing_date": "2017-02-21",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 221776,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "AMD"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F08",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Console Customer Concentration Outlived the PC Business",
+        "summary": "In 2014 AMD's top five customers were 61% of revenue, with HP, Microsoft and Sony each above 13%. By 2017, HP had dropped below 10% and the disclosed major customers were Sony Interactive Entertainment and Microsoft, each above 10%, meaning the semi-custom console business became the dominant concentration after the PC decline. The customer names stayed similar while the underlying product exposure shifted from PCs to game consoles.",
+        "why_rag_misses_this": "The customer tables are in separate annual reports and use different disclosure thresholds; only side-by-side comparison shows the composition change beneath the similar percentages.",
+        "timeline_span": "2014 -> 2017",
+        "topic": "Customer Concentration",
+        "tickers_involved": [
+          "AMD"
+        ],
+        "evidence": [
+          {
+            "doc_id": "AMD_10-K_2015-02-19",
+            "ticker": "AMD",
+            "year": 2014,
+            "section": "Item 1. Business - Customers",
+            "quote": "Collectively, our top five customers accounted for approximately 61% of our net revenue during the year ended 2014. In 2014, Hewlett-Packard Company, Microsoft Corporation and Sony Corporation each accounted for more than 13% of our consolidated net revenues.",
+            "interpretation": "2014 concentration was balanced across PC, console and graphics customers.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 48164,
+            "matched_excerpt": "Collectively, our top five customers accounted for approximately 61% of our net revenue during the year ended 2014. In 2014, Hewlett-Packard Company, Microsoft Corporation and Sony Corporation each accounted for more than 13% of our consolidated net revenues.",
+            "context_before": "cases, customers of our semi-custom products pay us non-recurring engineering fees for design and development services and a purchase price for the resulting semi-custom products. ",
+            "context_after": " Sales to Hewlett-Packard consisted primarily of products from our Computing and Graphics segment. Sales to Microsoft and Sony consisted primarily of products from our Enterprise, ",
+            "context_snippet": "cases, customers of our semi-custom products pay us non-recurring engineering fees for design and development services and a purchase price for the resulting semi-custom products. Collectively, our top five customers accounted for approximately 61% of our net revenue during the year ended 2014. In 2014, Hewlett-Packard Company, Microsoft Corporation and Sony Corporation each accounted for more than 13% of our consolidated net revenues. Sales to Hewlett-Packard consisted primarily of products from our Computing and Graphics segment. Sales to Microsoft and Sony consisted primarily of products from our Enterprise, ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312515054362/d871455d10k.htm",
+            "filing_date": "2015-02-19",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "AMD_10-K_2018-02-27",
+            "ticker": "AMD",
+            "year": 2017,
+            "section": "Item 1. Business - Customers",
+            "quote": "Our major customers, Sony Interactive Entertainment LLC and Microsoft Corporation, each accounted for more than 10% of our consolidated net revenue for the year ended December 30, 2017.",
+            "interpretation": "By 2017 the named >10% customers were console-related, showing the concentration had migrated.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 50633,
+            "matched_excerpt": "Our major customers, Sony Interactive Entertainment LLC and Microsoft Corporation, each accounted for more than 10% of our consolidated net revenue for the year ended December 30, 2017.",
+            "context_before": "ology. Customers of our semi-custom products pay us non-recurring engineering fees for design and development services and a purchase price for the resulting semi-custom products. ",
+            "context_after": " Sales to Sony Interactive Entertainment LLC and Microsoft Corporation consisted of products from our Enterprise, Embedded and Semi-Custom segment. A loss of any of these customers",
+            "context_snippet": "ology. Customers of our semi-custom products pay us non-recurring engineering fees for design and development services and a purchase price for the resulting semi-custom products. Our major customers, Sony Interactive Entertainment LLC and Microsoft Corporation, each accounted for more than 10% of our consolidated net revenue for the year ended December 30, 2017. Sales to Sony Interactive Entertainment LLC and Microsoft Corporation consisted of products from our Enterprise, Embedded and Semi-Custom segment. A loss of any of these customers",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000042/amd-12302017x10k.htm",
+            "filing_date": "2018-02-27",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 431329,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "AMD"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F09",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Deferred-Tax Valuation Allowance Never Released Despite Return to Profit",
+        "summary": "AMD has carried a near-full valuation allowance against U.S. and foreign deferred tax assets since at least 2014, when it said substantially all were reserved. Even after 2017 net income and 2018 quarterly profits, the Q3 2018 filing still says substantially all U.S. and Canadian deferred tax assets remain reserved. The persistence implies that reported profitability has not been judged durable enough to recognize billions in tax assets.",
+        "why_rag_misses_this": "The disclosure is a boilerplate sentence repeated in many filings; only comparing the earliest and latest versions reveals that the same caveat survived the turnaround.",
+        "timeline_span": "2014 -> 2018",
+        "topic": "Deferred Tax Assets",
+        "tickers_involved": [
+          "AMD"
+        ],
+        "evidence": [
+          {
+            "doc_id": "AMD_10-K_2015-02-19",
+            "ticker": "AMD",
+            "year": 2014,
+            "section": "Item 7. MD&A - Income Taxes",
+            "quote": "As of December 27, 2014, substantially all of our U.S. and foreign deferred tax assets, net of deferred tax liabilities, continued to be subject to a valuation allowance.",
+            "interpretation": "In 2014 almost all deferred tax assets were considered unrealizable.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 213475,
+            "matched_excerpt": "As of December 27, 2014, substantially all of our U.S. and foreign deferred tax assets, net of deferred tax liabilities, continued to be subject to a valuation allowance.",
+            "context_before": "its and a $9 million tax benefit associated with the successful negotiation of a tax holiday in a foreign jurisdiction net of $14 million of foreign taxes in profitable locations. ",
+            "context_after": " The realization of these assets is dependent on substantial future taxable income which, at December 27, 2014, in managements estimate, is not more likely than not to be achieved",
+            "context_snippet": "its and a $9 million tax benefit associated with the successful negotiation of a tax holiday in a foreign jurisdiction net of $14 million of foreign taxes in profitable locations. As of December 27, 2014, substantially all of our U.S. and foreign deferred tax assets, net of deferred tax liabilities, continued to be subject to a valuation allowance. The realization of these assets is dependent on substantial future taxable income which, at December 27, 2014, in managements estimate, is not more likely than not to be achieved",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312515054362/d871455d10k.htm",
+            "filing_date": "2015-02-19",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "AMD_10-Q_2018-10-31",
+            "ticker": "AMD",
+            "year": 2018,
+            "section": "Note 9: Income Taxes",
+            "quote": "As of September 29, 2018, substantially all of the Company’s U.S. and Canadian deferred tax assets, net of deferred tax liabilities, continue to be subject to a valuation allowance.",
+            "interpretation": "The same conclusion persisted into 2018 despite the earnings recovery.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 66967,
+            "matched_excerpt": "As of September 29, 2018, substantially all of the Company’s U.S. and Canadian deferred tax assets, net of deferred tax liabilities, continue to be subject to a valuation allowance.",
+            "context_before": " the Company recorded an income tax provision of $30 million, consisting primarily of withholding taxes applicable to IP-related revenue and licensing gain from foreign locations. ",
+            "context_after": " The realization of these assets is dependent on substantial future taxable income which, as of September 29, 2018, in management’s estimate, is not more likely than not to be achi",
+            "context_snippet": " the Company recorded an income tax provision of $30 million, consisting primarily of withholding taxes applicable to IP-related revenue and licensing gain from foreign locations. As of September 29, 2018, substantially all of the Company’s U.S. and Canadian deferred tax assets, net of deferred tax liabilities, continue to be subject to a valuation allowance. The realization of these assets is dependent on substantial future taxable income which, as of September 29, 2018, in management’s estimate, is not more likely than not to be achi",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000189/amd0929201810q.htm",
+            "filing_date": "2018-10-31",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 601616,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "AMD"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F10",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "Tax Reform Measurement Period Still Open Nine Months Later",
+        "summary": "AMD's 2017 10-K recognized provisional Tax Reform Act effects under SAB 118 for deemed repatriation and deferred-tax revaluation. By Q3 2018, it still had recognized no adjustment to those provisional amounts and said it would continue assessing the Act through the rest of 2018. The delayed finalization leaves reported tax expense and deferred balances subject to later revision.",
+        "why_rag_misses_this": "The 2017 disclosure and the 2018 non-update are in different filings and are phrased as ordinary tax boilerplate; retrieval would not flag the unresolved measurement period.",
+        "timeline_span": "2017 -> 2018",
+        "topic": "Tax Reform",
+        "tickers_involved": [
+          "AMD"
+        ],
+        "evidence": [
+          {
+            "doc_id": "AMD_10-K_2018-02-27",
+            "ticker": "AMD",
+            "year": 2017,
+            "section": "Item 7. MD&A - Income Taxes",
+            "quote": "We have recognized the provisional tax impacts related to deemed repatriated earnings and the revaluation of deferred tax assets and liabilities and included these amounts in our consolidated financial statements for the year ended December 30, 2017.",
+            "interpretation": "The 2017 numbers were explicitly provisional under SAB 118.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 202694,
+            "matched_excerpt": "We have recognized the provisional tax impacts related to deemed repatriated earnings and the revaluation of deferred tax assets and liabilities and included these amounts in our consolidated financial statements for the year ended December 30, 2017.",
+            "context_before": "cessary information available, prepared, or analyzed (including computations) in reasonable detail to complete the accounting for certain income tax effects of the Tax Reform Act. ",
+            "context_after": " The ultimate impact may differ from these provisional amounts due to, among other things, additional analysis, changes in interpretations and assumptions we have made, additional ",
+            "context_snippet": "cessary information available, prepared, or analyzed (including computations) in reasonable detail to complete the accounting for certain income tax effects of the Tax Reform Act. We have recognized the provisional tax impacts related to deemed repatriated earnings and the revaluation of deferred tax assets and liabilities and included these amounts in our consolidated financial statements for the year ended December 30, 2017. The ultimate impact may differ from these provisional amounts due to, among other things, additional analysis, changes in interpretations and assumptions we have made, additional ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000042/amd-12302017x10k.htm",
+            "filing_date": "2018-02-27",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "AMD_10-Q_2018-10-31",
+            "ticker": "AMD",
+            "year": 2018,
+            "section": "Note 9: Income Taxes",
+            "quote": "During the nine months ended September 29, 2018, the Company did not recognize any adjustment to the provisional amounts recorded as of December 30, 2017.",
+            "interpretation": "Nine months later the provisional amounts remained unchanged, extending the uncertainty.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 21427,
+            "matched_excerpt": "During the nine months ended September 29, 2018, the Company did not recognize any adjustment to the provisional amounts recorded as of December 30, 2017.",
+            "context_before": "ements and if possible to provide a reasonable estimate. The Company has accounted for the tax effects of the Tax Reform Act under the guidance of SAB 118, on a provisional basis. ",
+            "context_after": " The Company will continue to assess the Tax Reform Act’s impact for the rest of 2018, including its interpretation by regulatory authorities and the courts, and will adjust its di",
+            "context_snippet": "ements and if possible to provide a reasonable estimate. The Company has accounted for the tax effects of the Tax Reform Act under the guidance of SAB 118, on a provisional basis. During the nine months ended September 29, 2018, the Company did not recognize any adjustment to the provisional amounts recorded as of December 30, 2017. The Company will continue to assess the Tax Reform Act’s impact for the rest of 2018, including its interpretation by regulatory authorities and the courts, and will adjust its di",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000189/amd0929201810q.htm",
+            "filing_date": "2018-10-31",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 163445,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "AMD"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F11",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "Restructuring Marked Complete While Liabilities Persisted",
+        "summary": "AMD said the 2014 Restructuring Plan was substantially completed by Q3 2015, yet the 2017 10-K still recorded $4 million of related liabilities at the end of 2016. The company also incurred an extra $16 million restructuring charge in 2015 for the same plan. Completion language therefore ran ahead of cash settlement and accounting closure by more than two years.",
+        "why_rag_misses_this": "The completion statement and the residual liability table are in different annual filings; a query about restructuring from one year would not retrieve the later balance.",
+        "timeline_span": "2015 -> 2017",
+        "topic": "Restructuring Close-Out",
+        "tickers_involved": [
+          "AMD"
+        ],
+        "evidence": [
+          {
+            "doc_id": "AMD_10-K_2016-02-18",
+            "ticker": "AMD",
+            "year": 2015,
+            "section": "Item 7. MD&A - 2014 Restructuring Plan",
+            "quote": "During 2015, we recorded a $16 million restructuring charge, which consisted of $5 million non-cash charge related to asset impairments, $2 million for severance and related benefits and $9 million for facilities-related costs.",
+            "interpretation": "A plan announced as largely done in 2014 still generated $16 million of additional charges in 2015.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 217513,
+            "matched_excerpt": "During 2015, we recorded a $16 million restructuring charge, which consisted of $5 million non-cash charge related to asset impairments, $2 million for severance and related benefits and $9 million for facilities related costs.",
+            "context_before": "f certain employee benefits, $6 million for contract or program termination costs, $1 million for facilities related costs and $6 million for asset impairments, a non-cash charge. ",
+            "context_after": " The 2014 Restructuring Plan was substantially completed by the end of the third quarter of 2015. The following table provides a summary of the restructuring activities during 2015",
+            "context_snippet": "f certain employee benefits, $6 million for contract or program termination costs, $1 million for facilities related costs and $6 million for asset impairments, a non-cash charge. During 2015, we recorded a $16 million restructuring charge, which consisted of $5 million non-cash charge related to asset impairments, $2 million for severance and related benefits and $9 million for facilities related costs. The 2014 Restructuring Plan was substantially completed by the end of the third quarter of 2015. The following table provides a summary of the restructuring activities during 2015",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248816000111/amd-12262015x10k.htm",
+            "filing_date": "2016-02-18",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "AMD_10-K_2018-02-27",
+            "ticker": "AMD",
+            "year": 2017,
+            "section": "Item 7. MD&A - 2014 Restructuring Plan",
+            "quote": "The liabilities related to the 2014 Restructuring Plan recorded in Other current liabilities and Other long-term liabilities on our consolidated balance sheets as of December 30, 2017 and December 31, 2016 were zero and $4 million, respectively.",
+            "interpretation": "Residual liabilities were still on the balance sheet at the end of 2016, long after 'substantially completed' language.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 219701,
+            "matched_excerpt": "The liabilities related to the 2014 Restructuring Plan recorded in Other current liabilities and Other long-term liabilities on our consolidated balance sheets as of December 30, 2017 and December 31, 2016 were zero and $4 million, respectively.",
+            "context_before": " impairments, $2 million for severance and related benefits and $9 million for facilities-related costs. The 2014 Restructuring Plan was completed during the third quarter of 2015.",
+            "context_after": " Dense Server Systems Business Exit 43 As a part of our strategy to simplify and sharpen our investment focus, we exited the dense server systems business, formerly SeaMicro, in th",
+            "context_snippet": " impairments, $2 million for severance and related benefits and $9 million for facilities-related costs. The 2014 Restructuring Plan was completed during the third quarter of 2015.The liabilities related to the 2014 Restructuring Plan recorded in Other current liabilities and Other long-term liabilities on our consolidated balance sheets as of December 30, 2017 and December 31, 2016 were zero and $4 million, respectively. Dense Server Systems Business Exit 43 As a part of our strategy to simplify and sharpen our investment focus, we exited the dense server systems business, formerly SeaMicro, in th",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000042/amd-12302017x10k.htm",
+            "filing_date": "2018-02-27",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 341791,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "AMD"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F12",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "China IP Licensing Became a Repeat Revenue Bridge",
+        "summary": "AMD's 2016 THATIC licensing recognized $88 million of operating income almost immediately. In 2017 it recognized $52 million of licensing gain plus $36 million of development fees credited against R&D, and in 2018 it recognized $86 million of IP-related revenue upon completion of technology milestones under the Development and IP agreement. The same China JV relationship repeatedly supplied income-statement support whose classification shifted as accounting rules changed.",
+        "why_rag_misses_this": "The amounts are scattered across annual and quarterly filings and alternate between 'licensing gain', R&D credits and IP revenue; only cross-year aggregation reveals the recurring reliance.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "China IP Licensing",
+        "tickers_involved": [
+          "AMD"
+        ],
+        "evidence": [
+          {
+            "doc_id": "AMD_10-K_2017-02-21",
+            "ticker": "AMD",
+            "year": 2016,
+            "section": "Note 5: Equity Joint Venture",
+            "quote": "During the year ended December 31, 2016, the Company recognized $88 million of licensing gain associated with the THATIC JV as part of operating income.",
+            "interpretation": "The THATIC license provided $88 million of operating income in 2016.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 198255,
+            "matched_excerpt": "During the year ended December 31, 2016, we recognized $88 million of licensing gain associated with the THATIC JV as part of operating income.",
+            "context_before": "nt in the product development process. Royalty payments will be recognized in income once earned. We will classify Licensed IP income and royalty income as other operating income. ",
+            "context_after": " Our total exposure to losses through our investment in the THATIC JV is limited to our investments in the THATIC JV, which was zero as of December 31, 2016. Our share in the net l",
+            "context_snippet": "nt in the product development process. Royalty payments will be recognized in income once earned. We will classify Licensed IP income and royalty income as other operating income. During the year ended December 31, 2016, we recognized $88 million of licensing gain associated with the THATIC JV as part of operating income. Our total exposure to losses through our investment in the THATIC JV is limited to our investments in the THATIC JV, which was zero as of December 31, 2016. Our share in the net l",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248817000043/amd-12312016x10k.htm",
+            "filing_date": "2017-02-21",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "AMD_10-Q_2018-10-31",
+            "ticker": "AMD",
+            "year": 2018,
+            "section": "Note 5: Equity Joint Venture",
+            "quote": "During the three and nine months ended September 29, 2018, the Company recognized $86 million of IP-related revenue upon completion of all technology milestones under the Development and IP agreement.",
+            "interpretation": "Two years later the same relationship delivered another $86 million, now classified as IP revenue under ASC 606.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 43695,
+            "matched_excerpt": "During the three and nine months ended September 29, 2018, the Company recognized $86 million of IP-related revenue upon completion of all technology milestones under the Development and IP agreement.",
+            "context_before": " income once 15 earned. The Company classifies Licensed IP income and royalty income, associated with the February 2016 agreement, as licensing gain within other operating income. ",
+            "context_after": " During the three and nine months ended September 30, 2017, the Company recognized zero and $52 million, respectively, as licensing gain associated with the Licensed IP. The Compan",
+            "context_snippet": " income once 15 earned. The Company classifies Licensed IP income and royalty income, associated with the February 2016 agreement, as licensing gain within other operating income. During the three and nine months ended September 29, 2018, the Company recognized $86 million of IP-related revenue upon completion of all technology milestones under the Development and IP agreement. During the three and nine months ended September 30, 2017, the Company recognized zero and $52 million, respectively, as licensing gain associated with the Licensed IP. The Compan",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000189/amd0929201810q.htm",
+            "filing_date": "2018-10-31",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 418118,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "AMD"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "GLOBALFOUNDRIES Foundry Dependence",
+        "trajectory": "From exclusive CPU/APU sourcing under a WSA running to 2024, through a paid Sixth Amendment with wafer targets and a warrant to Mubadala, to a 2018 pivot to TSMC after GF shelved 7nm.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "AMD_10-K_2015-02-19",
+            "stance": "Exclusive CPU/APU supplier; fifth WSA amendment being negotiated"
+          },
+          {
+            "year": 2016,
+            "doc_id": "AMD_10-K_2017-02-21",
+            "stance": "Sixth Amendment sets targets, warrant, 7nm collaboration"
+          },
+          {
+            "year": 2018,
+            "doc_id": "AMD_10-Q_2018-10-31",
+            "stance": "GF 7nm shelved; 7nm portfolio shifted to TSMC"
+          }
+        ]
+      },
+      {
+        "theme": "Product Portfolio and Segment Mix",
+        "trajectory": "From PC/APU and console semi-custom products, through a 2015 revenue collapse and SeaMicro exit, to Ryzen and EPYC high-performance launches that restored Computing and Graphics growth.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "AMD_10-K_2015-02-19",
+            "stance": "PC-centric APU/GPU plus SeaMicro dense servers"
+          },
+          {
+            "year": 2015,
+            "doc_id": "AMD_10-K_2016-02-18",
+            "stance": "Revenue down 28%; restructuring and SeaMicro exit"
+          },
+          {
+            "year": 2017,
+            "doc_id": "AMD_10-K_2018-02-27",
+            "stance": "Ryzen and EPYC ramps drive Computing and Graphics recovery"
+          }
+        ]
+      },
+      {
+        "theme": "Capital Structure and Convertible Dilution",
+        "trajectory": "From $2.2 billion of debt and $187 million of equity in 2014, through a negative equity position in 2015, to 2016 equity and convertible raises and a $2.3 billion in-the-money convertible overhang by Q3 2018.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "AMD_10-K_2015-02-19",
+            "stance": "Heavy debt; equity thin at $187 million"
+          },
+          {
+            "year": 2015,
+            "doc_id": "AMD_10-K_2016-02-18",
+            "stance": "Stockholders' deficit of $(412) million"
+          },
+          {
+            "year": 2018,
+            "doc_id": "AMD_10-Q_2018-10-31",
+            "stance": "Equity $1.1 billion; convertible $2.3 billion in-the-money"
+          }
+        ]
+      },
+      {
+        "theme": "China IP Licensing and Revenue Quality",
+        "trajectory": "From a $293 million milestone-based THATIC license recognized piecemeal as licensing gain and R&D credits, to ASC 606-driven recognition of $86 million of IP revenue when technology milestones were completed.",
+        "milestones": [
+          {
+            "year": 2016,
+            "doc_id": "AMD_10-K_2017-02-21",
+            "stance": "$88 million licensing gain recognized"
+          },
+          {
+            "year": 2017,
+            "doc_id": "AMD_10-K_2018-02-27",
+            "stance": "$52 million gain plus $36 million R&D credits"
+          },
+          {
+            "year": 2018,
+            "doc_id": "AMD_10-Q_2018-10-31",
+            "stance": "$86 million IP revenue on milestone completion"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 24,
+      "verified_quotes": 24,
+      "exact_or_normalized_quotes": 21,
+      "exact_or_normalized_rate_pct": 87.5,
+      "verification_rate_pct": 100.0
+    }
+  }
+}

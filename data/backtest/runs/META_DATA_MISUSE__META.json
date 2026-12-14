@@ -1,0 +1,1055 @@
+{
+  "run_id": "META_DATA_MISUSE__META",
+  "case_id": "META_DATA_MISUSE",
+  "is_control": false,
+  "ticker": "META",
+  "company_name": "Meta Platforms, Inc.",
+  "cik": "0001326801",
+  "is_sector_audit": false,
+  "filed_before": "2018-03-16",
+  "generated_at": "2026-12-14T12:42:23.784694+00:00",
+  "filings": [
+    {
+      "doc_id": "META_10-K_2015-01-29",
+      "ticker": "META",
+      "company_name": "Meta Platforms, Inc.",
+      "form": "10-K",
+      "year": 2014,
+      "filing_date": "2015-01-29",
+      "report_date": "2014-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680115000006/fb-12312014x10k.htm",
+      "chars": 295824,
+      "est_tokens": 62674
+    },
+    {
+      "doc_id": "META_10-K_2016-01-28",
+      "ticker": "META",
+      "company_name": "Meta Platforms, Inc.",
+      "form": "10-K",
+      "year": 2015,
+      "filing_date": "2016-01-28",
+      "report_date": "2015-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680116000043/fb-12312015x10k.htm",
+      "chars": 295687,
+      "est_tokens": 62645
+    },
+    {
+      "doc_id": "META_10-Q_2016-04-28",
+      "ticker": "META",
+      "company_name": "Meta Platforms, Inc.",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-04-28",
+      "report_date": "2016-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680116000067/fb-3312016x10q.htm",
+      "chars": 193935,
+      "est_tokens": 41087
+    },
+    {
+      "doc_id": "META_10-Q_2016-07-28",
+      "ticker": "META",
+      "company_name": "Meta Platforms, Inc.",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-07-28",
+      "report_date": "2016-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680116000082/fb-6302016x10q.htm",
+      "chars": 202186,
+      "est_tokens": 42836
+    },
+    {
+      "doc_id": "META_10-Q_2016-11-03",
+      "ticker": "META",
+      "company_name": "Meta Platforms, Inc.",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-11-03",
+      "report_date": "2016-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680116000087/fb-9302016x10q.htm",
+      "chars": 207128,
+      "est_tokens": 43883
+    },
+    {
+      "doc_id": "META_10-K_2017-02-03",
+      "ticker": "META",
+      "company_name": "Meta Platforms, Inc.",
+      "form": "10-K",
+      "year": 2016,
+      "filing_date": "2017-02-03",
+      "report_date": "2016-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680117000007/fb-12312016x10k.htm",
+      "chars": 319971,
+      "est_tokens": 67790
+    },
+    {
+      "doc_id": "META_10-Q_2017-05-04",
+      "ticker": "META",
+      "company_name": "Meta Platforms, Inc.",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-05-04",
+      "report_date": "2017-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680117000024/fb-03312017x10q.htm",
+      "chars": 207418,
+      "est_tokens": 43944
+    },
+    {
+      "doc_id": "META_10-Q_2017-07-27",
+      "ticker": "META",
+      "company_name": "Meta Platforms, Inc.",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-07-27",
+      "report_date": "2017-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680117000038/fb-06302017x10q.htm",
+      "chars": 212714,
+      "est_tokens": 45066
+    },
+    {
+      "doc_id": "META_10-Q_2017-11-02",
+      "ticker": "META",
+      "company_name": "Meta Platforms, Inc.",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-11-02",
+      "report_date": "2017-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680117000053/fb-09302017x10q.htm",
+      "chars": 212872,
+      "est_tokens": 45100
+    },
+    {
+      "doc_id": "META_10-K_2018-02-01",
+      "ticker": "META",
+      "company_name": "Meta Platforms, Inc.",
+      "form": "10-K",
+      "year": 2017,
+      "filing_date": "2018-02-01",
+      "report_date": "2017-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680118000009/fb-12312017x10k.htm",
+      "chars": 312764,
+      "est_tokens": 66263
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 502184,
+    "cached_tokens": 0,
+    "completion_tokens": 25835,
+    "reasoning_tokens": 19733,
+    "total_tokens": 528019,
+    "latency_seconds": 244.67,
+    "estimated_cost_usd": 0.0631,
+    "cached_followup_cost_usd": 0.0055,
+    "sonnet_equiv_cost_usd": 1.51
+  },
+  "report": {
+    "executive_summary": "Across 2014-2017, Meta/Facebook scaled from a $12.5B-revenue ad platform to a $40.7B one while its disclosure risk surface shifted from PC Payments decline to mobile concentration, duplicate-account measurement, and tax/regulatory escalation. The most material cross-year signals are the IRS transfer-pricing exposure, the Tax Act's provisional $2.27B hit, and a capital-expenditure ramp that more than tripled. Governance disclosures also show the Class C non-voting stock plan approved in 2016 and abandoned in 2017 after litigation.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Duplicate-account estimate rose from under 5% to 10%",
+        "summary": "The company's own estimate of duplicate accounts rose from less than 5% of worldwide MAUs in 2014 to about 6% in 2016 and about 10% in Q3 2017 after a new methodology. That is a 2x increase from the first estimate to the latest, disclosed only in scattered metric-limitations sections.",
+        "why_rag_misses_this": "The 2014, 2016, and 2017 statements sit in different filings and different metric-limitation passages, so top-K retrieval is unlikely to surface all three together.",
+        "timeline_span": "2014 -> 2017",
+        "topic": "Account Integrity",
+        "tickers_involved": [
+          "META"
+        ],
+        "evidence": [
+          {
+            "doc_id": "META_10-K_2015-01-29",
+            "ticker": "META",
+            "year": 2014,
+            "section": "Limitations of Key Metrics and Other Data",
+            "quote": "We estimate, for example, that \"duplicate\" accounts (an account that a user maintains in addition to his or her principal account) may have represented less than 5% of our worldwide MAUs in 2014.",
+            "interpretation": "The earliest corpus estimate put duplicate accounts below 5% of worldwide MAUs.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 8710,
+            "matched_excerpt": "We estimate, for example, that \"duplicate\" accounts (an account that a user maintains in addition to his or her principal account) may have represented less than 5% of our worldwide MAUs in 2014.",
+            "context_before": "across large online and mobile populations around the world. For example, there may be individuals who maintain one or more Facebook accounts in violation of our terms of service. ",
+            "context_after": " We also seek to identify \"false\" accounts, which we divide into two categories: (1) user-misclassified accounts, where users have created personal profiles for a business, organiz",
+            "context_snippet": "across large online and mobile populations around the world. For example, there may be individuals who maintain one or more Facebook accounts in violation of our terms of service. We estimate, for example, that \"duplicate\" accounts (an account that a user maintains in addition to his or her principal account) may have represented less than 5% of our worldwide MAUs in 2014. We also seek to identify \"false\" accounts, which we divide into two categories: (1) user-misclassified accounts, where users have created personal profiles for a business, organiz",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680115000006/fb-12312014x10k.htm",
+            "filing_date": "2015-01-29",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "META_10-K_2017-02-03",
+            "ticker": "META",
+            "year": 2016,
+            "section": "Limitations of Key Metrics and Other Data",
+            "quote": "In 2016, we estimate that \"duplicate\" accounts (an account that a user maintains in addition to his or her principal account) may have represented approximately 6% of our worldwide MAUs.",
+            "interpretation": "Two years later the estimate had risen to about 6%.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 8776,
+            "matched_excerpt": "In 2016, we estimate that \"duplicate\" accounts (an account that a user maintains in addition to his or her principal account) may have represented approximately 6% of our worldwide MAUs.",
+            "context_before": "changes in our methodology. For example, the number of duplicate or false accounts maintained by users in violation of our terms of service may change as our methodologies evolve. ",
+            "context_after": " We also seek to identify \"false\" accounts, which we divide into two categories: (1) user-misclassified accounts, where users have created personal profiles for a business, organiz",
+            "context_snippet": "changes in our methodology. For example, the number of duplicate or false accounts maintained by users in violation of our terms of service may change as our methodologies evolve. In 2016, we estimate that \"duplicate\" accounts (an account that a user maintains in addition to his or her principal account) may have represented approximately 6% of our worldwide MAUs. We also seek to identify \"false\" accounts, which we divide into two categories: (1) user-misclassified accounts, where users have created personal profiles for a business, organiz",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680117000007/fb-12312016x10k.htm",
+            "filing_date": "2017-02-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "META_10-Q_2017-11-02",
+            "ticker": "META",
+            "year": 2017,
+            "section": "Limitations of Key Metrics and Other Data",
+            "quote": "we estimate that duplicate accounts may have represented approximately 10% of our worldwide MAUs. We believe the percentage of duplicate accounts is meaningfully higher in developing markets such as India, Indonesia, and the Philippines, as compared to more developed markets.",
+            "interpretation": "A new methodology lifted the estimate to about 10% and flagged higher duplicate rates in developing markets.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 9228,
+            "matched_excerpt": "we estimate that duplicate accounts may have represented approximately 10% of our worldwide MAUs. We believe the increase in this estimate from our prior estimate of duplicate accounts is primarily due to implementation of this new methodology. We also believe the percentage of duplicate accounts is meaningfully higher in developing markets such as India, Indonesia, and the Philippines, as compared to more developed markets.",
+            "context_before": "we calculated these estimates using a new methodology for duplicate accounts that included improvements to the data signals we rely on to help identify such accounts. As a result, ",
+            "context_after": " In the third quarter of 2017, we estimate that user-misclassified and undesirable accounts may have represented approximately 2-3% of our worldwide MAUs. Our estimation of false a",
+            "context_snippet": "we calculated these estimates using a new methodology for duplicate accounts that included improvements to the data signals we rely on to help identify such accounts. As a result, we estimate that duplicate accounts may have represented approximately 10% of our worldwide MAUs. We believe the increase in this estimate from our prior estimate of duplicate accounts is primarily due to implementation of this new methodology. We also believe the percentage of duplicate accounts is meaningfully higher in developing markets such as India, Indonesia, and the Philippines, as compared to more developed markets. In the third quarter of 2017, we estimate that user-misclassified and undesirable accounts may have represented approximately 2-3% of our worldwide MAUs. Our estimation of false a",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680117000053/fb-09302017x10q.htm",
+            "filing_date": "2017-11-02",
+            "form": "10-Q",
+            "period_label": "2017 Q3"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 410690,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "META"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F02",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "CRITICAL",
+        "title": "IRS transfer-pricing notice could add $3-5B",
+        "summary": "Unrecognized tax benefits grew from $1.68B at 2014 year-end to $3.87B at 2017 year-end, while the IRS issued a Notice of Deficiency for 2010 transfer pricing that could add $3-5B plus interest and penalties. The company says it has reserved less than the potential liability.",
+        "why_rag_misses_this": "The exposure is split between a 2014 tax note and a 2017 tax note plus risk-factor language, and the dollar range appears far from the original reserve disclosure.",
+        "timeline_span": "2014 -> 2017",
+        "topic": "Tax Exposure",
+        "tickers_involved": [
+          "META"
+        ],
+        "evidence": [
+          {
+            "doc_id": "META_10-K_2015-01-29",
+            "ticker": "META",
+            "year": 2014,
+            "section": "Note 13. Income Taxes",
+            "quote": "If the balance of gross unrecognized tax benefits of $1.68 billion as of December 31, 2014 was realized in a future period, this would result in a tax benefit of $1.16 billion within our provision of income taxes at such time.",
+            "interpretation": "At 2014 year-end, gross unrecognized tax benefits were $1.68B.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 280104,
+            "matched_excerpt": "If the balance of gross unrecognized tax benefits of $1.68 billion as of December 31, 2014 was realized in a future period, this would result in a tax benefit of $1.16 billion within our provision of income taxes at such time.",
+            "context_before": "its within the provision for income taxes on the consolidated statements of income. The amount of interest and penalties accrued as of December 31, 2014 and 2013 was not material. ",
+            "context_after": " 80 We are subject to taxation in the United States and various other state and foreign jurisdictions. The material jurisdictions in which we are subject to potential examination i",
+            "context_snippet": "its within the provision for income taxes on the consolidated statements of income. The amount of interest and penalties accrued as of December 31, 2014 and 2013 was not material. If the balance of gross unrecognized tax benefits of $1.68 billion as of December 31, 2014 was realized in a future period, this would result in a tax benefit of $1.16 billion within our provision of income taxes at such time. 80 We are subject to taxation in the United States and various other state and foreign jurisdictions. The material jurisdictions in which we are subject to potential examination i",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680115000006/fb-12312014x10k.htm",
+            "filing_date": "2015-01-29",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "META_10-K_2018-02-01",
+            "ticker": "META",
+            "year": 2017,
+            "section": "Note 12. Income Taxes",
+            "quote": "if the IRS prevails in its position, could result in an additional federal tax liability of an estimated aggregate amount of approximately $3.0 billion to $5.0 billion in excess of originally filed U.S. return, plus interest and any penalties asserted.",
+            "interpretation": "By 2017 the IRS position had escalated into a potential $3-5B additional federal liability.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 297479,
+            "matched_excerpt": "if the IRS prevails in its position, could result in an additional federal tax liability of an estimated aggregate amount of approximately $3.0 billion to $5.0 billion in excess of originally filed U.S. return, plus interest and any penalties asserted.",
+            "context_before": " examination of the 2010 tax year. While the Notice applies only to the 2010 tax year, the IRS states that it will also apply its position for tax years subsequent to 2010, which, ",
+            "context_after": " We do not agree with the position of the IRS and have filed a petition in the United States Tax Court challenging the Notice. We have previously accrued an estimated unrecognized ",
+            "context_snippet": " examination of the 2010 tax year. While the Notice applies only to the 2010 tax year, the IRS states that it will also apply its position for tax years subsequent to 2010, which, if the IRS prevails in its position, could result in an additional federal tax liability of an estimated aggregate amount of approximately $3.0 billion to $5.0 billion in excess of originally filed U.S. return, plus interest and any penalties asserted. We do not agree with the position of the IRS and have filed a petition in the United States Tax Court challenging the Notice. We have previously accrued an estimated unrecognized ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680118000009/fb-12312017x10k.htm",
+            "filing_date": "2018-02-01",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 459443,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "META"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F03",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "Class C non-voting dividend approved then abandoned",
+        "summary": "The Class C non-voting stock dividend was announced in April 2016, approved by stockholders in June 2016, remained ineffective through June 2017, and was abandoned in September 2017 after Delaware litigation. The timeline slipped more than a year from approval to abandonment.",
+        "why_rag_misses_this": "The proposal, the delay, and the abandonment are in three different quarterly filings spanning 18 months, with the middle status buried in a stockholders' equity note.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Share Class Timeline",
+        "tickers_involved": [
+          "META"
+        ],
+        "evidence": [
+          {
+            "doc_id": "META_10-Q_2016-04-28",
+            "ticker": "META",
+            "year": 2016,
+            "section": "Note 12. Subsequent Event",
+            "quote": "our board of directors intends to issue two shares of the Class C capital stock as a one-time stock dividend for each share of Class A and Class B common stock outstanding as of a record date to be determined by our board of directors.",
+            "interpretation": "The board proposed a Class C non-voting stock dividend in April 2016.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 44980,
+            "matched_excerpt": "our board of directors intends to issue two shares of the Class C capital stock as a one-time stock dividend for each share of Class A and Class B common stock outstanding as of a record date to be determined by our board of directors.",
+            "context_before": "ch is subject to the approval of our stockholders at our 2016 Annual Meeting of Stockholders to be held on June 20, 2016. Assuming the adoption of the New Certificate is approved, ",
+            "context_after": " For accounting purposes, we expect this transaction will be treated as a stock split in the form of a dividend. The Class C capital stock will have no voting rights, except as pro",
+            "context_snippet": "ch is subject to the approval of our stockholders at our 2016 Annual Meeting of Stockholders to be held on June 20, 2016. Assuming the adoption of the New Certificate is approved, our board of directors intends to issue two shares of the Class C capital stock as a one-time stock dividend for each share of Class A and Class B common stock outstanding as of a record date to be determined by our board of directors. For accounting purposes, we expect this transaction will be treated as a stock split in the form of a dividend. The Class C capital stock will have no voting rights, except as pro",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680116000067/fb-3312016x10q.htm",
+            "filing_date": "2016-04-28",
+            "form": "10-Q",
+            "period_label": "2016 Q1"
+          },
+          {
+            "doc_id": "META_10-Q_2017-07-27",
+            "ticker": "META",
+            "year": 2017,
+            "section": "Note 9. Stockholders' Equity",
+            "quote": "The New Certificate was approved by our stockholders on June 20, 2016. As of June 30, 2017, the New Certificate was not yet effective.",
+            "interpretation": "More than a year after stockholder approval, the charter amendment still had not become effective.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 40683,
+            "matched_excerpt": "The New Certificate was approved by our stockholders on June 20, 2016. As of June 30, 2017, the New Certificate was not yet effective.",
+            "context_before": "identical in all other respects and as to all matters to the shares of Class A and Class B common stock, except for voting rights and as expressly provided in the New Certificate. ",
+            "context_after": " As part of the Reclassification, we announced that our board of directors intends to issue two shares of the Class C capital stock as a one-time stock dividend for each share of C",
+            "context_snippet": "identical in all other respects and as to all matters to the shares of Class A and Class B common stock, except for voting rights and as expressly provided in the New Certificate. The New Certificate was approved by our stockholders on June 20, 2016. As of June 30, 2017, the New Certificate was not yet effective. As part of the Reclassification, we announced that our board of directors intends to issue two shares of the Class C capital stock as a one-time stock dividend for each share of C",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680117000038/fb-06302017x10q.htm",
+            "filing_date": "2017-07-27",
+            "form": "10-Q",
+            "period_label": "2017 Q2"
+          },
+          {
+            "doc_id": "META_10-Q_2017-11-02",
+            "ticker": "META",
+            "year": 2017,
+            "section": "Note 8. Commitments and Contingencies",
+            "quote": "On September 21, 2017, our board of directors decided to abandon the Reclassification, and on September 25, 2017, the court dismissed the action as moot.",
+            "interpretation": "The board abandoned the Reclassification in September 2017.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 40684,
+            "matched_excerpt": "On September 21, 2017, our board of directors decided to abandon the Reclassification, and on September 25, 2017, the court dismissed the action as moot.",
+            "context_before": "ification Litig., C.A. No. 12286-VCL, and the consolidated complaint generally alleged that the defendants breached their fiduciary duties in connection with the Reclassification. ",
+            "context_after": " 16 We are also party to various legal proceedings, claims, and regulatory, tax or government inquiries and investigations that arise in the ordinary course of business. With respe",
+            "context_snippet": "ification Litig., C.A. No. 12286-VCL, and the consolidated complaint generally alleged that the defendants breached their fiduciary duties in connection with the Reclassification. On September 21, 2017, our board of directors decided to abandon the Reclassification, and on September 25, 2017, the court dismissed the action as moot. 16 We are also party to various legal proceedings, claims, and regulatory, tax or government inquiries and investigations that arise in the ordinary course of business. With respe",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680117000053/fb-09302017x10q.htm",
+            "filing_date": "2017-11-02",
+            "form": "10-Q",
+            "period_label": "2017 Q3"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 284187,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "META"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F04",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Capex ramp from $1.8B to $6.7B, guided higher",
+        "summary": "Capital expenditures rose from $1.83B in 2014 to $4.49B in 2016 and $6.73B in 2017, and the 2017 10-K guides 2018 capex to $14-15B. The multi-year ramp is far larger than the earlier data-center spend.",
+        "why_rag_misses_this": "The spending figures are buried in cash-flow MD&A tables across several annual filings, and the forward guidance sits in a different paragraph from the historical spend.",
+        "timeline_span": "2014 -> 2017",
+        "topic": "Capital Intensity",
+        "tickers_involved": [
+          "META"
+        ],
+        "evidence": [
+          {
+            "doc_id": "META_10-K_2017-02-03",
+            "ticker": "META",
+            "year": 2016,
+            "section": "Item 7. MD&A",
+            "quote": "Cash used in investing activities during 2016 mostly resulted from $7.19 billion for net purchases of marketable securities and $4.49 billion for capital expenditures as we continued to invest in data centers, servers, office buildings, and network infrastructure.",
+            "interpretation": "2016 capital expenditures reached $4.49B.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 207118,
+            "matched_excerpt": "Cash Used in Investing Activities\nCash used in investing activities was $11.74 billion during 2016, mostly due to $7.19 billion for net purchases of marketable securities and $4.49 billion for capital expenditures as we continued to invest in data centers, servers, office buildings, and network infrastructure.",
+            "context_before": "ly due to an increase in net income of $1.44 billion, as adjusted for certain non-cash items described above, partially offset by a decrease in income tax refunds of $415 million. ",
+            "context_after": " The increase in cash used in investing activities during 2016 compared to 2015 was mostly due to increases in capital expenditures and net purchases of marketable securities. Cash",
+            "context_snippet": "ly due to an increase in net income of $1.44 billion, as adjusted for certain non-cash items described above, partially offset by a decrease in income tax refunds of $415 million. Cash Used in Investing Activities Cash used in investing activities was $11.74 billion during 2016, mostly due to $7.19 billion for net purchases of marketable securities and $4.49 billion for capital expenditures as we continued to invest in data centers, servers, office buildings, and network infrastructure. The increase in cash used in investing activities during 2016 compared to 2015 was mostly due to increases in capital expenditures and net purchases of marketable securities. Cash",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680117000007/fb-12312016x10k.htm",
+            "filing_date": "2017-02-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "META_10-K_2018-02-01",
+            "ticker": "META",
+            "year": 2017,
+            "section": "Item 7. MD&A",
+            "quote": "Cash used in investing activities during 2017 mostly resulted from $13.25 billion for net purchases of marketable securities and $6.73 billion for capital expenditures as we continued to invest in servers, data centers, office buildings, and network infrastructure.",
+            "interpretation": "2017 capital expenditures rose to $6.73B, and the same filing guides 2018 capex to $14-15B.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 204902,
+            "matched_excerpt": "Cash used in investing activities during 2017 mostly resulted from $13.25 billion for net purchases of marketable securities and $6.73 billion for capital expenditures as we continued to invest in servers, data centers, office buildings, and network infrastructure.",
+            "context_before": "increase in net income, as adjusted for share-based compensation expense, and higher income tax payable as of December 31, 2015 compared to 2014. Cash Used in Investing Activities ",
+            "context_after": " The increase in cash used in investing activities during 2017 compared to 2016 was due to increases in net purchases of marketable securities and capital expenditures. Cash used i",
+            "context_snippet": "increase in net income, as adjusted for share-based compensation expense, and higher income tax payable as of December 31, 2015 compared to 2014. Cash Used in Investing Activities Cash used in investing activities during 2017 mostly resulted from $13.25 billion for net purchases of marketable securities and $6.73 billion for capital expenditures as we continued to invest in servers, data centers, office buildings, and network infrastructure. The increase in cash used in investing activities during 2017 compared to 2016 was due to increases in net purchases of marketable securities and capital expenditures. Cash used i",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680118000009/fb-12312017x10k.htm",
+            "filing_date": "2018-02-01",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 201758,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "META"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F05",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Payments revenue decline persisted across the corpus",
+        "summary": "Facebook repeatedly warned that PC-based Payments revenue would decline; by 2017 Payments and other fees fell 6% to $711M, with VR device sales only partly offsetting game declines. The decline persisted across the entire corpus.",
+        "why_rag_misses_this": "Each filing treats the decline as a routine risk-factor or MD&A line, so the cumulative persistence is visible only when the years are compared side by side.",
+        "timeline_span": "2014 -> 2017",
+        "topic": "Payments Decline",
+        "tickers_involved": [
+          "META"
+        ],
+        "evidence": [
+          {
+            "doc_id": "META_10-K_2015-01-29",
+            "ticker": "META",
+            "year": 2014,
+            "section": "Item 1A. Risk Factors",
+            "quote": "We generate all of our Payments revenue from developers that use Facebook on personal computers, and we expect that our Payments revenue will decline in the future as usage of Facebook on personal computers continues to decline.",
+            "interpretation": "The 2014 filing already predicted a structural Payments decline from PC usage.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 99734,
+            "matched_excerpt": "We generate all of our Payments revenue from developers that use Facebook on personal computers, and we expect that our Payments revenue will decline in the future as usage of Facebook on personal computers continues to decline.",
+            "context_before": "if we are unable to continue to build and maintain good relations with such developers, our user growth and user engagement and our financial results may be adversely affected. 21 ",
+            "context_after": " We currently generate all of our Payments revenue from developers that use Facebook on personal computers. Specifically, applications built by developers of social games are curre",
+            "context_snippet": "if we are unable to continue to build and maintain good relations with such developers, our user growth and user engagement and our financial results may be adversely affected. 21 We generate all of our Payments revenue from developers that use Facebook on personal computers, and we expect that our Payments revenue will decline in the future as usage of Facebook on personal computers continues to decline. We currently generate all of our Payments revenue from developers that use Facebook on personal computers. Specifically, applications built by developers of social games are curre",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680115000006/fb-12312014x10k.htm",
+            "filing_date": "2015-01-29",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "META_10-K_2018-02-01",
+            "ticker": "META",
+            "year": 2017,
+            "section": "Item 7. MD&A",
+            "quote": "The decline in Payments and other fees revenue was primarily due to decreased Payments revenue from games played on personal computers, partially offset by the revenue from the delivery of virtual reality platform devices.",
+            "interpretation": "Three years later the same PC-game decline was still the primary driver, only partly offset by VR devices.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 177793,
+            "matched_excerpt": "The decline in Payments and other fees revenue was primarily due to decreased Payments revenue from games played on personal computers, partially offset by the revenue from the delivery of virtual reality platform devices.",
+            "context_before": "and 2016 declined 9% and 8% compared to the fourth quarters of 2016 and 2015, respectively. Payments and other fees revenue in 2017 decreased $42 million, or 6%, compared to 2016. ",
+            "context_after": " We anticipate Payments revenue will continue to decline, and such decline will be offset by increases in revenue from various other sources. 2016 Compared to 2015. Revenue in 2016",
+            "context_snippet": "and 2016 declined 9% and 8% compared to the fourth quarters of 2016 and 2015, respectively. Payments and other fees revenue in 2017 decreased $42 million, or 6%, compared to 2016. The decline in Payments and other fees revenue was primarily due to decreased Payments revenue from games played on personal computers, partially offset by the revenue from the delivery of virtual reality platform devices. We anticipate Payments revenue will continue to decline, and such decline will be offset by increases in revenue from various other sources. 2016 Compared to 2015. Revenue in 2016",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680118000009/fb-12312017x10k.htm",
+            "filing_date": "2018-02-01",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 472300,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "META"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F06",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Mobile ad dependence rose from 69% to 88%",
+        "summary": "Mobile advertising rose from about 69% of Q4 2014 ad revenue to 88% of 2017 ad revenue, deepening dependence on mobile operating systems and ad formats. The shift is disclosed as a positive metric but is also a concentration risk.",
+        "why_rag_misses_this": "The percentages appear in different annual reports and different sections, so a retrieval system may return only the latest figure without the earlier baseline.",
+        "timeline_span": "2014 -> 2017",
+        "topic": "Mobile Concentration",
+        "tickers_involved": [
+          "META"
+        ],
+        "evidence": [
+          {
+            "doc_id": "META_10-K_2015-01-29",
+            "ticker": "META",
+            "year": 2014,
+            "section": "Item 1A. Risk Factors",
+            "quote": "We generate a significant portion of our revenue from mobile advertising, which comprised approximately 69% of our overall advertising revenue in the fourth quarter of 2014.",
+            "interpretation": "Mobile advertising was already about 69% of Q4 2014 ad revenue.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 39831,
+            "matched_excerpt": "We generate a significant portion of our revenue from mobile advertising, which comprised approximately 69% of our overall advertising revenue in the fourth quarter of 2014.",
+            "context_before": "e that growth in mobile users will continue to be the driver of our growth for the foreseeable future and that usage through personal computers will continue to decline worldwide. ",
+            "context_after": " While our mobile advertising revenue continues to grow, the mobile advertising market remains an evolving market. If users continue to access Facebook mobile products as a substit",
+            "context_snippet": "e that growth in mobile users will continue to be the driver of our growth for the foreseeable future and that usage through personal computers will continue to decline worldwide. We generate a significant portion of our revenue from mobile advertising, which comprised approximately 69% of our overall advertising revenue in the fourth quarter of 2014. While our mobile advertising revenue continues to grow, the mobile advertising market remains an evolving market. If users continue to access Facebook mobile products as a substit",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680115000006/fb-12312014x10k.htm",
+            "filing_date": "2015-01-29",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "META_10-K_2018-02-01",
+            "ticker": "META",
+            "year": 2017,
+            "section": "Item 7. MD&A",
+            "quote": "For 2017, we estimate that mobile advertising revenue represented approximately 88% of total advertising revenue, as compared with approximately 83% in 2016.",
+            "interpretation": "By 2017 mobile advertising was about 88% of total ad revenue.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 175685,
+            "matched_excerpt": "For 2017, we estimate that mobile advertising revenue represented approximately 88% of total advertising revenue, as compared with approximately 83% in 2016.",
+            "context_before": "partially offset by the continuing decline in Payments revenue. The most important factor driving advertising revenue growth was an increase in revenue from ads on mobile devices. ",
+            "context_after": " Factors that influenced our advertising revenue growth in 2017 included (i) an increase in average price per ad, (ii) an increase in users and their engagement, and (iii) an incre",
+            "context_snippet": "partially offset by the continuing decline in Payments revenue. The most important factor driving advertising revenue growth was an increase in revenue from ads on mobile devices. For 2017, we estimate that mobile advertising revenue represented approximately 88% of total advertising revenue, as compared with approximately 83% in 2016. Factors that influenced our advertising revenue growth in 2017 included (i) an increase in average price per ad, (ii) an increase in users and their engagement, and (iii) an incre",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680118000009/fb-12312017x10k.htm",
+            "filing_date": "2018-02-01",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 484544,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "META"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F07",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Share-based tax benefits swing effective rate",
+        "summary": "Share-based compensation made the effective tax rate highly sensitive to stock price, and the 2017 10-Q shows excess tax benefits cut the provision by $894M and the rate by seven points in the first nine months. The volatility is a structural exposure, not a one-off.",
+        "why_rag_misses_this": "The risk-factor warning is in a 2016 10-K, while the quantified swing is in a 2017 10-Q tax discussion, so top-K retrieval rarely pairs them.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Tax Volatility",
+        "tickers_involved": [
+          "META"
+        ],
+        "evidence": [
+          {
+            "doc_id": "META_10-K_2018-02-01",
+            "ticker": "META",
+            "year": 2016,
+            "section": "Item 1A. Risk Factors",
+            "quote": "The tax effects of the accounting for share-based compensation may significantly impact our effective tax rate from period to period.",
+            "interpretation": "The company warned that share-based compensation makes the tax rate volatile.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 66711,
+            "matched_excerpt": "The tax effects of the accounting for share-based compensation may significantly impact our effective tax rate from period to period.",
+            "context_before": "hich could adversely affect our business and financial performance. Given our levels of share-based compensation, our tax rate may vary significantly depending on our stock price. ",
+            "context_after": " In periods in which our stock price is higher than the grant price of the share-based compensation vesting in that period, we will recognize excess tax benefits that will decrease",
+            "context_snippet": "hich could adversely affect our business and financial performance. Given our levels of share-based compensation, our tax rate may vary significantly depending on our stock price. The tax effects of the accounting for share-based compensation may significantly impact our effective tax rate from period to period. In periods in which our stock price is higher than the grant price of the share-based compensation vesting in that period, we will recognize excess tax benefits that will decrease",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680118000009/fb-12312017x10k.htm",
+            "filing_date": "2018-02-01",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "META_10-Q_2017-11-02",
+            "ticker": "META",
+            "year": 2017,
+            "section": "Item 2. MD&A",
+            "quote": "excess tax benefits recognized from share-based compensation decreased our provision for income taxes by $317 million and $894 million, respectively, and our effective tax rates by six and seven percentage points, respectively, as compared to the tax rate without such benefits.",
+            "interpretation": "The quantified 2017 impact confirms a large, recurring tax-rate swing.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 77702,
+            "matched_excerpt": "excess tax benefits recognized from share-based compensation decreased our provision for income taxes by $317 million and $894 million, respectively, and our effective tax rates by six and seven percentage points, respectively, as compared to the tax rate without such benefits.",
+            "context_before": "t a certain portion of those earnings, partially offset by decreases in the tax rate benefit from share-based compensation. In the third quarter and the first nine months of 2017, ",
+            "context_after": " For comparison, in the third quarter and the first nine months of 2016, excess tax benefits recognized from share-based compensation decreased our provision for income taxes by $2",
+            "context_snippet": "t a certain portion of those earnings, partially offset by decreases in the tax rate benefit from share-based compensation. In the third quarter and the first nine months of 2017, excess tax benefits recognized from share-based compensation decreased our provision for income taxes by $317 million and $894 million, respectively, and our effective tax rates by six and seven percentage points, respectively, as compared to the tax rate without such benefits. For comparison, in the third quarter and the first nine months of 2016, excess tax benefits recognized from share-based compensation decreased our provision for income taxes by $2",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680117000053/fb-09302017x10q.htm",
+            "filing_date": "2017-11-02",
+            "form": "10-Q",
+            "period_label": "2017 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 42852,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "META"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F08",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "ZeniMax 'not probable' became $500M verdict",
+        "summary": "In late 2016 Facebook said a ZeniMax loss was not probable and no liability was accrued; by February 2017 a jury awarded $500M in aggregate, which Facebook is appealing. The verdict shows how quickly a 'not probable' litigation matter can become a material exposure.",
+        "why_rag_misses_this": "The no-accrual statement is in a 2016 10-Q contingency note, while the verdict is in a 2017 10-K legal-proceedings note, separated by a year and different sections.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Litigation Contingency",
+        "tickers_involved": [
+          "META"
+        ],
+        "evidence": [
+          {
+            "doc_id": "META_10-Q_2016-11-03",
+            "ticker": "META",
+            "year": 2016,
+            "section": "Note 8. Commitments and Contingencies",
+            "quote": "we do not believe a material loss is probable and we are unable to estimate a reasonable range of loss, if any, that could result were there to be an adverse final decision, and we therefore have not accrued a liability for this matter.",
+            "interpretation": "As of Q3 2016, no ZeniMax liability was accrued because a material loss was not considered probable.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 40556,
+            "matched_excerpt": "we do not believe a material loss is probable and we are unable to estimate a reasonable range of loss, if any, that could result were there to be an adverse final decision, and we therefore have not accrued a liability for this matter.",
+            "context_before": "elves vigorously. Because the outcome of litigation is inherently uncertain, we believe it is reasonably possible that we may incur a loss in connection with this matter. However, ",
+            "context_after": " If an unfavorable outcome were to occur in this case, it is possible that the impact could be material to our results in the period(s) in which any such outcome becomes probable a",
+            "context_snippet": "elves vigorously. Because the outcome of litigation is inherently uncertain, we believe it is reasonably possible that we may incur a loss in connection with this matter. However, we do not believe a material loss is probable and we are unable to estimate a reasonable range of loss, if any, that could result were there to be an adverse final decision, and we therefore have not accrued a liability for this matter. If an unfavorable outcome were to occur in this case, it is possible that the impact could be material to our results in the period(s) in which any such outcome becomes probable a",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680116000087/fb-9302016x10q.htm",
+            "filing_date": "2016-11-03",
+            "form": "10-Q",
+            "period_label": "2016 Q3"
+          },
+          {
+            "doc_id": "META_10-K_2017-02-03",
+            "ticker": "META",
+            "year": 2017,
+            "section": "Note 9. Commitments and Contingencies",
+            "quote": "The amount of damages awarded by the jury was $500 million in the aggregate. We believe we have multiple grounds to appeal this result and intend to vigorously pursue such appeals.",
+            "interpretation": "A jury awarded $500M in aggregate, contradicting the earlier 'not probable' assessment.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 137231,
+            "matched_excerpt": "The amount of damages awarded by the jury was $500 million in the aggregate. We believe we have multiple grounds to appeal this result and intend to vigorously pursue such appeals.",
+            "context_before": "r of the plaintiff on claims related to copyright infringement, breach of contract, trademark infringement and false designation, and found for the defendants on all other claims. ",
+            "context_after": " We are also involved in other claims, government and regulatory investigations, and proceedings arising from the ordinary course of our business, and we may in the future be subje",
+            "context_snippet": "r of the plaintiff on claims related to copyright infringement, breach of contract, trademark infringement and false designation, and found for the defendants on all other claims. The amount of damages awarded by the jury was $500 million in the aggregate. We believe we have multiple grounds to appeal this result and intend to vigorously pursue such appeals. We are also involved in other claims, government and regulatory investigations, and proceedings arising from the ordinary course of our business, and we may in the future be subje",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680117000007/fb-12312016x10k.htm",
+            "filing_date": "2017-02-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 64446,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "META"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F09",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "MEDIUM",
+        "title": "Operating lease expense nearly tripled",
+        "summary": "Operating lease expense rose from $125M in 2014 to $363M in 2017, and total future operating lease payments reached $4.64B by year-end 2017. The growth reflects the office and data-center expansion.",
+        "why_rag_misses_this": "Lease expense is a small note item in each annual filing, so the cumulative increase is only apparent when the 2014 and 2017 notes are compared.",
+        "timeline_span": "2014 -> 2017",
+        "topic": "Lease Obligations",
+        "tickers_involved": [
+          "META"
+        ],
+        "evidence": [
+          {
+            "doc_id": "META_10-K_2015-01-29",
+            "ticker": "META",
+            "year": 2014,
+            "section": "Note 10. Commitments and Contingencies",
+            "quote": "Operating lease expenses totaled $125 million, $130 million, and $196 million for the years ended December 31, 2014, 2013 and 2012, respectively.",
+            "interpretation": "Operating lease expense was $125M in 2014.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 261659,
+            "matched_excerpt": "Operating lease expenses totaled $125 million, $130 million, and $196 million for the years ended December 31, 2014, 2013 and 2012, respectively.",
+            "context_before": "s: amount representing interest and taxes (70 ) Less: current portion of the present value of minimum lease payments (114 ) Capital lease obligations, net of current portion $ 119 ",
+            "context_after": " Other contractual commitments We also have $1.03 billion of non-cancelable contractual commitments as of December 31, 2014, primarily related to network infrastructure for our dat",
+            "context_snippet": "s: amount representing interest and taxes (70 ) Less: current portion of the present value of minimum lease payments (114 ) Capital lease obligations, net of current portion $ 119 Operating lease expenses totaled $125 million, $130 million, and $196 million for the years ended December 31, 2014, 2013 and 2012, respectively. Other contractual commitments We also have $1.03 billion of non-cancelable contractual commitments as of December 31, 2014, primarily related to network infrastructure for our dat",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680115000006/fb-12312014x10k.htm",
+            "filing_date": "2015-01-29",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "META_10-K_2018-02-01",
+            "ticker": "META",
+            "year": 2017,
+            "section": "Note 9. Commitments and Contingencies",
+            "quote": "Operating lease expense was $363 million, $269 million, and $196 million for the years ended December 31, 2017, 2016 and 2015, respectively.",
+            "interpretation": "By 2017 operating lease expense had grown to $363M.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 277545,
+            "matched_excerpt": "Operating lease expense was $363 million, $269 million, and $196 million for the years ended December 31, 2017, 2016 and 2015, respectively.",
+            "context_before": "upon completion. This amount includes $72 million that is included in property and equipment, net and other liabilities on our consolidated balance sheets as of December 31, 2017. ",
+            "context_after": " We fully repaid all our capital lease obligations during 2016. Other contractual commitments We also have $2.95 billion of non-cancelable contractual commitments as of December 31",
+            "context_snippet": "upon completion. This amount includes $72 million that is included in property and equipment, net and other liabilities on our consolidated balance sheets as of December 31, 2017. Operating lease expense was $363 million, $269 million, and $196 million for the years ended December 31, 2017, 2016 and 2015, respectively. We fully repaid all our capital lease obligations during 2016. Other contractual commitments We also have $2.95 billion of non-cancelable contractual commitments as of December 31",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680118000009/fb-12312017x10k.htm",
+            "filing_date": "2018-02-01",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 459127,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "META"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F10",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Tax benefit from ASU 2016-09 reversed by Tax Act",
+        "summary": "The 2016 adoption of ASU 2016-09 moved excess share-based tax benefits into the income tax provision; the 2017 Tax Act then added a provisional $2.27B charge and remeasured deferred taxes. The tax rate swung from 40% in 2015 to 18% in 2016 and 23% in 2017.",
+        "why_rag_misses_this": "The ASU discussion is in a 2016 10-K accounting-policy note, while the Tax Act charge is in a 2017 10-K tax note, so the reversal of the benefit is hard to see without both filings.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Tax Act Impact",
+        "tickers_involved": [
+          "META"
+        ],
+        "evidence": [
+          {
+            "doc_id": "META_10-K_2017-02-03",
+            "ticker": "META",
+            "year": 2016,
+            "section": "Item 7. MD&A",
+            "quote": "The adoption of ASU 2016-09 significantly impacts both the timing and method of how the tax effects of share-based awards are recognized.",
+            "interpretation": "In 2016 the accounting change moved share-based tax effects into the income tax provision.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 189082,
+            "matched_excerpt": "The adoption of ASU 2016-09 significantly impacts both the timing and method of how the tax effects of share-based awards are recognized.",
+            "context_before": "ertain of those earnings, as well as due to a lower increase in our unrecognized tax benefit in 2016 compared to 2015 and the adoption of ASU 2016-09 effective January 1, 2016. 44 ",
+            "context_after": " ASU 2016-09 requires the income tax effects to be recognized in the provision for income taxes when the awards vest or are settled whereas previously such income tax benefits were",
+            "context_snippet": "ertain of those earnings, as well as due to a lower increase in our unrecognized tax benefit in 2016 compared to 2015 and the adoption of ASU 2016-09 effective January 1, 2016. 44 The adoption of ASU 2016-09 significantly impacts both the timing and method of how the tax effects of share-based awards are recognized. ASU 2016-09 requires the income tax effects to be recognized in the provision for income taxes when the awards vest or are settled whereas previously such income tax benefits were",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680117000007/fb-12312016x10k.htm",
+            "filing_date": "2017-02-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "META_10-K_2018-02-01",
+            "ticker": "META",
+            "year": 2017,
+            "section": "Note 1. Summary of Significant Accounting Policies",
+            "quote": "we recognized a one-time mandatory transition tax on accumulated foreign subsidiary earnings, remeasured our U.S. deferred tax assets and liabilities, and reassessed the net realizability of our deferred tax assets and liabilities, which increased our provision for income taxes in 2017 by $2.27 billion.",
+            "interpretation": "The 2017 Tax Act added a $2.27B provisional charge, reversing the direction of the prior tax benefit.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 187906,
+            "matched_excerpt": "we recognized a one-time mandatory transition tax on accumulated foreign subsidiary earnings, remeasured our U.S. deferred tax assets and liabilities, and reassessed the net realizability of our deferred tax assets and liabilities, which increased our provision for income taxes in 2017 by $2.27 billion.",
+            "context_before": " increase in income before provision for income taxes, partially offset by an increase in excess tax benefits recognized from share-based compensation. As a result of the Tax Act, ",
+            "context_after": " Our effective tax rate in 2017 increased compared to 2016, mostly due to the Tax Act and a decrease in the tax rate benefit from share-based compensation compared to 2016. These e",
+            "context_snippet": " increase in income before provision for income taxes, partially offset by an increase in excess tax benefits recognized from share-based compensation. As a result of the Tax Act, we recognized a one-time mandatory transition tax on accumulated foreign subsidiary earnings, remeasured our U.S. deferred tax assets and liabilities, and reassessed the net realizability of our deferred tax assets and liabilities, which increased our provision for income taxes in 2017 by $2.27 billion. Our effective tax rate in 2017 increased compared to 2016, mostly due to the Tax Act and a decrease in the tax rate benefit from share-based compensation compared to 2016. These e",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680118000009/fb-12312017x10k.htm",
+            "filing_date": "2018-02-01",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 201978,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "META"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F11",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Privacy exposure moved from FTC decree to global litigation",
+        "summary": "Privacy/regulatory exposure expanded from an FTC consent decree with bi-annual assessments in 2014 to multi-jurisdiction inquiries and lawsuits over WhatsApp data sharing by 2017. The later filings show the issue moved from a single U.S. settlement to a global compliance and litigation front.",
+        "why_rag_misses_this": "The FTC language is in a 2014 10-K government-regulation section, while the 2017 WhatsApp inquiries are in a quarterly risk-factor section, so the expansion is invisible to a top-K search.",
+        "timeline_span": "2014 -> 2017",
+        "topic": "Privacy Regulation",
+        "tickers_involved": [
+          "META"
+        ],
+        "evidence": [
+          {
+            "doc_id": "META_10-K_2015-01-29",
+            "ticker": "META",
+            "year": 2014,
+            "section": "Item 1. Business - Government Regulation",
+            "quote": "requires us to complete bi-annual independent privacy assessments and to establish and refine certain practices with respect to treatment of people's information and the privacy settings we offer.",
+            "interpretation": "In 2014 the privacy compliance framework centered on an FTC settlement and bi-annual assessments.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 25314,
+            "matched_excerpt": "requires us to complete bi-annual independent privacy assessments and to establish and refine certain practices with respect to treatment of people's information and the privacy settings we offer.",
+            "context_before": "nificant penalties for non-compliance. In August 2012, the FTC approved a settlement agreement with us to resolve an investigation into various practices that, among other things, ",
+            "context_after": " Violation of existing or future regulatory orders or consent decrees could subject us to substantial monetary fines and other penalties that could negatively affect our financial ",
+            "context_snippet": "nificant penalties for non-compliance. In August 2012, the FTC approved a settlement agreement with us to resolve an investigation into various practices that, among other things, requires us to complete bi-annual independent privacy assessments and to establish and refine certain practices with respect to treatment of people's information and the privacy settings we offer. Violation of existing or future regulatory orders or consent decrees could subject us to substantial monetary fines and other penalties that could negatively affect our financial ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680115000006/fb-12312014x10k.htm",
+            "filing_date": "2015-01-29",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "META_10-Q_2017-11-02",
+            "ticker": "META",
+            "year": 2017,
+            "section": "Item 1A. Risk Factors",
+            "quote": "multiple inquiries, investigations, and lawsuits in Europe, India, and other jurisdictions regarding the August 2016 update to WhatsApp’s terms of service and privacy policy and its sharing of certain data with other Facebook products and services",
+            "interpretation": "By 2017 the exposure had broadened into multiple European and Indian inquiries and lawsuits.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 144287,
+            "matched_excerpt": "multiple inquiries, investigations, and lawsuits in Europe, India, and other jurisdictions regarding the August 2016 update to WhatsApp’s terms of service and privacy policy and its sharing of certain data with other Facebook products and services",
+            "context_before": "of user data to Facebook, Inc., and in September 2017, the Irish High Court agreed to refer this challenge to the Court of Justice of the European Union for decision. We also face ",
+            "context_after": ", including a lawsuit currently pending before the Supreme Court of India. If one or more of the legal bases for transferring data from Europe to the United States is invalidated, ",
+            "context_snippet": "of user data to Facebook, Inc., and in September 2017, the Irish High Court agreed to refer this challenge to the Court of Justice of the European Union for decision. We also face multiple inquiries, investigations, and lawsuits in Europe, India, and other jurisdictions regarding the August 2016 update to WhatsApp’s terms of service and privacy policy and its sharing of certain data with other Facebook products and services, including a lawsuit currently pending before the Supreme Court of India. If one or more of the legal bases for transferring data from Europe to the United States is invalidated, ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680117000053/fb-09302017x10q.htm",
+            "filing_date": "2017-11-02",
+            "form": "10-Q",
+            "period_label": "2017 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 435786,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "META"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "Tax and Regulatory Exposure",
+        "trajectory": "Tax disclosures moved from a $1.68B uncertain-tax reserve and FTC privacy decree to a $3-5B IRS transfer-pricing dispute, ASU 2016-09, and the Tax Act.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "META_10-K_2015-01-29",
+            "stance": "Unrecognized tax benefits reached $1.68 billion"
+          },
+          {
+            "year": 2016,
+            "doc_id": "META_10-K_2017-02-03",
+            "stance": "ASU 2016-09 moves share-based tax benefits to income"
+          },
+          {
+            "year": 2017,
+            "doc_id": "META_10-K_2018-02-01",
+            "stance": "Tax Act adds $2.27 billion provisional charge"
+          }
+        ]
+      },
+      {
+        "theme": "User Metric Integrity",
+        "trajectory": "Duplicate-account estimates rose from under 5% to about 10% as methodology improved and false-account estimates persisted.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "META_10-K_2015-01-29",
+            "stance": "Duplicate accounts estimated below five percent"
+          },
+          {
+            "year": 2016,
+            "doc_id": "META_10-K_2017-02-03",
+            "stance": "Duplicate accounts estimated at approximately six percent"
+          },
+          {
+            "year": 2017,
+            "doc_id": "META_10-Q_2017-11-02",
+            "stance": "New methodology lifts duplicate estimate to ten percent"
+          }
+        ]
+      },
+      {
+        "theme": "Capital Intensity",
+        "trajectory": "Capital spending and lease obligations expanded from modest data-center investment to a $14-15B 2018 guidance.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "META_10-K_2015-01-29",
+            "stance": "Property and equipment purchases hit $1.83 billion"
+          },
+          {
+            "year": 2016,
+            "doc_id": "META_10-K_2017-02-03",
+            "stance": "Capital expenditures reached $4.49 billion in 2016"
+          },
+          {
+            "year": 2017,
+            "doc_id": "META_10-K_2018-02-01",
+            "stance": "Capital expenditures reached $6.73 billion; 2018 guided $14-15B"
+          }
+        ]
+      },
+      {
+        "theme": "Governance and Share Structure",
+        "trajectory": "Zuckerberg's dual-class control persisted; a proposed Class C non-voting dividend was approved in 2016 and abandoned in 2017.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "META_10-K_2015-01-29",
+            "stance": "Dual-class structure concentrates control with CEO"
+          },
+          {
+            "year": 2016,
+            "doc_id": "META_10-Q_2016-04-28",
+            "stance": "Board proposes Class C non-voting stock dividend"
+          },
+          {
+            "year": 2017,
+            "doc_id": "META_10-Q_2017-11-02",
+            "stance": "Board abandons Class C Reclassification as moot"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 24,
+      "verified_quotes": 24,
+      "exact_or_normalized_quotes": 22,
+      "exact_or_normalized_rate_pct": 91.7,
+      "verification_rate_pct": 100.0
+    }
+  }
+}
