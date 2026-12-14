@@ -1,6 +1,6 @@
 # filing-xray
 
-**Cross-company, cross-form forensic audits of SEC filings: up to 3.74M tokens in a single SubQ Savant request, with every quote verified against raw EDGAR filings and scored by SubQ Snap 1.3.**
+**Cross-company, cross-form disclosure audits of SEC filings: up to 3.74M tokens in a single SubQ Savant request, with every quote verified against raw EDGAR filings and scored by SubQ Snap 1.3.**
 
 **Live Interactive Demo:** **[https://filing-xray.vercel.app](https://filing-xray.vercel.app)** *(zero install — explore all 5 precomputed audits in the browser)*
 
@@ -10,14 +10,35 @@
 
 Built for **The Contextmaxxing Competition** by [@subquadratic](https://x.com/subquadratic) · `#BuiltWithSavant #contest`
 
+## Judge path (2 minutes, no API key)
+
+1. **Open a finding a regulator later acted on.** [NVDA F01 on the live demo](https://filing-xray.vercel.app/?ticker=NVDA&finding=F01): the FY2018 10-K credits crypto mining for OEM GPU growth and the FY2022 10-K says the impact cannot be estimated. The SEC's [May 2022 settled order](https://www.sec.gov/news/press-release/2022-79) concerned the same disclosure area ([details and limits](#findings-later-confirmed-by-a-regulator-or-court)).
+2. **Open the largest cross-company finding.** [AI_CONTAGION F01](https://filing-xray.vercel.app/?ticker=AI_CONTAGION&finding=F01): `$329.1B` (MSFT) and `$260B` (ORCL) of uncommenced data-center leases, quoted from two filings that sit **~2.06M tokens apart** in the prompt. Click **SEC.gov ↗** on either quote to read it on sec.gov.
+3. **Check how far apart the evidence is** for every finding: [table below](#how-far-apart-is-the-evidence). 46 of 61 findings are *long-context* (evidence more than 128K tokens apart and crossing companies or form types, or 500K+ apart); only 3 are local.
+4. **Check retrieval can't do it:** [co-retrieval table](#1-deterministic-evidence-co-retrieval-upper-bound-no-llm-judge). 64K/128K retrievers put both sides of a finding in the same window for only `2–4 / 61` findings.
+5. **Re-check everything offline:** `pip install -r requirements.txt && pytest -q` (30 tests, including one that re-checks every committed quote, offset, sec.gov link and span metric).
+
+---
+
+## Findings later confirmed by a regulator or court
+
+Two showcase findings line up with public records produced independently of this tool. Neither record was in the prompt as a hint: the model was asked for open-ended cross-filing findings.
+
+| Finding | What the filings say (verified quotes) | Independent record | Limits |
+| :--- | :--- | :--- | :--- |
+| **`NVDA` F01** | FY2018 10-K: OEM GeForce revenue rose *"by over 90% due primarily to strong demand for GPU products targeted for cryptocurrency mining"*. FY2022 10-K: crypto's impact cannot be estimated *"with any reasonable degree of precision"*. | [SEC settled order, May 6, 2022](https://www.sec.gov/news/press-release/2022-79) ($5.5M): NVIDIA did not disclose that crypto mining was a significant driver of FY2018 **Gaming** growth while attributing crypto demand in other business lines. | The order rests on FY2018 10-Qs, which were not in this corpus; NVIDIA settled without admitting or denying the findings. The audit surfaced the same disclosure area, not the Gaming-segment omission itself. |
+| **`TSLA_PROXIES` F01** | 2018 `DEF 14A`: the CEO award was discussed by a Compensation Committee *"all of whom are independent directors"*. 2024 `DEF 14A` (Annex I) reproduces the court's finding that the proxy *"failed to disclose"* members' conflicts. | [Tornetta v. Musk, Del. Ch. Jan. 30, 2024](https://courts.delaware.gov/Opinions/Download.aspx?id=372420) | The second quote is the court's own text, reproduced in a later proxy, which is how it entered the corpus. The Delaware Supreme Court reversed the rescission remedy in Dec. 2025 without adopting a single view on liability. |
+
+These are the only two findings we link to an outside record. The other 59 are verified quotes plus a model inference that still needs a human reader (see [Limitations](#limitations)).
+
 ---
 
 ## What it does
 
 `filing-xray` loads a decade of official SEC EDGAR filings (`10-K`, `10-Q` and `DEF 14A` proxy statements) for a company or a multi-company cohort, sends them **uncut in one streamed request** to **SubQ Savant 1.4**, and surfaces patterns that only appear when the entire filing history sits in context simultaneously:
 
-- **Cross-company balance-sheet contagion:** one company's footnote disclosure paired against a counterparty's or peer's (uncommenced datacenter leases, customer revenue concentration, non-cancelable purchase obligations).
-- **Cross-form governance contradictions (`DEF 14A` vs `10-K`/`10-Q`):** proxy statement representations on shareholder rights, board independence, or executive pay pitted against financial footnotes and subsequent bylaw changes.
+- **Cross-company disclosure asymmetries:** one company's footnote disclosure paired against a counterparty's or peer's (uncommenced datacenter leases, customer revenue concentration, non-cancelable purchase obligations).
+- **Cross-form governance statement changes (`DEF 14A` vs `10-K`/`10-Q`):** proxy statement representations on shareholder rights, board independence, or executive pay read against financial footnotes and later bylaw changes.
 - **Divergent accounting estimates across peers:** server and network equipment useful-life extensions (`3 → 6` years at MSFT/GOOGL, `5.5` years at META) alongside AMZN's subsequent `6 → 5` year reversal and NVDA's annual GPU architecture cadence.
 
 Every finding requires verbatim evidence quotes. A local deterministic verifier (`filing_xray/verifier.py`) maps each quote to its exact character offset in the iXBRL-cleaned filing and enforces 100% numeric, currency and percentage parity. **SubQ Snap 1.3** (`/v1/systemone`) then acts as a fast System 1 scoring gate and builds a 10-year filing risk matrix.
@@ -47,9 +68,28 @@ All five audits are precomputed and stored in `data/showcase/` (`240/240` verifi
 
 > Quotes and figures below are as produced by the pipeline and verified verbatim against the cached EDGAR filings; click **Inspect SEC context** or **SEC.gov ↗** in the dashboard to read each surrounding passage.
 
-- **Off-balance-sheet datacenter lease overhang (`AI_CONTAGION` F01, `BIGTECH_5` F04).** MSFT Note 13 (`2026-07-29` 10-K) discloses `$329.1B` of additional leases, primarily datacenters, not yet commenced; ORCL Note 9 (`2026-06-22` 10-K) discloses `$260B` of uncommenced datacenter lease commitments (`$589.1B` combined outside recognized balance-sheet lease liabilities, alongside `$278.99B` at META and `$130.5B` at GOOGL).
-- **Divergent AI server depreciation schedules (`BIGTECH_5` F01, `AI_CONTAGION` F03).** MSFT (`4 → 6` yrs) and META (`5.5` yrs, Jan 2025) lengthened server useful lives while AMZN reversed course (`6 → 5` yrs, Jan 2025) and NVDA shifted Data Center GPU architectures to an annual cadence.
-- **Proxy statement rights pitch vs. subsequent derivative-suit barrier (`TSLA_PROXIES` F06).** Tesla's April 2024 `DEF 14A` Special Committee report argued Texas and Delaware corporate laws were *"substantially equivalent, at least on net"*; the September 2025 `DEF 14A` Proposal Ten filing documents Texas's May 2025 statutory change and a `3%` (`~$30B`) ownership threshold for shareholder derivative suits.
+- **Uncommenced data-center leases disclosed outside recognized lease liabilities (`AI_CONTAGION` F01, `BIGTECH_5` F04; evidence ~2.06M and ~2.37M tokens apart).** MSFT Note 13 (`2026-07-29` 10-K) discloses `$329.1B` of additional leases, primarily datacenters, not yet commenced; ORCL Note 9 (`2026-06-22` 10-K) discloses `$260B` of uncommenced datacenter lease commitments (`$589.1B` combined outside recognized balance-sheet lease liabilities, alongside `$278.99B` at META and `$130.5B` at GOOGL).
+- **Server useful-life estimates move in opposite directions across peers (`BIGTECH_5` F01, `AI_CONTAGION` F03; ~2.60M and ~1.83M tokens apart).** MSFT (`4 → 6` yrs) and META (`5.5` yrs, Jan 2025) lengthened server useful lives while AMZN reversed course (`6 → 5` yrs, Jan 2025) and NVDA shifted Data Center GPU architectures to an annual cadence.
+- **Proxy statement on shareholder rights vs. a later derivative-suit threshold (`TSLA_PROXIES` F06; ~561K tokens apart, two `DEF 14A`s).** Tesla's April 2024 `DEF 14A` Special Committee report argued Texas and Delaware corporate laws were *"substantially equivalent, at least on net"*; the September 2025 `DEF 14A` Proposal Ten filing documents Texas's May 2025 statutory change and a `3%` (`~$30B`) ownership threshold for shareholder derivative suits.
+
+### How far apart is the evidence?
+
+The prompt is the filings concatenated in order, and the verifier knows each quote's exact character offset in its filing, so we can place every quote in the packed prompt and measure the distance between the two sides of each finding (`filing_xray/context_metrics.py`, no model involved; recompute with `python -m filing_xray annotate`). Packed positions match the API-reported prompt size to within 0–4%.
+
+| Showcase | Findings | **Long-context** | Cross-filing | Local | Median span | Max span |
+| :--- | :---: | :---: | :---: | :---: | ---: | ---: |
+| `BIGTECH_5` | 14 | **14** | 0 | 0 | `1.67M` | `3.13M` |
+| `AI_CONTAGION` | 12 | **12** | 0 | 0 | `2.06M` | `2.89M` |
+| `TSLA_PROXIES` | 11 | **10** | 1 | 0 | `771K` | `2.08M` |
+| `TSLA` | 12 | **6** | 5 | 1 | `463K` | `978K` |
+| `NVDA` | 12 | **4** | 6 | 2 | `349K` | `719K` |
+| **All** | **61** | **46** | **12** | **3** | | |
+
+- **Long-context:** the two sides are more than 128K tokens apart *and* cross companies, form types, or sit 500K+ tokens apart.
+- **Cross-filing:** more than 128K apart, same company and form (for example two 10-Ks years apart). A retriever that knew which two filings to compare could find these; the hard part is knowing that.
+- **Local:** both sides within 128K tokens (3 findings, e.g. `NVDA` F10, a 10-K and the next 10-Q). We show these as such instead of claiming them as long-context wins.
+
+The dashboard shows the tier and span on every finding and has a filter for long-context findings only. Distance in the prompt is a property of placement: the strongest argument for full context is the cross-company and cross-form evidence, which the co-retrieval check below measures directly.
 
 ---
 
@@ -106,7 +146,9 @@ Because Snap `noul` probabilities are not formally calibrated against labeled SE
 - **Snap `noul` outputs are uncalibrated ranking probabilities.** Although negative controls separate cleanly (`median 0.027 vs 0.988`), treat `noul` as a relative verification signal rather than an empirical frequentist probability.
 - **Retrieval baselines do not use neural dense embeddings or cross-encoder reranking.** They combine lexical BM25, 6-query decomposition, subword/term TF-IDF cosine similarity, and Reciprocal Rank Fusion up to 128K tokens.
 - **Heuristic iXBRL/HTML cleanup.** `clean_sec_html` preserves inline `<ix:nonFraction>` figures and table cell boundaries, but complex multi-column financial tables remain lossier in plain text than structured XBRL facts.
-- **Not investment or legal advice.** Outputs are forensic research leads for human analysts.
+- **Editorial layer.** Model headlines that implied intent (for example *"Quietly Inflated Reported Earnings"*) are replaced in the dashboard by neutral titles from `data/editorial.json`; the model's original headline is kept in the JSON (`title`) and shown on hover. Category labels are shown neutrally (*Statement conflict*, *Risk-language change*, *Target vs. outcome*, *Commitment disclosure*). Evidence, quotes, verification and scores are untouched. The showcase prompts are unchanged so the runs stay reproducible.
+- **No allegation of wrongdoing.** Findings describe differences between disclosures; they do not allege intent, concealment or misconduct by any company.
+- **Not investment or legal advice.** Outputs are research leads for human analysts.
 
 ### Manual spot-check against official `SEC.gov` filings
 
@@ -145,7 +187,10 @@ python -m filing_xray audit TSLA --id TSLA_PROXIES --years 10 --q-filings 14 --p
 # Reproduce non-circular co-retrieval, 10-event external ground truth & Snap negative controls
 python -m filing_xray eval-rigor
 
-# Run unit tests (14 tests)
+# Offline: recompute evidence-span metrics and apply the editorial layer to every showcase
+python -m filing_xray annotate
+
+# Run unit tests (30 tests, incl. integrity checks on every committed quote)
 pytest -v
 ```
 
@@ -159,10 +204,12 @@ filing_xray/
   snap_engine.py   Snap 1.3 (/v1/systemone) risk matrix & finding scoring gate
   rag_baseline.py  64K BM25 & 128K 6-query RRF retrieval baselines
   eval_rigor.py    LLM-free co-retrieval, hybrid TF-IDF cosine RRF, external benchmark & negative controls
+  context_metrics.py  Evidence-span metrics (token distance in the packed prompt) & editorial layer
   pipeline.py      End-to-end audit orchestration
   server.py        FastAPI server & showcase API
 web/index.html     Single-file interactive dashboard
 data/showcase/     5 precomputed verified audits (JSON)
+data/editorial.json  Neutral display titles & external validation links (model output untouched)
 docs/              Screenshots & reproducible rigor_eval.json output
 tests/             Automated unit test suite (pytest)
 ```
