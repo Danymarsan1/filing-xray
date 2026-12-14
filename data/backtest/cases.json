@@ -1,0 +1,70 @@
+{
+  "_about": "Pre-registered SEC enforcement backtest. Written and committed BEFORE any backtest run. Each case feeds Savant only the filings filed before `filed_before` (the day the issue became public), with the unchanged production audit prompt: no hint of the topic. A case is a HIT if at least one fully verified finding matches `topic_regex` (case-insensitive, over title + summary + quotes) AND cites at least one filing filed inside `violation_window`. Each case has a peer control run with the same cutoff and the same regex, to measure how often the topic surfaces anyway.",
+  "scoring_version": 1,
+  "cases": [
+    {
+      "id": "NVDA_CRYPTO",
+      "ticker": "NVDA",
+      "control_ticker": "AMD",
+      "filed_before": "2018-11-15",
+      "years": 4,
+      "q_filings": 6,
+      "violation_window": ["2017-05-01", "2018-03-31"],
+      "topic": "Crypto-mining contribution to GPU / Gaming revenue not disclosed",
+      "topic_regex": "crypto|mining",
+      "enforcement": {
+        "label": "SEC settled order, May 6, 2022 ($5.5M)",
+        "url": "https://www.sec.gov/news/press-release/2022-79"
+      },
+      "public_trigger": "Nov 15, 2018 Q3 FY2019 results disclosed excess channel inventory after the crypto decline"
+    },
+    {
+      "id": "META_DATA_MISUSE",
+      "ticker": "META",
+      "control_ticker": "GOOGL",
+      "filed_before": "2018-03-16",
+      "years": 4,
+      "q_filings": 6,
+      "violation_window": ["2016-01-28", "2018-03-16"],
+      "topic": "Misuse of user data by third-party developers described only as a hypothetical risk",
+      "topic_regex": "misus|third[- ]part(?:y|ies)[^.]{0,80}(?:data|information)|developers?[^.]{0,80}(?:data|information)|improper(?:ly)? (?:access|use|shar)",
+      "enforcement": {
+        "label": "SEC complaint and $100M settlement, Jul 24, 2019",
+        "url": "https://www.sec.gov/news/press-release/2019-140"
+      },
+      "public_trigger": "Mar 17, 2018 press reports on Cambridge Analytica"
+    },
+    {
+      "id": "UAA_PULL_FORWARD",
+      "ticker": "UAA",
+      "control_ticker": "NKE",
+      "filed_before": "2019-11-03",
+      "years": 5,
+      "q_filings": 14,
+      "violation_window": ["2015-10-01", "2017-03-01"],
+      "topic": "Revenue growth supported by undisclosed pull-forward of customer orders",
+      "topic_regex": "pull(?:ed|ing|s)?[- ]forward|timing of (?:our )?(?:wholesale )?(?:shipments|orders|sales)|(?:shipments|orders)[^.]{0,60}(?:earlier|accelerat|shift)",
+      "enforcement": {
+        "label": "SEC settled order, May 3, 2021 ($9M)",
+        "url": "https://www.sec.gov/news/press-release/2021-78"
+      },
+      "public_trigger": "Nov 3, 2019 press reports of SEC and DOJ investigations"
+    },
+    {
+      "id": "GE_POWER_INSURANCE",
+      "ticker": "GE",
+      "control_ticker": "HON",
+      "filed_before": "2017-10-20",
+      "years": 3,
+      "q_filings": 6,
+      "violation_window": ["2016-01-01", "2017-10-20"],
+      "topic": "Power profits from reduced cost estimates and long-term-care insurance reserve assumptions not disclosed",
+      "topic_regex": "long[- ]term care|claim costs?|morbidity|premium deficiency|insurance reserves?|(?:change|revision)s? (?:in|to) [^.]{0,40}estimat[^.]{0,80}(?:contract|service agreement)|contract (?:margin|profitability)|long-term service agreements?|factoring|sales? of (?:customer )?receivables",
+      "enforcement": {
+        "label": "SEC settled order, Dec 9, 2020 ($200M)",
+        "url": "https://www.sec.gov/news/press-release/2020-312"
+      },
+      "public_trigger": "Oct 20, 2017 Q3 2017 results and Power business reset"
+    }
+  ]
+}

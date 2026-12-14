@@ -79,6 +79,15 @@ def main() -> None:
     )
     p_rigor.add_argument("--no-snap", action="store_true", help="Skip live Snap 1.3 negative-control API calls")
 
+    p_bt = sub.add_parser(
+        "backtest",
+        help="Run the pre-registered point-in-time SEC enforcement backtest (blind Savant audits + peer controls)",
+    )
+    p_bt.add_argument("--case", action="append", default=None, help="Case id from data/backtest/cases.json (repeatable; default: all)")
+    p_bt.add_argument("--no-controls", action="store_true", help="Skip the peer control runs")
+    p_bt.add_argument("--skip-existing", action="store_true", help="Do not re-run cases that already have a saved run")
+    sub.add_parser("backtest-score", help="Offline: score saved backtest runs with the pre-registered rule")
+
     sub.add_parser(
         "annotate",
         help="Offline: add evidence-span context metrics and the editorial layer (neutral titles, external validation) to every showcase",
@@ -141,6 +150,31 @@ def main() -> None:
 
     elif args.command == "serve":
         uvicorn.run("filing_xray.server:app", host=args.host, port=args.port, reload=False)
+
+    elif args.command in ("backtest", "backtest-score"):
+        from .backtest import RUNS_DIR, load_cases, run_case, run_id, score_all, write_results
+
+        if args.command == "backtest":
+            cases = load_cases()
+            if args.case:
+                wanted = {c.upper() for c in args.case}
+                cases = [c for c in cases if c["id"] in wanted]
+            for case in cases:
+                for control in (False,) if args.no_controls else (False, True):
+                    if args.skip_existing and (RUNS_DIR / f"{run_id(case, control)}.json").exists():
+                        continue
+                    try:
+                        run_case(case, control=control, progress_cb=lambda m: print(f"[backtest] {m}", flush=True))
+                    except Exception as exc:  # keep going: one failed run must not hide the others
+                        print(f"[backtest] {run_id(case, control)} FAILED: {exc}", flush=True)
+        results = score_all()
+        path = write_results(results)
+        print(f"\nBacktest: {results['case_hits']}/{results['cases_run']} enforcement cases hit, "
+              f"{results['control_hits']}/{results['controls_run']} peer controls hit  ->  {path}")
+        for r in results["runs"]:
+            tag = "CONTROL" if r["is_control"] else "CASE   "
+            ids = ", ".join(m["finding_id"] for m in r["matches"]) or "-"
+            print(f"  {tag} {r['run_id']:<38} {'HIT ' if r['hit'] else 'miss'}  findings={r['fully_verified_findings']}/{r['findings']}  matched={ids}")
 
     elif args.command == "annotate":
         from .context_metrics import annotate_showcases

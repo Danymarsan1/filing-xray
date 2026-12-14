@@ -194,8 +194,12 @@ def fetch_company_filings(
     force_refresh: bool = False,
     include_def14a: int = 0,
     write_manifest: bool = True,
+    filed_before: Optional[str] = None,
 ) -> tuple[str, str, list[FilingDoc]]:
     """Download and clean up to `years` of 10-K filings + `include_10q` 10-Q + `include_def14a` DEF 14A filings.
+
+    `filed_before` (YYYY-MM-DD) keeps only filings filed strictly before that date, for
+    point-in-time backtests; older 10-Qs are then also taken from the archive index files.
 
     Returns (cik, company_name, list[FilingDoc]) sorted chronologically (oldest -> newest).
     """
@@ -227,9 +231,9 @@ def fetch_company_filings(
         selected_10q = []
         selected_def14a = []
 
-        for form, fdate, rdate, acc, pdoc in zip(
-            forms, filing_dates, report_dates, accessions, primary_docs
-        ):
+        def _take(form: str, fdate: str, rdate: str, acc: str, pdoc: str) -> None:
+            if filed_before and fdate >= filed_before:
+                return
             if form == "10-K" and len(selected_10k) < years:
                 selected_10k.append((form, fdate, rdate, acc, pdoc))
             elif form == "10-Q" and len(selected_10q) < include_10q:
@@ -237,10 +241,22 @@ def fetch_company_filings(
             elif form == "DEF 14A" and len(selected_def14a) < include_def14a:
                 selected_def14a.append((form, fdate, rdate, acc, pdoc))
 
-        # Check older archive JSON files if we need more 10-Ks or DEF 14As
-        if len(selected_10k) < years or len(selected_def14a) < include_def14a:
+        def _need_more() -> bool:
+            return (
+                len(selected_10k) < years
+                or len(selected_def14a) < include_def14a
+                or (bool(filed_before) and len(selected_10q) < include_10q)
+            )
+
+        for form, fdate, rdate, acc, pdoc in zip(
+            forms, filing_dates, report_dates, accessions, primary_docs
+        ):
+            _take(form, fdate, rdate, acc, pdoc)
+
+        # Check older archive JSON files if we need more filings
+        if _need_more():
             for extra_file in sub.get("filings", {}).get("files", []):
-                if len(selected_10k) >= years and len(selected_def14a) >= include_def14a:
+                if not _need_more():
                     break
                 extra_name = extra_file.get("name")
                 if not extra_name:
@@ -257,10 +273,9 @@ def fetch_company_filings(
                     ex.get("accessionNumber", []),
                     ex.get("primaryDocument", []),
                 ):
-                    if form == "10-K" and len(selected_10k) < years:
-                        selected_10k.append((form, fdate, rdate, acc, pdoc))
-                    elif form == "DEF 14A" and len(selected_def14a) < include_def14a:
-                        selected_def14a.append((form, fdate, rdate, acc, pdoc))
+                    if form == "10-Q" and not filed_before:
+                        continue  # live audits keep only the most recent 10-Qs
+                    _take(form, fdate, rdate, acc, pdoc)
 
         selected = selected_10k + selected_10q + selected_def14a
         # Sort chronologically oldest -> newest
