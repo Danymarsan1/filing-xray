@@ -653,6 +653,110 @@
       word-break: break-word;
     }
 
+    .evidence-block-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .evidence-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 10px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-size: 11.5px;
+      color: var(--ink-2);
+    }
+
+    .diff-toggle-btn {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      padding: 3px 9px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 150ms ease-out, color 150ms ease-out;
+    }
+
+    .diff-toggle-btn:hover { background: var(--bg); }
+
+    .diff-toggle-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFFFF;
+    }
+
+    del.diff-del {
+      background: #FEE2E2;
+      color: #991B1B;
+      text-decoration: line-through;
+      padding: 0 2px;
+      border-radius: 2px;
+      font-style: normal;
+    }
+
+    ins.diff-ins {
+      background: #DCFCE7;
+      color: #065F46;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0 2px;
+      border-radius: 2px;
+      font-style: normal;
+    }
+
+    .econ-strip {
+      padding: 14px 16px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .econ-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+    }
+
+    .econ-slider-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-2);
+    }
+
+    .econ-breakdown {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 12px;
+      color: var(--ink-2);
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    .econ-breakdown strong {
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-weight: 600;
+    }
+
     .rag-note {
       font-size: 12.5px;
       color: var(--ink-2);
@@ -1337,6 +1441,7 @@
           <span id="qaCostTag" class="mono" style="font-size: 12px; color: var(--ink-3);"></span>
         </div>
         <div class="qa-body">
+          <div id="quantEconBox" class="econ-strip"></div>
           <form id="qaForm" class="qa-form">
             <label for="qaInput">Forensic question</label>
             <div class="qa-input-row">
@@ -1403,6 +1508,7 @@
     let selectedMatrixCell = null;
     let lastMatrixColumns = [];
     let evUidCounter = 0;
+    let quantFollowupCount = 9;
 
     const fmtNum = (n) => Number(n || 0).toLocaleString('en-US');
     const fmtTok = (n) => {
@@ -1728,6 +1834,7 @@
       renderFindingsList();
       renderBenchmark();
       renderPresets();
+      renderQuantEconomics();
     }
 
     function renderGraph() {
@@ -2008,41 +2115,175 @@
       return '';
     }
 
-    function renderEvidenceBlock(evidence) {
-      const sectorMode = isSectorAudit(currentAudit);
-      return `
-        <div class="evidence-grid">
-          ${(evidence || []).map((ev) => {
-            const evTicker = getDocTicker(ev);
-            const period = getPeriodLabel(ev) || ev.year || '';
-            const matchBadge = ev.verified
-              ? (ev.match_type === 'exact' ? 'Verified · Exact' : 'Verified · Normalized')
-              : 'Unverified';
-            const hasOffset = ev.verified && typeof ev.char_offset === 'number' && ev.char_offset >= 0;
-            const ctxHtml = buildSecContextHtml(ev);
-            const ctxId = ctxHtml ? `sec-ctx-${++evUidCounter}` : '';
+    function renderQuantEconomics() {
+      const box = document.getElementById('quantEconBox');
+      if (!box || !currentAudit) return;
+      const t = currentAudit.telemetry || {};
+      const st = currentAudit.snap_analysis?.telemetry || {};
+      const promptTok = Number(t.prompt_tokens || currentAudit.corpus_stats?.est_tokens || 0);
+      const compTok = Number(t.completion_tokens || 25000);
+      const coldCost = (promptTok / 1_000_000) * 0.10 + (compTok / 1_000_000) * 0.50;
+      const cachedQueryCost = Number(t.cached_followup_cost_usd || (promptTok / 1_000_000) * 0.01 + 0.0015);
+      const snapCost = Number(st.estimated_cost_usd || 0);
+      const snapDec = Number(st.total_decisions || 0);
 
-            return `
-              <div class="evidence-col">
-                <div class="evidence-head">
-                  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px;">
-                    ${sectorMode && evTicker ? `<span class="tag tag-neutral mono">${esc(evTicker)}</span>` : ''}
-                    <span class="evidence-doc">${period ? `${esc(period)} · ` : ''}${esc(ev.doc_id || '')}</span>
-                  </div>
-                  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px;">
-                    ${ev.verified ? `<span class="tag tag-verified">${esc(matchBadge)}</span>` : `<span class="tag tag-neutral">Unverified</span>`}
-                    ${hasOffset ? `<span class="mono" style="font-size: 11px; color: var(--ink-3);">offset #${fmtNum(ev.char_offset)}</span>` : ''}
-                    ${ctxHtml ? `<button type="button" class="sec-ctx-btn" data-toggle-ctx="${ctxId}" aria-expanded="false" aria-controls="${ctxId}">Inspect SEC context</button>` : ''}
-                    ${ev.sec_url ? `<a class="sec-link" href="${esc(ev.sec_url)}" target="_blank" rel="noopener">SEC.gov ↗</a>` : ''}
-                  </div>
-                </div>
-                <div class="evidence-sec">${esc(ev.section || '')}</div>
-                <blockquote class="evidence-quote">"${esc(ev.quote)}"</blockquote>
-                ${ctxHtml ? `<div id="${ctxId}" class="sec-ctx-box hidden">${ctxHtml}</div>` : ''}
-                <p class="evidence-interp">${esc(ev.interpretation || '')}</p>
+      const totalQueries = Number(quantFollowupCount);
+      const totalSessionCost = coldCost + snapCost + totalQueries * cachedQueryCost;
+      const uncachedEquivCost = coldCost + snapCost + totalQueries * ((promptTok / 1_000_000) * 0.10 + 0.0015);
+      const effectiveTokensM = (promptTok * (1 + totalQueries)) / 1_000_000;
+      const blendedPer1M = effectiveTokensM > 0 ? totalSessionCost / effectiveTokensM : 0;
+      const savingsPct = uncachedEquivCost > 0
+        ? Math.max(0, (1 - totalSessionCost / uncachedEquivCost) * 100)
+        : 0;
+
+      box.innerHTML = `
+        <div class="econ-head">
+          <div>
+            <strong style="color: var(--ink);">Session cost &amp; prefix-cache model (Savant 1.4 + Snap 1.3)</strong>
+            <span style="color: var(--ink-3); margin-left: 6px;">· $0.10/1M cold · $0.01/1M cached · $0.04/1M Snap (0 out)</span>
+          </div>
+          <label class="econ-slider-wrap" for="quantDrillsRange">
+            <span>Cached follow-ups: <strong id="quantDrillsVal" style="color: var(--ink);">${totalQueries}</strong></span>
+            <input id="quantDrillsRange" type="range" min="1" max="25" value="${totalQueries}" style="width: 110px; accent-color: #0F172A; cursor: pointer;" />
+          </label>
+        </div>
+        <div class="econ-breakdown">
+          <span>1-shot cold ingest (${fmtTok(promptTok)}): <strong>$${coldCost.toFixed(3)}</strong></span>
+          ${snapDec ? `<span>Snap 1.3 (${fmtNum(snapDec)} gates): <strong>$${snapCost.toFixed(3)}</strong></span>` : ''}
+          <span>Per cached Q&amp;A (99.99%+ hit): <strong>$${cachedQueryCost.toFixed(4)}</strong></span>
+          <span>Session total (${effectiveTokensM.toFixed(1)}M eff. tok): <strong>$${totalSessionCost.toFixed(2)}</strong></span>
+          <span>Effective blended rate: <strong style="color: var(--verified);">$${blendedPer1M.toFixed(3)} / 1M tok (-${savingsPct.toFixed(0)}%)</strong></span>
+        </div>
+      `;
+
+      const slider = document.getElementById('quantDrillsRange');
+      if (slider) {
+        slider.addEventListener('input', (e) => {
+          quantFollowupCount = Number(e.target.value || 9);
+          renderQuantEconomics();
+        });
+      }
+    }
+
+    function tokenizeForDiff(str) {
+      return String(str || '').trim().split(/\s+/).filter(Boolean);
+    }
+
+    function normDiffWord(w) {
+      return w.toLowerCase().replace(/^[^a-z0-9$%]+|[^a-z0-9%]+$/gi, '');
+    }
+
+    function computeWordDiffPair(oldText, newText) {
+      const a = tokenizeForDiff(oldText).slice(0, 260);
+      const b = tokenizeForDiff(newText).slice(0, 260);
+      const na = a.map(normDiffWord);
+      const nb = b.map(normDiffWord);
+      const m = a.length;
+      const n = b.length;
+
+      const dp = Array.from({ length: m + 1 }, () => new Uint16Array(n + 1));
+      for (let i = m - 1; i >= 0; i--) {
+        for (let j = n - 1; j >= 0; j--) {
+          if (na[i] && na[i] === nb[j]) {
+            dp[i][j] = dp[i + 1][j + 1] + 1;
+          } else {
+            dp[i][j] = dp[i + 1][j] >= dp[i][j + 1] ? dp[i + 1][j] : dp[i][j + 1];
+          }
+        }
+      }
+
+      const outOld = [];
+      const outNew = [];
+      let removed = 0;
+      let added = 0;
+      let i = 0;
+      let j = 0;
+      while (i < m && j < n) {
+        if (na[i] && na[i] === nb[j]) {
+          outOld.push(esc(a[i]));
+          outNew.push(esc(b[j]));
+          i++;
+          j++;
+        } else if (dp[i + 1][j] >= dp[i][j + 1]) {
+          outOld.push(`<del class="diff-del">${esc(a[i])}</del>`);
+          removed++;
+          i++;
+        } else {
+          outNew.push(`<ins class="diff-ins">${esc(b[j])}</ins>`);
+          added++;
+          j++;
+        }
+      }
+      while (i < m) {
+        outOld.push(`<del class="diff-del">${esc(a[i++])}</del>`);
+        removed++;
+      }
+      while (j < n) {
+        outNew.push(`<ins class="diff-ins">${esc(b[j++])}</ins>`);
+        added++;
+      }
+      return {
+        oldHtml: `"${outOld.join(' ')}"`,
+        newHtml: `"${outNew.join(' ')}"`,
+        removed,
+        added,
+      };
+    }
+
+    function renderEvidenceBlock(evidence) {
+      const list = evidence || [];
+      const sectorMode = isSectorAudit(currentAudit);
+      const groupId = `ev-grp-${++evUidCounter}`;
+      const distinctTickers = [...new Set(list.map((ev) => getDocTicker(ev)).filter(Boolean))];
+      const canDiff = list.length >= 2;
+      const modeLabel = distinctTickers.length > 1
+        ? `Cross-company passages (${distinctTickers.join(' ↔ ')}) · Verbatim EDGAR text`
+        : `Paired passages (${list.length} filings) · Verbatim EDGAR text`;
+
+      return `
+        <div class="evidence-block-wrap" id="${groupId}">
+          ${canDiff ? `
+            <div class="evidence-toolbar">
+              <span>${esc(modeLabel)}</span>
+              <div style="display: inline-flex; align-items: center; gap: 8px;">
+                <span class="mono" data-diff-stats="${groupId}" style="font-size: 11px; color: var(--ink-3);"></span>
+                <button type="button" class="diff-toggle-btn" data-toggle-diff="${groupId}" aria-pressed="false">Compare word diff</button>
               </div>
-            `;
-          }).join('')}
+            </div>
+          ` : ''}
+          <div class="evidence-grid">
+            ${list.map((ev) => {
+              const evTicker = getDocTicker(ev);
+              const period = getPeriodLabel(ev) || ev.year || '';
+              const matchBadge = ev.verified
+                ? (ev.match_type === 'exact' ? 'Verified · Exact' : 'Verified · Normalized')
+                : 'Unverified';
+              const hasOffset = ev.verified && typeof ev.char_offset === 'number' && ev.char_offset >= 0;
+              const ctxHtml = buildSecContextHtml(ev);
+              const ctxId = ctxHtml ? `sec-ctx-${++evUidCounter}` : '';
+
+              return `
+                <div class="evidence-col">
+                  <div class="evidence-head">
+                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px;">
+                      ${sectorMode && evTicker ? `<span class="tag tag-neutral mono">${esc(evTicker)}</span>` : ''}
+                      <span class="evidence-doc">${period ? `${esc(period)} · ` : ''}${esc(ev.doc_id || '')}</span>
+                    </div>
+                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px;">
+                      ${ev.verified ? `<span class="tag tag-verified">${esc(matchBadge)}</span>` : `<span class="tag tag-neutral">Unverified</span>`}
+                      ${hasOffset ? `<span class="mono" style="font-size: 11px; color: var(--ink-3);">offset #${fmtNum(ev.char_offset)}</span>` : ''}
+                      ${ctxHtml ? `<button type="button" class="sec-ctx-btn" data-toggle-ctx="${ctxId}" aria-expanded="false" aria-controls="${ctxId}">Inspect SEC context</button>` : ''}
+                      ${ev.sec_url ? `<a class="sec-link" href="${esc(ev.sec_url)}" target="_blank" rel="noopener">SEC.gov ↗</a>` : ''}
+                    </div>
+                  </div>
+                  <div class="evidence-sec">${esc(ev.section || '')}</div>
+                  <blockquote class="evidence-quote" data-raw-quote="${esc(ev.quote)}">"${esc(ev.quote)}"</blockquote>
+                  ${ctxHtml ? `<div id="${ctxId}" class="sec-ctx-box hidden">${ctxHtml}</div>` : ''}
+                  <p class="evidence-interp">${esc(ev.interpretation || '')}</p>
+                </div>
+              `;
+            }).join('')}
+          </div>
         </div>
       `;
     }
@@ -2857,6 +3098,50 @@
           box.classList.toggle('hidden', !willOpen);
           toggleBtn.setAttribute('aria-expanded', String(willOpen));
           toggleBtn.textContent = willOpen ? 'Hide SEC context' : 'Inspect SEC context';
+        }
+        return;
+      }
+
+      const diffBtn = e.target.closest('[data-toggle-diff]');
+      if (diffBtn) {
+        const groupId = diffBtn.getAttribute('data-toggle-diff');
+        const wrap = document.getElementById(groupId);
+        if (wrap) {
+          const quotes = [...wrap.querySelectorAll('.evidence-quote')];
+          const statsEl = wrap.querySelector(`[data-diff-stats="${groupId}"]`);
+          const willActivate = !diffBtn.classList.contains('active');
+          diffBtn.classList.toggle('active', willActivate);
+          diffBtn.setAttribute('aria-pressed', String(willActivate));
+          diffBtn.textContent = willActivate ? 'Show verbatim' : 'Compare word diff';
+
+          if (!willActivate || quotes.length < 2) {
+            quotes.forEach((qEl) => {
+              const raw = qEl.getAttribute('data-raw-quote') || '';
+              qEl.innerHTML = `"${esc(raw)}"`;
+            });
+            if (statsEl) statsEl.textContent = '';
+          } else {
+            let totalRemoved = 0;
+            let totalAdded = 0;
+            const firstRaw = quotes[0].getAttribute('data-raw-quote') || '';
+            const secondRaw = quotes[1].getAttribute('data-raw-quote') || '';
+            const firstPair = computeWordDiffPair(firstRaw, secondRaw);
+            quotes[0].innerHTML = firstPair.oldHtml;
+            quotes[1].innerHTML = firstPair.newHtml;
+            totalRemoved += firstPair.removed;
+            totalAdded += firstPair.added;
+
+            for (let k = 2; k < quotes.length; k++) {
+              const prevRaw = quotes[k - 1].getAttribute('data-raw-quote') || '';
+              const currRaw = quotes[k].getAttribute('data-raw-quote') || '';
+              const pair = computeWordDiffPair(prevRaw, currRaw);
+              quotes[k].innerHTML = pair.newHtml;
+              totalAdded += pair.added;
+            }
+            if (statsEl) {
+              statsEl.textContent = `-${totalRemoved} removed · +${totalAdded} added`;
+            }
+          }
         }
         return;
       }

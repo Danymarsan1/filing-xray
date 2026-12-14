@@ -15,9 +15,9 @@ Built for **The Contextmaxxing Competition** by [@subquadratic](https://x.com/su
 1. **Open a finding a regulator later acted on.** [NVDA F01 on the live demo](https://filing-xray.vercel.app/?ticker=NVDA&finding=F01): the FY2018 10-K credits crypto mining for OEM GPU growth and the FY2022 10-K says the impact cannot be estimated. The SEC's [May 2022 settled order](https://www.sec.gov/news/press-release/2022-79) concerned the same disclosure area ([details and limits](#findings-later-confirmed-by-a-regulator-or-court)).
 2. **Open the largest cross-company finding.** [AI_CONTAGION F01](https://filing-xray.vercel.app/?ticker=AI_CONTAGION&finding=F01): `$329.1B` (MSFT) and `$260B` (ORCL) of uncommenced data-center leases, quoted from two filings that sit **~2.06M tokens apart** in the prompt. Click **SEC.gov ↗** on either quote to read it on sec.gov.
 3. **Check how far apart the evidence is** for every finding: [table below](#how-far-apart-is-the-evidence). 46 of 61 findings are *long-context* (evidence more than 128K tokens apart and crossing companies or form types, or 500K+ apart); only 3 are local.
-4. **Check retrieval can't do it:** [co-retrieval table](#1-deterministic-evidence-co-retrieval-upper-bound-no-llm-judge). 64K/128K retrievers put both sides of a finding in the same window for only `2–4 / 61` findings.
+4. **Check retrieval and multi-turn grep can't do it:** [co-retrieval table](#1-deterministic-evidence-co-retrieval-upper-bound-no-llm-judge). 64K/128K retrievers and a 15-turn forensic grep agent put both sides of a finding in the same window for only `2–6 / 61` findings (`0 / 14` on `BIGTECH_5`).
 5. **See the pre-registered SEC backtest:** [4 enforcement cases, 4 peer controls, blind point-in-time corpora](#point-in-time-sec-enforcement-backtest-pre-registered), including the misses.
-6. **Re-check everything offline:** `pip install -r requirements.txt && pytest -q` (45 tests, including one that re-checks every committed quote, offset, sec.gov link and span metric).
+6. **Re-check everything offline:** `pip install -r requirements.txt && pytest -q` (47 tests, including integrity checks on every committed quote, offset, sec.gov link, span metric and README claim).
 
 ---
 
@@ -126,14 +126,15 @@ For each of the 61 findings (`132` verified quotes), we check locally in Python 
 | **64K Single-Query BM25** | `15 / 132` (`11.4%`) | **`2 / 61` (`3.3%`)** |
 | **128K 6-Query BM25 + Reciprocal Rank Fusion (`RRF`)** | `29 / 132` (`22.0%`) | **`4 / 61` (`6.6%`)** |
 | **128K 6-Query Hybrid (`BM25` + Subword/Term TF-IDF Cosine + `RRF`)** | `26 / 132` (`19.7%`) | **`3 / 61` (`4.9%`)** |
+| **128K 15-Turn Agentic Grep (Round-Robin Multi-Filing)** | `32 / 132` (`24.2%`) | **`6 / 61` (`9.8%`)** |
 | **Savant 1.4 Full-Corpus 1-Shot (`715K–3.74M` tokens)** | `132 / 132` (`100.0%`) | **`61 / 61` (`100.0%`)** |
 
-On both `AI_CONTAGION` (48 filings) and `TSLA_PROXIES` (34 filings), **0%** of complete evidence pairs were co-retrieved by any of the three 64K/128K retrievers.
+On `BIGTECH_5` (60 filings, `3.74M` tok), the 15-turn grep agent co-retrieved **`0 / 14`** complete evidence pairs; across all 55 grep misses, `20` retrieved one side of the finding while per-turn budget caps evicted the peer or counter-period filing (`PARTIAL_HOP_PEER_OR_YEAR_EVICTED`), and `35` matched zero cited quotes (`ZERO_LEXICAL_MATCH_OR_CROWDED_OUT`).
 
 ### 2. External 10-event public SEC ground-truth check (independent of Savant)
 We tested 10 publicly documented multi-filing SEC accounting and governance events (defined in `EXTERNAL_GROUND_TRUTH_EVENTS` in `filing_xray/eval_rigor.py`: MSFT two-step server life extension, GOOGL vs. AMZN server life divergence, META 5.5-yr life vs. NVDA annual cadence, MSFT+ORCL uncommenced leases, NVDA Arm termination charge, NVDA China foreclosure shift, TSLA Bitcoin fair-value shift, Tornetta pay rescission, Texas 3% derivative threshold, and Musk 236M pledged shares):
 - **64K BM25** co-retrieved both filing anchors for **`2 / 10` (`20%`)** events.
-- **128K 6-Query BM25 + RRF** and **128K Hybrid BM25 + Cosine + RRF** each co-retrieved both anchors for **`3 / 10` (`30%`)** events.
+- **128K 6-Query BM25 + RRF**, **128K Hybrid BM25 + Cosine + RRF**, and **128K 15-Turn Agentic Grep** each co-retrieved both anchors for **`3 / 10` (`30%`)** events.
 - **Savant 1.4 Full-Context** surfaced **`10 / 10` (`100%`)** events in its 1-shot audit outputs.
 
 ### 3. LLM-judged end-to-end RAG recall (with caveats)
@@ -213,7 +214,7 @@ python -m filing_xray annotate
 python -m filing_xray backtest
 python -m filing_xray backtest-score
 
-# Run unit tests (45 tests, incl. integrity checks on every committed quote)
+# Run unit tests (47 tests, incl. integrity checks on every committed quote & README claim)
 pytest -v
 ```
 
@@ -226,7 +227,7 @@ filing_xray/
   verifier.py      Exact O(N) offset quote verifier, numeric guardrails, entity reconciler
   snap_engine.py   Snap 1.3 (/v1/systemone) risk matrix & finding scoring gate
   rag_baseline.py  64K BM25 & 128K 6-query RRF retrieval baselines
-  eval_rigor.py    LLM-free co-retrieval, hybrid TF-IDF cosine RRF, external benchmark & negative controls
+  eval_rigor.py    LLM-free co-retrieval, hybrid TF-IDF RRF, 15-turn grep agent, external benchmark & negative controls
   context_metrics.py  Evidence-span metrics (token distance in the packed prompt) & editorial layer
   backtest.py      Point-in-time SEC enforcement backtest: cutoff corpora, blind audits, pre-registered scoring
   pipeline.py      End-to-end audit orchestration

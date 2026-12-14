@@ -15,6 +15,7 @@ from .analyzer import (
     run_savant_contagion_audit,
 )
 from .config import FILINGS_DIR, SHOWCASE_DIR, SUBQ_MODEL
+from .context_metrics import annotate_audit, apply_editorial, load_editorial, summarize
 from .edgar import (
     CHARS_PER_TOKEN,
     FilingDoc,
@@ -259,6 +260,9 @@ def run_full_audit(
         "snap_analysis": snap_analysis,
         "rag_benchmark": rag_benchmark,
     }
+    annotate_audit(payload)
+    apply_editorial(payload, load_editorial())
+    payload["context_summary"] = summarize(payload)
 
     out_path = SHOWCASE_DIR / f"{out_id}.json"
     out_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -477,6 +481,9 @@ def run_sector_contagion_audit(
         "snap_analysis": snap_analysis,
         "rag_benchmark": rag_benchmark,
     }
+    annotate_audit(payload)
+    apply_editorial(payload, load_editorial())
+    payload["context_summary"] = summarize(payload)
 
     out_path = SHOWCASE_DIR / f"{audit_upper}.json"
     out_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -748,6 +755,10 @@ def reverify_and_refresh_showcase(
                 }
             )
         payload["sample_qa"] = sample_qa
+
+    annotate_audit(payload)
+    apply_editorial(payload, load_editorial())
+    payload["context_summary"] = summarize(payload)
 
     out_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
     write_showcase_index()

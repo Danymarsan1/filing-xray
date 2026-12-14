@@ -588,3 +588,143 @@ def test_hybrid_rag_builder_and_auroc_metric() -> None:
     assert _compute_auroc([0.95, 0.90, 0.85], [0.10, 0.20, 0.30]) == 1.0
     assert _compute_auroc([0.50, 0.50], [0.50, 0.50]) == 0.5
 
+
+def test_agentic_grep_15turn_context_builder() -> None:
+    from filing_xray.eval_rigor import build_agentic_grep_15turn_context
+
+    docs = [
+        FilingDoc(
+            doc_id="MSFT_10-K_2026-07-29",
+            ticker="MSFT",
+            company_name="MICROSOFT CORP",
+            cik="0000789019",
+            form="10-K",
+            filing_date="2026-07-29",
+            report_date="2026-06-30",
+            year=2026,
+            accession_number="1",
+            primary_document="msft26.htm",
+            sec_url="https://sec.gov/msft26",
+            text_path="msft26.txt",
+            chars=4500,
+            est_tokens=950,
+        ),
+        FilingDoc(
+            doc_id="ORCL_10-K_2026-06-22",
+            ticker="ORCL",
+            company_name="ORACLE CORP",
+            cik="0001341439",
+            form="10-K",
+            filing_date="2026-06-22",
+            report_date="2026-05-31",
+            year=2026,
+            accession_number="2",
+            primary_document="orcl26.htm",
+            sec_url="https://sec.gov/orcl26",
+            text_path="orcl26.txt",
+            chars=4500,
+            est_tokens=950,
+        ),
+    ]
+    raw_map = {
+        "MSFT_10-K_2026-07-29": (
+            "Note 13 Leases. We have additional leases, primarily datacenters, that have not yet commenced of $329.1 billion. "
+            * 30
+        ),
+        "ORCL_10-K_2026-06-22": (
+            "Note 9 Commitments. Additional uncommenced datacenter lease commitments totaled $260 billion and remaining performance obligations grew. "
+            * 30
+        ),
+    }
+
+    ctx_grep, meta_grep = build_agentic_grep_15turn_context(docs, raw_map, token_budget=128_000)
+    assert meta_grep["turns"] == 15
+    assert meta_grep["est_rag_tokens"] <= 128_000
+    assert meta_grep["chunks_retrieved"] >= 2
+    assert set(meta_grep["tickers_covered"]) == {"MSFT", "ORCL"}
+    assert "329.1 billion" in ctx_grep and "260 billion" in ctx_grep
+
+
+def test_readme_claims_match_json_artifacts() -> None:
+    """CI drift guard: assert headline metrics in README.md match committed JSON showcase & eval artifacts."""
+    repo_root = Path(__file__).resolve().parent.parent
+    readme = (repo_root / "README.md").read_text(encoding="utf-8")
+    rigor = json.loads((repo_root / "docs" / "rigor_eval.json").read_text(encoding="utf-8"))
+
+    showcase_ids = ["BIGTECH_5", "AI_CONTAGION", "TSLA_PROXIES", "TSLA", "NVDA"]
+    total_filings = 0
+    total_findings = 0
+    total_verified_quotes = 0
+    total_quotes = 0
+    total_snap_decisions = 0
+
+    for sid in showcase_ids:
+        payload = json.loads((repo_root / "data" / "showcase" / f"{sid}.json").read_text(encoding="utf-8"))
+        ptok = int(payload["telemetry"]["prompt_tokens"])
+        n_filings = len(payload["filings"])
+        n_findings = len(payload["report"]["findings"])
+        vstats = payload["report"]["verification_stats"]
+        f_ver = int(vstats["verified_quotes"])
+        f_tot = int(vstats["total_quotes"])
+        qa_ver = sum(
+            1 for q in payload.get("sample_qa", []) for c in q.get("citations", []) if c.get("verified")
+        )
+        qa_tot = sum(len(q.get("citations", [])) for q in payload.get("sample_qa", []))
+        snap_dec = int(payload["snap_analysis"]["telemetry"]["total_decisions"])
+
+        assert f"{ptok:,}" in readme, f"Missing exact prompt_tokens {ptok:,} for {sid} in README.md"
+        assert f"`{f_ver}/{f_tot}` + `{qa_ver}/{qa_tot}`" in readme, f"Missing quote breakdown for {sid} in README.md"
+        assert str(snap_dec) in readme, f"Missing Snap decisions {snap_dec} for {sid} in README.md"
+
+        total_filings += n_filings
+        total_findings += n_findings
+        total_verified_quotes += f_ver + qa_ver
+        total_quotes += f_tot + qa_tot
+        total_snap_decisions += snap_dec
+
+    assert f"{total_filings} filing passes" in readme
+    assert f"**{total_findings}**" in readme
+    assert f"`{total_verified_quotes} / {total_quotes}`" in readme
+    assert f"`{total_snap_decisions:,}` decisions" in readme
+
+    coret = rigor["noncircular_coretrieval"]
+    tf = coret["total_findings"]
+    for key in (
+        "findings_coretrieved_64k",
+        "findings_coretrieved_128k_rrf",
+        "findings_coretrieved_128k_hybrid",
+        "findings_coretrieved_128k_grep15",
+    ):
+        val = coret[key]
+        assert f"`{val} / {tf}`" in readme, f"Missing {key} ({val} / {tf}) in README.md"
+
+    ext = rigor["external_ground_truth"]
+    te = ext["total_events"]
+    for key in (
+        "rag_64k_coretrieved",
+        "rag_128k_rrf_coretrieved",
+        "rag_128k_hybrid_coretrieved",
+        "grep_15t_128k_coretrieved",
+        "savant_full_context_surfaced",
+    ):
+        val = ext[key]
+        assert f"`{val} / {te}`" in readme, f"Missing external ground truth {key} ({val} / {te}) in README.md"
+
+    auroc = rigor["snap_negative_controls"]["auroc_noul_discrimination"]
+    assert f"AUROC = {auroc:.3f}" in readme
+
+    # Also verify context-tier totals & pre-registered backtest totals match README
+    long_total = sum(
+        json.loads((repo_root / "data" / "showcase" / f"{sid}.json").read_text(encoding="utf-8"))["context_summary"]["long_context"]
+        for sid in showcase_ids
+    )
+    assert f"{long_total} of {total_findings} findings" in readme
+
+    bt_res = json.loads((repo_root / "data" / "backtest" / "results.json").read_text(encoding="utf-8"))
+    bt_adj = json.loads((repo_root / "data" / "backtest" / "adjudication.json").read_text(encoding="utf-8"))
+    assert f"**{bt_res['case_hits']} / {bt_res['cases_run']}**" in readme
+    assert f"**{bt_adj['adjudicated_case_hits']} / {bt_res['cases_run']}**" in readme
+    assert f"**{bt_res['control_hits']} / {bt_res['controls_run']}**" in readme
+
+
+

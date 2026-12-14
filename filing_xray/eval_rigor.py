@@ -1,5 +1,5 @@
 """Non-circular evaluation suite for FilingXRay:
-1. LLM-free deterministic evidence co-retrieval coverage (64K BM25, 128K RRF, 128K Hybrid BM25 + TF-IDF Cosine RRF).
+1. LLM-free deterministic evidence co-retrieval coverage (64K BM25, 128K RRF, 128K Hybrid BM25 + TF-IDF Cosine RRF, and 15-Turn Agentic Grep/Search @ 128K).
 2. External 10-event public SEC accounting & governance ground-truth benchmark (independent of Savant).
 3. SubQ Snap 1.3 negative-control discrimination check (consistent multi-year SEC passage pairs vs real findings).
 """
@@ -20,7 +20,7 @@ import numpy as np
 from rank_bm25 import BM25Okapi
 
 from .config import DATA_DIR, SHOWCASE_DIR
-from .edgar import FilingDoc, ensure_local_corpus
+from .edgar import CHARS_PER_TOKEN, FilingDoc, ensure_local_corpus
 from .rag_baseline import (
     RAG_128K_SUBQUERIES,
     _chunk_corpus,
@@ -123,6 +123,103 @@ def build_rag_128k_hybrid_context(
     )
 
 
+GREP_AGENT_15_TURNS: list[tuple[str, str]] = [
+    ("turn_01_useful_lives", r"useful li(?:fe|ves)|depreciation.{0,120}?(?:extend|increas|decreas|estimat)"),
+    ("turn_02_uncommenced_leases", r"leases?.{0,120}?(?:not yet commenced|uncommenced)|uncommenced.{0,80}?leases?"),
+    ("turn_03_purchase_commitments", r"unconditional purchase obligation|non-cancelable purchase|cloud.{0,80}?commitment"),
+    ("turn_04_customer_concentration", r"major customer|concentration of credit|accounted for \d+%.{0,60}?revenue|single customer"),
+    ("turn_05_export_controls_china", r"export control|entity list|foreclos|tariff|china.{0,80}?restriction"),
+    ("turn_06_litigation_regulatory", r"department of justice|antitrust|court of chancery|subpoena|class action"),
+    ("turn_07_ma_impairments", r"termination (?:fee|charge)|impairment charge|indefinite-lived intangible|write-off"),
+    ("turn_08_segments_metrics", r"reportable segment|reclassif|ceased reporting|discontinued"),
+    ("turn_09_rpo_backlog", r"remaining performance obligation|deferred revenue|backlog"),
+    ("turn_10_warranty_recalls", r"warranty reserve|product recall|accrued warranty"),
+    ("turn_11_related_party_pledges", r"related[- ]party|pledged.{0,80}?shares|personal indebtedness"),
+    ("turn_12_governance_compensation", r"special committee|compensation committee.{0,80}?independen|performance award"),
+    ("turn_13_reincorporation_bylaws", r"reincorporat|derivative (?:suit|proceeding|action)|substantially equivalent"),
+    ("turn_14_roadmap_cadence", r"full self-driving|robotaxi|architecture cadence|production ramp"),
+    ("turn_15_tax_contingencies", r"uncertain tax position|pillar two|tax authority|irs examination"),
+]
+
+
+def build_agentic_grep_15turn_context(
+    docs: list[FilingDoc],
+    raw_map: dict[str, str],
+    token_budget: int = 128_000,
+) -> tuple[str, dict[str, Any]]:
+    """Simulate a 15-turn forensic grep/search tool agent with a 128K cumulative context budget.
+
+    On each turn, the agent runs a domain-standard SEC forensic regex across all indexed chunks,
+    round-robins across distinct filings (`doc_id`) ordered by regex match density so no single
+    noisy filing monopolizes the turn, and appends unseen chunks up to the turn's rolling budget.
+    """
+    chunks, _ = _chunk_corpus(docs, raw_map)
+    if not chunks:
+        return "", {
+            "total_chunks_indexed": 0,
+            "chunks_retrieved": 0,
+            "token_budget": token_budget,
+            "est_rag_tokens": 0,
+            "turns": len(GREP_AGENT_15_TURNS),
+            "retrieval_strategy": "15-Turn Agentic Grep (Round-Robin Multi-Filing, 128K Cap)",
+        }
+
+    selected_indices: list[int] = []
+    seen_indices: set[int] = set()
+    used_tokens = 0
+    n_turns = len(GREP_AGENT_15_TURNS)
+
+    for turn_idx, (_, pattern) in enumerate(GREP_AGENT_15_TURNS):
+        remaining_turns = n_turns - turn_idx
+        turn_cap = used_tokens + max(1, (token_budget - used_tokens) // remaining_turns)
+        rx = re.compile(pattern, re.I)
+
+        by_doc: dict[str, list[tuple[int, int]]] = {}
+        for idx, ch in enumerate(chunks):
+            if idx in seen_indices:
+                continue
+            hits = len(rx.findall(ch["text"]))
+            if hits > 0:
+                by_doc.setdefault(ch["doc_id"], []).append((hits, idx))
+
+        for doc_list in by_doc.values():
+            doc_list.sort(key=lambda pair: (-pair[0], pair[1]))
+
+        # Round-robin across matching filings so cross-year / cross-company hits get fair turn slots
+        doc_keys = sorted(
+            by_doc.keys(),
+            key=lambda dk: (-by_doc[dk][0][0], dk),
+        )
+        round_pos = 0
+        added_any = True
+        while added_any and used_tokens < turn_cap:
+            added_any = False
+            for dk in doc_keys:
+                bucket = by_doc[dk]
+                if round_pos >= len(bucket):
+                    continue
+                added_any = True
+                _, c_idx = bucket[round_pos]
+                c_tok = int(len(chunks[c_idx]["text"]) / CHARS_PER_TOKEN) + 32
+                if used_tokens + c_tok <= turn_cap:
+                    seen_indices.add(c_idx)
+                    selected_indices.append(c_idx)
+                    used_tokens += c_tok
+                if used_tokens >= turn_cap:
+                    break
+            round_pos += 1
+
+    return _pack_ranked_chunks(
+        chunks,
+        selected_indices,
+        token_budget=token_budget,
+        extra_meta={
+            "turns": n_turns,
+            "retrieval_strategy": "15-Turn Agentic Grep (Round-Robin Multi-Filing, 128K Cap)",
+        },
+    )
+
+
 def _load_showcase_docs(audit_id: str) -> tuple[dict[str, Any], list[FilingDoc], dict[str, str]]:
     payload = json.loads((SHOWCASE_DIR / f"{audit_id}.json").read_text(encoding="utf-8"))
     _, raw_map, doc_meta_map = ensure_local_corpus(audit_id, showcase_payload=payload)
@@ -163,9 +260,13 @@ def evaluate_noncircular_coretrieval(
         "q_64k": 0,
         "q_128k": 0,
         "q_hybrid": 0,
+        "q_grep15": 0,
         "f_64k": 0,
         "f_128k": 0,
         "f_hybrid": 0,
+        "f_grep15": 0,
+        "grep15_zero_quotes_missed": 0,
+        "grep15_partial_hop_missed": 0,
     }
 
     for aid in ids:
@@ -173,12 +274,20 @@ def evaluate_noncircular_coretrieval(
         ctx_64k, _ = build_rag_64k_context(docs, raw_map, token_budget=64_000)
         ctx_128k, _ = build_rag_128k_multiquery_context(docs, raw_map, token_budget=128_000)
         ctx_hybrid, _ = build_rag_128k_hybrid_context(docs, raw_map, token_budget=128_000)
-        cached_contexts[aid] = {"64k": ctx_64k, "128k": ctx_128k, "hybrid": ctx_hybrid}
+        ctx_grep15, _ = build_agentic_grep_15turn_context(docs, raw_map, token_budget=128_000)
+        cached_contexts[aid] = {
+            "64k": ctx_64k,
+            "128k": ctx_128k,
+            "hybrid": ctx_hybrid,
+            "grep15": ctx_grep15,
+        }
 
         findings = payload.get("report", {}).get("findings", [])
         s_q = 0
-        q64 = q128 = qhyb = 0
-        f64 = f128 = fhyb = 0
+        q64 = q128 = qhyb = qgrep = 0
+        f64 = f128 = fhyb = fgrep = 0
+        grep_zero_miss = 0
+        grep_partial_miss = 0
 
         for f in findings:
             evs = f.get("evidence", [])
@@ -187,18 +296,22 @@ def evaluate_noncircular_coretrieval(
             hits_64 = []
             hits_128 = []
             hits_hyb = []
+            hits_grep = []
             for ev in evs:
                 q = ev.get("quote", "")
                 s_q += 1
                 h64 = verify_quote_in_text(q, ctx_64k)["verified"]
                 h128 = verify_quote_in_text(q, ctx_128k)["verified"]
                 hhyb = verify_quote_in_text(q, ctx_hybrid)["verified"]
+                hgrep = verify_quote_in_text(q, ctx_grep15)["verified"]
                 hits_64.append(h64)
                 hits_128.append(h128)
                 hits_hyb.append(hhyb)
+                hits_grep.append(hgrep)
                 q64 += int(h64)
                 q128 += int(h128)
                 qhyb += int(hhyb)
+                qgrep += int(hgrep)
 
             if all(hits_64):
                 f64 += 1
@@ -206,6 +319,12 @@ def evaluate_noncircular_coretrieval(
                 f128 += 1
             if all(hits_hyb):
                 fhyb += 1
+            if all(hits_grep):
+                fgrep += 1
+            elif any(hits_grep):
+                grep_partial_miss += 1
+            else:
+                grep_zero_miss += 1
 
         nf = len(findings)
         totals["findings"] += nf
@@ -213,9 +332,13 @@ def evaluate_noncircular_coretrieval(
         totals["q_64k"] += q64
         totals["q_128k"] += q128
         totals["q_hybrid"] += qhyb
+        totals["q_grep15"] += qgrep
         totals["f_64k"] += f64
         totals["f_128k"] += f128
         totals["f_hybrid"] += fhyb
+        totals["f_grep15"] += fgrep
+        totals["grep15_zero_quotes_missed"] += grep_zero_miss
+        totals["grep15_partial_hop_missed"] += grep_partial_miss
 
         per_showcase.append(
             {
@@ -225,12 +348,15 @@ def evaluate_noncircular_coretrieval(
                 "quotes_hit_64k": q64,
                 "quotes_hit_128k_rrf": q128,
                 "quotes_hit_128k_hybrid": qhyb,
+                "quotes_hit_128k_grep15": qgrep,
                 "all_evidence_coretrieved_64k": f64,
                 "all_evidence_coretrieved_128k_rrf": f128,
                 "all_evidence_coretrieved_128k_hybrid": fhyb,
+                "all_evidence_coretrieved_128k_grep15": fgrep,
                 "coretrieved_64k_pct": round((f64 / max(1, nf)) * 100, 1),
                 "coretrieved_128k_rrf_pct": round((f128 / max(1, nf)) * 100, 1),
                 "coretrieved_128k_hybrid_pct": round((fhyb / max(1, nf)) * 100, 1),
+                "coretrieved_128k_grep15_pct": round((fgrep / max(1, nf)) * 100, 1),
             }
         )
 
@@ -245,12 +371,20 @@ def evaluate_noncircular_coretrieval(
         "quotes_hit_128k_rrf_pct": round(totals["q_128k"] / tq * 100, 1),
         "quotes_hit_128k_hybrid": totals["q_hybrid"],
         "quotes_hit_128k_hybrid_pct": round(totals["q_hybrid"] / tq * 100, 1),
+        "quotes_hit_128k_grep15": totals["q_grep15"],
+        "quotes_hit_128k_grep15_pct": round(totals["q_grep15"] / tq * 100, 1),
         "findings_coretrieved_64k": totals["f_64k"],
         "findings_coretrieved_64k_pct": round(totals["f_64k"] / tf * 100, 1),
         "findings_coretrieved_128k_rrf": totals["f_128k"],
         "findings_coretrieved_128k_rrf_pct": round(totals["f_128k"] / tf * 100, 1),
         "findings_coretrieved_128k_hybrid": totals["f_hybrid"],
         "findings_coretrieved_128k_hybrid_pct": round(totals["f_hybrid"] / tf * 100, 1),
+        "findings_coretrieved_128k_grep15": totals["f_grep15"],
+        "findings_coretrieved_128k_grep15_pct": round(totals["f_grep15"] / tf * 100, 1),
+        "grep15_failure_taxonomy": {
+            "ZERO_LEXICAL_MATCH_OR_CROWDED_OUT": totals["grep15_zero_quotes_missed"],
+            "PARTIAL_HOP_PEER_OR_YEAR_EVICTED": totals["grep15_partial_hop_missed"],
+        },
         "per_showcase": per_showcase,
     }
     return summary, cached_contexts
@@ -375,7 +509,7 @@ def evaluate_external_ground_truth(
 ) -> dict[str, Any]:
     """Evaluate 10 externally documented public SEC events without using an LLM judge."""
     rows: list[dict[str, Any]] = []
-    c64 = c128 = chyb = csav = 0
+    c64 = c128 = chyb = cgrep = csav = 0
 
     showcases_cache: dict[str, dict[str, Any]] = {}
     for ev in EXTERNAL_GROUND_TRUTH_EVENTS:
@@ -387,6 +521,11 @@ def evaluate_external_ground_truth(
         hit_64 = all(_context_has_doc_anchor(ctxs["64k"], a["doc_id"], a["pattern"]) for a in ev["anchors"])
         hit_128 = all(_context_has_doc_anchor(ctxs["128k"], a["doc_id"], a["pattern"]) for a in ev["anchors"])
         hit_hyb = all(_context_has_doc_anchor(ctxs["hybrid"], a["doc_id"], a["pattern"]) for a in ev["anchors"])
+        hit_grep = (
+            all(_context_has_doc_anchor(ctxs["grep15"], a["doc_id"], a["pattern"]) for a in ev["anchors"])
+            if "grep15" in ctxs
+            else False
+        )
 
         # Deterministic check on precomputed Savant report + sample Q&A text
         savant_blob = json.dumps(showcases_cache[aid].get("report", {})) + json.dumps(
@@ -397,6 +536,7 @@ def evaluate_external_ground_truth(
         c64 += int(hit_64)
         c128 += int(hit_128)
         chyb += int(hit_hyb)
+        cgrep += int(hit_grep)
         csav += int(hit_savant)
 
         rows.append(
@@ -407,6 +547,7 @@ def evaluate_external_ground_truth(
                 "rag_64k_both_anchors": hit_64,
                 "rag_128k_rrf_both_anchors": hit_128,
                 "rag_128k_hybrid_both_anchors": hit_hyb,
+                "grep_15t_128k_both_anchors": hit_grep,
                 "savant_full_context_surfaced": hit_savant,
             }
         )
@@ -420,6 +561,8 @@ def evaluate_external_ground_truth(
         "rag_128k_rrf_pct": round(c128 / n * 100, 1),
         "rag_128k_hybrid_coretrieved": chyb,
         "rag_128k_hybrid_pct": round(chyb / n * 100, 1),
+        "grep_15t_128k_coretrieved": cgrep,
+        "grep_15t_128k_pct": round(cgrep / n * 100, 1),
         "savant_full_context_surfaced": csav,
         "savant_full_context_pct": round(csav / n * 100, 1),
         "events": rows,
@@ -566,7 +709,16 @@ def evaluate_snap_negative_controls(
 def run_full_rigor_evaluation(run_live_snap_controls: bool = True) -> dict[str, Any]:
     coret, cached_contexts = evaluate_noncircular_coretrieval()
     ext = evaluate_external_ground_truth(cached_contexts)
-    snap_ctrl = evaluate_snap_negative_controls() if run_live_snap_controls else None
+    if run_live_snap_controls:
+        snap_ctrl = evaluate_snap_negative_controls()
+    else:
+        existing_path = DATA_DIR.parent / "docs" / "rigor_eval.json"
+        snap_ctrl = None
+        if existing_path.exists():
+            try:
+                snap_ctrl = json.loads(existing_path.read_text(encoding="utf-8")).get("snap_negative_controls")
+            except Exception:
+                snap_ctrl = None
     out = {
         "noncircular_coretrieval": coret,
         "external_ground_truth": ext,
