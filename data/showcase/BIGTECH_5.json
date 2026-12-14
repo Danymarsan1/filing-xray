@@ -949,6 +949,22 @@
           "desk_routing": "credit_accounting",
           "input_tokens": 772,
           "latency_ms": 1769.0
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 2601457,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "AMZN",
+            "META",
+            "MSFT"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -1038,7 +1054,24 @@
           "desk_routing": "credit_accounting",
           "input_tokens": 798,
           "latency_ms": 1770.9
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 2434850,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GOOGL",
+            "META",
+            "MSFT"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "Server useful-life extensions at MSFT, GOOGL and META each carry a disclosed $0.86B-$3.9B earnings effect"
       },
       {
         "id": "F03",
@@ -1126,6 +1159,22 @@
           "desk_routing": "governance_proxy",
           "input_tokens": 824,
           "latency_ms": 1897.9
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 1424546,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "AMZN",
+            "MSFT"
+          ],
+          "cross_company": true,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -1215,7 +1264,25 @@
           "desk_routing": "credit_accounting",
           "input_tokens": 797,
           "latency_ms": 1793.3
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 2373137,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "GOOGL",
+            "META",
+            "MSFT"
+          ],
+          "cross_company": true,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "Uncommenced data-center leases disclosed well beyond recognized lease liabilities"
       },
       {
         "id": "F05",
@@ -1324,7 +1391,23 @@
           "desk_routing": "credit_accounting",
           "input_tokens": 950,
           "latency_ms": 1708.4
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 1669211,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "GOOGL",
+            "META"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "Non-cancelable purchase commitments disclosed at $924.4B (GOOGL) and $454.5B (META)"
       },
       {
         "id": "F06",
@@ -1413,7 +1496,25 @@
           "desk_routing": "legal_regulatory",
           "input_tokens": 817,
           "latency_ms": 1675.1
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 3127985,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "AAPL",
+            "GOOGL",
+            "META"
+          ],
+          "cross_company": true,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "Disclosed regulatory fines move from app-store conduct to ad-tech remedies"
       },
       {
         "id": "F07",
@@ -1501,7 +1602,23 @@
           "desk_routing": "legal_regulatory",
           "input_tokens": 722,
           "latency_ms": 1540.2
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 255638,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "META"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "Meta youth-safety and EU DSA disclosures move from inquiry to an $18.59B liability"
       },
       {
         "id": "F08",
@@ -1570,6 +1687,22 @@
           "desk_routing": "equity_research",
           "input_tokens": 629,
           "latency_ms": 1687.9
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 892611,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "GOOGL",
+            "MSFT"
+          ],
+          "cross_company": true,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -1639,6 +1772,21 @@
           "desk_routing": "legal_regulatory",
           "input_tokens": 604,
           "latency_ms": 1677.1
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 689782,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "AAPL",
+            "MSFT"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -1709,7 +1857,23 @@
           "desk_routing": "credit_accounting",
           "input_tokens": 620,
           "latency_ms": 1204.0
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 1690468,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "GOOGL",
+            "META"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "Residual-value guarantees (META) and credit derivatives (GOOGL) disclosed in lease and financing notes"
       },
       {
         "id": "F11",
@@ -1778,6 +1942,21 @@
           "desk_routing": "equity_research",
           "input_tokens": 677,
           "latency_ms": 1650.0
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 1684284,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "GOOGL",
+            "META"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -1847,7 +2026,23 @@
           "desk_routing": "credit_accounting",
           "input_tokens": 671,
           "latency_ms": 1488.6
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 1561925,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "GOOGL",
+            "META"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "Debt issuance rises alongside AI infrastructure spending at Alphabet and Meta"
       },
       {
         "id": "F13",
@@ -1916,7 +2111,23 @@
           "desk_routing": "legal_regulatory",
           "input_tokens": 617,
           "latency_ms": 1517.1
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 706555,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "AAPL",
+            "MSFT"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "Tax contingencies move from disclosed uncertainty to multi-billion-dollar accruals"
       },
       {
         "id": "F14",
@@ -2005,6 +2216,23 @@
           "desk_routing": "credit_accounting",
           "input_tokens": 795,
           "latency_ms": 1637.2
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 1655685,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "AMZN",
+            "GOOGL",
+            "META"
+          ],
+          "cross_company": true,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       }
     ],
@@ -4805,5 +5033,13 @@
         "sonnet_equiv_cost_usd": 11.24
       }
     }
-  ]
+  ],
+  "context_summary": {
+    "findings": 14,
+    "long_context": 14,
+    "cross_filing": 0,
+    "local": 0,
+    "median_span_tokens": 1669211,
+    "max_span_tokens": 3127985
+  }
 }

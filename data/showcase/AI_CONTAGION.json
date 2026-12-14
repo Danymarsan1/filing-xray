@@ -764,7 +764,23 @@
           "desk_routing": "credit_accounting",
           "input_tokens": 704,
           "latency_ms": 3498.1
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 2058119,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "MSFT",
+            "ORCL"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "Uncommenced data-center leases disclosed at $329B (MSFT) and $260B (ORCL)"
       },
       {
         "id": "F02",
@@ -833,7 +849,23 @@
           "desk_routing": "credit_accounting",
           "input_tokens": 624,
           "latency_ms": 3497.3
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 1153180,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "META",
+            "ORCL"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "Lease-related guarantees disclosed in META and ORCL data-center arrangements"
       },
       {
         "id": "F03",
@@ -902,7 +934,23 @@
           "desk_routing": "credit_accounting",
           "input_tokens": 646,
           "latency_ms": 4240.3
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 1834599,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "META",
+            "NVDA"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "META lengthens server lives to 5.5 years as NVDA moves to an annual architecture cadence"
       },
       {
         "id": "F04",
@@ -971,7 +1019,23 @@
           "desk_routing": "equity_research",
           "input_tokens": 659,
           "latency_ms": 3938.1
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 839556,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "MSFT",
+            "NVDA"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "NVDA reports a 13% customer while MSFT reports no 10% customer in the same period"
       },
       {
         "id": "F05",
@@ -1040,7 +1104,23 @@
           "desk_routing": "equity_research",
           "input_tokens": 596,
           "latency_ms": 3513.5
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 851294,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "MSFT",
+            "NVDA"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "NVDA and MSFT describe China export-control exposure in different terms"
       },
       {
         "id": "F06",
@@ -1109,6 +1189,21 @@
           "desk_routing": "equity_research",
           "input_tokens": 635,
           "latency_ms": 3978.2
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 2157495,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "MSFT",
+            "ORCL"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -1178,7 +1273,24 @@
           "desk_routing": "credit_accounting",
           "input_tokens": 671,
           "latency_ms": 3338.6
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 1766562,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "META",
+            "NVDA"
+          ],
+          "cross_company": true,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "NVDA $95B supply commitments alongside META $349B non-cancelable commitments"
       },
       {
         "id": "F08",
@@ -1248,6 +1360,21 @@
           "desk_routing": "equity_research",
           "input_tokens": 659,
           "latency_ms": 1384.0
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 2884353,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NVDA",
+            "ORCL"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -1317,6 +1444,21 @@
           "desk_routing": "credit_accounting",
           "input_tokens": 687,
           "latency_ms": 3900.9
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 2239424,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "MSFT",
+            "ORCL"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -1387,6 +1529,21 @@
           "desk_routing": "credit_accounting",
           "input_tokens": 633,
           "latency_ms": 1843.5
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 2893223,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NVDA",
+            "ORCL"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -1456,6 +1613,22 @@
           "desk_routing": "equity_research",
           "input_tokens": 674,
           "latency_ms": 3406.5
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 1112067,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "META",
+            "ORCL"
+          ],
+          "cross_company": true,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -1526,7 +1699,23 @@
           "desk_routing": "credit_accounting",
           "input_tokens": 722,
           "latency_ms": 1468.8
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 2891104,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NVDA",
+            "ORCL"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "Cloud capacity commitments disclosed at $27B (NVDA) and $19B (ORCL)"
       }
     ],
     "evolution_tracks": [
@@ -4080,5 +4269,13 @@
         "sonnet_equiv_cost_usd": 10.36
       }
     }
-  ]
+  ],
+  "context_summary": {
+    "findings": 12,
+    "long_context": 12,
+    "cross_filing": 0,
+    "local": 0,
+    "median_span_tokens": 2058119,
+    "max_span_tokens": 2893223
+  }
 }

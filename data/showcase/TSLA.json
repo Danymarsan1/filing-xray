@@ -253,7 +253,21 @@
           "TSLA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG never examined the vertical-integration superlative shift from 'only' to 'first' to boilerplate."
+        "rag_128k_reason": "RAG never examined the vertical-integration superlative shift from 'only' to 'first' to boilerplate.",
+        "context_metrics": {
+          "evidence_span_tokens": 231287,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
       },
       {
         "id": "F02",
@@ -321,7 +335,22 @@
           "TSLA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG addressed autonomy regulation, not the full-self-driving hardware claim versus supervised/FSD caveats."
+        "rag_128k_reason": "RAG addressed autonomy regulation, not the full-self-driving hardware claim versus supervised/FSD caveats.",
+        "context_metrics": {
+          "evidence_span_tokens": 848527,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "2016 'full self-driving hardware' language versus later 'driver must remain fully engaged' language"
       },
       {
         "id": "F03",
@@ -389,7 +418,22 @@
           "TSLA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG did not compare the Buffalo/SUNY payment obligation with its later immateriality language."
+        "rag_128k_reason": "RAG did not compare the Buffalo/SUNY payment obligation with its later immateriality language.",
+        "context_metrics": {
+          "evidence_span_tokens": 845609,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "Buffalo program payment described as immaterial in later filings"
       },
       {
         "id": "F04",
@@ -457,7 +501,22 @@
           "TSLA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG did not trace the $2 billion xAI preferred investment becoming SpaceX common stock."
+        "rag_128k_reason": "RAG did not trace the $2 billion xAI preferred investment becoming SpaceX common stock.",
+        "context_metrics": {
+          "evidence_span_tokens": 19454,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
       },
       {
         "id": "F05",
@@ -525,7 +584,21 @@
           "TSLA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG did not track the narrowing of key-man risk from Musk and Straubel to Musk alone."
+        "rag_128k_reason": "RAG did not track the narrowing of key-man risk from Musk and Straubel to Musk alone.",
+        "context_metrics": {
+          "evidence_span_tokens": 359045,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
       },
       {
         "id": "F06",
@@ -612,7 +685,22 @@
           "TSLA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG discussed regulatory credits but not the 2024 peak-to-2026 collapse tied to OBBBA restrictions."
+        "rag_128k_reason": "RAG discussed regulatory credits but not the 2024 peak-to-2026 collapse tied to OBBBA restrictions.",
+        "context_metrics": {
+          "evidence_span_tokens": 176583,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
       },
       {
         "id": "F07",
@@ -680,7 +768,21 @@
           "TSLA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG did not compare the 500,000-vehicle 2018 target with the 254,530 actual production."
+        "rag_128k_reason": "RAG did not compare the 500,000-vehicle 2018 target with the 254,530 actual production.",
+        "context_metrics": {
+          "evidence_span_tokens": 231517,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
       },
       {
         "id": "F08",
@@ -748,7 +850,21 @@
           "TSLA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG did not follow the Solar Roof production timeline from summer 2017 to later installation and margin-drag disclosures."
+        "rag_128k_reason": "RAG did not follow the Solar Roof production timeline from summer 2017 to later installation and margin-drag disclosures.",
+        "context_metrics": {
+          "evidence_span_tokens": 849558,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
       },
       {
         "id": "F09",
@@ -816,7 +932,21 @@
           "TSLA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG did not address the Model 3 volume-production promise or the battery-module bottleneck."
+        "rag_128k_reason": "RAG did not address the Model 3 volume-production promise or the battery-module bottleneck.",
+        "context_metrics": {
+          "evidence_span_tokens": 129816,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
       },
       {
         "id": "F10",
@@ -884,7 +1014,22 @@
           "TSLA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG did not trace the interest-rate exposure disclosure from 'no material exposure' to $1.68 billion interest income."
+        "rag_128k_reason": "RAG did not trace the interest-rate exposure disclosure from 'no material exposure' to $1.68 billion interest income.",
+        "context_metrics": {
+          "evidence_span_tokens": 917360,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "2017 'no material exposure' on cash-equivalent rates versus $1.68B of interest income in 2025"
       },
       {
         "id": "F11",
@@ -952,7 +1097,22 @@
           "TSLA"
         ],
         "caught_by_rag_128k": true,
-        "rag_128k_reason": "RAG caught the multi-filing growth in resale-value guarantee exposure to roughly $4 billion, though it started from 2023 rather than 2016."
+        "rag_128k_reason": "RAG caught the multi-filing growth in resale-value guarantee exposure to roughly $4 billion, though it started from 2023 rather than 2016.",
+        "context_metrics": {
+          "evidence_span_tokens": 977863,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
       },
       {
         "id": "F12",
@@ -1020,7 +1180,21 @@
           "TSLA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG did not connect the UAW organizing campaign to the later Fifth Circuit litigation."
+        "rag_128k_reason": "RAG did not connect the UAW organizing campaign to the later Fifth Circuit litigation.",
+        "context_metrics": {
+          "evidence_span_tokens": 463249,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
       }
     ],
     "evolution_tracks": [
@@ -2741,5 +2915,13 @@
         "sonnet_equiv_cost_usd": 3.21
       }
     }
-  ]
+  ],
+  "context_summary": {
+    "findings": 12,
+    "long_context": 6,
+    "cross_filing": 5,
+    "local": 1,
+    "median_span_tokens": 463249,
+    "max_span_tokens": 977863
+  }
 }

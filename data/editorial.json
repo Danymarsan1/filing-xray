@@ -1,0 +1,60 @@
+{
+  "_about": "Human editorial layer applied on top of the model output. `display_title` replaces a model headline that implied intent or used loaded wording; the original model title is always kept in `title` and shown on hover. `external_validation` links a finding to a later, independent public record (regulator order or court opinion). Nothing here changes evidence, quotes, verification or scores. Applied by `python -m filing_xray annotate`.",
+  "titles": {
+    "BIGTECH_5": {
+      "F02": "Server useful-life extensions at MSFT, GOOGL and META each carry a disclosed $0.86B-$3.9B earnings effect",
+      "F04": "Uncommenced data-center leases disclosed well beyond recognized lease liabilities",
+      "F05": "Non-cancelable purchase commitments disclosed at $924.4B (GOOGL) and $454.5B (META)",
+      "F06": "Disclosed regulatory fines move from app-store conduct to ad-tech remedies",
+      "F07": "Meta youth-safety and EU DSA disclosures move from inquiry to an $18.59B liability",
+      "F10": "Residual-value guarantees (META) and credit derivatives (GOOGL) disclosed in lease and financing notes",
+      "F12": "Debt issuance rises alongside AI infrastructure spending at Alphabet and Meta",
+      "F13": "Tax contingencies move from disclosed uncertainty to multi-billion-dollar accruals"
+    },
+    "AI_CONTAGION": {
+      "F01": "Uncommenced data-center leases disclosed at $329B (MSFT) and $260B (ORCL)",
+      "F02": "Lease-related guarantees disclosed in META and ORCL data-center arrangements",
+      "F03": "META lengthens server lives to 5.5 years as NVDA moves to an annual architecture cadence",
+      "F04": "NVDA reports a 13% customer while MSFT reports no 10% customer in the same period",
+      "F05": "NVDA and MSFT describe China export-control exposure in different terms",
+      "F07": "NVDA $95B supply commitments alongside META $349B non-cancelable commitments",
+      "F12": "Cloud capacity commitments disclosed at $27B (NVDA) and $19B (ORCL)"
+    },
+    "TSLA_PROXIES": {
+      "F01": "2018 proxy called the pay committee independent; the 2024 proxy reproduces a court finding of undisclosed conflicts",
+      "F06": "2024 proxy calls Texas and Delaware law 'substantially equivalent'; a later proxy documents a 3% derivative-suit threshold",
+      "F08": "Tornetta fee request disclosed at 29.4M shares, later at about $65 million"
+    },
+    "TSLA": {
+      "F02": "2016 'full self-driving hardware' language versus later 'driver must remain fully engaged' language",
+      "F03": "Buffalo program payment described as immaterial in later filings",
+      "F10": "2017 'no material exposure' on cash-equivalent rates versus $1.68B of interest income in 2025"
+    },
+    "NVDA": {
+      "F01": "FY2018 10-K credits crypto mining for OEM GPU growth; FY2022 10-K says the impact cannot be estimated",
+      "F05": "Supply commitments disclosed at $9B (FY2022) and $95B (FY2026)",
+      "F07": "Inventory provisions disclosed at $354M and later $7.2B",
+      "F09": "Risk factors move from IP litigation to securities and governance proceedings",
+      "F10": "Disclosed guarantee exposure moves from $3.5B to $105B",
+      "F11": "Goodwill reported at $618M (FY2019) and $20.8B (FY2026)"
+    }
+  },
+  "external_validation": {
+    "NVDA": {
+      "F01": {
+        "kind": "regulator",
+        "label": "SEC settled order, May 6, 2022 ($5.5M penalty)",
+        "url": "https://www.sec.gov/news/press-release/2022-79",
+        "note": "The SEC found NVIDIA did not disclose that crypto mining was a significant driver of FY2018 Gaming growth while it did attribute crypto demand in other business lines, giving the impression Gaming was not significantly affected. The FY2018 10-K quote cited here is one such attribution (OEM GeForce growth). The audit did not include the FY2018 10-Qs the order cites, and NVIDIA settled without admitting or denying the findings."
+      }
+    },
+    "TSLA_PROXIES": {
+      "F01": {
+        "kind": "court",
+        "label": "Tornetta v. Musk, Del. Ch. Jan. 30, 2024 (rescission later reversed by the Delaware Supreme Court, Dec. 2025)",
+        "url": "https://courts.delaware.gov/Opinions/Download.aspx?id=372420",
+        "note": "The Court of Chancery found the 2018 proxy did not disclose compensation-committee members' conflicts with Musk. The 2024 proxy reproduces that opinion, which is how the second quote enters the corpus. The Delaware Supreme Court later reversed the rescission remedy without adopting a single view on liability."
+      }
+    }
+  }
+}

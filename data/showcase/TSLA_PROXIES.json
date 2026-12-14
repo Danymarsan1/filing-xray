@@ -544,6 +544,27 @@
           "desk_routing": "governance_proxy",
           "input_tokens": 633,
           "latency_ms": 1787.7
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 1661234,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "DEF 14A"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "2018 proxy called the pay committee independent; the 2024 proxy reproduces a court finding of undisclosed conflicts",
+        "external_validation": {
+          "kind": "court",
+          "label": "Tornetta v. Musk, Del. Ch. Jan. 30, 2024 (rescission later reversed by the Delaware Supreme Court, Dec. 2025)",
+          "url": "https://courts.delaware.gov/Opinions/Download.aspx?id=372420",
+          "note": "The Court of Chancery found the 2018 proxy did not disclose compensation-committee members' conflicts with Musk. The 2024 proxy reproduces that opinion, which is how the second quote enters the corpus. The Delaware Supreme Court later reversed the rescission remedy without adopting a single view on liability."
         }
       },
       {
@@ -612,6 +633,21 @@
           "desk_routing": "governance_proxy",
           "input_tokens": 670,
           "latency_ms": 1860.2
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 2079121,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "DEF 14A"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -680,6 +716,20 @@
           "desk_routing": "credit_accounting",
           "input_tokens": 665,
           "latency_ms": 1860.9
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 710736,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -748,6 +798,20 @@
           "desk_routing": "equity_research",
           "input_tokens": 660,
           "latency_ms": 1880.6
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 173859,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
         }
       },
       {
@@ -816,6 +880,20 @@
           "desk_routing": "governance_proxy",
           "input_tokens": 638,
           "latency_ms": 2243.1
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 763726,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "DEF 14A"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -884,7 +962,22 @@
           "desk_routing": "governance_proxy",
           "input_tokens": 658,
           "latency_ms": 1858.7
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 561154,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "DEF 14A"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "2024 proxy calls Texas and Delaware law 'substantially equivalent'; a later proxy documents a 3% derivative-suit threshold"
       },
       {
         "id": "F07",
@@ -952,6 +1045,21 @@
           "desk_routing": "governance_proxy",
           "input_tokens": 671,
           "latency_ms": 1782.6
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 771419,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "DEF 14A"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -1020,7 +1128,23 @@
           "desk_routing": "legal_regulatory",
           "input_tokens": 710,
           "latency_ms": 1882.2
-        }
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 604372,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q",
+            "DEF 14A"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "Tornetta fee request disclosed at 29.4M shares, later at about $65 million"
       },
       {
         "id": "F09",
@@ -1088,6 +1212,20 @@
           "desk_routing": "governance_proxy",
           "input_tokens": 655,
           "latency_ms": 1777.1
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 1926853,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "DEF 14A"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -1156,6 +1294,20 @@
           "desk_routing": "governance_proxy",
           "input_tokens": 679,
           "latency_ms": 1715.4
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 1421684,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "DEF 14A"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       },
       {
@@ -1224,6 +1376,20 @@
           "desk_routing": "governance_proxy",
           "input_tokens": 670,
           "latency_ms": 1809.7
+        },
+        "context_metrics": {
+          "evidence_span_tokens": 2067641,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "DEF 14A"
+          ],
+          "distinct_tickers": [
+            "TSLA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
         }
       }
     ],
@@ -3233,5 +3399,13 @@
         "sonnet_equiv_cost_usd": 7.44
       }
     }
-  ]
+  ],
+  "context_summary": {
+    "findings": 11,
+    "long_context": 10,
+    "cross_filing": 1,
+    "local": 0,
+    "median_span_tokens": 771419,
+    "max_span_tokens": 2079121
+  }
 }

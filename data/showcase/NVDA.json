@@ -253,7 +253,28 @@
           "NVDA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "No RAG finding addressed cryptocurrency-mining demand being credited in FY2018 and later deemed unestimable."
+        "rag_128k_reason": "No RAG finding addressed cryptocurrency-mining demand being credited in FY2018 and later deemed unestimable.",
+        "context_metrics": {
+          "evidence_span_tokens": 226604,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        },
+        "display_title": "FY2018 10-K credits crypto mining for OEM GPU growth; FY2022 10-K says the impact cannot be estimated",
+        "external_validation": {
+          "kind": "regulator",
+          "label": "SEC settled order, May 6, 2022 ($5.5M penalty)",
+          "url": "https://www.sec.gov/news/press-release/2022-79",
+          "note": "The SEC found NVIDIA did not disclose that crypto mining was a significant driver of FY2018 Gaming growth while it did attribute crypto demand in other business lines, giving the impression Gaming was not significantly affected. The FY2018 10-K quote cited here is one such attribution (OEM GeForce growth). The audit did not include the FY2018 10-Qs the order cites, and NVIDIA settled without admitting or denying the findings."
+        }
       },
       {
         "id": "F02",
@@ -321,7 +342,21 @@
           "NVDA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG discussed China/export-control charges but not the shift from generic trade risk to effective foreclosure from China's data center compute market."
+        "rag_128k_reason": "RAG discussed China/export-control charges but not the shift from generic trade risk to effective foreclosure from China's data center compute market.",
+        "context_metrics": {
+          "evidence_span_tokens": 450282,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
       },
       {
         "id": "F03",
@@ -389,7 +424,21 @@
           "NVDA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG noted 22% customer concentration but did not capture the FY2020 11% Dell baseline or the second 14% customer, so the specific multi-year shift was not matched."
+        "rag_128k_reason": "RAG noted 22% customer concentration but did not capture the FY2020 11% Dell baseline or the second 14% customer, so the specific multi-year shift was not matched.",
+        "context_metrics": {
+          "evidence_span_tokens": 404061,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
       },
       {
         "id": "F04",
@@ -457,7 +506,21 @@
           "NVDA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "No RAG finding covered the Arm acquisition's move from pending regulatory engagement to termination and write-off."
+        "rag_128k_reason": "No RAG finding covered the Arm acquisition's move from pending regulatory engagement to termination and write-off.",
+        "context_metrics": {
+          "evidence_span_tokens": 63586,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
       },
       {
         "id": "F05",
@@ -525,7 +588,22 @@
           "NVDA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG covered the $95.2B to $390B supply-commitment jump but missed the FY2022 $9B baseline and the tenfold four-year shift."
+        "rag_128k_reason": "RAG covered the $95.2B to $390B supply-commitment jump but missed the FY2022 $9B baseline and the tenfold four-year shift.",
+        "context_metrics": {
+          "evidence_span_tokens": 282601,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        },
+        "display_title": "Supply commitments disclosed at $9B (FY2022) and $95B (FY2026)"
       },
       {
         "id": "F06",
@@ -593,7 +671,22 @@
           "NVDA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG cited $390B commitments but not the FY2017 no-long-term-foundry-contract disclosure, so the inversion was missed."
+        "rag_128k_reason": "RAG cited $390B commitments but not the FY2017 no-long-term-foundry-contract disclosure, so the inversion was missed.",
+        "context_metrics": {
+          "evidence_span_tokens": 682776,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
       },
       {
         "id": "F07",
@@ -661,7 +754,22 @@
           "NVDA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG mentioned the H20 charge but not the $354M to $7.2B inventory-provision trajectory."
+        "rag_128k_reason": "RAG mentioned the H20 charge but not the $354M to $7.2B inventory-provision trajectory.",
+        "context_metrics": {
+          "evidence_span_tokens": 284345,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        },
+        "display_title": "Inventory provisions disclosed at $354M and later $7.2B"
       },
       {
         "id": "F08",
@@ -729,7 +837,22 @@
           "NVDA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "No RAG finding addressed the senior-notes balance or the $25B June 2026 issuance."
+        "rag_128k_reason": "No RAG finding addressed the senior-notes balance or the $25B June 2026 issuance.",
+        "context_metrics": {
+          "evidence_span_tokens": 349209,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
       },
       {
         "id": "F09",
@@ -797,7 +920,23 @@
           "NVDA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG captured a governance investigation but not the shift from FY2017 IP litigation to securities/derivative and government probes."
+        "rag_128k_reason": "RAG captured a governance investigation but not the shift from FY2017 IP litigation to securities/derivative and government probes.",
+        "context_metrics": {
+          "evidence_span_tokens": 718613,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "display_title": "Risk factors move from IP litigation to securities and governance proceedings"
       },
       {
         "id": "F10",
@@ -865,7 +1004,23 @@
           "NVDA"
         ],
         "caught_by_rag_128k": true,
-        "rag_128k_reason": "RAG identified the same guarantee escalation from $3.5B to $118B gross exposure across the FY2026 10-K and 2026 10-Qs."
+        "rag_128k_reason": "RAG identified the same guarantee escalation from $3.5B to $118B gross exposure across the FY2026 10-K and 2026 10-Qs.",
+        "context_metrics": {
+          "evidence_span_tokens": 50156,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        },
+        "display_title": "Disclosed guarantee exposure moves from $3.5B to $105B"
       },
       {
         "id": "F11",
@@ -933,7 +1088,22 @@
           "NVDA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "No RAG finding addressed goodwill growth from $618M to $20.8B."
+        "rag_128k_reason": "No RAG finding addressed goodwill growth from $618M to $20.8B.",
+        "context_metrics": {
+          "evidence_span_tokens": 468265,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        },
+        "display_title": "Goodwill reported at $618M (FY2019) and $20.8B (FY2026)"
       },
       {
         "id": "F12",
@@ -1001,7 +1171,22 @@
           "NVDA"
         ],
         "caught_by_rag_128k": false,
-        "rag_128k_reason": "RAG discussed the $32B neocloud commitments but not the FY2023 caution-to-commitment reversal."
+        "rag_128k_reason": "RAG discussed the $32B neocloud commitments but not the FY2023 caution-to-commitment reversal.",
+        "context_metrics": {
+          "evidence_span_tokens": 319122,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "NVDA"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
       }
     ],
     "evolution_tracks": [
@@ -2645,5 +2830,13 @@
         "sonnet_equiv_cost_usd": 2.16
       }
     }
-  ]
+  ],
+  "context_summary": {
+    "findings": 12,
+    "long_context": 4,
+    "cross_filing": 6,
+    "local": 2,
+    "median_span_tokens": 349209,
+    "max_span_tokens": 718613
+  }
 }
