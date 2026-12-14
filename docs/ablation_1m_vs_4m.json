@@ -1,0 +1,2666 @@
+{
+  "study_id": "ABLATION_1M_VS_4M_BIGTECH_5",
+  "title": "1.0M Frontier Context Window vs. 3.74M Full-Decade Context Window on BIGTECH_5 (5 Hyperscalers, 60 Filings)",
+  "generated_at": "2026-12-14T15:05:54.565846+00:00",
+  "methodology": {
+    "benchmark_corpus": "data/showcase/BIGTECH_5.json",
+    "cohort_tickers": [
+      "AAPL",
+      "MSFT",
+      "GOOGL",
+      "AMZN",
+      "META"
+    ],
+    "system_prompt": "FORENSIC_CONTAGION_SYSTEM_PROMPT (identical across 3.74M and 1.0M runs)",
+    "model": "subq-savant-1.4",
+    "reasoning_effort": "low",
+    "max_tokens": 65536,
+    "calibrated_chars_per_bpe_token": 4.8022,
+    "primary_1m_window_construction": "Fair recent-first balanced cohort window: each of the 5 companies first packs its most recent complete SEC filings (newest backward, presented chronologically within each company just like BIGTECH_5) up to a 200,000-token per-company base budget; remaining slack under a 995,000-token target is allocated greedily to the company with the lowest allocated token count whose next-most-recent filing fits. This yields 19 complete filings totaling 991,772 actual SubQ prompt tokens (99.18% utilization of a 1M window).",
+    "sensitivity_cuts_evaluated_deterministically": [
+      "balanced_per_company_1m (primary, 19 filings, 991,772 actual prompt tokens)",
+      "strict_200k_per_company (no cross-company slack sharing, 17 filings, ~845,383 calibrated tokens)",
+      "global_chronological_tail_1m (most recent filings across all 5 companies regardless of per-company balance, 18 filings filed >= 2025-02-07, ~974,846 calibrated tokens)"
+    ]
+  },
+  "headline_comparison": {
+    "full_4m_window": {
+      "filings_count": 60,
+      "date_range": "2017-02-03 -> 2026-11-03",
+      "prompt_tokens": 3744773,
+      "completion_tokens": 28925,
+      "reasoning_tokens": 19789,
+      "latency_seconds": 347.57,
+      "estimated_cost_usd": 0.0519,
+      "verified_findings": 14,
+      "verified_quotes": 37,
+      "total_quotes": 37,
+      "verification_rate_pct": 100.0,
+      "median_evidence_span_tokens": 1669211,
+      "max_evidence_span_tokens": 3127985
+    },
+    "balanced_1m_window_live": {
+      "filings_count": 19,
+      "filings_truncated_count": 41,
+      "tokens_truncated": 2753001,
+      "date_range": "2024-11-01 -> 2026-11-03",
+      "prompt_tokens": 991772,
+      "completion_tokens": 29986,
+      "reasoning_tokens": 21222,
+      "latency_seconds": 445.74,
+      "estimated_cost_usd": 0.1142,
+      "verified_findings": 12,
+      "verified_quotes": 33,
+      "total_quotes": 33,
+      "verification_rate_pct": 100.0,
+      "median_evidence_span_tokens": 452679,
+      "max_evidence_span_tokens": 812479
+    },
+    "deterministic_evidence_survival_at_1m": {
+      "balanced_per_company_1m": {
+        "findings_surviving": "10/14",
+        "finding_survival_rate_pct": 71.4,
+        "findings_severed": 4,
+        "severed_finding_ids": [
+          "F01",
+          "F02",
+          "F06",
+          "F07"
+        ],
+        "quotes_surviving": "30/37",
+        "quote_survival_rate_pct": 81.1
+      },
+      "strict_200k_per_company": {
+        "findings_surviving": "7/14",
+        "finding_survival_rate_pct": 50.0,
+        "findings_severed": 7,
+        "severed_finding_ids": [
+          "F01",
+          "F02",
+          "F06",
+          "F07",
+          "F08",
+          "F09",
+          "F13"
+        ],
+        "quotes_surviving": "27/37",
+        "quote_survival_rate_pct": 73.0
+      },
+      "global_chronological_tail_1m": {
+        "findings_surviving": "11/14",
+        "finding_survival_rate_pct": 78.6,
+        "findings_severed": 3,
+        "severed_finding_ids": [
+          "F01",
+          "F02",
+          "F07"
+        ],
+        "quotes_surviving": "32/37",
+        "quote_survival_rate_pct": 86.5
+      }
+    },
+    "live_1m_recovery_of_4m_findings": {
+      "full_recovery_count": 5,
+      "partial_degraded_count": 4,
+      "completely_missed_due_to_truncation_count": 1,
+      "missed_despite_deterministic_survival_count": 4,
+      "full_recovery_rate_pct": 35.7,
+      "full_or_partial_recovery_rate_pct": 64.3
+    },
+    "key_empirical_takeaway": "Packing 5 hyperscalers into a 1.0M-token window (~200K tokens/company = 19/60 filings, 991,772 actual prompt tokens) truncates 41 older filings (2.75M tokens, covering all 2017-2024 10-Ks except AAPL FY24). Deterministically, 4/14 full-window findings (28.6%) and 7/37 verified quotes (18.9%) are structurally severed (7/14 severed under a strict <=200K/company cap; 3/14 severed even under an unbalanced global chronological tail cut). In the live subq-savant-1.4 audit at 991,772 tokens (33/33 quotes verified, 100%), Savant fully recovers 5/14 full-decade findings (all 5 are 2025-2026 cross-sectional balance snapshots: uncommenced leases, purchase commitments, OpenAI commercial commitments, credit/residual guarantees, and 2026 capital raises), partially recovers 4/14 in degraded snapshot form without their historical baselines, and completely misses the marquee $7.46B cumulative depreciation earnings-boost finding (4M-F02: MSFT +$2.7B in FY21, META +$860M in FY22, GOOGL +$3.9B in FY23) because ASC 250 change-in-estimate dollar impacts are only quantified in Note 1 during the year of adoption."
+  },
+  "deterministic_survival_details": {
+    "balanced_per_company_1m": {
+      "filings_kept": 19,
+      "filings_total_4m": 60,
+      "filings_dropped": 41,
+      "calibrated_bpe_tokens_est": 982971,
+      "raw_est_tokens": 998368,
+      "findings_total_4m": 14,
+      "findings_surviving_1m_deterministic": 10,
+      "findings_severed_1m_deterministic": 4,
+      "finding_survival_rate_pct": 71.4,
+      "quotes_total_4m": 37,
+      "quotes_surviving_1m": 30,
+      "quotes_truncated_1m": 7,
+      "quote_survival_rate_pct": 81.1,
+      "per_company_allocation": {
+        "AAPL": {
+          "filings_kept": 5,
+          "filings_total_4m": 12,
+          "filings_dropped": 7,
+          "earliest_filing_kept": "2024-11-01",
+          "latest_filing_kept": "2026-11-03",
+          "earliest_filing_4m": "2017-11-03",
+          "calibrated_bpe_tokens": 168609,
+          "est_tokens": 171098,
+          "kept_doc_ids": [
+            "AAPL_10-K_2024-11-01",
+            "AAPL_10-K_2025-10-31",
+            "AAPL_10-Q_2026-05-01",
+            "AAPL_10-Q_2026-07-31",
+            "AAPL_10-K_2026-11-03"
+          ],
+          "dropped_doc_ids": [
+            "AAPL_10-K_2017-11-03",
+            "AAPL_10-K_2018-11-05",
+            "AAPL_10-K_2019-10-31",
+            "AAPL_10-K_2020-10-30",
+            "AAPL_10-K_2021-10-29",
+            "AAPL_10-K_2022-10-28",
+            "AAPL_10-K_2023-11-03"
+          ]
+        },
+        "MSFT": {
+          "filings_kept": 4,
+          "filings_total_4m": 12,
+          "filings_dropped": 8,
+          "earliest_filing_kept": "2025-07-30",
+          "latest_filing_kept": "2026-10-28",
+          "earliest_filing_4m": "2017-08-02",
+          "calibrated_bpe_tokens": 216951,
+          "est_tokens": 220366,
+          "kept_doc_ids": [
+            "MSFT_10-K_2025-07-30",
+            "MSFT_10-Q_2026-04-29",
+            "MSFT_10-K_2026-07-29",
+            "MSFT_10-Q_2026-10-28"
+          ],
+          "dropped_doc_ids": [
+            "MSFT_10-K_2017-08-02",
+            "MSFT_10-K_2018-08-03",
+            "MSFT_10-K_2019-08-01",
+            "MSFT_10-K_2020-07-30",
+            "MSFT_10-K_2021-07-29",
+            "MSFT_10-K_2022-07-28",
+            "MSFT_10-K_2023-07-27",
+            "MSFT_10-K_2024-07-30"
+          ]
+        },
+        "GOOGL": {
+          "filings_kept": 4,
+          "filings_total_4m": 12,
+          "filings_dropped": 8,
+          "earliest_filing_kept": "2025-02-05",
+          "latest_filing_kept": "2026-10-29",
+          "earliest_filing_4m": "2017-02-03",
+          "calibrated_bpe_tokens": 230080,
+          "est_tokens": 233724,
+          "kept_doc_ids": [
+            "GOOGL_10-K_2025-02-05",
+            "GOOGL_10-K_2026-02-05",
+            "GOOGL_10-Q_2026-07-23",
+            "GOOGL_10-Q_2026-10-29"
+          ],
+          "dropped_doc_ids": [
+            "GOOGL_10-K_2017-02-03",
+            "GOOGL_10-K_2018-02-06",
+            "GOOGL_10-K_2019-02-05",
+            "GOOGL_10-K_2020-02-04",
+            "GOOGL_10-K_2021-02-03",
+            "GOOGL_10-K_2022-02-02",
+            "GOOGL_10-K_2023-02-03",
+            "GOOGL_10-K_2024-01-31"
+          ]
+        },
+        "AMZN": {
+          "filings_kept": 4,
+          "filings_total_4m": 12,
+          "filings_dropped": 8,
+          "earliest_filing_kept": "2025-02-07",
+          "latest_filing_kept": "2026-10-30",
+          "earliest_filing_4m": "2017-02-10",
+          "calibrated_bpe_tokens": 198515,
+          "est_tokens": 201609,
+          "kept_doc_ids": [
+            "AMZN_10-K_2025-02-07",
+            "AMZN_10-K_2026-02-06",
+            "AMZN_10-Q_2026-07-31",
+            "AMZN_10-Q_2026-10-30"
+          ],
+          "dropped_doc_ids": [
+            "AMZN_10-K_2017-02-10",
+            "AMZN_10-K_2018-02-02",
+            "AMZN_10-K_2019-02-01",
+            "AMZN_10-K_2020-01-31",
+            "AMZN_10-K_2021-02-03",
+            "AMZN_10-K_2022-02-04",
+            "AMZN_10-K_2023-02-03",
+            "AMZN_10-K_2024-02-02"
+          ]
+        },
+        "META": {
+          "filings_kept": 2,
+          "filings_total_4m": 12,
+          "filings_dropped": 10,
+          "earliest_filing_kept": "2026-07-30",
+          "latest_filing_kept": "2026-10-22",
+          "earliest_filing_4m": "2017-02-03",
+          "calibrated_bpe_tokens": 168816,
+          "est_tokens": 171571,
+          "kept_doc_ids": [
+            "META_10-Q_2026-07-30",
+            "META_10-Q_2026-10-22"
+          ],
+          "dropped_doc_ids": [
+            "META_10-K_2017-02-03",
+            "META_10-K_2018-02-01",
+            "META_10-K_2019-01-31",
+            "META_10-K_2020-01-30",
+            "META_10-K_2021-01-28",
+            "META_10-K_2022-02-03",
+            "META_10-K_2023-02-02",
+            "META_10-K_2024-02-02",
+            "META_10-K_2025-01-30",
+            "META_10-K_2026-01-29"
+          ]
+        }
+      },
+      "surviving_findings": [
+        {
+          "id": "F03",
+          "title": "AI Lab Equity Stakes Are Reinforced by Multi-Year Cloud Purchase Commitments",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2023 -> 2026",
+          "tickers_involved": [
+            "MSFT",
+            "AMZN"
+          ],
+          "evidence_span_tokens_in_4m": 1424546,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 3,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "MSFT_10-K_2026-07-29",
+            "AMZN_10-Q_2026-07-31",
+            "AMZN_10-Q_2026-07-31"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F04",
+          "title": "Uncommenced Data-Center Leases Balloon Far Beyond Reported Lease Liabilities",
+          "category": "TIMELINE_SLIP",
+          "timeline_span": "2025 -> 2036",
+          "tickers_involved": [
+            "MSFT",
+            "GOOGL",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 2373137,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 3,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "MSFT_10-K_2026-07-29",
+            "GOOGL_10-Q_2026-10-29",
+            "META_10-Q_2026-07-30"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F05",
+          "title": "Non-Cancelable Purchase Commitments Reach $924.4B at GOOGL and $454.5B at META",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2026 -> 2030",
+          "tickers_involved": [
+            "GOOGL",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 1669211,
+          "quotes_total": 4,
+          "quotes_surviving_1m": 4,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "GOOGL_10-Q_2026-10-29",
+            "GOOGL_10-Q_2026-10-29",
+            "META_10-Q_2026-10-22",
+            "GOOGL_10-Q_2026-07-23"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F08",
+          "title": "AI Revenue Recognition Is Deferred While Infrastructure Obligations Commence",
+          "category": "TIMELINE_SLIP",
+          "timeline_span": "2026 -> 2031",
+          "tickers_involved": [
+            "GOOGL",
+            "MSFT"
+          ],
+          "evidence_span_tokens_in_4m": 892611,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "GOOGL_10-Q_2026-07-23",
+            "MSFT_10-K_2025-07-30"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F09",
+          "title": "China Manufacturing Reliance Persists Alongside Expanding Export-Control Risk",
+          "category": "SILENT_RISK_SHIFT",
+          "timeline_span": "2025 -> 2026",
+          "tickers_involved": [
+            "AAPL",
+            "MSFT"
+          ],
+          "evidence_span_tokens_in_4m": 689782,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "AAPL_10-K_2025-10-31",
+            "MSFT_10-K_2025-07-30"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F10",
+          "title": "Residual-Value Guarantees at META and Credit Derivatives at GOOGL Shift Risk Off Balance Sheet",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2025 -> 2032",
+          "tickers_involved": [
+            "META",
+            "GOOGL"
+          ],
+          "evidence_span_tokens_in_4m": 1690468,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "META_10-Q_2026-10-22",
+            "GOOGL_10-Q_2026-07-23"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F11",
+          "title": "Capital Return Posture Splits: Meta Halts Buybacks While Alphabet Raises Equity",
+          "category": "CONTRADICTION",
+          "timeline_span": "2026 -> 2026",
+          "tickers_involved": [
+            "META",
+            "GOOGL"
+          ],
+          "evidence_span_tokens_in_4m": 1684284,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "META_10-Q_2026-10-22",
+            "GOOGL_10-Q_2026-07-23"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F12",
+          "title": "Debt Issuance Surges to Fund AI Infrastructure Across Alphabet and Meta",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2026 -> 2066",
+          "tickers_involved": [
+            "GOOGL",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 1561925,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "GOOGL_10-Q_2026-10-29",
+            "META_10-Q_2026-07-30"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F13",
+          "title": "Tax Contingencies Move From Disclosed Uncertainty to Multi-Billion-Dollar Accruals",
+          "category": "SILENT_RISK_SHIFT",
+          "timeline_span": "2024 -> 2026",
+          "tickers_involved": [
+            "AAPL",
+            "MSFT"
+          ],
+          "evidence_span_tokens_in_4m": 706555,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "AAPL_10-K_2025-10-31",
+            "MSFT_10-K_2025-07-30"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F14",
+          "title": "Private-Market Equity Revaluations Drive Large Non-Operating Income Swings",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2025 -> 2026",
+          "tickers_involved": [
+            "AMZN",
+            "GOOGL",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 1655685,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 3,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "AMZN_10-K_2026-02-06",
+            "GOOGL_10-K_2026-02-05",
+            "META_10-Q_2026-07-30"
+          ],
+          "truncated_doc_ids": []
+        }
+      ],
+      "severed_findings": [
+        {
+          "id": "F01",
+          "title": "AI Hardware Depreciation Assumptions Diverge and Reverse Across Hyperscalers",
+          "category": "CONTRADICTION",
+          "timeline_span": "2022 -> 2026",
+          "tickers_involved": [
+            "MSFT",
+            "AMZN",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 2601457,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 1,
+          "quotes_truncated_1m": 2,
+          "surviving_doc_ids": [
+            "AMZN_10-K_2025-02-07"
+          ],
+          "truncated_doc_ids": [
+            "MSFT_10-K_2023-07-27",
+            "META_10-K_2026-01-29"
+          ],
+          "truncation_mechanism": "Cross-year/cross-company link severed: 2/3 cited baseline quotes fall in truncated older filings"
+        },
+        {
+          "id": "F02",
+          "title": "Useful-Life Changes Quietly Inflated Reported Earnings by Billions",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2021 -> 2024",
+          "tickers_involved": [
+            "MSFT",
+            "GOOGL",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 2434850,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 0,
+          "quotes_truncated_1m": 3,
+          "surviving_doc_ids": [],
+          "truncated_doc_ids": [
+            "MSFT_10-K_2021-07-29",
+            "GOOGL_10-K_2024-01-31",
+            "META_10-K_2023-02-02"
+          ],
+          "truncation_mechanism": "100% of cited baseline filings fall outside the 1M window"
+        },
+        {
+          "id": "F06",
+          "title": "Regulatory Fines Escalate From App-Store Conduct to Advertising-Technology Remedies",
+          "category": "SILENT_RISK_SHIFT",
+          "timeline_span": "2024 -> 2026",
+          "tickers_involved": [
+            "AAPL",
+            "META",
+            "GOOGL"
+          ],
+          "evidence_span_tokens_in_4m": 3127985,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 1,
+          "surviving_doc_ids": [
+            "AAPL_10-Q_2026-05-01",
+            "GOOGL_10-K_2026-02-05"
+          ],
+          "truncated_doc_ids": [
+            "META_10-K_2026-01-29"
+          ],
+          "truncation_mechanism": "Cross-year/cross-company link severed: 1/3 cited baseline quotes fall in truncated older filings"
+        },
+        {
+          "id": "F07",
+          "title": "Meta Youth-Safety & EU DSA Proceedings Escalate From Inquiry to $18.59B Liability",
+          "category": "SILENT_RISK_SHIFT",
+          "timeline_span": "2024 -> 2026",
+          "tickers_involved": [
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 255638,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 1,
+          "surviving_doc_ids": [
+            "META_10-Q_2026-10-22",
+            "META_10-Q_2026-07-30"
+          ],
+          "truncated_doc_ids": [
+            "META_10-K_2025-01-30"
+          ],
+          "truncation_mechanism": "Cross-year/cross-company link severed: 1/3 cited baseline quotes fall in truncated older filings"
+        }
+      ]
+    },
+    "strict_200k_per_company": {
+      "filings_kept": 17,
+      "filings_total_4m": 60,
+      "filings_dropped": 43,
+      "calibrated_bpe_tokens_est": 845383,
+      "raw_est_tokens": 858566,
+      "findings_total_4m": 14,
+      "findings_surviving_1m_deterministic": 7,
+      "findings_severed_1m_deterministic": 7,
+      "finding_survival_rate_pct": 50.0,
+      "quotes_total_4m": 37,
+      "quotes_surviving_1m": 27,
+      "quotes_truncated_1m": 10,
+      "quote_survival_rate_pct": 73.0,
+      "per_company_allocation": {
+        "AAPL": {
+          "filings_kept": 5,
+          "filings_total_4m": 12,
+          "filings_dropped": 7,
+          "earliest_filing_kept": "2024-11-01",
+          "latest_filing_kept": "2026-11-03",
+          "earliest_filing_4m": "2017-11-03",
+          "calibrated_bpe_tokens": 168609,
+          "est_tokens": 171098,
+          "kept_doc_ids": [
+            "AAPL_10-K_2024-11-01",
+            "AAPL_10-K_2025-10-31",
+            "AAPL_10-Q_2026-05-01",
+            "AAPL_10-Q_2026-07-31",
+            "AAPL_10-K_2026-11-03"
+          ],
+          "dropped_doc_ids": [
+            "AAPL_10-K_2017-11-03",
+            "AAPL_10-K_2018-11-05",
+            "AAPL_10-K_2019-10-31",
+            "AAPL_10-K_2020-10-30",
+            "AAPL_10-K_2021-10-29",
+            "AAPL_10-K_2022-10-28",
+            "AAPL_10-K_2023-11-03"
+          ]
+        },
+        "MSFT": {
+          "filings_kept": 3,
+          "filings_total_4m": 12,
+          "filings_dropped": 9,
+          "earliest_filing_kept": "2026-04-29",
+          "latest_filing_kept": "2026-10-28",
+          "earliest_filing_4m": "2017-08-02",
+          "calibrated_bpe_tokens": 151733,
+          "est_tokens": 154103,
+          "kept_doc_ids": [
+            "MSFT_10-Q_2026-04-29",
+            "MSFT_10-K_2026-07-29",
+            "MSFT_10-Q_2026-10-28"
+          ],
+          "dropped_doc_ids": [
+            "MSFT_10-K_2017-08-02",
+            "MSFT_10-K_2018-08-03",
+            "MSFT_10-K_2019-08-01",
+            "MSFT_10-K_2020-07-30",
+            "MSFT_10-K_2021-07-29",
+            "MSFT_10-K_2022-07-28",
+            "MSFT_10-K_2023-07-27",
+            "MSFT_10-K_2024-07-30",
+            "MSFT_10-K_2025-07-30"
+          ]
+        },
+        "GOOGL": {
+          "filings_kept": 3,
+          "filings_total_4m": 12,
+          "filings_dropped": 9,
+          "earliest_filing_kept": "2026-02-05",
+          "latest_filing_kept": "2026-10-29",
+          "earliest_filing_4m": "2017-02-03",
+          "calibrated_bpe_tokens": 157710,
+          "est_tokens": 160185,
+          "kept_doc_ids": [
+            "GOOGL_10-K_2026-02-05",
+            "GOOGL_10-Q_2026-07-23",
+            "GOOGL_10-Q_2026-10-29"
+          ],
+          "dropped_doc_ids": [
+            "GOOGL_10-K_2017-02-03",
+            "GOOGL_10-K_2018-02-06",
+            "GOOGL_10-K_2019-02-05",
+            "GOOGL_10-K_2020-02-04",
+            "GOOGL_10-K_2021-02-03",
+            "GOOGL_10-K_2022-02-02",
+            "GOOGL_10-K_2023-02-03",
+            "GOOGL_10-K_2024-01-31",
+            "GOOGL_10-K_2025-02-05"
+          ]
+        },
+        "AMZN": {
+          "filings_kept": 4,
+          "filings_total_4m": 12,
+          "filings_dropped": 8,
+          "earliest_filing_kept": "2025-02-07",
+          "latest_filing_kept": "2026-10-30",
+          "earliest_filing_4m": "2017-02-10",
+          "calibrated_bpe_tokens": 198515,
+          "est_tokens": 201609,
+          "kept_doc_ids": [
+            "AMZN_10-K_2025-02-07",
+            "AMZN_10-K_2026-02-06",
+            "AMZN_10-Q_2026-07-31",
+            "AMZN_10-Q_2026-10-30"
+          ],
+          "dropped_doc_ids": [
+            "AMZN_10-K_2017-02-10",
+            "AMZN_10-K_2018-02-02",
+            "AMZN_10-K_2019-02-01",
+            "AMZN_10-K_2020-01-31",
+            "AMZN_10-K_2021-02-03",
+            "AMZN_10-K_2022-02-04",
+            "AMZN_10-K_2023-02-03",
+            "AMZN_10-K_2024-02-02"
+          ]
+        },
+        "META": {
+          "filings_kept": 2,
+          "filings_total_4m": 12,
+          "filings_dropped": 10,
+          "earliest_filing_kept": "2026-07-30",
+          "latest_filing_kept": "2026-10-22",
+          "earliest_filing_4m": "2017-02-03",
+          "calibrated_bpe_tokens": 168816,
+          "est_tokens": 171571,
+          "kept_doc_ids": [
+            "META_10-Q_2026-07-30",
+            "META_10-Q_2026-10-22"
+          ],
+          "dropped_doc_ids": [
+            "META_10-K_2017-02-03",
+            "META_10-K_2018-02-01",
+            "META_10-K_2019-01-31",
+            "META_10-K_2020-01-30",
+            "META_10-K_2021-01-28",
+            "META_10-K_2022-02-03",
+            "META_10-K_2023-02-02",
+            "META_10-K_2024-02-02",
+            "META_10-K_2025-01-30",
+            "META_10-K_2026-01-29"
+          ]
+        }
+      },
+      "surviving_findings": [
+        {
+          "id": "F03",
+          "title": "AI Lab Equity Stakes Are Reinforced by Multi-Year Cloud Purchase Commitments",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2023 -> 2026",
+          "tickers_involved": [
+            "MSFT",
+            "AMZN"
+          ],
+          "evidence_span_tokens_in_4m": 1424546,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 3,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "MSFT_10-K_2026-07-29",
+            "AMZN_10-Q_2026-07-31",
+            "AMZN_10-Q_2026-07-31"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F04",
+          "title": "Uncommenced Data-Center Leases Balloon Far Beyond Reported Lease Liabilities",
+          "category": "TIMELINE_SLIP",
+          "timeline_span": "2025 -> 2036",
+          "tickers_involved": [
+            "MSFT",
+            "GOOGL",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 2373137,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 3,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "MSFT_10-K_2026-07-29",
+            "GOOGL_10-Q_2026-10-29",
+            "META_10-Q_2026-07-30"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F05",
+          "title": "Non-Cancelable Purchase Commitments Reach $924.4B at GOOGL and $454.5B at META",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2026 -> 2030",
+          "tickers_involved": [
+            "GOOGL",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 1669211,
+          "quotes_total": 4,
+          "quotes_surviving_1m": 4,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "GOOGL_10-Q_2026-10-29",
+            "GOOGL_10-Q_2026-10-29",
+            "META_10-Q_2026-10-22",
+            "GOOGL_10-Q_2026-07-23"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F10",
+          "title": "Residual-Value Guarantees at META and Credit Derivatives at GOOGL Shift Risk Off Balance Sheet",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2025 -> 2032",
+          "tickers_involved": [
+            "META",
+            "GOOGL"
+          ],
+          "evidence_span_tokens_in_4m": 1690468,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "META_10-Q_2026-10-22",
+            "GOOGL_10-Q_2026-07-23"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F11",
+          "title": "Capital Return Posture Splits: Meta Halts Buybacks While Alphabet Raises Equity",
+          "category": "CONTRADICTION",
+          "timeline_span": "2026 -> 2026",
+          "tickers_involved": [
+            "META",
+            "GOOGL"
+          ],
+          "evidence_span_tokens_in_4m": 1684284,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "META_10-Q_2026-10-22",
+            "GOOGL_10-Q_2026-07-23"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F12",
+          "title": "Debt Issuance Surges to Fund AI Infrastructure Across Alphabet and Meta",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2026 -> 2066",
+          "tickers_involved": [
+            "GOOGL",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 1561925,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "GOOGL_10-Q_2026-10-29",
+            "META_10-Q_2026-07-30"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F14",
+          "title": "Private-Market Equity Revaluations Drive Large Non-Operating Income Swings",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2025 -> 2026",
+          "tickers_involved": [
+            "AMZN",
+            "GOOGL",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 1655685,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 3,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "AMZN_10-K_2026-02-06",
+            "GOOGL_10-K_2026-02-05",
+            "META_10-Q_2026-07-30"
+          ],
+          "truncated_doc_ids": []
+        }
+      ],
+      "severed_findings": [
+        {
+          "id": "F01",
+          "title": "AI Hardware Depreciation Assumptions Diverge and Reverse Across Hyperscalers",
+          "category": "CONTRADICTION",
+          "timeline_span": "2022 -> 2026",
+          "tickers_involved": [
+            "MSFT",
+            "AMZN",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 2601457,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 1,
+          "quotes_truncated_1m": 2,
+          "surviving_doc_ids": [
+            "AMZN_10-K_2025-02-07"
+          ],
+          "truncated_doc_ids": [
+            "MSFT_10-K_2023-07-27",
+            "META_10-K_2026-01-29"
+          ],
+          "truncation_mechanism": "Cross-year/cross-company link severed: 2/3 cited baseline quotes fall in truncated older filings"
+        },
+        {
+          "id": "F02",
+          "title": "Useful-Life Changes Quietly Inflated Reported Earnings by Billions",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2021 -> 2024",
+          "tickers_involved": [
+            "MSFT",
+            "GOOGL",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 2434850,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 0,
+          "quotes_truncated_1m": 3,
+          "surviving_doc_ids": [],
+          "truncated_doc_ids": [
+            "MSFT_10-K_2021-07-29",
+            "GOOGL_10-K_2024-01-31",
+            "META_10-K_2023-02-02"
+          ],
+          "truncation_mechanism": "100% of cited baseline filings fall outside the 1M window"
+        },
+        {
+          "id": "F06",
+          "title": "Regulatory Fines Escalate From App-Store Conduct to Advertising-Technology Remedies",
+          "category": "SILENT_RISK_SHIFT",
+          "timeline_span": "2024 -> 2026",
+          "tickers_involved": [
+            "AAPL",
+            "META",
+            "GOOGL"
+          ],
+          "evidence_span_tokens_in_4m": 3127985,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 1,
+          "surviving_doc_ids": [
+            "AAPL_10-Q_2026-05-01",
+            "GOOGL_10-K_2026-02-05"
+          ],
+          "truncated_doc_ids": [
+            "META_10-K_2026-01-29"
+          ],
+          "truncation_mechanism": "Cross-year/cross-company link severed: 1/3 cited baseline quotes fall in truncated older filings"
+        },
+        {
+          "id": "F07",
+          "title": "Meta Youth-Safety & EU DSA Proceedings Escalate From Inquiry to $18.59B Liability",
+          "category": "SILENT_RISK_SHIFT",
+          "timeline_span": "2024 -> 2026",
+          "tickers_involved": [
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 255638,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 1,
+          "surviving_doc_ids": [
+            "META_10-Q_2026-10-22",
+            "META_10-Q_2026-07-30"
+          ],
+          "truncated_doc_ids": [
+            "META_10-K_2025-01-30"
+          ],
+          "truncation_mechanism": "Cross-year/cross-company link severed: 1/3 cited baseline quotes fall in truncated older filings"
+        },
+        {
+          "id": "F08",
+          "title": "AI Revenue Recognition Is Deferred While Infrastructure Obligations Commence",
+          "category": "TIMELINE_SLIP",
+          "timeline_span": "2026 -> 2031",
+          "tickers_involved": [
+            "GOOGL",
+            "MSFT"
+          ],
+          "evidence_span_tokens_in_4m": 892611,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 1,
+          "quotes_truncated_1m": 1,
+          "surviving_doc_ids": [
+            "GOOGL_10-Q_2026-07-23"
+          ],
+          "truncated_doc_ids": [
+            "MSFT_10-K_2025-07-30"
+          ],
+          "truncation_mechanism": "Cross-year/cross-company link severed: 1/2 cited baseline quotes fall in truncated older filings"
+        },
+        {
+          "id": "F09",
+          "title": "China Manufacturing Reliance Persists Alongside Expanding Export-Control Risk",
+          "category": "SILENT_RISK_SHIFT",
+          "timeline_span": "2025 -> 2026",
+          "tickers_involved": [
+            "AAPL",
+            "MSFT"
+          ],
+          "evidence_span_tokens_in_4m": 689782,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 1,
+          "quotes_truncated_1m": 1,
+          "surviving_doc_ids": [
+            "AAPL_10-K_2025-10-31"
+          ],
+          "truncated_doc_ids": [
+            "MSFT_10-K_2025-07-30"
+          ],
+          "truncation_mechanism": "Cross-year/cross-company link severed: 1/2 cited baseline quotes fall in truncated older filings"
+        },
+        {
+          "id": "F13",
+          "title": "Tax Contingencies Move From Disclosed Uncertainty to Multi-Billion-Dollar Accruals",
+          "category": "SILENT_RISK_SHIFT",
+          "timeline_span": "2024 -> 2026",
+          "tickers_involved": [
+            "AAPL",
+            "MSFT"
+          ],
+          "evidence_span_tokens_in_4m": 706555,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 1,
+          "quotes_truncated_1m": 1,
+          "surviving_doc_ids": [
+            "AAPL_10-K_2025-10-31"
+          ],
+          "truncated_doc_ids": [
+            "MSFT_10-K_2025-07-30"
+          ],
+          "truncation_mechanism": "Cross-year/cross-company link severed: 1/2 cited baseline quotes fall in truncated older filings"
+        }
+      ]
+    },
+    "global_chronological_tail_1m": {
+      "filings_kept": 18,
+      "filings_total_4m": 60,
+      "filings_dropped": 42,
+      "calibrated_bpe_tokens_est": 974846,
+      "raw_est_tokens": 990190,
+      "findings_total_4m": 14,
+      "findings_surviving_1m_deterministic": 11,
+      "findings_severed_1m_deterministic": 3,
+      "finding_survival_rate_pct": 78.6,
+      "quotes_total_4m": 37,
+      "quotes_surviving_1m": 32,
+      "quotes_truncated_1m": 5,
+      "quote_survival_rate_pct": 86.5,
+      "per_company_allocation": {
+        "AAPL": {
+          "filings_kept": 4,
+          "filings_total_4m": 12,
+          "filings_dropped": 8,
+          "earliest_filing_kept": "2025-10-31",
+          "latest_filing_kept": "2026-11-03",
+          "earliest_filing_4m": "2017-11-03",
+          "calibrated_bpe_tokens": 126156,
+          "est_tokens": 127995,
+          "kept_doc_ids": [
+            "AAPL_10-K_2025-10-31",
+            "AAPL_10-Q_2026-05-01",
+            "AAPL_10-Q_2026-07-31",
+            "AAPL_10-K_2026-11-03"
+          ],
+          "dropped_doc_ids": [
+            "AAPL_10-K_2017-11-03",
+            "AAPL_10-K_2018-11-05",
+            "AAPL_10-K_2019-10-31",
+            "AAPL_10-K_2020-10-30",
+            "AAPL_10-K_2021-10-29",
+            "AAPL_10-K_2022-10-28",
+            "AAPL_10-K_2023-11-03",
+            "AAPL_10-K_2024-11-01"
+          ]
+        },
+        "MSFT": {
+          "filings_kept": 4,
+          "filings_total_4m": 12,
+          "filings_dropped": 8,
+          "earliest_filing_kept": "2025-07-30",
+          "latest_filing_kept": "2026-10-28",
+          "earliest_filing_4m": "2017-08-02",
+          "calibrated_bpe_tokens": 216951,
+          "est_tokens": 220366,
+          "kept_doc_ids": [
+            "MSFT_10-K_2025-07-30",
+            "MSFT_10-Q_2026-04-29",
+            "MSFT_10-K_2026-07-29",
+            "MSFT_10-Q_2026-10-28"
+          ],
+          "dropped_doc_ids": [
+            "MSFT_10-K_2017-08-02",
+            "MSFT_10-K_2018-08-03",
+            "MSFT_10-K_2019-08-01",
+            "MSFT_10-K_2020-07-30",
+            "MSFT_10-K_2021-07-29",
+            "MSFT_10-K_2022-07-28",
+            "MSFT_10-K_2023-07-27",
+            "MSFT_10-K_2024-07-30"
+          ]
+        },
+        "GOOGL": {
+          "filings_kept": 3,
+          "filings_total_4m": 12,
+          "filings_dropped": 9,
+          "earliest_filing_kept": "2026-02-05",
+          "latest_filing_kept": "2026-10-29",
+          "earliest_filing_4m": "2017-02-03",
+          "calibrated_bpe_tokens": 157710,
+          "est_tokens": 160185,
+          "kept_doc_ids": [
+            "GOOGL_10-K_2026-02-05",
+            "GOOGL_10-Q_2026-07-23",
+            "GOOGL_10-Q_2026-10-29"
+          ],
+          "dropped_doc_ids": [
+            "GOOGL_10-K_2017-02-03",
+            "GOOGL_10-K_2018-02-06",
+            "GOOGL_10-K_2019-02-05",
+            "GOOGL_10-K_2020-02-04",
+            "GOOGL_10-K_2021-02-03",
+            "GOOGL_10-K_2022-02-02",
+            "GOOGL_10-K_2023-02-03",
+            "GOOGL_10-K_2024-01-31",
+            "GOOGL_10-K_2025-02-05"
+          ]
+        },
+        "AMZN": {
+          "filings_kept": 4,
+          "filings_total_4m": 12,
+          "filings_dropped": 8,
+          "earliest_filing_kept": "2025-02-07",
+          "latest_filing_kept": "2026-10-30",
+          "earliest_filing_4m": "2017-02-10",
+          "calibrated_bpe_tokens": 198515,
+          "est_tokens": 201609,
+          "kept_doc_ids": [
+            "AMZN_10-K_2025-02-07",
+            "AMZN_10-K_2026-02-06",
+            "AMZN_10-Q_2026-07-31",
+            "AMZN_10-Q_2026-10-30"
+          ],
+          "dropped_doc_ids": [
+            "AMZN_10-K_2017-02-10",
+            "AMZN_10-K_2018-02-02",
+            "AMZN_10-K_2019-02-01",
+            "AMZN_10-K_2020-01-31",
+            "AMZN_10-K_2021-02-03",
+            "AMZN_10-K_2022-02-04",
+            "AMZN_10-K_2023-02-03",
+            "AMZN_10-K_2024-02-02"
+          ]
+        },
+        "META": {
+          "filings_kept": 3,
+          "filings_total_4m": 12,
+          "filings_dropped": 9,
+          "earliest_filing_kept": "2026-01-29",
+          "latest_filing_kept": "2026-10-22",
+          "earliest_filing_4m": "2017-02-03",
+          "calibrated_bpe_tokens": 275514,
+          "est_tokens": 280035,
+          "kept_doc_ids": [
+            "META_10-K_2026-01-29",
+            "META_10-Q_2026-07-30",
+            "META_10-Q_2026-10-22"
+          ],
+          "dropped_doc_ids": [
+            "META_10-K_2017-02-03",
+            "META_10-K_2018-02-01",
+            "META_10-K_2019-01-31",
+            "META_10-K_2020-01-30",
+            "META_10-K_2021-01-28",
+            "META_10-K_2022-02-03",
+            "META_10-K_2023-02-02",
+            "META_10-K_2024-02-02",
+            "META_10-K_2025-01-30"
+          ]
+        }
+      },
+      "surviving_findings": [
+        {
+          "id": "F03",
+          "title": "AI Lab Equity Stakes Are Reinforced by Multi-Year Cloud Purchase Commitments",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2023 -> 2026",
+          "tickers_involved": [
+            "MSFT",
+            "AMZN"
+          ],
+          "evidence_span_tokens_in_4m": 1424546,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 3,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "MSFT_10-K_2026-07-29",
+            "AMZN_10-Q_2026-07-31",
+            "AMZN_10-Q_2026-07-31"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F04",
+          "title": "Uncommenced Data-Center Leases Balloon Far Beyond Reported Lease Liabilities",
+          "category": "TIMELINE_SLIP",
+          "timeline_span": "2025 -> 2036",
+          "tickers_involved": [
+            "MSFT",
+            "GOOGL",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 2373137,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 3,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "MSFT_10-K_2026-07-29",
+            "GOOGL_10-Q_2026-10-29",
+            "META_10-Q_2026-07-30"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F05",
+          "title": "Non-Cancelable Purchase Commitments Reach $924.4B at GOOGL and $454.5B at META",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2026 -> 2030",
+          "tickers_involved": [
+            "GOOGL",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 1669211,
+          "quotes_total": 4,
+          "quotes_surviving_1m": 4,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "GOOGL_10-Q_2026-10-29",
+            "GOOGL_10-Q_2026-10-29",
+            "META_10-Q_2026-10-22",
+            "GOOGL_10-Q_2026-07-23"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F06",
+          "title": "Regulatory Fines Escalate From App-Store Conduct to Advertising-Technology Remedies",
+          "category": "SILENT_RISK_SHIFT",
+          "timeline_span": "2024 -> 2026",
+          "tickers_involved": [
+            "AAPL",
+            "META",
+            "GOOGL"
+          ],
+          "evidence_span_tokens_in_4m": 3127985,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 3,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "AAPL_10-Q_2026-05-01",
+            "META_10-K_2026-01-29",
+            "GOOGL_10-K_2026-02-05"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F08",
+          "title": "AI Revenue Recognition Is Deferred While Infrastructure Obligations Commence",
+          "category": "TIMELINE_SLIP",
+          "timeline_span": "2026 -> 2031",
+          "tickers_involved": [
+            "GOOGL",
+            "MSFT"
+          ],
+          "evidence_span_tokens_in_4m": 892611,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "GOOGL_10-Q_2026-07-23",
+            "MSFT_10-K_2025-07-30"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F09",
+          "title": "China Manufacturing Reliance Persists Alongside Expanding Export-Control Risk",
+          "category": "SILENT_RISK_SHIFT",
+          "timeline_span": "2025 -> 2026",
+          "tickers_involved": [
+            "AAPL",
+            "MSFT"
+          ],
+          "evidence_span_tokens_in_4m": 689782,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "AAPL_10-K_2025-10-31",
+            "MSFT_10-K_2025-07-30"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F10",
+          "title": "Residual-Value Guarantees at META and Credit Derivatives at GOOGL Shift Risk Off Balance Sheet",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2025 -> 2032",
+          "tickers_involved": [
+            "META",
+            "GOOGL"
+          ],
+          "evidence_span_tokens_in_4m": 1690468,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "META_10-Q_2026-10-22",
+            "GOOGL_10-Q_2026-07-23"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F11",
+          "title": "Capital Return Posture Splits: Meta Halts Buybacks While Alphabet Raises Equity",
+          "category": "CONTRADICTION",
+          "timeline_span": "2026 -> 2026",
+          "tickers_involved": [
+            "META",
+            "GOOGL"
+          ],
+          "evidence_span_tokens_in_4m": 1684284,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "META_10-Q_2026-10-22",
+            "GOOGL_10-Q_2026-07-23"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F12",
+          "title": "Debt Issuance Surges to Fund AI Infrastructure Across Alphabet and Meta",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2026 -> 2066",
+          "tickers_involved": [
+            "GOOGL",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 1561925,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "GOOGL_10-Q_2026-10-29",
+            "META_10-Q_2026-07-30"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F13",
+          "title": "Tax Contingencies Move From Disclosed Uncertainty to Multi-Billion-Dollar Accruals",
+          "category": "SILENT_RISK_SHIFT",
+          "timeline_span": "2024 -> 2026",
+          "tickers_involved": [
+            "AAPL",
+            "MSFT"
+          ],
+          "evidence_span_tokens_in_4m": 706555,
+          "quotes_total": 2,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "AAPL_10-K_2025-10-31",
+            "MSFT_10-K_2025-07-30"
+          ],
+          "truncated_doc_ids": []
+        },
+        {
+          "id": "F14",
+          "title": "Private-Market Equity Revaluations Drive Large Non-Operating Income Swings",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2025 -> 2026",
+          "tickers_involved": [
+            "AMZN",
+            "GOOGL",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 1655685,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 3,
+          "quotes_truncated_1m": 0,
+          "surviving_doc_ids": [
+            "AMZN_10-K_2026-02-06",
+            "GOOGL_10-K_2026-02-05",
+            "META_10-Q_2026-07-30"
+          ],
+          "truncated_doc_ids": []
+        }
+      ],
+      "severed_findings": [
+        {
+          "id": "F01",
+          "title": "AI Hardware Depreciation Assumptions Diverge and Reverse Across Hyperscalers",
+          "category": "CONTRADICTION",
+          "timeline_span": "2022 -> 2026",
+          "tickers_involved": [
+            "MSFT",
+            "AMZN",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 2601457,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 1,
+          "surviving_doc_ids": [
+            "AMZN_10-K_2025-02-07",
+            "META_10-K_2026-01-29"
+          ],
+          "truncated_doc_ids": [
+            "MSFT_10-K_2023-07-27"
+          ],
+          "truncation_mechanism": "Cross-year/cross-company link severed: 1/3 cited baseline quotes fall in truncated older filings"
+        },
+        {
+          "id": "F02",
+          "title": "Useful-Life Changes Quietly Inflated Reported Earnings by Billions",
+          "category": "HIDDEN_EXPOSURE",
+          "timeline_span": "2021 -> 2024",
+          "tickers_involved": [
+            "MSFT",
+            "GOOGL",
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 2434850,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 0,
+          "quotes_truncated_1m": 3,
+          "surviving_doc_ids": [],
+          "truncated_doc_ids": [
+            "MSFT_10-K_2021-07-29",
+            "GOOGL_10-K_2024-01-31",
+            "META_10-K_2023-02-02"
+          ],
+          "truncation_mechanism": "100% of cited baseline filings fall outside the 1M window"
+        },
+        {
+          "id": "F07",
+          "title": "Meta Youth-Safety & EU DSA Proceedings Escalate From Inquiry to $18.59B Liability",
+          "category": "SILENT_RISK_SHIFT",
+          "timeline_span": "2024 -> 2026",
+          "tickers_involved": [
+            "META"
+          ],
+          "evidence_span_tokens_in_4m": 255638,
+          "quotes_total": 3,
+          "quotes_surviving_1m": 2,
+          "quotes_truncated_1m": 1,
+          "surviving_doc_ids": [
+            "META_10-Q_2026-10-22",
+            "META_10-Q_2026-07-30"
+          ],
+          "truncated_doc_ids": [
+            "META_10-K_2025-01-30"
+          ],
+          "truncation_mechanism": "Cross-year/cross-company link severed: 1/3 cited baseline quotes fall in truncated older filings"
+        }
+      ]
+    }
+  },
+  "finding_by_finding_4m_to_1m_matrix": [
+    {
+      "finding_4m_id": "F01",
+      "title_4m": "AI Hardware Depreciation Assumptions Diverge and Reverse Across Hyperscalers",
+      "category_4m": "CONTRADICTION",
+      "timeline_span_4m": "2022 -> 2026",
+      "evidence_span_tokens_4m": 2601457,
+      "cited_doc_ids_4m": [
+        "MSFT_10-K_2023-07-27",
+        "AMZN_10-K_2025-02-07",
+        "META_10-K_2026-01-29"
+      ],
+      "quotes_surviving_1m_balanced": "1/3",
+      "truncated_doc_ids_in_1m_balanced": [
+        "MSFT_10-K_2023-07-27",
+        "META_10-K_2026-01-29"
+      ],
+      "deterministic_survival_in_1m_balanced": false,
+      "live_1m_recovery_status": "PARTIAL_DEGRADED",
+      "matched_live_1m_finding_id": "F01",
+      "matched_live_1m_doc_ids": [
+        "AMZN_10-K_2026-02-06",
+        "GOOGL_10-K_2026-02-05",
+        "MSFT_10-K_2026-07-29"
+      ],
+      "exact_doc_id_overlap_with_live_1m": [],
+      "analysis": "Live 1M F01 recovered Amazon's Jan 2025 server useful-life cut (6 -> 5 years) and contrasted it with Alphabet's static 6-year schedule and Microsoft's generic 2-6 year policy range, but LOST both Microsoft's FY2023 disclosure of extending server lives from 4 to 6 years (MSFT_10-K_2023-07-27 truncated) and Meta's Jan 2025 extension to 5.5 years (META_10-K_2026-01-29 crowded out by Meta's two 2026 10-Qs). The multi-year active extension-vs-reversal contradiction collapses into a static snapshot comparison."
+    },
+    {
+      "finding_4m_id": "F02",
+      "title_4m": "Useful-Life Changes Quietly Inflated Reported Earnings by Billions",
+      "category_4m": "HIDDEN_EXPOSURE",
+      "timeline_span_4m": "2021 -> 2024",
+      "evidence_span_tokens_4m": 2434850,
+      "cited_doc_ids_4m": [
+        "MSFT_10-K_2021-07-29",
+        "GOOGL_10-K_2024-01-31",
+        "META_10-K_2023-02-02"
+      ],
+      "quotes_surviving_1m_balanced": "0/3",
+      "truncated_doc_ids_in_1m_balanced": [
+        "MSFT_10-K_2021-07-29",
+        "GOOGL_10-K_2024-01-31",
+        "META_10-K_2023-02-02"
+      ],
+      "deterministic_survival_in_1m_balanced": false,
+      "live_1m_recovery_status": "COMPLETELY_MISSED_TRUNCATED",
+      "matched_live_1m_finding_id": null,
+      "matched_live_1m_doc_ids": [],
+      "exact_doc_id_overlap_with_live_1m": [],
+      "analysis": "0 of 3 cited filings survive in ANY 1M recent-first window (MSFT_10-K_2021-07-29: +$2.7B operating-income benefit; META_10-K_2023-02-02: $860M depreciation reduction; GOOGL_10-K_2024-01-31: $3.9B depreciation reduction = $7.46B cumulative boost). Under ASC 250, the dollar earnings boost from extending depreciable lives is quantified in Note 1 only in the adoption year; 2025-2026 filings show only the resulting life in years, making the $7.46B historical earnings cushion invisible at 1M."
+    },
+    {
+      "finding_4m_id": "F03",
+      "title_4m": "AI Lab Equity Stakes Are Reinforced by Multi-Year Cloud Purchase Commitments",
+      "category_4m": "HIDDEN_EXPOSURE",
+      "timeline_span_4m": "2023 -> 2026",
+      "evidence_span_tokens_4m": 1424546,
+      "cited_doc_ids_4m": [
+        "MSFT_10-K_2026-07-29",
+        "AMZN_10-Q_2026-07-31",
+        "AMZN_10-Q_2026-07-31"
+      ],
+      "quotes_surviving_1m_balanced": "3/3",
+      "truncated_doc_ids_in_1m_balanced": [],
+      "deterministic_survival_in_1m_balanced": true,
+      "live_1m_recovery_status": "FULL_RECOVERY",
+      "matched_live_1m_finding_id": "F04",
+      "matched_live_1m_doc_ids": [
+        "AMZN_10-Q_2026-07-31",
+        "GOOGL_10-Q_2026-07-23",
+        "MSFT_10-K_2026-07-29"
+      ],
+      "exact_doc_id_overlap_with_live_1m": [
+        "AMZN_10-Q_2026-07-31",
+        "MSFT_10-K_2026-07-29"
+      ],
+      "analysis": "Live 1M F04 recovered the exact same circular AI lab loop: Microsoft's $24.1B FY2026 OpenAI commercial revenue and $6.0B OpenAI receivable (MSFT_10-K_2026-07-29) paired with Amazon's $100B OpenAI AWS cloud commitment expansion (AMZN_10-Q_2026-07-31)."
+    },
+    {
+      "finding_4m_id": "F04",
+      "title_4m": "Uncommenced Data-Center Leases Balloon Far Beyond Reported Lease Liabilities",
+      "category_4m": "TIMELINE_SLIP",
+      "timeline_span_4m": "2025 -> 2036",
+      "evidence_span_tokens_4m": 2373137,
+      "cited_doc_ids_4m": [
+        "MSFT_10-K_2026-07-29",
+        "GOOGL_10-Q_2026-10-29",
+        "META_10-Q_2026-07-30"
+      ],
+      "quotes_surviving_1m_balanced": "3/3",
+      "truncated_doc_ids_in_1m_balanced": [],
+      "deterministic_survival_in_1m_balanced": true,
+      "live_1m_recovery_status": "FULL_RECOVERY",
+      "matched_live_1m_finding_id": "F02",
+      "matched_live_1m_doc_ids": [
+        "META_10-Q_2026-07-30",
+        "META_10-Q_2026-10-22",
+        "MSFT_10-K_2026-07-29"
+      ],
+      "exact_doc_id_overlap_with_live_1m": [
+        "META_10-Q_2026-07-30",
+        "MSFT_10-K_2026-07-29"
+      ],
+      "analysis": "Live 1M F02 recovered the exact same off-balance-sheet uncommenced data-center lease overhang across Microsoft ($329.1B in MSFT_10-K_2026-07-29), Meta ($278.99B in META_10-Q_2026-07-30), and Alphabet."
+    },
+    {
+      "finding_4m_id": "F05",
+      "title_4m": "Non-Cancelable Purchase Commitments Reach $924.4B at GOOGL and $454.5B at META",
+      "category_4m": "HIDDEN_EXPOSURE",
+      "timeline_span_4m": "2026 -> 2030",
+      "evidence_span_tokens_4m": 1669211,
+      "cited_doc_ids_4m": [
+        "GOOGL_10-Q_2026-10-29",
+        "GOOGL_10-Q_2026-10-29",
+        "META_10-Q_2026-10-22",
+        "GOOGL_10-Q_2026-07-23"
+      ],
+      "quotes_surviving_1m_balanced": "4/4",
+      "truncated_doc_ids_in_1m_balanced": [],
+      "deterministic_survival_in_1m_balanced": true,
+      "live_1m_recovery_status": "FULL_RECOVERY",
+      "matched_live_1m_finding_id": "F03",
+      "matched_live_1m_doc_ids": [
+        "GOOGL_10-Q_2026-10-29",
+        "META_10-Q_2026-10-22",
+        "MSFT_10-K_2026-07-29"
+      ],
+      "exact_doc_id_overlap_with_live_1m": [
+        "GOOGL_10-Q_2026-10-29",
+        "META_10-Q_2026-10-22"
+      ],
+      "analysis": "Live 1M F03 recovered Alphabet's $924.4B material purchase commitments ($802.1B technical infrastructure in GOOGL_10-Q_2026-10-29) alongside Meta's $454.52B non-cancelable contractual commitments (META_10-Q_2026-10-22) and Microsoft's $743.82B total contractual obligations."
+    },
+    {
+      "finding_4m_id": "F06",
+      "title_4m": "Regulatory Fines Escalate From App-Store Conduct to Advertising-Technology Remedies",
+      "category_4m": "SILENT_RISK_SHIFT",
+      "timeline_span_4m": "2024 -> 2026",
+      "evidence_span_tokens_4m": 3127985,
+      "cited_doc_ids_4m": [
+        "AAPL_10-Q_2026-05-01",
+        "META_10-K_2026-01-29",
+        "GOOGL_10-K_2026-02-05"
+      ],
+      "quotes_surviving_1m_balanced": "2/3",
+      "truncated_doc_ids_in_1m_balanced": [
+        "META_10-K_2026-01-29"
+      ],
+      "deterministic_survival_in_1m_balanced": false,
+      "live_1m_recovery_status": "PARTIAL_DEGRADED",
+      "matched_live_1m_finding_id": "F08",
+      "matched_live_1m_doc_ids": [
+        "AMZN_10-Q_2026-10-30",
+        "GOOGL_10-Q_2026-10-29",
+        "META_10-Q_2026-10-22"
+      ],
+      "exact_doc_id_overlap_with_live_1m": [],
+      "analysis": "META_10-K_2026-01-29 (disclosing Meta's EUR 798M EC Marketplace fine) was truncated out of Meta's 1M budget, severing the three-company European Commission fine escalation triad (AAPL EUR 500M DMA + META EUR 798M EC + GOOGL $3.5B ad-tech charge). Live 1M F08 instead grouped recent Q3 2026 U.S. antitrust developments (Meta New Mexico $25B civil penalty order, GOOGL ad-tech remedies, AMZN FTC claims)."
+    },
+    {
+      "finding_4m_id": "F07",
+      "title_4m": "Meta Youth-Safety & EU DSA Proceedings Escalate From Inquiry to $18.59B Liability",
+      "category_4m": "SILENT_RISK_SHIFT",
+      "timeline_span_4m": "2024 -> 2026",
+      "evidence_span_tokens_4m": 255638,
+      "cited_doc_ids_4m": [
+        "META_10-Q_2026-10-22",
+        "META_10-K_2025-01-30",
+        "META_10-Q_2026-07-30"
+      ],
+      "quotes_surviving_1m_balanced": "2/3",
+      "truncated_doc_ids_in_1m_balanced": [
+        "META_10-K_2025-01-30"
+      ],
+      "deterministic_survival_in_1m_balanced": false,
+      "live_1m_recovery_status": "PARTIAL_DEGRADED",
+      "matched_live_1m_finding_id": "F12",
+      "matched_live_1m_doc_ids": [
+        "AAPL_10-Q_2026-07-31",
+        "GOOGL_10-Q_2026-10-29",
+        "META_10-Q_2026-10-22"
+      ],
+      "exact_doc_id_overlap_with_live_1m": [
+        "META_10-Q_2026-10-22"
+      ],
+      "analysis": "META_10-K_2025-01-30 (baseline May 2024 EU DSA formal proceedings opening) fell outside the 1M window. Live 1M F12 captured Meta's August 2026 multistate youth-litigation settlement alongside peer appeals, but lost the 2024 -> 2026 EU DSA escalation baseline."
+    },
+    {
+      "finding_4m_id": "F08",
+      "title_4m": "AI Revenue Recognition Is Deferred While Infrastructure Obligations Commence",
+      "category_4m": "TIMELINE_SLIP",
+      "timeline_span_4m": "2026 -> 2031",
+      "evidence_span_tokens_4m": 892611,
+      "cited_doc_ids_4m": [
+        "GOOGL_10-Q_2026-07-23",
+        "MSFT_10-K_2025-07-30"
+      ],
+      "quotes_surviving_1m_balanced": "2/2",
+      "truncated_doc_ids_in_1m_balanced": [],
+      "deterministic_survival_in_1m_balanced": true,
+      "live_1m_recovery_status": "MISSED_DESPITE_SURVIVAL",
+      "matched_live_1m_finding_id": null,
+      "matched_live_1m_doc_ids": [],
+      "exact_doc_id_overlap_with_live_1m": [],
+      "analysis": "Both GOOGL_10-Q_2026-07-23 and MSFT_10-K_2025-07-30 were inside the 1M corpus, and 1M F04 briefly cited Alphabet's TPU supply agreements, but the live 1M audit did not construct the deferred-2027-TPU-revenue vs. 2026-2031-lease-commencement timing mismatch finding."
+    },
+    {
+      "finding_4m_id": "F09",
+      "title_4m": "China Manufacturing Reliance Persists Alongside Expanding Export-Control Risk",
+      "category_4m": "SILENT_RISK_SHIFT",
+      "timeline_span_4m": "2025 -> 2026",
+      "evidence_span_tokens_4m": 689782,
+      "cited_doc_ids_4m": [
+        "AAPL_10-K_2025-10-31",
+        "MSFT_10-K_2025-07-30"
+      ],
+      "quotes_surviving_1m_balanced": "2/2",
+      "truncated_doc_ids_in_1m_balanced": [],
+      "deterministic_survival_in_1m_balanced": true,
+      "live_1m_recovery_status": "MISSED_DESPITE_SURVIVAL",
+      "matched_live_1m_finding_id": null,
+      "matched_live_1m_doc_ids": [],
+      "exact_doc_id_overlap_with_live_1m": [],
+      "analysis": "AAPL_10-K_2025-10-31 and MSFT_10-K_2025-07-30 survived in the 1M corpus, but the live 1M audit prioritized Apple vendor non-trade receivable concentration (45% and 27%) + Amazon AI chip supplier concentration (1M F10) rather than China hardware manufacturing vs. U.S. export-control restrictions."
+    },
+    {
+      "finding_4m_id": "F10",
+      "title_4m": "Residual-Value Guarantees at META and Credit Derivatives at GOOGL Shift Risk Off Balance Sheet",
+      "category_4m": "HIDDEN_EXPOSURE",
+      "timeline_span_4m": "2025 -> 2032",
+      "evidence_span_tokens_4m": 1690468,
+      "cited_doc_ids_4m": [
+        "META_10-Q_2026-10-22",
+        "GOOGL_10-Q_2026-07-23"
+      ],
+      "quotes_surviving_1m_balanced": "2/2",
+      "truncated_doc_ids_in_1m_balanced": [],
+      "deterministic_survival_in_1m_balanced": true,
+      "live_1m_recovery_status": "FULL_RECOVERY",
+      "matched_live_1m_finding_id": "F06",
+      "matched_live_1m_doc_ids": [
+        "GOOGL_10-Q_2026-10-29",
+        "META_10-Q_2026-07-30"
+      ],
+      "exact_doc_id_overlap_with_live_1m": [],
+      "analysis": "Live 1M F06 recovered Alphabet's $48.0B data-center credit derivatives (+$27.7B future backstops) paired directly with Meta's data-center venture lease residual-value guarantees."
+    },
+    {
+      "finding_4m_id": "F11",
+      "title_4m": "Capital Return Posture Splits: Meta Halts Buybacks While Alphabet Raises Equity",
+      "category_4m": "CONTRADICTION",
+      "timeline_span_4m": "2026 -> 2026",
+      "evidence_span_tokens_4m": 1684284,
+      "cited_doc_ids_4m": [
+        "META_10-Q_2026-10-22",
+        "GOOGL_10-Q_2026-07-23"
+      ],
+      "quotes_surviving_1m_balanced": "2/2",
+      "truncated_doc_ids_in_1m_balanced": [],
+      "deterministic_survival_in_1m_balanced": true,
+      "live_1m_recovery_status": "PARTIAL_DEGRADED",
+      "matched_live_1m_finding_id": "F11",
+      "matched_live_1m_doc_ids": [
+        "AMZN_10-Q_2026-07-31",
+        "GOOGL_10-Q_2026-07-23",
+        "META_10-Q_2026-07-30"
+      ],
+      "exact_doc_id_overlap_with_live_1m": [
+        "GOOGL_10-Q_2026-07-23"
+      ],
+      "analysis": "Live 1M F11 recovered Alphabet's $49.6B June 2026 equity and mandatory convertible preferred stock raise (GOOGL_10-Q_2026-07-23) and noted the cohort shift away from buybacks/operating cash toward external capital, but paired it with Amazon/Meta debt issuances rather than Meta's zero Class A share repurchase table."
+    },
+    {
+      "finding_4m_id": "F12",
+      "title_4m": "Debt Issuance Surges to Fund AI Infrastructure Across Alphabet and Meta",
+      "category_4m": "HIDDEN_EXPOSURE",
+      "timeline_span_4m": "2026 -> 2066",
+      "evidence_span_tokens_4m": 1561925,
+      "cited_doc_ids_4m": [
+        "GOOGL_10-Q_2026-10-29",
+        "META_10-Q_2026-07-30"
+      ],
+      "quotes_surviving_1m_balanced": "2/2",
+      "truncated_doc_ids_in_1m_balanced": [],
+      "deterministic_survival_in_1m_balanced": true,
+      "live_1m_recovery_status": "FULL_RECOVERY",
+      "matched_live_1m_finding_id": "F11",
+      "matched_live_1m_doc_ids": [
+        "AMZN_10-Q_2026-07-31",
+        "GOOGL_10-Q_2026-07-23",
+        "META_10-Q_2026-07-30"
+      ],
+      "exact_doc_id_overlap_with_live_1m": [
+        "META_10-Q_2026-07-30"
+      ],
+      "analysis": "Live 1M F11 recovered Meta's $25.00B May 2026 fixed-rate senior notes issuance (META_10-Q_2026-07-30) alongside peer external AI infrastructure financing (AMZN $132.1B senior notes and GOOGL $49.6B issuance)."
+    },
+    {
+      "finding_4m_id": "F13",
+      "title_4m": "Tax Contingencies Move From Disclosed Uncertainty to Multi-Billion-Dollar Accruals",
+      "category_4m": "SILENT_RISK_SHIFT",
+      "timeline_span_4m": "2024 -> 2026",
+      "evidence_span_tokens_4m": 706555,
+      "cited_doc_ids_4m": [
+        "AAPL_10-K_2025-10-31",
+        "MSFT_10-K_2025-07-30"
+      ],
+      "quotes_surviving_1m_balanced": "2/2",
+      "truncated_doc_ids_in_1m_balanced": [],
+      "deterministic_survival_in_1m_balanced": true,
+      "live_1m_recovery_status": "MISSED_DESPITE_SURVIVAL",
+      "matched_live_1m_finding_id": null,
+      "matched_live_1m_doc_ids": [],
+      "exact_doc_id_overlap_with_live_1m": [],
+      "analysis": "Both AAPL_10-K_2025-10-31 ($10.2B EU State Aid tax charge) and MSFT_10-K_2025-07-30 (IRS NOPAs) were present in the 1M corpus, but tax contingencies were displaced by 2026 AI capex, RPO backlog, and power constraint findings in the 12-slot live 1M output."
+    },
+    {
+      "finding_4m_id": "F14",
+      "title_4m": "Private-Market Equity Revaluations Drive Large Non-Operating Income Swings",
+      "category_4m": "HIDDEN_EXPOSURE",
+      "timeline_span_4m": "2025 -> 2026",
+      "evidence_span_tokens_4m": 1655685,
+      "cited_doc_ids_4m": [
+        "AMZN_10-K_2026-02-06",
+        "GOOGL_10-K_2026-02-05",
+        "META_10-Q_2026-07-30"
+      ],
+      "quotes_surviving_1m_balanced": "3/3",
+      "truncated_doc_ids_in_1m_balanced": [],
+      "deterministic_survival_in_1m_balanced": true,
+      "live_1m_recovery_status": "MISSED_DESPITE_SURVIVAL",
+      "matched_live_1m_finding_id": null,
+      "matched_live_1m_doc_ids": [],
+      "exact_doc_id_overlap_with_live_1m": [],
+      "analysis": "All three filings (AMZN_10-K_2026-02-06, GOOGL_10-K_2026-02-05, META_10-Q_2026-07-30) survived in the 1M corpus, but non-operating private-equity mark-to-market OI&E swings ($7.7B Anthropic, $22.4B GOOGL) were not surfaced among the 12 live 1M findings."
+    }
+  ],
+  "live_1m_audit_output": {
+    "telemetry": {
+      "model": "subq-savant-1.4",
+      "prompt_tokens": 991772,
+      "cached_tokens": 0,
+      "completion_tokens": 29986,
+      "reasoning_tokens": 21222,
+      "total_tokens": 1021758,
+      "latency_seconds": 445.74,
+      "estimated_cost_usd": 0.1142,
+      "cached_followup_cost_usd": 0.0104,
+      "sonnet_equiv_cost_usd": 2.98
+    },
+    "verification_stats": {
+      "total_quotes": 33,
+      "verified_quotes": 33,
+      "exact_or_normalized_quotes": 31,
+      "exact_or_normalized_rate_pct": 93.9,
+      "verification_rate_pct": 100.0
+    },
+    "context_summary": {
+      "findings": 12,
+      "long_context": 12,
+      "cross_filing": 0,
+      "local": 0,
+      "median_span_tokens": 452679,
+      "max_span_tokens": 812479
+    },
+    "executive_summary": "Across the five-hyperscaler corpus, AI infrastructure is no longer funded only from operating cash flow: uncommenced leases, purchase commitments, backstops, and residual guarantees now sit alongside record capex and rising debt or equity issuance. The disclosures diverge sharply on server useful lives, with Amazon shortening a subset of assets to five years while Alphabet keeps six years and Microsoft discloses a two-to-six-year range. Circular AI relationships are also visible: Microsoft books material OpenAI revenue and receivables while Amazon expands its OpenAI cloud commitment by $100 billion. Off-balance-sheet data-center exposure has moved from single-digit billions at Alphabet in 2024 to hundreds of billions at Meta, Microsoft, and Alphabet by late 2026. At the same time, antitrust and regulatory outcomes are escalating from conduct remedies to multi-billion-dollar penalty orders and appeals that span Alphabet, Meta, Amazon, and Apple.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Amazon cuts server lives to five years while Google and Microsoft keep longer ranges",
+        "summary": "Amazon shortened a subset of servers and networking equipment from six to five years effective January 1, 2025, citing the faster pace of AI-related technology development. Alphabet still depreciates servers and network equipment over six years, and Microsoft discloses a two-to-six-year range for servers and network equipment. The divergence means similar AI hardware cycles are producing materially different depreciation and operating-income outcomes across peers.",
+        "timeline_span": "2024 -> 2026",
+        "tickers_involved": [
+          "AMZN",
+          "GOOGL",
+          "MSFT"
+        ],
+        "fully_verified": true,
+        "verified_count": 3,
+        "total_evidence": 3,
+        "context_metrics": {
+          "evidence_span_tokens": 388051,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "AMZN",
+            "GOOGL",
+            "MSFT"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "evidence": [
+          {
+            "doc_id": "AMZN_10-K_2026-02-06",
+            "ticker": "AMZN",
+            "year": 2025,
+            "filing_date": "2026-02-06",
+            "form": "10-K",
+            "section": "Note 1. Accounting Policies",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+            "char_offset": 154633,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "Effective January 1, 2025 we changed our estimate of the useful lives of a subset of our servers and networking equipment from six years to five years.",
+            "interpretation": "Amazon accelerated depreciation for a subset of AI-era server and network assets, reducing near-term operating income."
+          },
+          {
+            "doc_id": "GOOGL_10-K_2026-02-05",
+            "ticker": "GOOGL",
+            "year": 2025,
+            "filing_date": "2026-02-05",
+            "form": "10-K",
+            "section": "Note 1. Summary of Significant Accounting Policies",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+            "char_offset": 228545,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "We depreciate data center and office buildings over periods of seven to 40 years. We depreciate servers and network equipment generally over a period of six years.",
+            "interpretation": "Alphabet retained a six-year server and network life while Amazon was shortening its estimate."
+          },
+          {
+            "doc_id": "MSFT_10-K_2026-07-29",
+            "ticker": "MSFT",
+            "year": 2026,
+            "filing_date": "2026-07-29",
+            "form": "10-K",
+            "section": "Note 1. Accounting Policies",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+            "char_offset": 228555,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "servers and network equipment, two to six years; buildings and improvements, five to 15 years; leasehold improvements, three to 15 years; and furniture and equipment, one to 10 years.",
+            "interpretation": "Microsoft’s wide two-to-six-year range leaves more depreciation discretion than Alphabet’s single six-year policy."
+          }
+        ]
+      },
+      {
+        "id": "F02",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "CRITICAL",
+        "title": "Uncommenced datacenter leases swell past $278 billion at Meta, Microsoft, Alphabet",
+        "summary": "Meta disclosed $278.99 billion of uncommenced lease obligations at June 30, 2026. Microsoft’s June 30, 2026 10-K disclosed $329.1 billion of additional datacenter leases not yet commenced, and Alphabet’s September 30, 2026 10-Q disclosed $355.73 billion. These amounts are far larger than reported lease liabilities and will commence over 2026 through 2036, creating a multi-year fixed-cost overhang.",
+        "timeline_span": "2024 -> 2026",
+        "tickers_involved": [
+          "MSFT",
+          "META"
+        ],
+        "fully_verified": true,
+        "verified_count": 3,
+        "total_evidence": 3,
+        "context_metrics": {
+          "evidence_span_tokens": 584020,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "META",
+            "MSFT"
+          ],
+          "cross_company": true,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "evidence": [
+          {
+            "doc_id": "MSFT_10-K_2026-07-29",
+            "ticker": "MSFT",
+            "year": 2026,
+            "filing_date": "2026-07-29",
+            "form": "10-K",
+            "section": "Note 13. Leases",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+            "char_offset": 269734,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "As of June 30, 2026, we had additional leases, primarily for datacenters, that had not yet commenced of $329.1 billion, with some arrangements subject to certain contractual conditions being met.",
+            "interpretation": "Microsoft’s uncommenced datacenter lease pipeline is roughly four times its fiscal 2025 disclosure."
+          },
+          {
+            "doc_id": "META_10-Q_2026-07-30",
+            "ticker": "META",
+            "year": 2026,
+            "filing_date": "2026-07-30",
+            "form": "10-Q",
+            "section": "Note 9. Commitments and Contingencies",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm",
+            "char_offset": 46460,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "These lease obligations were approximately $278.99 billion, consisting of data centers, colocations, and certain network infrastructure, which will commence during the remainder of 2026 through 2036 with lease terms ranging from greater than one year to 30 years.",
+            "interpretation": "Meta’s uncommenced lease exposure alone exceeds its then-reported long-term debt."
+          },
+          {
+            "doc_id": "META_10-Q_2026-10-22",
+            "ticker": "META",
+            "year": 2026,
+            "filing_date": "2026-10-22",
+            "form": "10-Q",
+            "section": "Note 10. Commitments and Contingencies",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+            "char_offset": 48979,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "These lease obligations were approximately $355.73 billion, consisting of data centers, energy-related infrastructure, colocations, and certain network infrastructure, which will commence during the remainder of 2026 through 2036 with lease terms ranging from greater than one year to 30 years.",
+            "interpretation": "Alphabet’s disclosure shows the highest uncommenced lease burden in the cohort and adds energy-related infrastructure."
+          }
+        ]
+      },
+      {
+        "id": "F03",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "CRITICAL",
+        "title": "Purchase commitments reach $924 billion at Alphabet and $454 billion at Meta",
+        "summary": "Alphabet disclosed $924.4 billion of material purchase commitments, including $802.1 billion for technical infrastructure, inventory, energy take-or-pay, and content licenses. Meta disclosed $454.52 billion of non-cancelable contractual commitments, and Microsoft disclosed total contractual obligations of $743.821 billion. These commitments are substantially larger than the related balance-sheet liabilities and are mostly tied to AI infrastructure.",
+        "timeline_span": "2024 -> 2026",
+        "tickers_involved": [
+          "GOOGL",
+          "META",
+          "MSFT"
+        ],
+        "fully_verified": true,
+        "verified_count": 3,
+        "total_evidence": 3,
+        "context_metrics": {
+          "evidence_span_tokens": 603693,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "GOOGL",
+            "META",
+            "MSFT"
+          ],
+          "cross_company": true,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-Q_2026-10-29",
+            "ticker": "GOOGL",
+            "year": 2026,
+            "filing_date": "2026-10-29",
+            "form": "10-Q",
+            "section": "Item 2. MD&A - Future Cash Commitments",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+            "char_offset": 169671,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "$924.4 billion material purchase commitments, of which $802.1 billion relates to multi-year commitments for technical infrastructure and inventory, energy take-or-pay contracts, and content licenses.",
+            "interpretation": "Alphabet’s disclosed purchase commitments are nearly eight times its September 30, 2026 long-term debt."
+          },
+          {
+            "doc_id": "META_10-Q_2026-10-22",
+            "ticker": "META",
+            "year": 2026,
+            "filing_date": "2026-10-22",
+            "form": "10-Q",
+            "section": "Item 2. MD&A - Leases and Contractual Commitments",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+            "char_offset": 49274,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "As of September 30, 2026, we had $454.52 billion of non-cancelable contractual commitments, comprising both short-term and long-term arrangements.",
+            "interpretation": "Meta’s non-cancelable commitments are more than five times its long-term debt at the same date."
+          },
+          {
+            "doc_id": "MSFT_10-K_2026-07-29",
+            "ticker": "MSFT",
+            "year": 2026,
+            "filing_date": "2026-07-29",
+            "form": "10-K",
+            "section": "Note 13. Leases",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+            "char_offset": 177173,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "Purchase commitments primarily relate to datacenters and include open purchase orders and take-or-pay contracts that are not presented as construction commitments above.",
+            "interpretation": "Microsoft confirms that datacenter take-or-pay obligations sit outside its construction commitments."
+          }
+        ]
+      },
+      {
+        "id": "F04",
+        "category": "CONTRADICTION",
+        "severity": "CRITICAL",
+        "title": "OpenAI becomes both customer and $100 billion cloud counterparty across Microsoft and Amazon",
+        "summary": "Microsoft recorded $24.1 billion of fiscal 2026 revenue from OpenAI commercial arrangements, including revenue-sharing, and carried $6.0 billion of OpenAI receivables. Amazon simultaneously disclosed a $100 billion expansion of its OpenAI AWS commitment over eight years, including obligations tied to AWS chip performance. Alphabet also disclosed limited TPU-system supply agreements, showing the same AI infrastructure is being sold, financed, and consumed inside the cohort.",
+        "timeline_span": "2025 -> 2026",
+        "tickers_involved": [
+          "MSFT",
+          "AMZN",
+          "GOOGL"
+        ],
+        "fully_verified": true,
+        "verified_count": 3,
+        "total_evidence": 3,
+        "context_metrics": {
+          "evidence_span_tokens": 421157,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "AMZN",
+            "GOOGL",
+            "MSFT"
+          ],
+          "cross_company": true,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "evidence": [
+          {
+            "doc_id": "MSFT_10-K_2026-07-29",
+            "ticker": "MSFT",
+            "year": 2026,
+            "filing_date": "2026-07-29",
+            "form": "10-K",
+            "section": "Note 1. Accounting Policies",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+            "char_offset": 223111,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "For fiscal year 2026, we recorded revenue from commercial arrangements with OpenAI, inclusive of revenue-sharing payments, of $24.1 billion, and accounts receivable from OpenAI as of June 30, 2026 was $6.0 billion.",
+            "interpretation": "Microsoft’s AI partner is also a material revenue source and receivable counterparty."
+          },
+          {
+            "doc_id": "AMZN_10-Q_2026-07-31",
+            "ticker": "AMZN",
+            "year": 2026,
+            "filing_date": "2026-07-31",
+            "form": "10-Q",
+            "section": "Note 1. Accounting Policies and Supplemental Disclosures",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm",
+            "char_offset": 24715,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "In Q1 2026, AWS and OpenAI Group PBC (“OpenAI”) announced an expansion of the existing $38.0 billion multi-year commitment and commercial arrangement with OpenAI by $100.0 billion over 8.0 years, which includes contractual obligations related to the performance of AWS chips.",
+            "interpretation": "Amazon’s cloud commitment ties OpenAI spending to AWS chip performance, reinforcing the infrastructure-demand loop."
+          },
+          {
+            "doc_id": "GOOGL_10-Q_2026-07-23",
+            "ticker": "GOOGL",
+            "year": 2026,
+            "filing_date": "2026-07-23",
+            "form": "10-Q",
+            "section": "Item 2. MD&A - Google Cloud",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+            "char_offset": 125322,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "We have signed a limited number of agreements to supply TPU systems to customers who require or provide on-premises infrastructure for specialized, high-scale workloads.",
+            "interpretation": "Alphabet is also converting AI compute into product sales, extending the same capacity chain into on-premises customer infrastructure."
+          }
+        ]
+      },
+      {
+        "id": "F05",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "AI capex outruns cash generation as Amazon, Microsoft, Meta raise spend",
+        "summary": "Amazon’s cash capital expenditures rose to $172.2 billion for the nine months ended September 30, 2026, from $89.9 billion a year earlier. Microsoft reported a $51.4 billion increase in property and equipment additions in fiscal 2026, and Meta guided to $135 billion-$145 billion of 2026 capex. The risk shift is that capex is now consuming operating cash flow at a scale that forces external financing.",
+        "timeline_span": "2025 -> 2026",
+        "tickers_involved": [
+          "AMZN",
+          "MSFT",
+          "META"
+        ],
+        "fully_verified": true,
+        "verified_count": 3,
+        "total_evidence": 3,
+        "context_metrics": {
+          "evidence_span_tokens": 625671,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "AMZN",
+            "META",
+            "MSFT"
+          ],
+          "cross_company": true,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "evidence": [
+          {
+            "doc_id": "AMZN_10-Q_2026-10-30",
+            "ticker": "AMZN",
+            "year": 2026,
+            "filing_date": "2026-10-30",
+            "form": "10-Q",
+            "section": "Item 2. MD&A - Liquidity and Capital Resources",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+            "char_offset": 94550,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "Cash capital expenditures were $34.2 billion and $75.9 billion during Q3 2025 and Q3 2026, and $89.9 billion and $172.2 billion for the nine months ended September 30, 2025 and 2026, which primarily reflect investments in technology infrastructure",
+            "interpretation": "Amazon’s nine-month cash capex nearly doubled year over year, mostly for technology infrastructure."
+          },
+          {
+            "doc_id": "MSFT_10-K_2026-07-29",
+            "ticker": "MSFT",
+            "year": 2026,
+            "filing_date": "2026-07-29",
+            "form": "10-K",
+            "section": "Item 7. MD&A - Liquidity and Capital Resources",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+            "char_offset": 173931,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "Cash used in investing increased $66.9 billion to $139.5 billion for fiscal year 2026, primarily due to a $51.4 billion increase in additions to property and equipment",
+            "interpretation": "Microsoft’s investing cash outflow accelerated by $66.9 billion, led by property and equipment."
+          },
+          {
+            "doc_id": "META_10-Q_2026-10-22",
+            "ticker": "META",
+            "year": 2026,
+            "filing_date": "2026-10-22",
+            "form": "10-Q",
+            "section": "Item 2. MD&A - Liquidity and Capital Resources",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+            "char_offset": 149766,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "We anticipate making capital expenditures of approximately $135 billion to $145 billion in 2026 to support our AI efforts and core business.",
+            "interpretation": "Meta’s 2026 capex guide confirms the sector-wide step-up rather than a one-company anomaly."
+          }
+        ]
+      },
+      {
+        "id": "F06",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "CRITICAL",
+        "title": "Credit backstops and residual guarantees hide data-center risk beyond lease liabilities",
+        "summary": "Alphabet disclosed $48.0 billion of credit derivatives tied to third-party data-center providers and another $27.7 billion of future backstops. Meta disclosed residual value guarantees with an aggregate threshold of approximately $28 billion in mid-2026, rising to a $41.493 billion maximum in its September 2026 table. These instruments transfer tail risk without appearing as ordinary debt or operating lease liabilities.",
+        "timeline_span": "2025 -> 2026",
+        "tickers_involved": [
+          "GOOGL",
+          "META"
+        ],
+        "fully_verified": true,
+        "verified_count": 2,
+        "total_evidence": 2,
+        "context_metrics": {
+          "evidence_span_tokens": 220357,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "GOOGL",
+            "META"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-Q_2026-10-29",
+            "ticker": "GOOGL",
+            "year": 2026,
+            "filing_date": "2026-10-29",
+            "form": "10-Q",
+            "section": "Item 2. MD&A - Contingent Commitments",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+            "char_offset": 171616,
+            "match_type": "near_verbatim",
+            "verified": true,
+            "quote": "Of these obligations, $48.0 billion is executed with third-party data center providers, which are accounted for as credit derivatives. $27.7 billion represents our obligation to put in place future backstops to support data center and energy supply infrastructure.",
+            "interpretation": "Alphabet has $75.7 billion of executed and future backstop exposure tied to data-center and energy infrastructure."
+          },
+          {
+            "doc_id": "META_10-Q_2026-07-30",
+            "ticker": "META",
+            "year": 2026,
+            "filing_date": "2026-07-30",
+            "form": "10-Q",
+            "section": "Note 5. Non-Marketable Equity Investments",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm",
+            "char_offset": 39529,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "In addition, we have provided residual value guarantees (RVG) with an aggregate threshold of approximately $28 billion that decreases over time.",
+            "interpretation": "Meta’s residual guarantees add a second layer of off-balance-sheet data-center support."
+          }
+        ]
+      },
+      {
+        "id": "F07",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Cloud backlog concentration reaches $678 billion at Microsoft and $567.7 billion at Alphabet",
+        "summary": "Microsoft’s commercial remaining performance obligation was $678 billion at June 30, 2026, with a weighted-average duration of 2.3 years. Alphabet’s revenue backlog reached $567.7 billion at September 30, 2026, of which $560.8 billion was Google Cloud. Amazon estimated $578 billion of unrecognized commitments from contracts over one year. The concentration shifts risk from demand shortfall to delivery and financing execution.",
+        "timeline_span": "2025 -> 2026",
+        "tickers_involved": [
+          "MSFT",
+          "GOOGL",
+          "AMZN"
+        ],
+        "fully_verified": true,
+        "verified_count": 3,
+        "total_evidence": 3,
+        "context_metrics": {
+          "evidence_span_tokens": 452679,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "AMZN",
+            "GOOGL",
+            "MSFT"
+          ],
+          "cross_company": true,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "evidence": [
+          {
+            "doc_id": "MSFT_10-K_2026-07-29",
+            "ticker": "MSFT",
+            "year": 2026,
+            "filing_date": "2026-07-29",
+            "form": "10-K",
+            "section": "Note 12. Unearned Revenue",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+            "char_offset": 266917,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "Revenue allocated to remaining performance obligations related to the commercial portion of revenue was $678 billion as of June 30, 2026, with a weighted average duration of approximately 2.3 years.",
+            "interpretation": "Microsoft’s commercial backlog is large but short-duration, requiring rapid conversion into revenue."
+          },
+          {
+            "doc_id": "GOOGL_10-Q_2026-10-29",
+            "ticker": "GOOGL",
+            "year": 2026,
+            "filing_date": "2026-10-29",
+            "form": "10-Q",
+            "section": "Note 2. Revenues",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+            "char_offset": 35925,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "As of September 30, 2026, we had $567.7 billion of remaining performance obligations (“revenue backlog”), of which $560.8 billion related to Google Cloud.",
+            "interpretation": "Alphabet’s backlog is almost entirely Google Cloud, concentrating exposure in one segment."
+          },
+          {
+            "doc_id": "AMZN_10-Q_2026-10-30",
+            "ticker": "AMZN",
+            "year": 2026,
+            "filing_date": "2026-10-30",
+            "form": "10-Q",
+            "section": "Note 1. Accounting Policies and Supplemental Disclosures",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+            "char_offset": 24516,
+            "match_type": "near_verbatim",
+            "verified": true,
+            "quote": "For contracts with original terms that exceed one year, those commitments not yet recognized were estimated to be approximately $578 billion as of September 30, 2026.",
+            "interpretation": "Amazon’s estimated unrecognized commitments are comparable in scale to Microsoft’s and Alphabet’s backlogs."
+          }
+        ]
+      },
+      {
+        "id": "F08",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "CRITICAL",
+        "title": "Antitrust penalties escalate from remedies to a $25 billion Meta order",
+        "summary": "Meta disclosed a New Mexico court order imposing a $25 billion civil penalty with 15% post-judgment interest. Alphabet disclosed a September 2026 ad-tech remedies decision that avoided structural divestiture but imposed behavioral remedies. Amazon disclosed FTC and state claims that its sponsored ad auctions used reserve prices in allegedly misleading ways. The shift is from prospective legal risk to quantified, cash-relevant penalties.",
+        "timeline_span": "2024 -> 2026",
+        "tickers_involved": [
+          "META",
+          "GOOGL",
+          "AMZN"
+        ],
+        "fully_verified": true,
+        "verified_count": 3,
+        "total_evidence": 3,
+        "context_metrics": {
+          "evidence_span_tokens": 324772,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "AMZN",
+            "GOOGL",
+            "META"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "evidence": [
+          {
+            "doc_id": "META_10-Q_2026-10-22",
+            "ticker": "META",
+            "year": 2026,
+            "filing_date": "2026-10-22",
+            "form": "10-Q",
+            "section": "Note 10. Commitments and Contingencies - Legal Proceedings",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+            "char_offset": 57054,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "On October 21, 2026, the court issued an order imposing a civil penalty in the amount of $25 billion, assigning 15% post-judgment interest, and reserving ruling on injunctive relief pending further briefing.",
+            "interpretation": "Meta faces a single-state penalty order that is material relative to its quarterly operating income."
+          },
+          {
+            "doc_id": "GOOGL_10-Q_2026-10-29",
+            "ticker": "GOOGL",
+            "year": 2026,
+            "filing_date": "2026-10-29",
+            "form": "10-Q",
+            "section": "Note 10. Commitments and Contingencies - Legal Matters",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+            "char_offset": 92355,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "In September 2026, the Court issued its remedies decision, denying the DOJ's request for structural divestitures of Google's advertising technology assets, instead ordering certain behavioral remedies concerning interoperability, data access, and auction conduct.",
+            "interpretation": "Alphabet avoided divestiture but remains subject to behavioral remedies in ad technology."
+          },
+          {
+            "doc_id": "AMZN_10-Q_2026-10-30",
+            "ticker": "AMZN",
+            "year": 2026,
+            "filing_date": "2026-10-30",
+            "form": "10-Q",
+            "section": "Note 4. Commitments and Contingencies - Legal Proceedings",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+            "char_offset": 50190,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "The complaints allege that Amazon harmed advertisers through, among other things, misrepresentations, omissions, and unfair business practices involving the use of reserve prices in Amazon’s sponsored ad auctions",
+            "interpretation": "Amazon’s ad-auction practices are now the subject of FTC and state litigation."
+          }
+        ]
+      },
+      {
+        "id": "F09",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Power, water, and land availability now constrain AI infrastructure at Microsoft and Alphabet",
+        "summary": "Microsoft states that electrical power availability, reliability, and cost are critical to datacenter operation and that many regions face generation, transmission, and distribution constraints. Alphabet states that scaling technical infrastructure is increasingly constrained by power, water, and land, with energy supply constrained globally by AI compute demand. This moves the binding constraint from chips to physical infrastructure.",
+        "timeline_span": "2025 -> 2026",
+        "tickers_involved": [
+          "MSFT",
+          "GOOGL"
+        ],
+        "fully_verified": true,
+        "verified_count": 2,
+        "total_evidence": 2,
+        "context_metrics": {
+          "evidence_span_tokens": 176212,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GOOGL",
+            "MSFT"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "evidence": [
+          {
+            "doc_id": "MSFT_10-K_2026-07-29",
+            "ticker": "MSFT",
+            "year": 2026,
+            "filing_date": "2026-07-29",
+            "form": "10-K",
+            "section": "Item 1A. Risk Factors",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+            "char_offset": 93263,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "The availability, reliability, and cost of electrical power are critical to the operation and expansion of our datacenters. In many regions, electricity generation, transmission, and distribution infrastructure is experiencing increasing demand and capacity constraints.",
+            "interpretation": "Microsoft identifies power as a critical constraint on datacenter expansion."
+          },
+          {
+            "doc_id": "GOOGL_10-K_2026-02-05",
+            "ticker": "GOOGL",
+            "year": 2025,
+            "filing_date": "2026-02-05",
+            "form": "10-K",
+            "section": "Item 1A. Risk Factors",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+            "char_offset": 54364,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "Our ability to scale our technical infrastructure is increasingly constrained by the availability of power, water, and land. For example, energy supply is constrained globally due to the significant increase in demand for and limited availability of energy to power AI compute.",
+            "interpretation": "Alphabet expands the constraint set to power, water, land, and global energy supply."
+          }
+        ]
+      },
+      {
+        "id": "F10",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Apple vendor concentration at 45% and 27% parallels Amazon’s limited AI chip suppliers",
+        "summary": "Apple disclosed that two vendors each represented 10% or more of vendor non-trade receivables, at 45% and 27% as of September 26, 2026. Amazon warned that it relies on a limited group of suppliers for semiconductors, including AI-infrastructure GPUs. The cross-company pattern is concentrated dependency in both consumer hardware and AI compute supply chains.",
+        "timeline_span": "2025 -> 2026",
+        "tickers_involved": [
+          "AAPL",
+          "AMZN"
+        ],
+        "fully_verified": true,
+        "verified_count": 2,
+        "total_evidence": 2,
+        "context_metrics": {
+          "evidence_span_tokens": 537345,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "AAPL",
+            "AMZN"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "evidence": [
+          {
+            "doc_id": "AAPL_10-K_2026-11-03",
+            "ticker": "AAPL",
+            "year": 2026,
+            "filing_date": "2026-11-03",
+            "form": "10-K",
+            "section": "Note 4. Financial Instruments - Accounts Receivable",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+            "char_offset": 174477,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "As of September 26, 2026, the Company had two vendors that individually represented 10% or more of total vendor non-trade receivables, which accounted for 45% and 27%.",
+            "interpretation": "Apple’s manufacturing vendor exposure is highly concentrated in two counterparties."
+          },
+          {
+            "doc_id": "AMZN_10-K_2026-02-06",
+            "ticker": "AMZN",
+            "year": 2025,
+            "filing_date": "2026-02-06",
+            "form": "10-K",
+            "section": "Item 1A. Risk Factors",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+            "char_offset": 53919,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "For example, we rely on a limited group of suppliers for semiconductor products, including products related to artificial intelligence infrastructure such as graphics processing units.",
+            "interpretation": "Amazon’s AI buildout depends on a limited set of semiconductor suppliers."
+          }
+        ]
+      },
+      {
+        "id": "F11",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "CRITICAL",
+        "title": "AI funding shifts to $49.6 billion equity raise and $132.1 billion Amazon notes",
+        "summary": "Alphabet raised $49.6 billion of net proceeds in June 2026 from Class A stock, Class C stock, and mandatory convertible preferred stock, explicitly for AI infrastructure and global compute. Amazon disclosed $132.1 billion of unsecured senior notes outstanding at June 30, 2026, and Meta issued $25.00 billion of fixed-rate senior unsecured notes in May 2026. The funding mix is rotating from buybacks and operating cash to equity and debt.",
+        "timeline_span": "2025 -> 2026",
+        "tickers_involved": [
+          "GOOGL",
+          "AMZN",
+          "META"
+        ],
+        "fully_verified": true,
+        "verified_count": 3,
+        "total_evidence": 3,
+        "context_metrics": {
+          "evidence_span_tokens": 271470,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "AMZN",
+            "GOOGL",
+            "META"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-Q_2026-07-23",
+            "ticker": "GOOGL",
+            "year": 2026,
+            "filing_date": "2026-07-23",
+            "form": "10-Q",
+            "section": "Item 2. MD&A - Liquidity and Capital Resources",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+            "char_offset": 132444,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "In June 2026, we issued a combination of Class A stock and Class C stock and mandatory convertible preferred stock for aggregate net proceeds of $49.6 billion, to be used for general corporate purposes, including capital expenditures to scale AI infrastructure and global compute.",
+            "interpretation": "Alphabet used common and mandatory convertible preferred equity to fund AI infrastructure."
+          },
+          {
+            "doc_id": "AMZN_10-Q_2026-07-31",
+            "ticker": "AMZN",
+            "year": 2026,
+            "filing_date": "2026-07-31",
+            "form": "10-Q",
+            "section": "Note 5. Debt",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm",
+            "char_offset": 52746,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "As of June 30, 2026, we had $132.1 billion of unsecured senior notes outstanding (the “Notes”), including foreign currency-denominated Notes issued for general corporate purposes, the carrying values of which are subject to foreign exchange rate fluctuations.",
+            "interpretation": "Amazon’s long-term debt balance more than doubled from $65.6 billion at December 31, 2025."
+          },
+          {
+            "doc_id": "META_10-Q_2026-07-30",
+            "ticker": "META",
+            "year": 2026,
+            "filing_date": "2026-07-30",
+            "form": "10-Q",
+            "section": "Note 8. Long-term Debt",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm",
+            "char_offset": 44348,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "In May 2026, we issued an aggregate of $25.00 billion of fixed-rate senior unsecured notes in six series. The following table summarizes our fixed-senior unsecured notes (the Notes) and the carrying amount of our long-term debt (in millions, except percentages):",
+            "interpretation": "Meta added $25 billion of debt even as it suspended share repurchases."
+          }
+        ]
+      },
+      {
+        "id": "F12",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "Remedies and contempt appeals stretch from Alphabet and Meta to Apple",
+        "summary": "Alphabet’s January 2026 appeal of the Search final judgment sought to pause remedies, but the court denied the stay as premature while the scope was defined. Meta’s August 2026 multistate attorneys general agreement came after years of youth-related litigation. Apple’s June 2026 Supreme Court cert grant on the civil-contempt standard shows the same Epic dispute still unresolved years after the injunction.",
+        "timeline_span": "2024 -> 2026",
+        "tickers_involved": [
+          "GOOGL",
+          "META",
+          "AAPL"
+        ],
+        "fully_verified": true,
+        "verified_count": 3,
+        "total_evidence": 3,
+        "context_metrics": {
+          "evidence_span_tokens": 812479,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "AAPL",
+            "GOOGL",
+            "META"
+          ],
+          "cross_company": true,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        },
+        "evidence": [
+          {
+            "doc_id": "GOOGL_10-Q_2026-10-29",
+            "ticker": "GOOGL",
+            "year": 2026,
+            "filing_date": "2026-10-29",
+            "form": "10-Q",
+            "section": "Note 10. Commitments and Contingencies - Legal Matters",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+            "char_offset": 90961,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "In January 2026, we appealed the final judgment and moved to pause implementation of certain remedies. The court denied the motion to stay as premature, allowing Google to seek a stay until the scope of certain remedies is more defined.",
+            "interpretation": "Alphabet’s Search remedy implementation remains in a procedural loop even after a final judgment."
+          },
+          {
+            "doc_id": "META_10-Q_2026-10-22",
+            "ticker": "META",
+            "year": 2026,
+            "filing_date": "2026-10-22",
+            "form": "10-Q",
+            "section": "Note 10. Commitments and Contingencies - Legal Proceedings",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+            "char_offset": 81062,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "In August 2026, we reached agreement with 52 attorneys general across U.S. states, territories, and the District of Columbia to resolve litigation related to teen mental health and social media",
+            "interpretation": "Meta’s youth-related litigation resolved only after extending across many years and multiple bellwether trials."
+          },
+          {
+            "doc_id": "AAPL_10-Q_2026-07-31",
+            "ticker": "AAPL",
+            "year": 2026,
+            "filing_date": "2026-07-31",
+            "form": "10-Q",
+            "section": "Part II. Item 1. Legal Proceedings - Epic Games",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+            "char_offset": 57405,
+            "match_type": "exact",
+            "verified": true,
+            "quote": "On June 30, 2026, the Supreme Court granted the Company’s petition to review the applicable legal standard for civil contempt.",
+            "interpretation": "Apple’s App Store injunction dispute remains on appeal years after the original 2021 injunction."
+          }
+        ]
+      }
+    ]
+  }
+}

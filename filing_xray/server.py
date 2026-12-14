@@ -2,18 +2,27 @@
 
 from __future__ import annotations
 
+from dataclasses import asdict
+from datetime import datetime, timezone
 import threading
 import uuid
 from typing import Any
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, HTMLResponse
 from pydantic import BaseModel, Field
 
-from .analyzer import run_cached_followup
-from .config import SHOWCASE_DIR, WEB_DIR
-from .edgar import ensure_local_corpus
+from .analyzer import (
+    FORENSIC_SYSTEM_PROMPT,
+    _normalize_finding_tickers,
+    compute_cost_telemetry,
+    extract_json_payload,
+    run_cached_followup,
+)
+from .config import SHOWCASE_DIR, SUBQ_API_KEY, SUBQ_MODEL, WEB_DIR
+from .context_metrics import annotate_audit, summarize
+from .edgar import ensure_local_corpus, fetch_company_filings, load_corpus_text
 from .pipeline import (
     list_saved_audits,
     load_saved_audit,
@@ -22,8 +31,9 @@ from .pipeline import (
     verify_citations_list,
     write_showcase_index,
 )
+from .verifier import verify_audit_report
 
-app = FastAPI(title="FilingXRay — SubQ Savant Forensic SEC Intelligence", version="2.0.0")
+app = FastAPI(title="filing-xray — Multi-Filing SEC EDGAR Disclosure Audit", version="2.1.0")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -63,6 +73,163 @@ class AskRequest(BaseModel):
     ticker: str = Field(..., min_length=1, max_length=32)
     question: str = Field(..., min_length=4, max_length=1000)
     api_key: str | None = None
+
+
+class InlineVerifyRequest(BaseModel):
+    ticker: str = Field(..., min_length=1, max_length=32)
+    company_name: str = Field(..., min_length=1, max_length=200)
+    cik: str = Field(default="")
+    corpus_stats: dict[str, Any] = Field(default_factory=dict)
+    filings: list[dict[str, Any]] = Field(default_factory=list)
+    raw_output: str = Field(..., min_length=2)
+    usage: dict[str, Any] = Field(default_factory=dict)
+    latency_seconds: float = Field(default=0.0)
+
+
+@app.get("/api/runtime")
+def get_runtime_capabilities() -> dict[str, Any]:
+    import os
+
+    return {
+        "serverless": bool(os.getenv("VERCEL")),
+        "server_has_api_key": bool(SUBQ_API_KEY),
+        "default_model": SUBQ_MODEL,
+    }
+
+
+@app.get("/api/edgar-pack")
+def pack_edgar_for_browser_byok(
+    ticker: str = Query(..., min_length=1, max_length=16),
+    years: int = Query(default=5, ge=2, le=10),
+    include_10q: int = Query(default=2, ge=0, le=8),
+    include_def14a: int = Query(default=0, ge=0, le=6),
+    max_tokens: int = Query(default=1_600_000, ge=200_000, le=3_800_000),
+) -> dict[str, Any]:
+    """Fetch & iXBRL-clean official SEC EDGAR filings so a BYOK visitor can stream Savant 1.4 directly from the browser."""
+    clean_ticker = ticker.strip().upper()
+    try:
+        cik, company_name, docs = fetch_company_filings(
+            ticker=clean_ticker,
+            years=years,
+            include_10q=include_10q,
+            include_def14a=include_def14a,
+            max_total_tokens=max_tokens,
+            write_manifest=False,
+        )
+    except Exception as exc:
+        raise HTTPException(status_code=400, detail=f"Could not fetch SEC EDGAR filings for '{clean_ticker}': {exc}") from exc
+
+    if len(docs) < 2:
+        raise HTTPException(status_code=400, detail=f"Found fewer than 2 filings for '{clean_ticker}' on SEC EDGAR.")
+
+    corpus_text, _ = load_corpus_text(docs, is_sector_audit=False)
+    filings_meta = [
+        {
+            "doc_id": d.doc_id,
+            "ticker": d.ticker,
+            "company_name": d.company_name,
+            "period_label": d.period_label,
+            "form": d.form,
+            "year": d.year,
+            "filing_date": d.filing_date,
+            "report_date": d.report_date,
+            "sec_url": d.sec_url,
+            "chars": d.chars,
+            "est_tokens": d.est_tokens,
+        }
+        for d in docs
+    ]
+    forms_breakdown = {
+        "10-K": sum(1 for d in docs if d.form == "10-K"),
+        "10-Q": sum(1 for d in docs if d.form == "10-Q"),
+    }
+    if include_def14a > 0:
+        forms_breakdown["DEF 14A"] = sum(1 for d in docs if d.form == "DEF 14A")
+
+    sys_prompt = FORENSIC_SYSTEM_PROMPT
+    if include_def14a > 0:
+        sys_prompt += (
+            "\n\nCROSS-FORM PROXY DIRECTIVE: This corpus includes DEF 14A proxy statements alongside 10-K/10-Q filings. "
+            "Surface cross-form discrepancies between proxy governance/compensation disclosures and 10-K/10-Q footnotes."
+        )
+
+    user_prompt = (
+        f"Conduct a comprehensive 1-shot multi-year SEC EDGAR disclosure audit for {company_name} (Ticker: {clean_ticker}).\n"
+        f"Below is the complete, uncut multi-year filing corpus. Return ONLY valid JSON matching the required schema.\n\n"
+        f"=== BEGIN FULL SEC FILING CORPUS ===\n{corpus_text}\n=== END FULL SEC FILING CORPUS ==="
+    )
+
+    return {
+        "ticker": clean_ticker,
+        "company_name": company_name,
+        "cik": cik,
+        "model": SUBQ_MODEL,
+        "corpus_stats": {
+            "num_filings": len(docs),
+            "year_start": docs[0].year,
+            "year_end": docs[-1].year,
+            "total_chars": sum(d.chars for d in docs),
+            "est_tokens": sum(d.est_tokens for d in docs),
+            "forms_breakdown": forms_breakdown,
+        },
+        "filings": filings_meta,
+        "system_prompt": sys_prompt,
+        "user_prompt": user_prompt,
+    }
+
+
+@app.post("/api/verify-inline")
+def verify_inline_browser_audit(req: InlineVerifyRequest) -> dict[str, Any]:
+    """Deterministically verify every quote returned by a browser-direct BYOK Savant stream against raw SEC filings."""
+    clean_ticker = req.ticker.strip().upper()
+    try:
+        report = extract_json_payload(req.raw_output)
+    except Exception as exc:
+        raise HTTPException(status_code=422, detail=f"Model output was not valid JSON: {exc}") from exc
+
+    pseudo_payload = {
+        "ticker": clean_ticker,
+        "company_name": req.company_name,
+        "cik": req.cik,
+        "is_sector_audit": False,
+        "tickers": [clean_ticker],
+        "filings": req.filings,
+    }
+    _, raw_map, doc_meta_map = ensure_local_corpus(clean_ticker, showcase_payload=pseudo_payload)
+    report = verify_audit_report(report, raw_map, doc_meta_map)
+    _normalize_finding_tickers(report)
+
+    ptok = int(req.usage.get("prompt_tokens") or req.corpus_stats.get("est_tokens") or 0)
+    ctok = int(req.usage.get("completion_tokens") or max(1, len(req.raw_output) // 4))
+    cached_tok = int(
+        (req.usage.get("prompt_tokens_details") or {}).get("cached_tokens")
+        or req.usage.get("cached_tokens")
+        or 0
+    )
+    cost_tel = compute_cost_telemetry(ptok, ctok, cached_tok)
+    telemetry = {
+        "model": SUBQ_MODEL,
+        "latency_seconds": round(float(req.latency_seconds), 2),
+        **cost_tel,
+    }
+
+    payload: dict[str, Any] = {
+        "ticker": clean_ticker,
+        "company_name": req.company_name,
+        "cik": req.cik,
+        "is_sector_audit": False,
+        "tickers": [clean_ticker],
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "corpus_stats": req.corpus_stats,
+        "filings": req.filings,
+        "telemetry": telemetry,
+        "report": report,
+        "snap_analysis": None,
+        "rag_benchmark": None,
+    }
+    annotate_audit(payload)
+    payload["context_summary"] = summarize(payload)
+    return payload
 
 
 @app.get("/", response_class=HTMLResponse)

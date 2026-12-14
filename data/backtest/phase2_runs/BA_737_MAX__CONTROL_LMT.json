@@ -1,0 +1,1148 @@
+{
+  "run_id": "BA_737_MAX__CONTROL_LMT",
+  "case_id": "BA_737_MAX",
+  "is_control": true,
+  "ticker": "LMT",
+  "company_name": "LOCKHEED MARTIN CORP",
+  "cik": "0000936468",
+  "is_sector_audit": false,
+  "filed_before": "2019-03-10",
+  "generated_at": "2026-12-14T15:05:57.393058+00:00",
+  "filings": [
+    {
+      "doc_id": "LMT_10-K_2015-02-09",
+      "ticker": "LMT",
+      "company_name": "LOCKHEED MARTIN CORP",
+      "form": "10-K",
+      "year": 2014,
+      "filing_date": "2015-02-09",
+      "report_date": "2014-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312515038681/d808572d10k.htm",
+      "chars": 419324,
+      "est_tokens": 88839
+    },
+    {
+      "doc_id": "LMT_10-K_2016-02-24",
+      "ticker": "LMT",
+      "company_name": "LOCKHEED MARTIN CORP",
+      "form": "10-K",
+      "year": 2015,
+      "filing_date": "2016-02-24",
+      "report_date": "2015-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312516476010/d62685d10k.htm",
+      "chars": 486897,
+      "est_tokens": 103156
+    },
+    {
+      "doc_id": "LMT_10-K_2017-02-09",
+      "ticker": "LMT",
+      "company_name": "LOCKHEED MARTIN CORP",
+      "form": "10-K",
+      "year": 2016,
+      "filing_date": "2017-02-09",
+      "report_date": "2016-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312517036192/d290249d10k.htm",
+      "chars": 484544,
+      "est_tokens": 102657
+    },
+    {
+      "doc_id": "LMT_10-Q_2017-04-26",
+      "ticker": "LMT",
+      "company_name": "LOCKHEED MARTIN CORP",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-04-26",
+      "report_date": "2017-03-26",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312517139189/d360426d10q.htm",
+      "chars": 143294,
+      "est_tokens": 30358
+    },
+    {
+      "doc_id": "LMT_10-Q_2017-07-20",
+      "ticker": "LMT",
+      "company_name": "LOCKHEED MARTIN CORP",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-07-20",
+      "report_date": "2017-06-25",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312517232077/d410439d10q.htm",
+      "chars": 164357,
+      "est_tokens": 34821
+    },
+    {
+      "doc_id": "LMT_10-Q_2017-10-26",
+      "ticker": "LMT",
+      "company_name": "LOCKHEED MARTIN CORP",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-10-26",
+      "report_date": "2017-09-24",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646817000014/lmtq3201710q.htm",
+      "chars": 187338,
+      "est_tokens": 39690
+    },
+    {
+      "doc_id": "LMT_10-K_2018-02-06",
+      "ticker": "LMT",
+      "company_name": "LOCKHEED MARTIN CORP",
+      "form": "10-K",
+      "year": 2017,
+      "filing_date": "2018-02-06",
+      "report_date": "2017-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646818000009/lmtq4201710k.htm",
+      "chars": 490529,
+      "est_tokens": 103925
+    },
+    {
+      "doc_id": "LMT_10-Q_2018-04-25",
+      "ticker": "LMT",
+      "company_name": "LOCKHEED MARTIN CORP",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-04-25",
+      "report_date": "2018-03-25",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646818000023/lmtq1201810q.htm",
+      "chars": 167921,
+      "est_tokens": 35576
+    },
+    {
+      "doc_id": "LMT_10-Q_2018-07-24",
+      "ticker": "LMT",
+      "company_name": "LOCKHEED MARTIN CORP",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-07-24",
+      "report_date": "2018-06-24",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646818000053/lmtq2201810q.htm",
+      "chars": 191782,
+      "est_tokens": 40631
+    },
+    {
+      "doc_id": "LMT_10-Q_2018-10-25",
+      "ticker": "LMT",
+      "company_name": "LOCKHEED MARTIN CORP",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-10-25",
+      "report_date": "2018-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646818000067/lmtq3201810q.htm",
+      "chars": 197977,
+      "est_tokens": 41944
+    },
+    {
+      "doc_id": "LMT_10-K_2019-02-08",
+      "ticker": "LMT",
+      "company_name": "LOCKHEED MARTIN CORP",
+      "form": "10-K",
+      "year": 2018,
+      "filing_date": "2019-02-08",
+      "report_date": "2018-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646819000009/lmtq4201810k.htm",
+      "chars": 486217,
+      "est_tokens": 103012
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 724590,
+    "cached_tokens": 0,
+    "completion_tokens": 25243,
+    "reasoning_tokens": 17358,
+    "total_tokens": 749833,
+    "latency_seconds": 237.07,
+    "estimated_cost_usd": 0.0851,
+    "cached_followup_cost_usd": 0.0077,
+    "sonnet_equiv_cost_usd": 2.17
+  },
+  "report": {
+    "executive_summary": "Across the 2014-2018 corpus, Lockheed Martin evolved from a five-segment, U.S.-Government-dependent contractor into a four-segment platform concentrated on the F-35, after acquiring Sikorsky and divesting IS&GS. The most durable cross-year signal is balance-sheet stress: pension funded status fell from 76% to 70%, tax-rate warnings escalated to a $2.0 billion Tax Act charge that briefly pushed total equity negative, and management responded with $5.0 billion of pension contributions and annuity de-risking. Program-level estimates also slipped repeatedly, with EADGE-T and the commercial satellite programs absorbing successive loss reserves. Finally, the Sikorsky integration produced a material weakness in 2016 that was remediated by 2017, while goodwill and trademark cushions remained thin enough to warrant continued impairment risk.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "CONTRADICTION",
+        "severity": "CRITICAL",
+        "title": "Tax-Rate Warnings Grew From $1.6B to $3.8B, Then a $2.0B Charge",
+        "summary": "For years Lockheed Martin disclosed hypothetical hits to net deferred tax assets if Congress cut the corporate rate, with the estimate rising from $1.6 billion at a 25% rate in 2014 to $3.8 billion at a 15% rate in 2016. The Tax Cuts and Jobs Act then produced an actual $2.0 billion one-time charge in 2017, squarely within that disclosed range but large enough to wipe out a year of earnings. Management had framed the exposure as a future possibility, yet the 2018 effective rate fell to 13.6%, confirming that the charge was largely a remeasurement rather than a cash loss.",
+        "why_rag_misses_this": "The warning, the escalating hypothetical, and the actual charge sit in different filings' tax footnotes and selected-data notes, so top-K retrieval returns only one year's estimate without the sequence. A reader must connect the 2014, 2016 and 2017 disclosures to see the range was real.",
+        "timeline_span": "2014 -> 2017",
+        "topic": "Tax Reform",
+        "tickers_involved": [
+          "LMT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "LMT_10-K_2015-02-09",
+            "ticker": "LMT",
+            "year": 2014,
+            "section": "Item 7. MD&A - Income Tax Expense",
+            "quote": "If legislation reducing the Federal statutory income tax rate to 25% had been enacted at December 31, 2014, our net deferred tax assets would have been reduced by $1.6 billion",
+            "interpretation": "The 2014 disclosure already quantified a nine-figure, one-time non-cash tax exposure tied to rate reform.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 150446,
+            "matched_excerpt": "If legislation reducing the Federal statutory income tax rate to 25% had been enacted at December 31, 2014, our net deferred tax assets would have been reduced by $1.6 billion",
+            "context_before": "ts as of December 31, 2014 and 2013 were $5.5 billion and $3.9 billion, based on a 35% Federal statutory income tax rate, and primarily relate to our postretirement benefit plans. ",
+            "context_after": " and we would have recorded a corresponding one-time, non-cash increase in income tax expense of $1.6 billion. This additional expense would be less if the legislation phased in th",
+            "context_snippet": "ts as of December 31, 2014 and 2013 were $5.5 billion and $3.9 billion, based on a 35% Federal statutory income tax rate, and primarily relate to our postretirement benefit plans. If legislation reducing the Federal statutory income tax rate to 25% had been enacted at December 31, 2014, our net deferred tax assets would have been reduced by $1.6 billion and we would have recorded a corresponding one-time, non-cash increase in income tax expense of $1.6 billion. This additional expense would be less if the legislation phased in th",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312515038681/d808572d10k.htm",
+            "filing_date": "2015-02-09",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "LMT_10-K_2017-02-09",
+            "ticker": "LMT",
+            "year": 2016,
+            "section": "Item 7. MD&A - Income Tax Expense",
+            "quote": "If legislation reducing the Federal statutory income tax rate to 15% had been enacted at December 31, 2016, our net deferred tax assets would have been reduced by $3.8 billion",
+            "interpretation": "The hypothetical exposure more than doubled as the deferred tax asset grew, mostly from postretirement benefit obligations.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 96197,
+            "matched_excerpt": "If legislation reducing the Federal statutory income tax rate to 15% had been enacted at December 31, 2016, our net deferred tax assets would have been reduced by $3.8 billion",
+            "context_before": "ts as of December 31, 2016 and 2015 were $6.6 billion and $6.1 billion, based on a 35% Federal statutory income tax rate, and primarily relate to our postretirement benefit plans. ",
+            "context_after": " and we would have recorded a corresponding one-time, non-cash increase in income tax expense of $3.8 billion. This additional expense would be less if the legislation phased in th",
+            "context_snippet": "ts as of December 31, 2016 and 2015 were $6.6 billion and $6.1 billion, based on a 35% Federal statutory income tax rate, and primarily relate to our postretirement benefit plans. If legislation reducing the Federal statutory income tax rate to 15% had been enacted at December 31, 2016, our net deferred tax assets would have been reduced by $3.8 billion and we would have recorded a corresponding one-time, non-cash increase in income tax expense of $3.8 billion. This additional expense would be less if the legislation phased in th",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312517036192/d290249d10k.htm",
+            "filing_date": "2017-02-09",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "LMT_10-K_2019-02-08",
+            "ticker": "LMT",
+            "year": 2017,
+            "section": "Item 6. Selected Financial Data (note e)",
+            "quote": "In 2017, we recorded a net one-time tax charge of $2.0 billion ($6.77 per share), substantially all of which was non-cash, primarily related to the estimated impact of the Tax Cuts and Jobs Act",
+            "interpretation": "The actual charge landed inside the previously disclosed range, but its timing and equity impact were far more severe than the annual warnings implied.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 109289,
+            "matched_excerpt": "In 2017, we recorded a net one-time tax charge of $2.0 billion ($6.77 per share), substantially all of which was non-cash, primarily related to the estimated impact of the Tax Cuts and Jobs Act",
+            "context_before": "ated to properties sold in 2015 as a result of completing our remaining obligations, which increased net earnings from continuing operations by $122 million ($0.42 per share). (e) ",
+            "context_after": " (see “Note 9 – Income Taxes” included in our Notes to Consolidated Financial Statements). This charge along with our annual re-measurement adjustment related to our postretirement",
+            "context_snippet": "ated to properties sold in 2015 as a result of completing our remaining obligations, which increased net earnings from continuing operations by $122 million ($0.42 per share). (e) In 2017, we recorded a net one-time tax charge of $2.0 billion ($6.77 per share), substantially all of which was non-cash, primarily related to the estimated impact of the Tax Cuts and Jobs Act (see “Note 9 – Income Taxes” included in our Notes to Consolidated Financial Statements). This charge along with our annual re-measurement adjustment related to our postretirement",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646819000009/lmtq4201810k.htm",
+            "filing_date": "2019-02-08",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 613686,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "LMT"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F02",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "CRITICAL",
+        "title": "Pension Funded Status Fell to 68% Before a $5B Rescue",
+        "summary": "GAAP pension funded status deteriorated across the corpus, from 76% at the end of 2014 to 73% at the end of 2016 and 70% at the end of 2018, despite a 2014 freeze of non-union benefits. The funded-status slide was masked in earnings by the FAS/CAS adjustment, which remained a favorable non-cash item while CAS pension cost rose. In 2018 management reversed course with $5.0 billion of contributions and December annuity buy-in/buy-out transactions covering roughly $2.6 billion of obligations, converting a recurring funding risk into a de-risking event.",
+        "why_rag_misses_this": "The funded-status percentages appear in different years' critical-accounting sections, while the $5.0 billion contribution and annuity actions are buried in liquidity and postretirement footnotes. Retrieval of any single passage shows a stable pension discussion, not the multi-year deterioration and abrupt reversal.",
+        "timeline_span": "2014 -> 2018",
+        "topic": "Pension Funding",
+        "tickers_involved": [
+          "LMT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "LMT_10-K_2015-02-09",
+            "ticker": "LMT",
+            "year": 2014,
+            "section": "Item 7. MD&A - Critical Accounting Policies - Postretirement Benefit Plans",
+            "quote": "The GAAP funded status of our qualified defined benefit pension plans was about 76% and 78% funded at December 31, 2014 and 2013.",
+            "interpretation": "Funding was already below the 80% ERISA target at the start of the multi-year window.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 241191,
+            "matched_excerpt": "The GAAP funded status of our qualified defined benefit pension plans was about 76% and 78% funded at December 31, 2014 and 2013.",
+            "context_before": "e been had the MAP-21 methodology not been extended. The ERISA funded status of our qualified defined benefit pension plans was about 94% and 93% as of December 31, 2014 and 2013. ",
+            "context_after": " Contributions to our defined benefit pension plans are recovered over time through the pricing of our products and services on U.S. Government contracts, including FMS, and are re",
+            "context_snippet": "e been had the MAP-21 methodology not been extended. The ERISA funded status of our qualified defined benefit pension plans was about 94% and 93% as of December 31, 2014 and 2013. The GAAP funded status of our qualified defined benefit pension plans was about 76% and 78% funded at December 31, 2014 and 2013. Contributions to our defined benefit pension plans are recovered over time through the pricing of our products and services on U.S. Government contracts, including FMS, and are re",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312515038681/d808572d10k.htm",
+            "filing_date": "2015-02-09",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "LMT_10-K_2017-02-09",
+            "ticker": "LMT",
+            "year": 2016,
+            "section": "Item 7. MD&A - Critical Accounting Policies - Postretirement Benefit Plans",
+            "quote": "The GAAP funded status of our qualified defined benefit pension plans was about 73% and 76% funded at December 31, 2016 and 2015.",
+            "interpretation": "Despite the 2014 benefit freeze, funded status had fallen another three points by 2016.",
+            "verified": false,
+            "match_type": "not_found",
+            "char_offset": -1,
+            "matched_excerpt": "",
+            "context_before": "",
+            "context_after": "",
+            "context_snippet": "",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312517036192/d290249d10k.htm",
+            "filing_date": "2017-02-09",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "LMT_10-K_2019-02-08",
+            "ticker": "LMT",
+            "year": 2018,
+            "section": "Item 7. MD&A - Critical Accounting Policies - Postretirement Benefit Plans",
+            "quote": "The GAAP funded status of our qualified defined benefit pension plans was about 70% and 73% at December 31, 2018 and 2017.",
+            "interpretation": "The funded ratio hit its low point in 2018 even as the company was about to pour cash into the plans.",
+            "verified": false,
+            "match_type": "not_found",
+            "char_offset": -1,
+            "matched_excerpt": "",
+            "context_before": "",
+            "context_after": "",
+            "context_snippet": "",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646819000009/lmtq4201810k.htm",
+            "filing_date": "2019-02-08",
+            "form": "10-K",
+            "period_label": "FY2018"
+          },
+          {
+            "doc_id": "LMT_10-K_2019-02-08",
+            "ticker": "LMT",
+            "year": 2018,
+            "section": "Item 7. MD&A - Liquidity and Cash Flows",
+            "quote": "We made contributions of $5.0 billion to our qualified defined benefit pension plans in 2018, including required and discretionary contributions.",
+            "interpretation": "The discretionary infusion dwarfed earlier contributions and signaled that the funded-status decline had become urgent.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 194032,
+            "matched_excerpt": "We made contributions of $5.0 billion to our qualified defined benefit pension plans in 2018, including required and discretionary contributions.",
+            "context_before": "ses such as guaranteeing our performance on particular contracts. See our “Capital Structure, Resources and Other” section below for a discussion on available financial resources. ",
+            "context_after": " As a result of these contributions, we do not expect to make contributions to our qualified defined benefit pension plans in 2019. We funded these contributions in 2018 using a mi",
+            "context_snippet": "ses such as guaranteeing our performance on particular contracts. See our “Capital Structure, Resources and Other” section below for a discussion on available financial resources. We made contributions of $5.0 billion to our qualified defined benefit pension plans in 2018, including required and discretionary contributions. As a result of these contributions, we do not expect to make contributions to our qualified defined benefit pension plans in 2019. We funded these contributions in 2018 using a mi",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646819000009/lmtq4201810k.htm",
+            "filing_date": "2019-02-08",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 4,
+        "fully_verified": false,
+        "context_metrics": {
+          "evidence_span_tokens": 612415,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "LMT"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F03",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Sikorsky Trademark Cushion Thinned to Near Zero",
+        "summary": "The $887 million Sikorsky indefinite-lived trademark was initially justified by a fair value that only approximated carrying value, and the cushion was still described as roughly 20% in 2017. By the 2018 annual test the disclosed margin had collapsed to approximately 5%, leaving the asset highly sensitive to any demand shortfall. This is a quiet, multi-year erosion rather than a single impairment event, and it sits alongside $2.4 billion of finite-lived Sikorsky customer-program intangibles.",
+        "why_rag_misses_this": "Each year's fair-value cushion is a single sentence inside a long critical-accounting discussion, and the wording changes subtly from 'approximated' to a specific percentage. Top-K retrieval surfaces the latest impairment conclusion, not the direction and speed of the cushion's erosion.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Sikorsky Intangibles",
+        "tickers_involved": [
+          "LMT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "LMT_10-K_2017-02-09",
+            "ticker": "LMT",
+            "year": 2016,
+            "section": "Item 7. MD&A - Critical Accounting Policies - Intangible Assets",
+            "quote": "The carrying value of our Sikorsky reporting unit includes a trademark intangible asset of $887 million as of December 31, 2016. Using the relief from royalty method, we estimated that the fair value of this intangible asset approximated its carrying value.",
+            "interpretation": "From the outset, the trademark had essentially no fair-value cushion.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 272350,
+            "matched_excerpt": "The carrying value of our Sikorsky reporting unit includes a trademark intangible asset of $887 million as of December 31, 2016. Using the relief from royalty method, we estimated that the fair value of this intangible asset approximated its carrying value.",
+            "context_before": " fourth quarter of 2016, we performed the annual impairment test for the Sikorsky indefinite-lived trademark intangible asset and the results indicated that no impairment existed. ",
+            "context_after": " As discussed above in the Goodwill section, the carrying value and fair value of our Sikorsky reporting unit are currently closely aligned due to the recent acquisition of Sikorsk",
+            "context_snippet": " fourth quarter of 2016, we performed the annual impairment test for the Sikorsky indefinite-lived trademark intangible asset and the results indicated that no impairment existed. The carrying value of our Sikorsky reporting unit includes a trademark intangible asset of $887 million as of December 31, 2016. Using the relief from royalty method, we estimated that the fair value of this intangible asset approximated its carrying value. As discussed above in the Goodwill section, the carrying value and fair value of our Sikorsky reporting unit are currently closely aligned due to the recent acquisition of Sikorsk",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312517036192/d290249d10k.htm",
+            "filing_date": "2017-02-09",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "LMT_10-K_2018-02-06",
+            "ticker": "LMT",
+            "year": 2017,
+            "section": "Item 7. MD&A - Critical Accounting Policies - Intangible Assets",
+            "quote": "At December 31, 2017, the Sikorsky trademark exceeded its carrying value by a margin of approximately 20%, after adjusting for the positive impact of lower statutory tax rates due to the passage of the Tax Act on December 22, 2017.",
+            "interpretation": "The 2017 margin looked healthier, but it depended on the one-time tax-rate benefit rather than operating improvement.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 276963,
+            "matched_excerpt": "At December 31, 2017, the Sikorsky trademark exceeded its carrying value by a margin of approximately 20%, after adjusting for the positive impact of lower statutory tax rates due to the passage of the Tax Act on December 22, 2017.",
+            "context_before": "r the Sikorsky indefinite-lived trademark intangible asset utilizing the statutory tax rate in effect at the time of the test and the results indicated that no impairment existed. ",
+            "context_after": " Additionally, our Sikorsky business has finite-lived customer program intangible assets with carrying values of $2.7 billion as of December 31, 2017. As discussed above in the Goo",
+            "context_snippet": "r the Sikorsky indefinite-lived trademark intangible asset utilizing the statutory tax rate in effect at the time of the test and the results indicated that no impairment existed. At December 31, 2017, the Sikorsky trademark exceeded its carrying value by a margin of approximately 20%, after adjusting for the positive impact of lower statutory tax rates due to the passage of the Tax Act on December 22, 2017. Additionally, our Sikorsky business has finite-lived customer program intangible assets with carrying values of $2.7 billion as of December 31, 2017. As discussed above in the Goo",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646818000009/lmtq4201710k.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "LMT_10-K_2019-02-08",
+            "ticker": "LMT",
+            "year": 2018,
+            "section": "Item 7. MD&A - Critical Accounting Policies - Intangible Assets",
+            "quote": "As of the date of our annual impairment test, the Sikorsky trademark exceeded its carrying value by a margin of approximately 5%.",
+            "interpretation": "One year later the cushion had shrunk to near-zero, making the asset one contract loss away from impairment.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 264950,
+            "matched_excerpt": "As of the date of our annual impairment test, the Sikorsky trademark exceeded its carrying value by a margin of approximately 5%.",
+            "context_before": " fourth quarter of 2018, we performed the annual impairment test for the Sikorsky indefinite-lived trademark intangible asset and the results indicated that no impairment existed. ",
+            "context_after": " Additionally, our Sikorsky business has finite-lived customer program intangible assets with carrying values of $2.4 billion as of December 31, 2018. Any business deterioration, c",
+            "context_snippet": " fourth quarter of 2018, we performed the annual impairment test for the Sikorsky indefinite-lived trademark intangible asset and the results indicated that no impairment existed. As of the date of our annual impairment test, the Sikorsky trademark exceeded its carrying value by a margin of approximately 5%. Additionally, our Sikorsky business has finite-lived customer program intangible assets with carrying values of $2.4 billion as of December 31, 2018. Any business deterioration, c",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646819000009/lmtq4201810k.htm",
+            "filing_date": "2019-02-08",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 428682,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "LMT"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F04",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "IS&GS Went From IT Downturn to Full Divestiture",
+        "summary": "In 2014 IS&GS was described as a core segment wounded by federal IT budget cuts, re-competition and contract fragmentation, yet still part of the growth strategy. Two years later Lockheed Martin signed a Reverse Morris Trust to separate and merge the entire segment with Leidos, calling it the culmination of a strategic review. The reversal is stark: a business once pitched as a long-term portfolio component was exited as structurally disadvantaged, with a $1.8 billion special cash payment and a $1.2 billion book gain.",
+        "why_rag_misses_this": "The 2014 language sounds like ordinary risk-factor caution, while the 2016 divestiture rationale is in a different filing's business-development section. A chunk-based system retrieves either the 'growth' narrative or the 'divestiture' announcement but rarely juxtaposes them.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Portfolio Shaping",
+        "tickers_involved": [
+          "LMT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "LMT_10-K_2015-02-09",
+            "ticker": "LMT",
+            "year": 2014,
+            "section": "Item 1. Business - Information Systems & Global Solutions",
+            "quote": "IS&GS has been impacted by the continued downturn in certain federal agencies’ information technology budgets and increased re-competition on existing contracts coupled with the fragmentation of large contracts into multiple smaller contracts that are awarded primarily on the basis of price.",
+            "interpretation": "The 2014 filing acknowledged structural pressure but still treated IS&GS as an operating segment to be managed.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 12896,
+            "matched_excerpt": "IS&GS has been impacted by the continued downturn in certain federal agencies information technology budgets and increased re-competition on existing contracts coupled with the fragmentation of large contracts into multiple smaller contracts that are awarded primarily on the basis of price.",
+            "context_before": "omers. In 2014, U.S. Government customers accounted for 89%, international customers accounted for 8% and U.S. commercial and other customers accounted for 3% of IS&GS net sales. ",
+            "context_after": " IS&GS provides advanced technology systems and expertise, integrated information technology solutions and management services across a broad spectrum of applications for civil, de",
+            "context_snippet": "omers. In 2014, U.S. Government customers accounted for 89%, international customers accounted for 8% and U.S. commercial and other customers accounted for 3% of IS&GS net sales. IS&GS has been impacted by the continued downturn in certain federal agencies information technology budgets and increased re-competition on existing contracts coupled with the fragmentation of large contracts into multiple smaller contracts that are awarded primarily on the basis of price. IS&GS provides advanced technology systems and expertise, integrated information technology solutions and management services across a broad spectrum of applications for civil, de",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312515038681/d808572d10k.htm",
+            "filing_date": "2015-02-09",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "LMT_10-K_2016-02-24",
+            "ticker": "LMT",
+            "year": 2015,
+            "section": "Item 1. Business - Strategic Actions",
+            "quote": "On January 26, 2016 we entered into definitive agreements to separate and combine our IS&GS business segment with Leidos Holdings, Inc. (Leidos) in a tax-efficient Reverse Morris Trust transaction anticipated to unlock approximately $5.0 billion in estimated enterprise value for our stockholders",
+            "interpretation": "The company reversed its portfolio stance and moved the entire segment out the door within roughly one year of the 2014 cautionary language.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 8414,
+            "matched_excerpt": "On January 26, 2016 we entered into definitive agreements to separate and combine our IS&GS business segment with Leidos Holdings, Inc. (Leidos) in a tax-efficient Reverse Morris Trust transaction anticipated to unlock approximately $5.0 billion in estimated enterprise value for our stockholders",
+            "context_before": "a full year of Sikorsky operations. Strategic Review of Government Information Technology (IT) and Technical Services Businesses Information Systems & Global Solutions Divestiture ",
+            "context_after": ", including a $1.8 billion one-time special cash payment to us. We intend to use the net proceeds of the transaction to repay debt, pay dividends or repurchase our stock. Additiona",
+            "context_snippet": "a full year of Sikorsky operations. Strategic Review of Government Information Technology (IT) and Technical Services Businesses Information Systems & Global Solutions Divestiture On January 26, 2016 we entered into definitive agreements to separate and combine our IS&GS business segment with Leidos Holdings, Inc. (Leidos) in a tax-efficient Reverse Morris Trust transaction anticipated to unlock approximately $5.0 billion in estimated enterprise value for our stockholders, including a $1.8 billion one-time special cash payment to us. We intend to use the net proceeds of the transaction to repay debt, pay dividends or repurchase our stock. Additiona",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312516476010/d62685d10k.htm",
+            "filing_date": "2016-02-24",
+            "form": "10-K",
+            "period_label": "FY2015"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 87970,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "LMT"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F05",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "Commercial Satellite Losses Climbed to $380M as Termination Risk Loomed",
+        "summary": "The LM 2100 commercial satellite programs were developmental fixed-price contracts whose estimated losses grew from approximately $305 million at the end of 2017 to approximately $380 million by the end of 2018. By mid-2018 management admitted it had missed a July 2018 delivery requirement and that the customer could seek a termination right, while arguing the risk was remote because the customer needed the satellites. The eventual resolution relied on launching one satellite and expecting the other in the first half of 2019, so the cost curve and the schedule slip moved together.",
+        "why_rag_misses_this": "The cumulative loss appears in one filing's critical-estimates note, the termination-right admission in a quarterly filing, and the final $380 million figure in the next annual report. Only a multi-document read shows that the same program was both over budget and at contractual risk.",
+        "timeline_span": "2017 -> 2018",
+        "topic": "Commercial Satellites",
+        "tickers_involved": [
+          "LMT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "LMT_10-K_2018-02-06",
+            "ticker": "LMT",
+            "year": 2017,
+            "section": "Item 7. MD&A - Critical Accounting Policies - Contract Accounting",
+            "quote": "We have recorded cumulative losses of approximately $305 million as of December 31, 2017, including approximately $135 million ($83 million or $0.29 per share, after tax) recorded during the year ended December 31, 2017.",
+            "interpretation": "The program was already deeply loss-making at the start of 2018.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 179326,
+            "matched_excerpt": "We have recorded cumulative losses of approximately $305 million as of December 31, 2017, including approximately $135 million ($83 million or $0.29 per share, after tax) recorded during the year ended December 31, 2017.",
+            "context_before": "te is expected to benefit other commercial and government satellite programs. We have periodically revised our estimated costs to complete these developmental commercial programs. ",
+            "context_after": " While these losses reflect our estimated total losses on the programs, we will continue to incur unrecovered costs each period until we complete these programs and may have to rec",
+            "context_snippet": "te is expected to benefit other commercial and government satellite programs. We have periodically revised our estimated costs to complete these developmental commercial programs. We have recorded cumulative losses of approximately $305 million as of December 31, 2017, including approximately $135 million ($83 million or $0.29 per share, after tax) recorded during the year ended December 31, 2017. While these losses reflect our estimated total losses on the programs, we will continue to incur unrecovered costs each period until we complete these programs and may have to rec",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646818000009/lmtq4201710k.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "LMT_10-Q_2018-07-24",
+            "ticker": "LMT",
+            "year": 2018,
+            "section": "Note 2. Significant Accounting Policy Updates - Revenue Recognition",
+            "quote": "As we did not meet the July 2018 delivery requirement on one of the programs, the customer could seek to exercise a termination right, but we think that the probability that this will occur is remote",
+            "interpretation": "The schedule slip became a contractual termination exposure, not merely a cost overrun.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 33615,
+            "matched_excerpt": "As we did not meet the July 2018 delivery requirement on one of the programs, the customer could seek to exercise a termination right, but we think that the probability that this will occur is remote",
+            "context_before": "requiring repair or rework, further schedule delays and potential penalties could require that we record additional loss reserves which could be material to our operating results. ",
+            "context_after": " as the customer has an immediate need for the satellites. Were the customer to seek to exercise a termination right and be successful in this effort, we would have to refund the p",
+            "context_snippet": "requiring repair or rework, further schedule delays and potential penalties could require that we record additional loss reserves which could be material to our operating results. As we did not meet the July 2018 delivery requirement on one of the programs, the customer could seek to exercise a termination right, but we think that the probability that this will occur is remote as the customer has an immediate need for the satellites. Were the customer to seek to exercise a termination right and be successful in this effort, we would have to refund the p",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646818000053/lmtq2201810q.htm",
+            "filing_date": "2018-07-24",
+            "form": "10-Q",
+            "period_label": "2018 Q2"
+          },
+          {
+            "doc_id": "LMT_10-K_2019-02-08",
+            "ticker": "LMT",
+            "year": 2018,
+            "section": "Item 7. MD&A - Critical Accounting Policies - Contract Accounting",
+            "quote": "We have recorded cumulative losses of approximately $380 million through December 31, 2018. In 2018, we recorded losses of approximately $75 million ($56 million, or $0.20 per share, after tax).",
+            "interpretation": "The final annual figure confirms that the loss estimate kept growing after the termination-risk disclosure.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 170294,
+            "matched_excerpt": "We have recorded cumulative losses of approximately $380 million through December 31, 2018. In 2018, we recorded losses of approximately $75 million ($56 million, or $0.20 per share, after tax).",
+            "context_before": "rm is expected to benefit other commercial and government satellite programs. We have periodically revised our estimated costs to complete these developmental commercial programs. ",
+            "context_after": " While these losses reflect our estimated total losses on the programs, we will continue to incur general and administrative costs each period until we complete these programs. The",
+            "context_snippet": "rm is expected to benefit other commercial and government satellite programs. We have periodically revised our estimated costs to complete these developmental commercial programs. We have recorded cumulative losses of approximately $380 million through December 31, 2018. In 2018, we recorded losses of approximately $75 million ($56 million, or $0.20 per share, after tax). While these losses reflect our estimated total losses on the programs, we will continue to incur general and administrative costs each period until we complete these programs. The",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646819000009/lmtq4201810k.htm",
+            "filing_date": "2019-02-08",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 220486,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "LMT"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F06",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "EADGE-T Reserves Escalated From $70M to $260M Cumulative",
+        "summary": "The international air-missile-defense C4I program now called EADGE-T first drew a $70 million reserve in the first quarter of 2015. Additional charges followed, including a $120 million hit at RMS in the first quarter of 2017, bringing cumulative losses to approximately $260 million by the 2018 annual report. Management repeatedly said it was monitoring the program and might record more, which is a classic multi-year estimate-slip pattern rather than a single bad quarter.",
+        "why_rag_misses_this": "The initial 2015 reserve, the 2017 charge and the 2018 cumulative total are spread across three filings and buried in segment-estimate discussions. A top-K query for 'EADGE-T' may return only the latest passage, losing the escalation and the repeated 'could record additional charges' caveat.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "EADGE-T Program",
+        "tickers_involved": [
+          "LMT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "LMT_10-K_2017-02-09",
+            "ticker": "LMT",
+            "year": 2016,
+            "section": "Item 7. MD&A - Business Segment Results of Operations",
+            "quote": "In the first quarter of 2015, we revised our estimated costs to complete the program as a consequence of performance issues and recorded a reserve of $70 million.",
+            "interpretation": "The program was already in loss territory three years before the largest disclosed charge.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 178060,
+            "matched_excerpt": "In the first quarter of 2015, we revised our estimated costs to complete the program as a consequence of performance issues and recorded a reserve of\n39\n$70 million.",
+            "context_before": "to provide an integrated air and missile defense command, control, communications, computers Integrated Surveillance & Reconnaissance (C4ISR) system to an international customer. ",
+            "context_after": " Since that time, we have continued to experience issues related to customer requirements and the implementation of this contract and have periodically accrued additional reserves.",
+            "context_snippet": "to provide an integrated air and missile defense command, control, communications, computers Integrated Surveillance & Reconnaissance (C4ISR) system to an international customer. In the first quarter of 2015, we revised our estimated costs to complete the program as a consequence of performance issues and recorded a reserve of 39 $70 million. Since that time, we have continued to experience issues related to customer requirements and the implementation of this contract and have periodically accrued additional reserves.",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312517036192/d290249d10k.htm",
+            "filing_date": "2017-02-09",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "LMT_10-Q_2017-04-26",
+            "ticker": "LMT",
+            "year": 2017,
+            "section": "Note 9. Other - Changes in Estimates",
+            "quote": "recorded an additional charge of $120 million ($74 million or $0.25 per share, after tax) at the RMS business segment",
+            "interpretation": "A single quarter added more than the entire earlier reserve, showing that the 2015 estimate was far from final.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 52248,
+            "matched_excerpt": "recorded an additional charge of $120 million ($74 million or $0.25 per share, after tax) at the RMS business segment",
+            "context_before": "lly accrued reserves. During the quarter ended March 26, 2017, we revised our estimated costs to complete the program, EADGE-T, as a consequence of ongoing performance matters and ",
+            "context_after": ". As of March 26, 2017, we have recorded cumulative losses, including reserves, of approximately $260 million on this program. We are continuing to monitor the viability of the pro",
+            "context_snippet": "lly accrued reserves. During the quarter ended March 26, 2017, we revised our estimated costs to complete the program, EADGE-T, as a consequence of ongoing performance matters and recorded an additional charge of $120 million ($74 million or $0.25 per share, after tax) at the RMS business segment. As of March 26, 2017, we have recorded cumulative losses, including reserves, of approximately $260 million on this program. We are continuing to monitor the viability of the pro",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312517139189/d360426d10q.htm",
+            "filing_date": "2017-04-26",
+            "form": "10-Q",
+            "period_label": "2017 Q1"
+          },
+          {
+            "doc_id": "LMT_10-K_2019-02-08",
+            "ticker": "LMT",
+            "year": 2018,
+            "section": "Item 1. Business - Critical Accounting Policies - Contract Accounting",
+            "quote": "recorded an additional charge of $120 million ($74 million or $0.25 per share, after tax) at our Rotary and Mission Systems (RMS) business segment, which resulted in cumulative losses of approximately $260 million on this program",
+            "interpretation": "The cumulative total shows the program consumed roughly four times the original reserve.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 305054,
+            "matched_excerpt": "recorded an additional charge of $120 million ($74 million or $0.25 per share, after tax) at our Rotary and Mission Systems (RMS) business segment, which resulted in cumulative losses of approximately $260 million on this program",
+            "context_before": "s and for which we have periodically accrued reserves. In 2017, we revised our estimated costs to complete the EADGE-T contract as a consequence of ongoing performance matters and ",
+            "context_after": ". As of December 31, 2018, cumulative losses remained at approximately $260 million. We continue to monitor program requirements and our performance. At this time, we do not antici",
+            "context_snippet": "s and for which we have periodically accrued reserves. In 2017, we revised our estimated costs to complete the EADGE-T contract as a consequence of ongoing performance matters and recorded an additional charge of $120 million ($74 million or $0.25 per share, after tax) at our Rotary and Mission Systems (RMS) business segment, which resulted in cumulative losses of approximately $260 million on this program. As of December 31, 2018, cumulative losses remained at approximately $260 million. We continue to monitor program requirements and our performance. At this time, we do not antici",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646819000009/lmtq4201810k.htm",
+            "filing_date": "2019-02-08",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 457155,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "LMT"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F07",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "CRITICAL",
+        "title": "F-35 Concentration Rose From 17% to 27% of Sales",
+        "summary": "The F-35 moved from 17% of consolidated net sales in 2014, and 52% of Aeronautics, to 27% of consolidated net sales in 2018, and 68% of Aeronautics. The company's own risk language shifted from a general statement that the F-35 was its largest program to an explicit warning that it is expected to represent a higher percentage of sales in future years. This is a structural concentration shift that increases the entire company's exposure to a single program's cost, schedule and political risk.",
+        "why_rag_misses_this": "Each filing states only the current-year percentage in a business overview or segment discussion. Retrieving one year gives a static fact; the multi-year trend requires comparing percentages across five annual reports, which chunk-based retrieval does not do.",
+        "timeline_span": "2014 -> 2018",
+        "topic": "F-35 Concentration",
+        "tickers_involved": [
+          "LMT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "LMT_10-K_2015-02-09",
+            "ticker": "LMT",
+            "year": 2014,
+            "section": "Item 1. Business - Aeronautics",
+            "quote": "The F-35 program is our largest, generating 17% of our total consolidated net sales, as well as 52% of Aeronautics’ net sales in 2014.",
+            "interpretation": "In 2014 the F-35 was already the largest program but still less than one-fifth of consolidated sales.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 8256,
+            "matched_excerpt": "The F-35 program is our largest, generating 17% of our total consolidated net sales, as well as 52% of Aeronautics net sales in 2014.",
+            "context_before": ", combat-proven, international multi-role fighter;  F-22 Raptor  air dominance and multi-mission fifth generation stealth fighter; and  C-5M Super Galaxy  strategic airlifter. ",
+            "context_after": " The F-35 program consists of a development contract and multiple production and sustainment activities. The development contract is being performed concurrently with the productio",
+            "context_snippet": ", combat-proven, international multi-role fighter;  F-22 Raptor  air dominance and multi-mission fifth generation stealth fighter; and  C-5M Super Galaxy  strategic airlifter. The F-35 program is our largest, generating 17% of our total consolidated net sales, as well as 52% of Aeronautics net sales in 2014. The F-35 program consists of a development contract and multiple production and sustainment activities. The development contract is being performed concurrently with the productio",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312515038681/d808572d10k.htm",
+            "filing_date": "2015-02-09",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "LMT_10-K_2019-02-08",
+            "ticker": "LMT",
+            "year": 2018,
+            "section": "Item 1. Business - Aeronautics",
+            "quote": "The F-35 program is our largest program, generating 27% of our total consolidated net sales, as well as 68% of Aeronautics’ net sales in 2018.",
+            "interpretation": "Four years later the program accounted for more than a quarter of the whole company and over two-thirds of its largest segment.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 8436,
+            "matched_excerpt": "The F-35 program is our largest program, generating 27% of our total consolidated net sales, as well as 68% of Aeronautics’ net sales in 2018.",
+            "context_before": "irlifter; • F-16 Fighting Falcon - low-cost, combat-proven, international multi-role fighter; and • F-22 Raptor - air dominance and multi-mission fifth generation stealth fighter. ",
+            "context_after": " The F-35 program consists of development contracts, multiple production contracts, and sustainment activities. The development contracts are being performed concurrently with the ",
+            "context_snippet": "irlifter; • F-16 Fighting Falcon - low-cost, combat-proven, international multi-role fighter; and • F-22 Raptor - air dominance and multi-mission fifth generation stealth fighter. The F-35 program is our largest program, generating 27% of our total consolidated net sales, as well as 68% of Aeronautics’ net sales in 2018. The F-35 program consists of development contracts, multiple production contracts, and sustainment activities. The development contracts are being performed concurrently with the ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646819000009/lmtq4201810k.htm",
+            "filing_date": "2019-02-08",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 622444,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "LMT"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F08",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "MEDIUM",
+        "title": "AMMROC Impairments Repeated: $64M Then $110M",
+        "summary": "The AMMROC equity-method venture produced a $64 million non-cash asset impairment in the first quarter of 2017 and a further $110 million impairment in 2018. Management said each time that it was monitoring the investment and might record additional charges or impair the investment itself. The investment was still carried at roughly $560 million in 2018, so the repeated write-downs point to a sustained, unresolved business-base problem rather than a one-off.",
+        "why_rag_misses_this": "The AMMROC disclosures are short passages inside equity-method-investment footnotes across different filings. Retrieval of one impairment reads as a discrete event; only the second write-down reveals the pattern.",
+        "timeline_span": "2017 -> 2018",
+        "topic": "AMMROC Investment",
+        "tickers_involved": [
+          "LMT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "LMT_10-Q_2018-04-25",
+            "ticker": "LMT",
+            "year": 2017,
+            "section": "Note 11. Other - Equity Method Investee Impairment",
+            "quote": "equity earnings included a charge recorded of approximately $64 million ($40 million, or $0.14 per share, after tax), which represented our portion of a non-cash asset impairment related to certain long-lived assets held by our equity method investee, AMMROC",
+            "interpretation": "The first impairment established that AMMROC's long-lived assets were worth materially less than carried.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 75843,
+            "matched_excerpt": "equity earnings included a charge recorded of approximately $64 million ($40 million, or $0.14 per share, after tax), which represented our portion of a non-cash asset impairment related to certain long-lived assets held by our equity method investee, AMMROC",
+            "context_before": " ASU 2018-02 in “Note 12 – Recent Accounting Pronouncements” for additional information. NOTE 11 – OTHER Equity Method Investee Impairment During the quarter ended March 26, 2017, ",
+            "context_after": ". We are continuing to monitor this investment. If AMMROC’s business experiences additional performance, business base and economic issues, we may have to record our portion of add",
+            "context_snippet": " ASU 2018-02 in “Note 12 – Recent Accounting Pronouncements” for additional information. NOTE 11 – OTHER Equity Method Investee Impairment During the quarter ended March 26, 2017, equity earnings included a charge recorded of approximately $64 million ($40 million, or $0.14 per share, after tax), which represented our portion of a non-cash asset impairment related to certain long-lived assets held by our equity method investee, AMMROC. We are continuing to monitor this investment. If AMMROC’s business experiences additional performance, business base and economic issues, we may have to record our portion of add",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646818000023/lmtq1201810q.htm",
+            "filing_date": "2018-04-25",
+            "form": "10-Q",
+            "period_label": "2018 Q1"
+          },
+          {
+            "doc_id": "LMT_10-K_2019-02-08",
+            "ticker": "LMT",
+            "year": 2018,
+            "section": "Note 1. Significant Accounting Policies - Equity Method Investments",
+            "quote": "During the year ended December 31, 2018, equity earnings included a non-cash asset impairment charge of $110 million ($83 million, or $0.29 per share, after tax) related to our equity method investee, AMMROC.",
+            "interpretation": "A second, larger impairment confirmed that the problem persisted despite the earlier write-down.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 327961,
+            "matched_excerpt": "During the year ended December 31, 2018, equity earnings included a non-cash asset impairment charge of $110 million ($83 million, or $0.29 per share, after tax) related to our equity method investee, AMMROC.",
+            "context_before": "018, $207 million in 2017 and $443 million in 2016, of which approximately $210 million, $205 million and $325 million was included in our Space business segment operating profit. ",
+            "context_after": " During the year ended December 31, 2017, equity earnings included a charge recorded in the first quarter of 2017 of approximately $64 million ($40 million, or $0.14 per share, aft",
+            "context_snippet": "018, $207 million in 2017 and $443 million in 2016, of which approximately $210 million, $205 million and $325 million was included in our Space business segment operating profit. During the year ended December 31, 2018, equity earnings included a non-cash asset impairment charge of $110 million ($83 million, or $0.29 per share, after tax) related to our equity method investee, AMMROC. During the year ended December 31, 2017, equity earnings included a charge recorded in the first quarter of 2017 of approximately $64 million ($40 million, or $0.14 per share, aft",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646819000009/lmtq4201810k.htm",
+            "filing_date": "2019-02-08",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 171808,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "LMT"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F09",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Sikorsky Material Weakness Reversed Within One Year",
+        "summary": "The 2016 annual report disclosed a material weakness at Sikorsky covering contract accounting, inventory and payroll process controls as well as IT controls, and Ernst & Young issued an adverse internal-control opinion. One year later management declared the weakness remediated after testing improved controls in the fourth quarter of 2017, and the 2017 report carried an unqualified internal-control opinion. The rapid turnaround is a sharp swing from 'ineffective' to 'effective' for a business that contributed about 10% of net sales, and it is paired with continued goodwill-at-risk language.",
+        "why_rag_misses_this": "The material-weakness description lives in one annual report's controls section, while the remediation conclusion lives in the next year's controls section, a distant document. Retrieval of either passage alone gives a static status, not the one-year reversal.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Internal Controls",
+        "tickers_involved": [
+          "LMT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "LMT_10-K_2018-02-06",
+            "ticker": "LMT",
+            "year": 2016,
+            "section": "Item 9A. Controls and Procedures",
+            "quote": "Sikorsky did not adequately identify, design and implement appropriate process-level controls for its accounting processes, including Sikorsky’s contract accounting and sales recognition processes, inventory accounting process and payroll process, and appropriate information technology controls for its information technology systems.",
+            "interpretation": "The acquired business had pervasive control gaps across the core accounting and IT processes.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 461312,
+            "matched_excerpt": "Sikorsky did not adequately identify, design and implement appropriate process-level controls for its accounting processes, including Sikorsky’s contract accounting and sales recognition processes, inventory accounting process and payroll process, and appropriate information technology controls for its information technology systems.",
+            "context_before": "ting effectiveness of internal controls at Sikorsky and determined that Sikorsky’s internal control over financial reporting was ineffective as of December 31, 2016. Specifically, ",
+            "context_after": " During 2017, management improved controls at Sikorsky in order to remediate the material weakness in Lockheed Martin’s internal control over financial reporting. To accomplish thi",
+            "context_snippet": "ting effectiveness of internal controls at Sikorsky and determined that Sikorsky’s internal control over financial reporting was ineffective as of December 31, 2016. Specifically, Sikorsky did not adequately identify, design and implement appropriate process-level controls for its accounting processes, including Sikorsky’s contract accounting and sales recognition processes, inventory accounting process and payroll process, and appropriate information technology controls for its information technology systems. During 2017, management improved controls at Sikorsky in order to remediate the material weakness in Lockheed Martin’s internal control over financial reporting. To accomplish thi",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646818000009/lmtq4201710k.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "LMT_10-K_2018-02-06",
+            "ticker": "LMT",
+            "year": 2017,
+            "section": "Item 9A. Controls and Procedures - Remediation of Material Weakness",
+            "quote": "We successfully completed testing of the improved controls during the fourth quarter of 2017, and we have concluded that the material weakness has been remediated as of December 31, 2017.",
+            "interpretation": "The company declared full remediation only one year after identifying pervasive process-level deficiencies.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 462480,
+            "matched_excerpt": "We successfully completed testing of the improved controls during the fourth quarter of 2017, and we have concluded that the material weakness has been remediated as of December 31, 2017.",
+            "context_before": "dences that controls are performed. During the third quarter of 2017, we substantially completed our evaluation of the design of process-level and information technology controls. ",
+            "context_after": " There were no material errors in our financial results or balances and there was no restatement of prior period financial statements and no change in previously released financial",
+            "context_snippet": "dences that controls are performed. During the third quarter of 2017, we substantially completed our evaluation of the design of process-level and information technology controls. We successfully completed testing of the improved controls during the fourth quarter of 2017, and we have concluded that the material weakness has been remediated as of December 31, 2017. There were no material errors in our financial results or balances and there was no restatement of prior period financial statements and no change in previously released financial",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646818000009/lmtq4201710k.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 247,
+          "distinct_filings": 1,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "LMT"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F10",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Tax Charge Pushed Equity Negative, Triggering Maryland Dividend Limits",
+        "summary": "The Tax Act charge and a $1.4 billion postretirement remeasurement drove total equity into a deficit of roughly $0.6 billion at the end of 2017, from positive $3.4 billion in 2014. Management then had to explain that Maryland law still permits dividends and buybacks when equity is negative, but only up to recent net earnings and only if debts can be paid. Equity recovered to $1.4 billion in 2018, but the episode shows how a non-cash tax charge can constrain a shareholder-return program that the company had been expanding every year.",
+        "why_rag_misses_this": "The deficit appears on one year's balance sheet and the Maryland-law limit appears in a separate risk-factor sentence in a later quarterly filing. Chunk retrieval of 'dividends' returns the annual dividend-increase narrative without the legal constraint that briefly attached to it.",
+        "timeline_span": "2017 -> 2018",
+        "topic": "Capital Return",
+        "tickers_involved": [
+          "LMT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "LMT_10-K_2018-02-06",
+            "ticker": "LMT",
+            "year": 2017,
+            "section": "Item 1A. Risk Factors - Dividends and Share Repurchases",
+            "quote": "We recorded a net one-time tax charge, substantially all of which was non-cash, resulting from the estimated impact of the Tax Cuts and Jobs Act, which reduced our 2017 net earnings and resulted in a deficit in our total equity as of December 31, 2017.",
+            "interpretation": "A non-cash tax remeasurement was large enough to eliminate the entire equity base.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 70927,
+            "matched_excerpt": "We recorded a net one-time tax charge, substantially all of which was non-cash, resulting from the estimated impact of the Tax Cuts and Jobs Act, which reduced our 2017 net earnings and resulted in a deficit in our total equity as of December 31, 2017.",
+            "context_before": "r increases in liabilities, including liabilities associated with benefit plans and assets and liabilities associated with taxes, can reduce net earnings and stockholders’ equity. ",
+            "context_after": " As a Maryland corporation, so long as we are able to pay our indebtedness as it becomes due in the usual course of business, we anticipate that we would be able to pay dividends a",
+            "context_snippet": "r increases in liabilities, including liabilities associated with benefit plans and assets and liabilities associated with taxes, can reduce net earnings and stockholders’ equity. We recorded a net one-time tax charge, substantially all of which was non-cash, resulting from the estimated impact of the Tax Cuts and Jobs Act, which reduced our 2017 net earnings and resulted in a deficit in our total equity as of December 31, 2017. As a Maryland corporation, so long as we are able to pay our indebtedness as it becomes due in the usual course of business, we anticipate that we would be able to pay dividends a",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646818000009/lmtq4201710k.htm",
+            "filing_date": "2018-02-06",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "LMT_10-Q_2018-04-25",
+            "ticker": "LMT",
+            "year": 2018,
+            "section": "Item 2. MD&A - Capital Resources",
+            "quote": "it is still able to pay dividends and make share repurchases in an amount limited to its net earnings in either the current or the preceding fiscal year or from the net earnings for the preceding eight quarters",
+            "interpretation": "The company acknowledged that its shareholder-return capacity was legally constrained until equity recovered.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 144980,
+            "matched_excerpt": "it is still able to pay dividends and make share repurchases in an amount limited to its net earnings in either the current or the preceding fiscal year or from the net earnings for the preceding eight quarters",
+            "context_before": "mber 31, 2017 and our December 31, 2017 annual re-measurement adjustment related to our postretirement benefit plans. Under Maryland law, if a corporation has a deficit in equity, ",
+            "context_after": " and if it is otherwise able to pay its debts as these come due. 44 OTHER MATTERS Status of the F-35 Program The F-35 program primarily consists of production contracts and sustain",
+            "context_snippet": "mber 31, 2017 and our December 31, 2017 annual re-measurement adjustment related to our postretirement benefit plans. Under Maryland law, if a corporation has a deficit in equity, it is still able to pay dividends and make share repurchases in an amount limited to its net earnings in either the current or the preceding fiscal year or from the net earnings for the preceding eight quarters and if it is otherwise able to pay its debts as these come due. 44 OTHER MATTERS Status of the F-35 Program The F-35 program primarily consists of production contracts and sustain",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646818000023/lmtq1201810q.htm",
+            "filing_date": "2018-04-25",
+            "form": "10-Q",
+            "period_label": "2018 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 119695,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "LMT"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F11",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "ULA's Russian-Engine Ban Was Lifted After Being Flagged",
+        "summary": "The 2014 report warned that the FY2015 NDAA prevented the Secretary of Defense from awarding or renewing evolved expendable launch vehicle contracts using Russian-made engines, directly threatening the ULA equity investment that supplied a large share of Space's operating profit. The 2015 report then noted that the Consolidated Appropriations Act of 2016 lifted the restrictions for fiscal year 2016, and the risk disappeared from later filings. This is a cross-year policy reversal that changed the risk profile of a major equity-method earnings contributor.",
+        "why_rag_misses_this": "The warning and the relief are in consecutive annual reports but under different sections and different wording. A top-K system asked about ULA risk today may retrieve the later clean language and never surface the earlier legislative threat.",
+        "timeline_span": "2014 -> 2015",
+        "topic": "ULA Launch",
+        "tickers_involved": [
+          "LMT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "LMT_10-K_2015-02-09",
+            "ticker": "LMT",
+            "year": 2014,
+            "section": "Item 1A. Risk Factors - Acquisitions and Equity Investments",
+            "quote": "which prevents the Secretary of Defense from awarding or renewing contracts for evolved expendable launch vehicle services after December 19, 2014 which utilize a rocket engine designed or manufactured in the Russian Federation",
+            "interpretation": "A statutory restriction directly threatened ULA's launch business and Lockheed Martin's equity earnings from it.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 74757,
+            "matched_excerpt": "which prevents the Secretary of Defense from awarding or renewing contracts for evolved expendable launch vehicle services after December 19, 2014 which utilize a rocket engine designed or manufactured in the Russian Federation",
+            "context_before": "rticularly that in United Launch Alliance (ULA). Our ULA investment may be negatively impacted by a provision in the National Defense Authorization Act for Fiscal Year 2015 (NDAA) ",
+            "context_after": ". ULA uses the Russian-made RD-180 engine for its Atlas V launch vehicle. ULAs current block buy contract with the Air Force, which provides for launch vehicle services through 20",
+            "context_snippet": "rticularly that in United Launch Alliance (ULA). Our ULA investment may be negatively impacted by a provision in the National Defense Authorization Act for Fiscal Year 2015 (NDAA) which prevents the Secretary of Defense from awarding or renewing contracts for evolved expendable launch vehicle services after December 19, 2014 which utilize a rocket engine designed or manufactured in the Russian Federation. ULA uses the Russian-made RD-180 engine for its Atlas V launch vehicle. ULAs current block buy contract with the Air Force, which provides for launch vehicle services through 20",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312515038681/d808572d10k.htm",
+            "filing_date": "2015-02-09",
+            "form": "10-K",
+            "period_label": "FY2014"
+          },
+          {
+            "doc_id": "LMT_10-K_2016-02-24",
+            "ticker": "LMT",
+            "year": 2015,
+            "section": "Item 1A. Risk Factors - Acquisitions and Equity Investments",
+            "quote": "The Consolidated Appropriations Act of 2016 lifts these restrictions for fiscal year 2016. Accordingly, Lockheed Martin does not anticipate an impact on the carrying value of its equity investment in ULA in 2016.",
+            "interpretation": "The legislative risk was removed a year later, reversing the earlier warning without any change in the underlying Russian-engine dependency.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 77250,
+            "matched_excerpt": "The Consolidated Appropriations Act of 2016 lifts these restrictions for fiscal year 2016. Accordingly, Lockheed Martin does not anticipate an impact on the carrying value of its equity investment in ULA in 2016.",
+            "context_before": "ed expendable launch vehicle services that utilize a rocket engine designed or manufactured in the Russian Federation such as the RD-180 engine used by the Atlas V launch vehicle. ",
+            "context_after": " If restrictions are re-imposed for fiscal year 2016, as some in Congress advocate, or the lifting of the restrictions is not extended to later fiscal years, or if sanctioned indiv",
+            "context_snippet": "ed expendable launch vehicle services that utilize a rocket engine designed or manufactured in the Russian Federation such as the RD-180 engine used by the Atlas V launch vehicle. The Consolidated Appropriations Act of 2016 lifts these restrictions for fiscal year 2016. Accordingly, Lockheed Martin does not anticipate an impact on the carrying value of its equity investment in ULA in 2016. If restrictions are re-imposed for fiscal year 2016, as some in Congress advocate, or the lifting of the restrictions is not extended to later fiscal years, or if sanctioned indiv",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/936468/000119312516476010/d62685d10k.htm",
+            "filing_date": "2016-02-24",
+            "form": "10-K",
+            "period_label": "FY2015"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 89448,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "LMT"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "Pension and Postretirement De-Risking",
+        "trajectory": "Funding deteriorated from 76% to 70% even after a 2014 benefit freeze, then management shifted to large discretionary contributions and annuity transactions in 2018.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "LMT_10-K_2015-02-09",
+            "stance": "76% funded; $2.0B contributions; 8.00% return assumed"
+          },
+          {
+            "year": 2016,
+            "doc_id": "LMT_10-K_2017-02-09",
+            "stance": "73% funded; freeze effective; longevity losses booked"
+          },
+          {
+            "year": 2018,
+            "doc_id": "LMT_10-K_2019-02-08",
+            "stance": "70% funded; $5.0B contributions; buy-in and buy-out"
+          }
+        ]
+      },
+      {
+        "theme": "Portfolio Transformation",
+        "trajectory": "The company moved from five segments and a services-growth strategy to four segments after buying Sikorsky, divesting IS&GS and consolidating AWE.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "LMT_10-K_2015-02-09",
+            "stance": "Five segments; IS&GS under IT-budget pressure"
+          },
+          {
+            "year": 2015,
+            "doc_id": "LMT_10-K_2016-02-24",
+            "stance": "Sikorsky acquired; IS&GS Leidos transaction signed"
+          },
+          {
+            "year": 2018,
+            "doc_id": "LMT_10-K_2019-02-08",
+            "stance": "Four segments; IS&GS gone; AWE consolidated"
+          }
+        ]
+      },
+      {
+        "theme": "F-35 Concentration",
+        "trajectory": "The F-35 grew from less than a fifth of consolidated sales to more than a quarter, becoming the company's central economic and political exposure.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "LMT_10-K_2015-02-09",
+            "stance": "17% of sales; development due by 2017"
+          },
+          {
+            "year": 2016,
+            "doc_id": "LMT_10-K_2017-02-09",
+            "stance": "23% of sales; LRIP 9 definitized unilaterally"
+          },
+          {
+            "year": 2018,
+            "doc_id": "LMT_10-K_2019-02-08",
+            "stance": "27% of sales; IOT&E underway; 357 delivered"
+          }
+        ]
+      },
+      {
+        "theme": "Tax Reform and Deferred Tax Assets",
+        "trajectory": "Rate-cut scenarios were quantified for years, then the Tax Act produced an actual $2.0 billion charge, a brief equity deficit and a much lower 2018 effective rate.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "LMT_10-K_2015-02-09",
+            "stance": "25% rate would cut deferred tax assets $1.6B"
+          },
+          {
+            "year": 2016,
+            "doc_id": "LMT_10-K_2017-02-09",
+            "stance": "15% rate would cut deferred tax assets $3.8B"
+          },
+          {
+            "year": 2017,
+            "doc_id": "LMT_10-K_2018-02-06",
+            "stance": "$2.0B one-time charge; total equity negative"
+          },
+          {
+            "year": 2018,
+            "doc_id": "LMT_10-K_2019-02-08",
+            "stance": "13.6% effective rate; $2.4B AOCL reclassified"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 28,
+      "verified_quotes": 26,
+      "exact_or_normalized_quotes": 23,
+      "exact_or_normalized_rate_pct": 82.1,
+      "verification_rate_pct": 92.9
+    }
+  }
+}

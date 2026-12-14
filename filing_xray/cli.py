@@ -83,10 +83,12 @@ def main() -> None:
         "backtest",
         help="Run the pre-registered point-in-time SEC enforcement backtest (blind Savant audits + peer controls)",
     )
-    p_bt.add_argument("--case", action="append", default=None, help="Case id from data/backtest/cases.json (repeatable; default: all)")
+    p_bt.add_argument("--phase", type=int, choices=[1, 2], default=1, help="Pre-registered backtest phase (1 or 2; default: 1)")
+    p_bt.add_argument("--case", action="append", default=None, help="Case id from cases.json / phase2_cases.json (repeatable; default: all)")
     p_bt.add_argument("--no-controls", action="store_true", help="Skip the peer control runs")
     p_bt.add_argument("--skip-existing", action="store_true", help="Do not re-run cases that already have a saved run")
-    sub.add_parser("backtest-score", help="Offline: score saved backtest runs with the pre-registered rule")
+    p_bts = sub.add_parser("backtest-score", help="Offline: score saved backtest runs with the pre-registered rule")
+    p_bts.add_argument("--phase", type=int, choices=[1, 2], default=1, help="Pre-registered backtest phase (1 or 2; default: 1)")
 
     sub.add_parser(
         "annotate",
@@ -152,23 +154,38 @@ def main() -> None:
         uvicorn.run("filing_xray.server:app", host=args.host, port=args.port, reload=False)
 
     elif args.command in ("backtest", "backtest-score"):
-        from .backtest import RUNS_DIR, load_cases, run_case, run_id, score_all, write_results
+        import hashlib
+        from .backtest import BACKTEST_DIR, CASES_PATH, RESULTS_PATH, RUNS_DIR, load_cases, run_case, run_id, score_all, write_results
+
+        is_p2 = getattr(args, "phase", 1) == 2
+        cases_path = BACKTEST_DIR / "phase2_cases.json" if is_p2 else CASES_PATH
+        runs_dir = BACKTEST_DIR / "phase2_runs" if is_p2 else RUNS_DIR
+        results_path = BACKTEST_DIR / "phase2_results.json" if is_p2 else RESULTS_PATH
+        all_cases = load_cases(cases_path)
 
         if args.command == "backtest":
-            cases = load_cases()
+            cases = list(all_cases)
             if args.case:
                 wanted = {c.upper() for c in args.case}
                 cases = [c for c in cases if c["id"] in wanted]
             for case in cases:
                 for control in (False,) if args.no_controls else (False, True):
-                    if args.skip_existing and (RUNS_DIR / f"{run_id(case, control)}.json").exists():
+                    if args.skip_existing and (runs_dir / f"{run_id(case, control)}.json").exists():
                         continue
                     try:
-                        run_case(case, control=control, progress_cb=lambda m: print(f"[backtest] {m}", flush=True))
+                        run_case(
+                            case,
+                            control=control,
+                            runs_dir=runs_dir,
+                            progress_cb=lambda m: print(f"[backtest] {m}", flush=True),
+                        )
                     except Exception as exc:  # keep going: one failed run must not hide the others
                         print(f"[backtest] {run_id(case, control)} FAILED: {exc}", flush=True)
-        results = score_all()
-        path = write_results(results)
+        results = score_all(runs_dir=runs_dir, cases=all_cases)
+        if is_p2:
+            sha = hashlib.sha256(cases_path.read_bytes()).hexdigest()
+            results = {"phase": 2, "phase2_cases_sha256": sha, **results}
+        path = write_results(results, path=results_path)
         print(f"\nBacktest: {results['case_hits']}/{results['cases_run']} enforcement cases hit, "
               f"{results['control_hits']}/{results['controls_run']} peer controls hit  ->  {path}")
         for r in results["runs"]:

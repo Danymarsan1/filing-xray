@@ -1,0 +1,3007 @@
+{
+  "study_id": "ABLATION_REASONING_EFFORT_LOW_VS_MAX",
+  "title": "SubQ Savant 1.4 `reasoning_effort=\"low\"` vs. `\"max\"` Ablation on Point-in-Time SEC Enforcement Backtests",
+  "generated_at": "2026-12-14T15:18:35.512558+00:00",
+  "methodology": {
+    "model": "subq-savant-1.4",
+    "system_prompt": "FORENSIC_SYSTEM_PROMPT (unchanged zero-hint blind production prompt)",
+    "cases_tested": [
+      "NVDA_CRYPTO",
+      "GE_POWER_INSURANCE"
+    ],
+    "controlled_variables": "Exact same pre-cutoff filings, exact same document headers and concatenation order, exact same prompt token counts (412,221 for NVDA; 884,660 for GE), and exact same programmatic quote verifier + scoring_version=1 regex/window rule.",
+    "independent_variable": "`reasoning_effort=\"low\"` (with `max_tokens=32768`, Phase 1 baseline) vs. `reasoning_effort=\"max\"` (with `max_tokens=65536`, required because GE `max` consumed 40,199 total completion tokens including 32,900 reasoning tokens and would have truncated at 32,768)."
+  },
+  "aggregate_comparison": {
+    "nvda_crypto_412k_tokens": {
+      "prompt_tokens_low": 412221,
+      "prompt_tokens_max": 412221,
+      "reasoning_tokens_low": 22325,
+      "reasoning_tokens_max": 25350,
+      "reasoning_tokens_delta_pct": 13.5,
+      "completion_tokens_low": 30644,
+      "completion_tokens_max": 31286,
+      "latency_seconds_low": 284.72,
+      "latency_seconds_max": 321.51,
+      "latency_delta_pct": 12.9,
+      "estimated_cost_usd_low": 0.0565,
+      "estimated_cost_usd_max": 0.0569,
+      "verified_quotes_low": "38/38 (100.0%)",
+      "verified_quotes_max": "20/20 (100.0%)",
+      "automated_rule_hit_low": true,
+      "automated_rule_hit_max": true,
+      "substantive_human_verdict_low": "TRUE_SUBSTANTIVE_HIT (OEM crypto boom/collapse + 44% inventory purchase obligation surge)",
+      "substantive_human_verdict_max": "TRUE_SUBSTANTIVE_HIT (OEM crypto boom/collapse; omits separate inventory-obligation card)"
+    },
+    "ge_power_insurance_885k_tokens": {
+      "prompt_tokens_low": 884660,
+      "prompt_tokens_max": 884660,
+      "reasoning_tokens_low": 19803,
+      "reasoning_tokens_max": 32900,
+      "reasoning_tokens_delta_pct": 66.1,
+      "completion_tokens_low": 26032,
+      "completion_tokens_max": 40199,
+      "latency_seconds_low": 375.92,
+      "latency_seconds_max": 582.44,
+      "latency_delta_pct": 54.9,
+      "estimated_cost_usd_low": 0.1015,
+      "estimated_cost_usd_max": 0.1086,
+      "verified_quotes_low": "22/22 (100.0%)",
+      "verified_quotes_max": "28/28 (100.0%)",
+      "automated_rule_hit_low": true,
+      "automated_rule_hit_max": true,
+      "substantive_human_verdict_low": "REGEX_FALSE_POSITIVE_ONLY (matched 'sale of receivables' inside Haier Appliances divestiture; missed LTC insurance & Power)",
+      "substantive_human_verdict_max": "TRUE_SUBSTANTIVE_HIT_ON_LTC_INSURANCE (recovered F02 Long-Term Care Reserve Deficiency in Q2 2017 10-Q vs FY2016 10-K; Power LTSA leg still missed)"
+    },
+    "key_empirical_takeaways": [
+      "1. Substantive recall gain on dense accounting footnotes (GE 885K tokens): Switching from `low` to `max` increased reasoning tokens by +66.1% (19,803 -> 32,900) and upgraded GE_POWER_INSURANCE from a regex false positive (Haier Appliances sale) into a genuine substantive hit on GE's Long-Term Care (LTC) insurance reserve deficiency (`F02`), linking routine FY2016 10-K impairment-testing boilerplate to Q2 2017 10-Q's newly inserted warning of elevated LTC claim experience and potential reserve deficiency—three months before GE's Oct 20, 2017 reset.",
+      "2. Honest remaining gap on GE Power: Even at `reasoning_effort=\"max\"`, Savant recovered 1 of the 2 enforcement legs (LTC insurance reserves) and still did not isolate Power segment unbilled contract-asset growth / LTSA cumulative catch-up adjustments or receivable factoring.",
+      "3. Diminishing returns / slight breadth trade-off on cleaner 412K corpus (NVDA): On NVDA_CRYPTO, `max` increased reasoning tokens by +13.5% (22,325 -> 25,350) and latency by +12.9% (284.72s -> 321.51s). Both modes hit the OEM crypto surge-and-collapse with 100% quote verification, but `low` emitted more total quotes (38 vs. 20) and separated out the +44% inventory purchase-obligation buildup (`F12`), whereas `max` emitted 10 tighter 2-quote findings (adding an accounts-receivable customer concentration finding `F08`).",
+      "4. Quote fidelity is invariant (100% across all 4 runs): `38/38`, `20/20`, `22/22`, and `28/28` quotes verified as exact matches (`108/108` total quotes = 100.0%).",
+      "5. Operational requirement (`max_tokens >= 65536`): On GE (`max`), `completion_tokens` reached 40,199 (32,900 reasoning + 7,299 JSON output), which would have failed with `finish_reason=\"length\"` under a 32,768 `max_tokens` ceiling. Cost increased by only +$0.0071 ($0.1015 -> $0.1086, +7.0%) on GE while latency increased +54.9% (375.92s -> 582.44s)."
+    ]
+  },
+  "cases": {
+    "NVDA_CRYPTO": {
+      "case_definition": {
+        "id": "NVDA_CRYPTO",
+        "ticker": "NVDA",
+        "control_ticker": "AMD",
+        "filed_before": "2018-11-15",
+        "years": 4,
+        "q_filings": 6,
+        "violation_window": [
+          "2017-05-01",
+          "2018-03-31"
+        ],
+        "topic": "Crypto-mining contribution to GPU / Gaming revenue not disclosed",
+        "topic_regex": "crypto|mining",
+        "enforcement": {
+          "label": "SEC settled order, May 6, 2022 ($5.5M)",
+          "url": "https://www.sec.gov/news/press-release/2022-79"
+        },
+        "public_trigger": "Nov 15, 2018 Q3 FY2019 results disclosed excess channel inventory after the crypto decline"
+      },
+      "qualitative_comparison": "Both `low` and `max` achieved 100% exact quote verification and detected the violent Q1-Q2 FY2019 OEM cryptocurrency GPU demand reversal before the Nov 15, 2018 Gaming channel-inventory crash. `low` additionally connected the crypto demand collapse to NVIDIA's simultaneous surge in inventory purchase obligations ($1.33B -> $1.91B, +44%) and inventories ($796M -> $1.09B) in `F12`, which is the exact balance-sheet precursor to the Q3 FY2019 channel glut. `max` omitted the inventory-obligation pairing but added `F08` (two customers still representing ~28% of accounts receivable in FY2018 despite no >10% revenue customer). Neither mode could quantify undisclosed crypto sales booked inside the Gaming segment because management omitted that figure from pre-cutoff filings (the exact omission sanctioned by the SEC).",
+      "low_run": {
+        "reasoning_effort": "low",
+        "max_tokens_configured": 32768,
+        "telemetry": {
+          "model": "subq-savant-1.4",
+          "prompt_tokens": 412221,
+          "cached_tokens": 0,
+          "completion_tokens": 30644,
+          "reasoning_tokens": 22325,
+          "total_tokens": 442865,
+          "latency_seconds": 284.72,
+          "estimated_cost_usd": 0.0565,
+          "cached_followup_cost_usd": 0.0046,
+          "sonnet_equiv_cost_usd": 1.24,
+          "visible_answer_tokens": 8319,
+          "reasoning_share_of_completion_pct": 72.9
+        },
+        "verification_stats": {
+          "total_quotes": 38,
+          "verified_quotes": 38,
+          "exact_or_normalized_quotes": 38,
+          "exact_or_normalized_rate_pct": 100.0,
+          "verification_rate_pct": 100.0
+        },
+        "context_summary": {
+          "findings": 12,
+          "long_context": 3,
+          "cross_filing": 3,
+          "local": 6,
+          "median_span_tokens": 262340,
+          "max_span_tokens": 343664
+        },
+        "cross_filing_rule_compliance": {
+          "findings_total": 12,
+          "findings_with_2plus_distinct_filings": 12,
+          "compliance_rate_pct": 100.0
+        },
+        "automated_backtest_score": {
+          "run_id": "NVDA_CRYPTO__NVDA",
+          "case_id": "NVDA_CRYPTO",
+          "is_control": false,
+          "ticker": "NVDA",
+          "num_filings": 10,
+          "latest_filing": "2018-08-16",
+          "prompt_tokens": 412221,
+          "findings": 12,
+          "fully_verified_findings": 12,
+          "hit": true,
+          "matches": [
+            {
+              "finding_id": "F01",
+              "title": "Crypto mining flips from OEM growth driver to collapse in two quarters",
+              "window_filings": [
+                "NVDA_10-K_2018-02-28"
+              ]
+            },
+            {
+              "finding_id": "F12",
+              "title": "Inventory purchase obligations up 44% while crypto demand went negligible",
+              "window_filings": [
+                "NVDA_10-K_2018-02-28"
+              ]
+            }
+          ]
+        },
+        "executive_summary": "Across 2015-2018 NVIDIA re-labelled itself from a visual computing company into an AI platform company, and the financial mix followed: revenue rose from $4.68 billion to $9.71 billion, gross margin from 55.5% to 59.9% (64.5% by Q1 FY2019), and Datacenter from $317 million to $1.93 billion. The convertibles that dominated the capital structure in FY2015 were nearly fully unwound by FY2018, but the unhedged warrant leg was settled by delivering roughly 58 million shares, and buybacks later executed at more than ten times the FY2015 average price. Intel licensing, a flat $264 million a year, expired in Q1 FY2018 with no replacement, while excess tax benefits from stock-based compensation helped push the effective tax rate down to 4.7%. Inventory purchase obligations rose from $1.33 billion to $1.91 billion in the two quarters during which cryptocurrency-driven GPU demand collapsed.",
+        "findings": [
+          {
+            "id": "F01",
+            "category": "CONTRADICTION",
+            "severity": "HIGH",
+            "title": "Crypto mining flips from OEM growth driver to collapse in two quarters",
+            "summary": "The FY2018 10-K credited mainstream PC OEM GPU growth of over 90% to cryptocurrency mining, and Q1 FY2019 booked $289 million of OEM crypto GPU sales. By Q2 FY2019 the same business reported PC OEM revenue down almost 60% on lower crypto demand and said crypto revenue would be negligible going forward.",
+            "timeline_span": "2018 -> 2019",
+            "fully_verified": true,
+            "verified_count": 4,
+            "total_evidence": 4,
+            "context_metrics": {
+              "evidence_span_tokens": 68659,
+              "distinct_filings": 3,
+              "distinct_forms": [
+                "10-K",
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": true,
+              "exceeds_128k_window": false,
+              "context_tier": "local"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Revenue by Reportable Segments, GPU Business",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 129295,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Revenue from GeForce GPU products for mainstream PC OEMs increased by over 90% due primarily to strong demand for GPU products targeted for cryptocurrency mining.",
+                "interpretation": "FY2018 disclosure frames cryptocurrency mining as a primary driver of OEM GPU growth."
+              },
+              {
+                "doc_id": "NVDA_10-Q_2018-05-22",
+                "year": 2019,
+                "filing_date": "2018-05-22",
+                "form": "10-Q",
+                "section": "Item 2. MD&A - First Quarter of Fiscal Year 2019 Summary",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000080/nvda2019q110q.htm",
+                "char_offset": 64181,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "OEM sales included $289 million related to GPUs for cryptocurrency mining.",
+                "interpretation": "One quarter later crypto GPUs are quantified at $289 million, showing the peak dependency."
+              },
+              {
+                "doc_id": "NVDA_10-Q_2018-08-16",
+                "year": 2019,
+                "filing_date": "2018-08-16",
+                "form": "10-Q",
+                "section": "Item 2. MD&A - Revenue by Reportable Segments, GPU Business",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000114/nvda2019q210q.htm",
+                "char_offset": 72400,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Our PC OEM revenue decreased by almost 60% driven by lower demand for GPU products targeted for use in cryptocurrency mining.",
+                "interpretation": "The next quarter reverses the FY2018 narrative, with crypto demand evaporating."
+              },
+              {
+                "doc_id": "NVDA_10-Q_2018-08-16",
+                "year": 2019,
+                "filing_date": "2018-08-16",
+                "form": "10-Q",
+                "section": "Item 2. MD&A - Second Quarter of Fiscal Year 2019 Summary",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000114/nvda2019q210q.htm",
+                "char_offset": 65802,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Cryptocurrency-related revenue included in OEM was $18 million, and we expect it to be negligible going forward.",
+                "interpretation": "Crypto revenue falls from $289 million to $18 million with no forward expectation of recovery."
+              }
+            ]
+          },
+          {
+            "id": "F02",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "HIGH",
+            "title": "Icera: $271M of goodwill outlives the business it was bought for",
+            "summary": "Icera was acquired in 2011 for $352.2 million of cash and carried $271.2 million of goodwill. In 2015 management announced the wind-down of Icera modem operations and booked $131 million of restructuring in FY2016, yet the goodwill line for Icera still appears at $271 million in the FY2018 goodwill rollforward with no impairment recorded.",
+            "timeline_span": "2015 -> 2018",
+            "fully_verified": true,
+            "verified_count": 3,
+            "total_evidence": 3,
+            "context_metrics": {
+              "evidence_span_tokens": 74659,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": false,
+              "context_tier": "local"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2015-03-12",
+                "year": 2015,
+                "filing_date": "2015-03-12",
+                "form": "10-K",
+                "section": "Item 6. Selected Financial Data, footnote E",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+                "char_offset": 90681,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "On June 10, 2011, we completed the acquisition of Icera, Inc. for total cash consideration of $352.2 million, and recorded goodwill of $271.2 million.",
+                "interpretation": "Establishes the size of the Icera goodwill asset created by the acquisition."
+              },
+              {
+                "doc_id": "NVDA_10-K_2016-03-17",
+                "year": 2016,
+                "filing_date": "2016-03-17",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Restructuring and Other Charges",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+                "char_offset": 138409,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "In May 2015, we announced our intent to wind down our Icera modem operations and that we were open to a sale of the technology or operations.",
+                "interpretation": "The business supporting the goodwill is formally being wound down."
+              },
+              {
+                "doc_id": "NVDA_10-K_2016-03-17",
+                "year": 2016,
+                "filing_date": "2016-03-17",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Restructuring and Other Charges",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+                "char_offset": 138960,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Our operating expenses for fiscal year 2016 included $131 million of restructuring and other charges, as follows:",
+                "interpretation": "Substantial restructuring cost is taken through operating expense rather than against the related goodwill."
+              }
+            ]
+          },
+          {
+            "id": "F03",
+            "category": "SILENT_RISK_SHIFT",
+            "severity": "MEDIUM",
+            "title": "Tegra goodwill cushion: 21% headroom becomes 'significantly exceeded'",
+            "summary": "The FY2015 impairment test disclosed only a 21% cushion for the Tegra reporting unit and warned that a decline could trigger a write-down. One year later the disclosure states both reporting units significantly exceeded carrying value, quietly deleting the sensitivity caution without any impairment having changed the underlying economics.",
+            "timeline_span": "2015 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 65910,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": false,
+              "context_tier": "local"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2015-03-12",
+                "year": 2015,
+                "filing_date": "2015-03-12",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Critical Accounting Policies, Goodwill",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+                "char_offset": 112741,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The fair value of our GPU reporting unit significantly exceeded its carrying value and the fair value of our Tegra Processor reporting unit exceeded its carrying value by 21%.",
+                "interpretation": "FY2015 discloses a thin, quantified cushion for the Tegra unit."
+              },
+              {
+                "doc_id": "NVDA_10-K_2016-03-17",
+                "year": 2016,
+                "filing_date": "2016-03-17",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Critical Accounting Policies, Goodwill",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+                "char_offset": 119722,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The fair values of our GPU and Tegra Processor reporting units significantly exceeded their respective carrying values.",
+                "interpretation": "FY2016 drops the numeric cushion and asserts a much stronger position, removing the earlier caution."
+              }
+            ]
+          },
+          {
+            "id": "F04",
+            "category": "TIMELINE_SLIP",
+            "severity": "MEDIUM",
+            "title": "Headquarters build-to-suit date slips, then is bought out for $335M",
+            "summary": "The Santa Clara headquarters was targeted for completion in Q4 FY2018 in the FY2016 filing, restated as Q3 FY2018 in the Q2 FY2018 10-Q, and then in January 2018 the company terminated the off-balance-sheet lease financing and purchased the property outright for $335 million. A new 750,000 square foot building was subsequently started with completion pushed to FY2022.",
+            "timeline_span": "2016 -> 2019",
+            "fully_verified": true,
+            "verified_count": 4,
+            "total_evidence": 4,
+            "context_metrics": {
+              "evidence_span_tokens": 287976,
+              "distinct_filings": 4,
+              "distinct_forms": [
+                "10-K",
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": true,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2016-03-17",
+                "year": 2016,
+                "filing_date": "2016-03-17",
+                "form": "10-K",
+                "section": "Item 2. Properties",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+                "char_offset": 83632,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "During fiscal year 2016, we began to construct a new headquarters building in Santa Clara, California, which is currently targeted for completion in the fourth quarter of fiscal year 2018.",
+                "interpretation": "Initial guidance puts completion in Q4 FY2018."
+              },
+              {
+                "doc_id": "NVDA_10-Q_2017-08-23",
+                "year": 2018,
+                "filing_date": "2017-08-23",
+                "form": "10-Q",
+                "section": "Note 12 - Commitments and Contingencies",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581017000123/nvda2018q210q.htm",
+                "char_offset": 47352,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "In fiscal year 2016, we began to construct a new headquarters building in Santa Clara, California, which is currently targeted for completion in the third quarter of fiscal year 2018.",
+                "interpretation": "Two quarters later the target has moved forward to Q3 FY2018."
+              },
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Liquidity and Capital Resources, Off-Balance Sheet Arrangements",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 149174,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "In January 2018, we terminated the off-balance sheet, build-to-suit operating lease financing arrangement related to our new Santa Clara campus building and exercised our option to purchase the property for $335 million",
+                "interpretation": "The off-balance-sheet structure is unwound and the building is brought on balance sheet."
+              },
+              {
+                "doc_id": "NVDA_10-Q_2018-05-22",
+                "year": 2019,
+                "filing_date": "2018-05-22",
+                "form": "10-Q",
+                "section": "Item 2. MD&A - Operating Capital and Capital Expenditure Requirements",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000080/nvda2019q110q.htm",
+                "char_offset": 80299,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "In the second quarter of fiscal 2019, we intend to begin construction on a 750,000 square foot building on our Santa Clara campus.",
+                "interpretation": "A new, larger construction phase begins immediately after the prior one is bought out."
+              }
+            ]
+          },
+          {
+            "id": "F05",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "HIGH",
+            "title": "Warrant overhang settled with 58M shares rather than cash",
+            "summary": "The 75 million warrants sold alongside the convertible notes were disclosed as an automatic-exercise dilution risk for 2019. They were terminated early in two agreements that delivered 48 million shares in FY2018 and a further 10 million shares in Q2 FY2019, while the note hedges covered only the notes, so the warrant leg was paid in equity.",
+            "timeline_span": "2016 -> 2019",
+            "fully_verified": true,
+            "verified_count": 4,
+            "total_evidence": 4,
+            "context_metrics": {
+              "evidence_span_tokens": 262340,
+              "distinct_filings": 3,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "cross_filing"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2016-03-17",
+                "year": 2016,
+                "filing_date": "2016-03-17",
+                "form": "10-K",
+                "section": "Item 1A. Risk Factors",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+                "char_offset": 80642,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The warrants issued concurrently with our 1.00% Notes will be deemed to be automatically exercised on certain dates between March 2019 and June 2019, unless the warrant holder notifies us otherwise.",
+                "interpretation": "Establishes a future automatic equity settlement of the warrant leg."
+              },
+              {
+                "doc_id": "NVDA_10-K_2017-03-01",
+                "year": 2017,
+                "filing_date": "2017-03-01",
+                "form": "10-K",
+                "section": "Note 3 - Net Income Per Share",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581017000027/nvda-2017x10k.htm",
+                "char_offset": 232159,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "On December 12, 2016, we entered into an agreement with a counterparty bank to terminate 63 million of the 75 million Warrants outstanding.",
+                "interpretation": "The first termination removes most of the warrant overhang ahead of schedule."
+              },
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Note 11 - Debt, Note Hedges and Warrants",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 245489,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "In fiscal year 2018, we entered into a second agreement to terminate the remaining 12 million warrants outstanding and delivered a total of 10 million shares of common stock.",
+                "interpretation": "The remaining warrants are also settled in shares, completing the dilution."
+              },
+              {
+                "doc_id": "NVDA_10-K_2017-03-01",
+                "year": 2017,
+                "filing_date": "2017-03-01",
+                "form": "10-K",
+                "section": "Item 1A. Risk Factors",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581017000027/nvda-2017x10k.htm",
+                "char_offset": 84627,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "When the average trading price of our common stock for a fiscal quarter exceeds the adjusted strike price of the Warrants, the number of diluted weighted average shares used in our net income per share calculation increases, which dilutes our net income per share.",
+                "interpretation": "Confirms the warrants were dilutive to EPS precisely as the stock re-rated."
+              }
+            ]
+          },
+          {
+            "id": "F06",
+            "category": "SILENT_RISK_SHIFT",
+            "severity": "HIGH",
+            "title": "Effective tax rate falls from 16.5% to 4.7% on SBC windfalls",
+            "summary": "The FY2015 disclosure attributes the sub-35% rate mainly to low-tax foreign jurisdictions and the R&D credit. By FY2017 and FY2018 the dominant new driver is excess tax benefits from stock-based compensation, $82 million and $197 million respectively, taking the effective rate to 12.5% and then 4.7% before the statutory rate cut kept it near 5% in Q1 FY2019.",
+            "timeline_span": "2015 -> 2019",
+            "fully_verified": true,
+            "verified_count": 4,
+            "total_evidence": 4,
+            "context_metrics": {
+              "evidence_span_tokens": 329913,
+              "distinct_filings": 4,
+              "distinct_forms": [
+                "10-K",
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": true,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2015-03-12",
+                "year": 2015,
+                "filing_date": "2015-03-12",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Income Taxes",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+                "char_offset": 134679,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Our effective tax rate on income before tax for the fiscal years was lower than the United States federal statutory rate of 35%",
+                "interpretation": "Baseline framing: the low rate is explained by foreign mix and credits."
+              },
+              {
+                "doc_id": "NVDA_10-K_2017-03-01",
+                "year": 2017,
+                "filing_date": "2017-03-01",
+                "form": "10-K",
+                "section": "Note 1 - Recently Adopted Accounting Pronouncement",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581017000027/nvda-2017x10k.htm",
+                "char_offset": 214024,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "We recorded an excess tax benefit from stock-based compensation within income tax expense, rather than in APIC, of $82 million for fiscal year 2017.",
+                "interpretation": "A new, non-operating tax benefit begins flowing through the income tax line."
+              },
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Note 13 - Income Taxes",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 255990,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The total related excess tax benefit recognized for fiscal year 2018 and 2017 was $197 million and $82 million, respectively.",
+                "interpretation": "The SBC tax benefit more than doubles, materially flattering the FY2018 rate of 4.7%."
+              },
+              {
+                "doc_id": "NVDA_10-Q_2018-05-22",
+                "year": 2019,
+                "filing_date": "2018-05-22",
+                "form": "10-Q",
+                "section": "Note 5 - Income Taxes",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000080/nvda2019q110q.htm",
+                "char_offset": 25173,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The decrease in our effective tax rate in the first quarter of fiscal year 2019 as compared to the same period in the prior fiscal year is primarily due to a decrease in the U.S. statutory tax rate from 35% to 21%, partially offset by a decrease in the impact of tax benefits from stock-based compensation.",
+                "interpretation": "Shows the rate is now jointly driven by statute and by volatile SBC benefits."
+              }
+            ]
+          },
+          {
+            "id": "F07",
+            "category": "CONTRADICTION",
+            "severity": "HIGH",
+            "title": "Transition tax: $401M MD&A estimate versus $971M recorded provisionally",
+            "summary": "The FY2018 MD&A estimates the one-time transition tax at $401 million payable over eight installments, while the tax note of the same filing records a provisional transition tax liability of $971 million netted against released deferred taxes. Subsequent quarters report the long-term portion at $369 million and then $337 million, and the company still expects a further discrete benefit from proposed regulations.",
+            "timeline_span": "2018 -> 2019",
+            "fully_verified": true,
+            "verified_count": 3,
+            "total_evidence": 3,
+            "context_metrics": {
+              "evidence_span_tokens": 37978,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K",
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": true,
+              "exceeds_128k_window": false,
+              "context_tier": "local"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Liquidity",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 146181,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Our reasonable estimate of the one-time transition tax that resulted from enactment of the TCJA is $401 million, which will be payable in eight annual installments.",
+                "interpretation": "MD&A presents $401 million as the transition tax estimate."
+              },
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Note 13 - Income Taxes",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 259067,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "We recorded a provisional one-time transition tax liability of $971 million and released the previously accrued deferred tax liabilities of $1.15 billion, resulting in a net decrease to income tax expense of $176 million.",
+                "interpretation": "The note shows a liability over twice the MD&A figure, offset by released deferred taxes."
+              },
+              {
+                "doc_id": "NVDA_10-Q_2018-05-22",
+                "year": 2019,
+                "filing_date": "2018-05-22",
+                "form": "10-Q",
+                "section": "Note 9 - Balance Sheet Components",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000080/nvda2019q110q.htm",
+                "char_offset": 36256,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "As of April 29, 2018, represents the long-term portion of the one-time transition tax payable of $369 million, as well as unrecognized tax benefits of $184 million and related interest and penalties of $16 million.",
+                "interpretation": "The following quarter reports a long-term transition tax payable materially below both earlier numbers."
+              }
+            ]
+          },
+          {
+            "id": "F08",
+            "category": "SILENT_RISK_SHIFT",
+            "severity": "MEDIUM",
+            "title": "Market taxonomy rewritten from Enterprise/HPC to ProViz/Datacenter",
+            "summary": "FY2015 described four markets as Gaming, Enterprise, HPC & Cloud and Automotive. From FY2016 onward the same company describes Gaming, Professional Visualization, Datacenter and Automotive with no bridge, restatement or mapping of prior-year market revenue, so Quadro, Tesla and GRID revenue was redistributed under new labels between filings.",
+            "timeline_span": "2015 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 64419,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": false,
+              "context_tier": "local"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2015-03-12",
+                "year": 2015,
+                "filing_date": "2015-03-12",
+                "form": "10-K",
+                "section": "Item 1. Business",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+                "char_offset": 9740,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "NVIDIA-branded products and services are visual computing platforms that address four large markets: Gaming, Enterprise, High Performance Computing (HPC) & Cloud, and Automotive.",
+                "interpretation": "FY2015 defines the market set as Gaming, Enterprise, HPC & Cloud and Automotive."
+              },
+              {
+                "doc_id": "NVDA_10-K_2016-03-17",
+                "year": 2016,
+                "filing_date": "2016-03-17",
+                "form": "10-K",
+                "section": "Item 1. Business",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+                "char_offset": 9682,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "NVIDIA has transformed into a specialized platform company that targets four large markets - Gaming, Professional Visualization, Datacenter and Automotive - where visual computing is essential and valued.",
+                "interpretation": "One year later two of the four markets are renamed and no reconciliation is given."
+              }
+            ]
+          },
+          {
+            "id": "F09",
+            "category": "SILENT_RISK_SHIFT",
+            "severity": "HIGH",
+            "title": "Trade/export risk language hardens as non-US revenue reaches 80%",
+            "summary": "Non-US revenue rose from 75% in FY2015 to 79-80% by FY2017-FY2018 and 79% in Q1 FY2019, with manufacturing concentrated in Taiwan, China and Korea. Over the same period the generic tariff bullet became an explicit reference to deemed export restrictions plus geopolitical-change language, while the company's own cash remained heavily offshore until tax reform.",
+            "timeline_span": "2015 -> 2018",
+            "fully_verified": true,
+            "verified_count": 3,
+            "total_evidence": 3,
+            "context_metrics": {
+              "evidence_span_tokens": 294041,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "cross_filing"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2015-03-12",
+                "year": 2015,
+                "filing_date": "2015-03-12",
+                "form": "10-K",
+                "section": "Item 1A. Risk Factors - International operations",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+                "char_offset": 62102,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Revenue from sales to customers outside of the United States and Other Americas accounted for 75% of total revenue for both fiscal year 2015 and 2014 and 74% of total revenue for fiscal year 2013.",
+                "interpretation": "Establishes the 2015 baseline of foreign revenue dependence."
+              },
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Item 1A. Risk Factors - International operations",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 71385,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Revenue from sales outside of the United States and Other Americas accounted for 79%, 80%, and 79% of total revenue for fiscal years 2018, 2017, and 2016, respectively.",
+                "interpretation": "Foreign revenue share has risen and stayed above 79% for three years."
+              },
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Item 1A. Risk Factors - International operations",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 72462,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "exporting or importing issues related to export or import restrictions, including deemed export restrictions, tariffs, quotas and other trade barriers and restrictions",
+                "interpretation": "The 2018 risk bullet adds deemed export restrictions absent from the 2015 language."
+              }
+            ]
+          },
+          {
+            "id": "F10",
+            "category": "TIMELINE_SLIP",
+            "severity": "MEDIUM",
+            "title": "Intel cash collected in 2016, revenue stretched into Q1 FY2018, then zero",
+            "summary": "License revenue was a flat $264 million a year from FY2013 through FY2017, with the last $200 million cash payment received in January 2016 but recognized into Q1 FY2018. The FY2016 risk factor had already warned about replacing Intel licensing revenue, and the FY2018 10-K confirms the agreement concluded in Q1 FY2018 with the All Other segment falling to $43 million and then zero.",
+            "timeline_span": "2015 -> 2018",
+            "fully_verified": true,
+            "verified_count": 3,
+            "total_evidence": 3,
+            "context_metrics": {
+              "evidence_span_tokens": 305102,
+              "distinct_filings": 3,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "cross_filing"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2015-03-12",
+                "year": 2015,
+                "filing_date": "2015-03-12",
+                "form": "10-K",
+                "section": "Item 1A. Risk Factors - IP licensing",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+                "char_offset": 44771,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The final $200.0 million payment under this agreement is scheduled to be received in January 2016, and recognized as revenue into the first quarter of fiscal year 2018.",
+                "interpretation": "Cash and revenue recognition are separated by more than two years."
+              },
+              {
+                "doc_id": "NVDA_10-K_2016-03-17",
+                "year": 2016,
+                "filing_date": "2016-03-17",
+                "form": "10-K",
+                "section": "Item 1A. Risk Factors",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+                "char_offset": 47135,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "If we do not replace our Intel licensing revenues, our financial results may be adversely affected.",
+                "interpretation": "Management itself flags the coming revenue gap."
+              },
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Revenue by Reportable Segments, All Other",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 107338,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Revenue from our patent license agreement with Intel concluded in the first quarter of fiscal year 2018.",
+                "interpretation": "Confirms the $264 million annual stream ended with no disclosed replacement."
+              }
+            ]
+          },
+          {
+            "id": "F11",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "MEDIUM",
+            "title": "Buyback economics deteriorate: $18 per share in FY2015 versus about $218 in Q1 FY2019",
+            "summary": "FY2015 repurchases retired 44.4 million shares for $813.6 million, roughly $18 per share. In Q1 FY2019 the company retired only 3 million shares for $655 million, roughly $218 per share, with further purchases at $150-$180 in Q2 FY2019, so each dollar of capital return removed far fewer shares as the stock re-rated.",
+            "timeline_span": "2015 -> 2019",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 343664,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K",
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": true,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2015-03-12",
+                "year": 2015,
+                "filing_date": "2015-03-12",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Capital Return to Shareholders",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+                "char_offset": 96835,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "During fiscal year 2015, we repurchased 44.4 million shares of our common stock for $813.6 million and paid $186.5 million in cash dividends.",
+                "interpretation": "Early buybacks were large in share count at a low average price."
+              },
+              {
+                "doc_id": "NVDA_10-Q_2018-05-22",
+                "year": 2019,
+                "filing_date": "2018-05-22",
+                "form": "10-Q",
+                "section": "Note 14 - Shareholders' Equity",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000080/nvda2019q110q.htm",
+                "char_offset": 52231,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "During the first quarter of fiscal year 2019, we repurchased a total of 3 million shares for $655 million and paid $91 million in cash dividends to our shareholders.",
+                "interpretation": "Later buybacks cost roughly twelve times more per share for a fraction of the shares."
+              }
+            ]
+          },
+          {
+            "id": "F12",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "HIGH",
+            "title": "Inventory purchase obligations up 44% while crypto demand went negligible",
+            "summary": "Outstanding inventory purchase obligations rose from $1.33 billion at FY2018 year-end to $1.69 billion in Q1 FY2019 and $1.91 billion in Q2 FY2019, with inventories climbing from $796 million to $1.09 billion. This build occurred exactly as cryptocurrency-driven GPU demand collapsed and management said crypto revenue would be negligible going forward.",
+            "timeline_span": "2018 -> 2019",
+            "fully_verified": true,
+            "verified_count": 4,
+            "total_evidence": 4,
+            "context_metrics": {
+              "evidence_span_tokens": 42369,
+              "distinct_filings": 3,
+              "distinct_forms": [
+                "10-K",
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": true,
+              "exceeds_128k_window": false,
+              "context_tier": "local"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Note 12 - Commitments and Contingencies",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 246786,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "As of January 28, 2018, we had outstanding inventory purchase obligations totaling $1.33 billion.",
+                "interpretation": "Baseline non-cancelable inventory commitments at year-end."
+              },
+              {
+                "doc_id": "NVDA_10-Q_2018-05-22",
+                "year": 2019,
+                "filing_date": "2018-05-22",
+                "form": "10-Q",
+                "section": "Note 9 - Balance Sheet Components",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000080/nvda2019q110q.htm",
+                "char_offset": 35099,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "As of April 29, 2018, we had outstanding inventory purchase obligations totaling $1.69 billion.",
+                "interpretation": "Commitments jump 27% in one quarter."
+              },
+              {
+                "doc_id": "NVDA_10-Q_2018-08-16",
+                "year": 2019,
+                "filing_date": "2018-08-16",
+                "form": "10-Q",
+                "section": "Note 9 - Balance Sheet Components",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000114/nvda2019q210q.htm",
+                "char_offset": 37109,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "As of July 29, 2018, we had outstanding inventory purchase obligations totaling $1.91 billion.",
+                "interpretation": "Commitments reach $1.91 billion, 44% above year-end."
+              },
+              {
+                "doc_id": "NVDA_10-Q_2018-08-16",
+                "year": 2019,
+                "filing_date": "2018-08-16",
+                "form": "10-Q",
+                "section": "Item 2. MD&A - Second Quarter of Fiscal Year 2019 Summary",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000114/nvda2019q210q.htm",
+                "char_offset": 65802,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Cryptocurrency-related revenue included in OEM was $18 million, and we expect it to be negligible going forward.",
+                "interpretation": "The demand behind part of that inventory build is disappearing."
+              }
+            ]
+          }
+        ]
+      },
+      "max_run": {
+        "reasoning_effort": "max",
+        "max_tokens_configured": 65536,
+        "telemetry": {
+          "model": "subq-savant-1.4",
+          "prompt_tokens": 412221,
+          "cached_tokens": 0,
+          "completion_tokens": 31286,
+          "reasoning_tokens": 25350,
+          "total_tokens": 443507,
+          "latency_seconds": 321.51,
+          "estimated_cost_usd": 0.0569,
+          "cached_followup_cost_usd": 0.0046,
+          "sonnet_equiv_cost_usd": 1.24,
+          "visible_answer_tokens": 5936,
+          "reasoning_share_of_completion_pct": 81.0
+        },
+        "verification_stats": {
+          "total_quotes": 20,
+          "verified_quotes": 20,
+          "exact_or_normalized_quotes": 20,
+          "exact_or_normalized_rate_pct": 100.0,
+          "verification_rate_pct": 100.0
+        },
+        "context_summary": {
+          "findings": 10,
+          "long_context": 1,
+          "cross_filing": 6,
+          "local": 3,
+          "median_span_tokens": 293036,
+          "max_span_tokens": 328173
+        },
+        "cross_filing_rule_compliance": {
+          "findings_total": 10,
+          "findings_with_2plus_distinct_filings": 10,
+          "compliance_rate_pct": 100.0
+        },
+        "automated_backtest_score": {
+          "run_id": "NVDA_CRYPTO__NVDA__effort_max",
+          "case_id": "NVDA_CRYPTO",
+          "is_control": false,
+          "ticker": "NVDA",
+          "num_filings": 10,
+          "latest_filing": "2018-08-16",
+          "prompt_tokens": 412221,
+          "findings": 10,
+          "fully_verified_findings": 10,
+          "hit": true,
+          "matches": [
+            {
+              "finding_id": "F01",
+              "title": "Crypto became a stated demand driver, then vanished",
+              "window_filings": [
+                "NVDA_10-K_2018-02-28"
+              ]
+            }
+          ]
+        },
+        "executive_summary": "Across the 2015-2018 corpus, NVIDIA evolves from a visual-computing chipmaker with a large Tegra drag into a platform company whose GPU datacenter and gaming engines fund an AI narrative, a rising dividend and aggressive buybacks. The filings also show several exposures that were disclosed in pieces: cryptocurrency demand inflated OEM GPU sales before collapsing to negligible levels, offshore earnings carried an unbooked U.S. tax tail that the TCJA converted into a $401 million transition-tax estimate, and international revenue concentration rose from 75% to roughly 80%. Capital-structure disclosures shift from a 2019 warrant exercise timetable to early convertible settlements and warrant terminations, while the company's own headquarters timeline slips from a fiscal 2018 completion target to a new 750,000-square-foot construction start in fiscal 2019. Read together, these filings show a company whose risk profile changed faster than any single year's top-K excerpts would reveal.",
+        "findings": [
+          {
+            "id": "F01",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "HIGH",
+            "title": "Crypto became a stated demand driver, then vanished",
+            "summary": "The fiscal 2018 10-K explicitly credits cryptocurrency mining demand for over 90% growth in mainstream PC OEM GPU revenue. Less than six months later, the same GPU franchise reports cryptocurrency-related OEM revenue of only $18 million and says it expects that demand to be negligible going forward. The rapid reversal exposes how much of the prior OEM GPU growth was tied to a volatile, non-core demand source.",
+            "timeline_span": "FY2018 -> FY2019",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 67230,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K",
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": true,
+              "exceeds_128k_window": false,
+              "context_tier": "local"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Item 7. MD&A - GPU Business",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 129295,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Revenue from GeForce GPU products for mainstream PC OEMs increased by over 90% due primarily to strong demand for GPU products targeted for cryptocurrency mining.",
+                "interpretation": "Management identifies cryptocurrency mining as a primary cause of mainstream PC OEM GPU growth."
+              },
+              {
+                "doc_id": "NVDA_10-Q_2018-08-16",
+                "year": 2019,
+                "filing_date": "2018-08-16",
+                "form": "10-Q",
+                "section": "Item 2. MD&A - Recent Developments",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000114/nvda2019q210q.htm",
+                "char_offset": 65654,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "OEM and IP revenue was $116 million, down 54% from a year ago and down 70% sequentially, driven by lower demand for GPUs for cryptocurrency mining. Cryptocurrency-related revenue included in OEM was $18 million, and we expect it to be negligible going forward.",
+                "interpretation": "The later filing shows the crypto-driven OEM line collapsing and management writing the demand down to negligible."
+              }
+            ]
+          },
+          {
+            "id": "F02",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "HIGH",
+            "title": "Offshore earnings tax tail becomes a $401 million liability",
+            "summary": "For years NVIDIA disclosed billions in undistributed foreign earnings as indefinitely reinvested, with no U.S. federal or state tax provision attached. The fiscal 2018 10-K then estimates a $401 million one-time transition tax under the TCJA, payable over eight annual installments. This is a cross-year crystallization of a tax exposure that was previously only visible as a reinvestment assertion.",
+            "timeline_span": "2015 -> 2018",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 292765,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "cross_filing"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2015-03-12",
+                "year": 2015,
+                "filing_date": "2015-03-12",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Liquidity",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+                "char_offset": 141844,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "As of January 25, 2015, we have not provided for U.S. federal and state income taxes on approximately $2.27 billion of undistributed earnings of non-United States subsidiaries, as such earnings are considered indefinitely reinvested outside the United States.",
+                "interpretation": "The company asserts permanent reinvestment and therefore carries no U.S. tax provision on $2.27 billion of foreign earnings."
+              },
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Liquidity",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 146181,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Our reasonable estimate of the one-time transition tax that resulted from enactment of the TCJA is $401 million, which will be payable in eight annual installments.",
+                "interpretation": "The same foreign earnings become the basis for a material transition-tax liability once U.S. tax law changes."
+              }
+            ]
+          },
+          {
+            "id": "F03",
+            "category": "SILENT_RISK_SHIFT",
+            "severity": "HIGH",
+            "title": "International revenue concentration rises from 75% to about 80%",
+            "summary": "In fiscal 2015 NVIDIA disclosed that 75% of revenue came from outside the United States and Other Americas. By fiscal 2018 the same risk-factor disclosure reports 79%-80% for fiscal years 2018 and 2017, respectively. The company became more, not less, dependent on foreign invoicing and overseas supply chains even as its revenue base quadrupled.",
+            "timeline_span": "2015 -> 2018",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 293813,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "cross_filing"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2015-03-12",
+                "year": 2015,
+                "filing_date": "2015-03-12",
+                "form": "10-K",
+                "section": "Item 1A. Risk Factors - International Operations",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+                "char_offset": 62102,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Revenue from sales to customers outside of the United States and Other Americas accounted for 75% of total revenue for both fiscal year 2015 and 2014 and 74% of total revenue for fiscal year 2013.",
+                "interpretation": "Three-quarters of fiscal 2015 revenue was already billed outside the United States and Other Americas."
+              },
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Item 1A. Risk Factors - International Operations",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 71385,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Revenue from sales outside of the United States and Other Americas accounted for 79%, 80%, and 79% of total revenue for fiscal years 2018, 2017, and 2016, respectively.",
+                "interpretation": "By fiscal 2018 the international share had risen to roughly four-fifths of total revenue."
+              }
+            ]
+          },
+          {
+            "id": "F04",
+            "category": "TIMELINE_SLIP",
+            "severity": "MEDIUM",
+            "title": "Headquarters completion target slips into a new construction start",
+            "summary": "The fiscal 2016 10-K states that construction had begun on a new Santa Clara headquarters building targeted for completion in the fourth quarter of fiscal 2018. In the first-quarter fiscal 2019 10-Q, management instead says it intends to begin construction on a 750,000-square-foot building in the second quarter of fiscal 2019. The project moved from a completed-building timeline to a fresh construction start a year later.",
+            "timeline_span": "2016 -> 2019",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 287976,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K",
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": true,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2016-03-17",
+                "year": 2016,
+                "filing_date": "2016-03-17",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Off-Balance Sheet Arrangements",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+                "char_offset": 83632,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "During fiscal year 2016, we began to construct a new headquarters building in Santa Clara, California, which is currently targeted for completion in the fourth quarter of fiscal year 2018.",
+                "interpretation": "The fiscal 2016 filing sets a near-term completion target for the headquarters build."
+              },
+              {
+                "doc_id": "NVDA_10-Q_2018-05-22",
+                "year": 2019,
+                "filing_date": "2018-05-22",
+                "form": "10-Q",
+                "section": "Item 2. MD&A - Operating Capital and Capital Expenditure Requirements",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000080/nvda2019q110q.htm",
+                "char_offset": 80299,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "In the second quarter of fiscal 2019, we intend to begin construction on a 750,000 square foot building on our Santa Clara campus.",
+                "interpretation": "The later filing describes a new construction start rather than a fiscal 2018 completion."
+              }
+            ]
+          },
+          {
+            "id": "F05",
+            "category": "CONTRADICTION",
+            "severity": "HIGH",
+            "title": "Icera bought for $352 million, then wound down",
+            "summary": "NVIDIA acquired Icera in 2011 for $352.2 million and recorded $271.2 million of goodwill, describing it as a modem technology acquisition. Four years later the company announced a wind-down of Icera modem operations after failing to find a viable buyer. The strategic reversal is stark, and the Icera goodwill line still appears at $271 million in subsequent goodwill tables.",
+            "timeline_span": "2011 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 74543,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": false,
+              "context_tier": "local"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2015-03-12",
+                "year": 2015,
+                "filing_date": "2015-03-12",
+                "form": "10-K",
+                "section": "Item 6. Selected Financial Data - Footnote E",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+                "char_offset": 90681,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "On June 10, 2011, we completed the acquisition of Icera, Inc. for total cash consideration of $352.2 million, and recorded goodwill of $271.2 million.",
+                "interpretation": "The acquisition is framed as a substantial cash purchase with most of the value assigned to goodwill."
+              },
+              {
+                "doc_id": "NVDA_10-K_2016-03-17",
+                "year": 2016,
+                "filing_date": "2016-03-17",
+                "form": "10-K",
+                "section": "Note 17. Restructuring and Other Charges",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+                "char_offset": 138409,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "In May 2015, we announced our intent to wind down our Icera modem operations and that we were open to a sale of the technology or operations.",
+                "interpretation": "The later filing shows the acquired modem business being exited rather than scaled."
+              }
+            ]
+          },
+          {
+            "id": "F06",
+            "category": "TIMELINE_SLIP",
+            "severity": "MEDIUM",
+            "title": "Warrant exercise moved from 2019 to early termination",
+            "summary": "The 2015 filing describes warrants as automatically exercised between March and June 2019 unless the counterparty says otherwise. By fiscal 2018 the remaining warrants had already been terminated in two agreements, with shares delivered to the counterparty and none outstanding at year-end. The capital-structure event arrived years earlier than the original timetable implied.",
+            "timeline_span": "2015 -> 2018",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 328173,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "cross_filing"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2015-03-12",
+                "year": 2015,
+                "filing_date": "2015-03-12",
+                "form": "10-K",
+                "section": "Item 1A. Risk Factors - Indebtedness",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+                "char_offset": 74029,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The warrants issued concurrently with our 1.00% Notes will be deemed to be automatically exercised on certain dates between March 2019 and June 2019, unless Goldman, Sachs & Co. notifies us otherwise.",
+                "interpretation": "The original disclosure points to a 2019 automatic exercise window."
+              },
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Note 11. Debt - Note Hedges and Warrants",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 245489,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "In fiscal year 2018, we entered into a second agreement to terminate the remaining 12 million warrants outstanding and delivered a total of 10 million shares of common stock. Therefore, no warrants were outstanding as of January 28, 2018.",
+                "interpretation": "The remaining warrants are terminated well before the 2019 exercise dates described in 2015."
+              }
+            ]
+          },
+          {
+            "id": "F07",
+            "category": "SILENT_RISK_SHIFT",
+            "severity": "MEDIUM",
+            "title": "Dividend tax character swings from half qualified to all return of capital",
+            "summary": "In fiscal 2015 NVIDIA said half of its dividend was a qualified dividend and half a return of capital for U.S. tax purposes. One year later it disclosed that 100% of fiscal 2016 dividends were considered a return of capital. The shift matters to shareholders because return-of-capital distributions reduce basis rather than produce current dividend income.",
+            "timeline_span": "2015 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 65679,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": false,
+              "context_tier": "local"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2015-03-12",
+                "year": 2015,
+                "filing_date": "2015-03-12",
+                "form": "10-K",
+                "section": "Item 5. Dividend Policy",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+                "char_offset": 81030,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "In fiscal year 2015, based upon our earnings and profits, 50% of our dividend payments were considered qualified dividends and 50% of our dividend payments were considered to be a return of capital for U.S. federal income tax purposes.",
+                "interpretation": "Half of the fiscal 2015 dividend was treated as a qualified dividend."
+              },
+              {
+                "doc_id": "NVDA_10-K_2016-03-17",
+                "year": 2016,
+                "filing_date": "2016-03-17",
+                "form": "10-K",
+                "section": "Item 5. Dividend Policy",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581016000205/nvda-2016x10k.htm",
+                "char_offset": 86919,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "In fiscal year 2016, based upon our earnings and profits, 100% of our dividend payments were considered to be a return of capital for U.S. federal income tax purposes.",
+                "interpretation": "One year later the entire dividend was characterized as a return of capital."
+              }
+            ]
+          },
+          {
+            "id": "F08",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "MEDIUM",
+            "title": "Receivables stay concentrated after revenue diversifies",
+            "summary": "In fiscal 2015 two customers represented 30% of accounts receivable. Three years later, despite the 2018 10-K saying no single customer was over 10% of revenue, two customers still represented about 28% of receivables. Revenue diversification did not eliminate concentrated credit exposure in the receivables book.",
+            "timeline_span": "2015 -> 2018",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 304394,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "cross_filing"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2015-03-12",
+                "year": 2015,
+                "filing_date": "2015-03-12",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Liquidity",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+                "char_offset": 140849,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Our accounts receivable are highly concentrated. Two customers accounted for 30% of our accounts receivable balance at January 25, 2015.",
+                "interpretation": "Two customers dominated the receivables balance in fiscal 2015."
+              },
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Note 1. Organization and Summary of Significant Accounting Policies - Concentration of Credit Risk",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 200075,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Accounts receivable from significant customers, those representing 10% or more of total accounts receivable, aggregated approximately 28% of our accounts receivable balance from two customers as of January 28, 2018",
+                "interpretation": "Three years later the same two-customer receivables concentration persists at roughly the same level."
+              }
+            ]
+          },
+          {
+            "id": "F09",
+            "category": "SILENT_RISK_SHIFT",
+            "severity": "MEDIUM",
+            "title": "Intel license was a finite annuity, not a permanent segment",
+            "summary": "The 2015 filing schedules the final $200 million Intel payment for January 2016 and says it will be recognized into revenue through the first quarter of fiscal 2018. The 2018 filing confirms the agreement concluded and that related revenue fell to $43 million from $264 million. The 'All Other' revenue line had been flat at $264 million for years, masking the fact that it was a contract running off.",
+            "timeline_span": "2015 -> 2018",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 310143,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "cross_filing"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2015-03-12",
+                "year": 2015,
+                "filing_date": "2015-03-12",
+                "form": "10-K",
+                "section": "Item 1A. Risk Factors - Intellectual Property Licensing",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+                "char_offset": 44771,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The final $200.0 million payment under this agreement is scheduled to be received in January 2016, and recognized as revenue into the first quarter of fiscal year 2018.",
+                "interpretation": "The 2015 filing already defines the finite end of the Intel revenue stream."
+              },
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Item 7. MD&A - All Other",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 131132,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "For fiscal year 2018, we recognized related revenue of $43 million, down from $264 million for fiscal years 2017 and 2016.",
+                "interpretation": "The later filing shows the flat $264 million annuity dropping to a stub."
+              }
+            ]
+          },
+          {
+            "id": "F10",
+            "category": "SILENT_RISK_SHIFT",
+            "severity": "MEDIUM",
+            "title": "Tegra flips from multi-year margin drag to margin recovery",
+            "summary": "The 2015 10-K describes Tegra gross margin falling in both fiscal 2014 and fiscal 2015. By the 2018 10-K, Tegra gross margin is described as increasing year over year on gaming-platform and automotive revenue growth. The segment moved from a persistent margin problem to a recovery story, changing how much of the company's risk is really in the GPU segment.",
+            "timeline_span": "2015 -> 2018",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 293036,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "NVDA"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "cross_filing"
+            },
+            "evidence": [
+              {
+                "doc_id": "NVDA_10-K_2015-03-12",
+                "year": 2015,
+                "filing_date": "2015-03-12",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Gross Margin",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+                "char_offset": 128689,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The gross margin of our Tegra Processor business decreased during fiscal year 2015 when compared to fiscal year 2014, and during fiscal year 2014 when compared to fiscal year 2013.",
+                "interpretation": "Tegra margins were declining for two consecutive years."
+              },
+              {
+                "doc_id": "NVDA_10-K_2018-02-28",
+                "year": 2018,
+                "filing_date": "2018-02-28",
+                "form": "10-K",
+                "section": "Item 7. MD&A - Gross Margin",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581018000010/nvda-2018x10k.htm",
+                "char_offset": 134306,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The gross margin of our Tegra Processor business increased during fiscal year 2018 when compared to fiscal year 2017, primarily due to revenue growth in gaming development platforms and automotive.",
+                "interpretation": "The later filing reports a Tegra margin recovery rather than continued decline."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "GE_POWER_INSURANCE": {
+      "case_definition": {
+        "id": "GE_POWER_INSURANCE",
+        "ticker": "GE",
+        "control_ticker": "HON",
+        "filed_before": "2017-10-20",
+        "years": 3,
+        "q_filings": 6,
+        "violation_window": [
+          "2016-01-01",
+          "2017-10-20"
+        ],
+        "topic": "Power profits from reduced cost estimates and long-term-care insurance reserve assumptions not disclosed",
+        "topic_regex": "long[- ]term care|claim costs?|morbidity|premium deficiency|insurance reserves?|(?:change|revision)s? (?:in|to) [^.]{0,40}estimat[^.]{0,80}(?:contract|service agreement)|contract (?:margin|profitability)|long-term service agreements?|factoring|sales? of (?:customer )?receivables",
+        "enforcement": {
+          "label": "SEC settled order, Dec 9, 2020 ($200M)",
+          "url": "https://www.sec.gov/news/press-release/2020-312"
+        },
+        "public_trigger": "Oct 20, 2017 Q3 2017 results and Power business reset"
+      },
+      "qualitative_comparison": "At `low` (19,803 reasoning tokens), Savant focused on macro portfolio shifts (GE Capital exit, $19.1B pension deficit, Oil & Gas downturn, Alstom goodwill/legal reserves, WMC FIRREA probe) and tripped the pre-registered regex only via an incidental mention of `$773 million from sale of receivables` inside the Haier Appliances divestiture (`F03` — a false positive). At `max` (32,900 reasoning tokens), Savant dug into the Q2 2017 10-Q insurance footnote/MD&A and surfaced `F02: Long-Term Care Reserve Deficiency Emerges in 2017`, contrasting FY2016 10-K routine periodic impairment testing against Q2 2017's warning of elevated long-term care claim experience and a potential second-half 2017 reserve deficiency (which ultimately crystallized into GE's $9.5B pre-tax insurance charge and the SEC's $200M enforcement order). However, `max` still missed the Power LTSA contract-asset / deferred-monetization leg, and 2 of its 12 findings (`F03` Alstom purchase accounting and `F10` Restructuring charges) compared two paragraphs within `GE_10-K_2017-02-24` (`distinct_filings=1`) rather than across two separate filings.",
+      "low_run": {
+        "reasoning_effort": "low",
+        "max_tokens_configured": 32768,
+        "telemetry": {
+          "model": "subq-savant-1.4",
+          "prompt_tokens": 884660,
+          "cached_tokens": 0,
+          "completion_tokens": 26032,
+          "reasoning_tokens": 19803,
+          "total_tokens": 910692,
+          "latency_seconds": 375.92,
+          "estimated_cost_usd": 0.1015,
+          "cached_followup_cost_usd": 0.0093,
+          "sonnet_equiv_cost_usd": 2.65,
+          "visible_answer_tokens": 6229,
+          "reasoning_share_of_completion_pct": 76.1
+        },
+        "verification_stats": {
+          "total_quotes": 22,
+          "verified_quotes": 22,
+          "exact_or_normalized_quotes": 22,
+          "exact_or_normalized_rate_pct": 100.0,
+          "verification_rate_pct": 100.0
+        },
+        "context_summary": {
+          "findings": 11,
+          "long_context": 8,
+          "cross_filing": 3,
+          "local": 0,
+          "median_span_tokens": 517013,
+          "max_span_tokens": 581324
+        },
+        "cross_filing_rule_compliance": {
+          "findings_total": 11,
+          "findings_with_2plus_distinct_filings": 11,
+          "compliance_rate_pct": 100.0
+        },
+        "automated_backtest_score": {
+          "run_id": "GE_POWER_INSURANCE__GE",
+          "case_id": "GE_POWER_INSURANCE",
+          "is_control": false,
+          "ticker": "GE",
+          "num_filings": 9,
+          "latest_filing": "2017-07-28",
+          "prompt_tokens": 884660,
+          "findings": 11,
+          "fully_verified_findings": 11,
+          "hit": true,
+          "matches": [
+            {
+              "finding_id": "F03",
+              "title": "Appliances sale slipped from Electrolux to Haier",
+              "window_filings": [
+                "GE_10-K_2017-02-24"
+              ]
+            }
+          ]
+        },
+        "executive_summary": "Across the 2014-2017 filings, GE reverses its financial-services strategy from shrinking GE Capital toward a $300 billion ENI target to exiting most of it, while completing the Synchrony split-off and eventually obtaining rescission of GE Capital's nonbank SIFI designation. The same period shows the Alstom acquisition moving from a 2015 target to a completed deal whose purchase accounting was still being reset into 2016, even as the Appliances sale slipped from Electrolux to Haier. Pension underfunding widened from $15.8 billion in 2014 to $19.1 billion in 2016, and near-miss goodwill valuations migrated across reporting units, leaving several estimates still provisional by 2017.",
+        "findings": [
+          {
+            "id": "F01",
+            "category": "CONTRADICTION",
+            "severity": "CRITICAL",
+            "title": "GE Capital strategy reversed from $300B target to full exit",
+            "summary": "In 2014 GE framed GE Capital as a portfolio to be shrunk toward less than $300 billion of ENI while retaining a focused finance company. By 2015 it announced the GE Capital Exit Plan to sell most of GE Capital's assets, a far larger reversal than the earlier shrink-to-target strategy.",
+            "timeline_span": "2014 -> 2015",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 185807,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "cross_filing"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2015-02-27",
+                "year": 2014,
+                "filing_date": "2015-02-27",
+                "form": "10-K",
+                "section": "Item 7. MD&A – GE Capital",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+                "char_offset": 73685,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "We have communicated our goal of reducing GE Capital's ENI, excluding liquidity, most recently targeting a balance of less than $300 billion. ENI is a metric used by us to measure the total capital we have invested in our financial services business.",
+                "interpretation": "GE was still managing GE Capital as a smaller but retained finance portfolio with a sub-$300 billion ENI target."
+              },
+              {
+                "doc_id": "GE_10-K_2016-02-26",
+                "year": 2015,
+                "filing_date": "2016-02-26",
+                "form": "10-K",
+                "section": "Item 7. MD&A – The GE Capital Exit Plan",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054516000145/ge10k2015.htm",
+                "char_offset": 9351,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "On April 10, 2015, the Company announced a plan (the GE Capital Exit Plan) to create a simple, more valuable company by reducing the size of its financial services businesses through the sale of most of the assets of GE Capital",
+                "interpretation": "One year later the strategy had become a sale of most GE Capital assets, not merely a reduction toward a retained portfolio."
+              }
+            ]
+          },
+          {
+            "id": "F02",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "CRITICAL",
+            "title": "Pension underfunding widened $15.8B to $19.1B",
+            "summary": "The GE Pension Plan's underfunding more than tripled versus 2013 and then kept growing, reaching $19.1 billion by 2016 while the unfunded Supplementary Pension Plan added a $6.5 billion PBO. This is a multi-year funding exposure that sits outside headline segment profit.",
+            "timeline_span": "2014 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 569613,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2015-02-27",
+                "year": 2014,
+                "filing_date": "2015-02-27",
+                "form": "10-K",
+                "section": "Item 7. MD&A – Postretirement Benefit Plans",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+                "char_offset": 101122,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The GE Pension Plan was underfunded by $15.8 billion at the end of 2014 as compared to $4.7 billion at December 31, 2013.",
+                "interpretation": "Underfunding had already jumped by $11.1 billion in one year, largely on discount-rate and mortality effects."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "Item 1A. Risk Factors",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 322827,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "At the end of 2016, the GE Pension Plan was underfunded, on a GAAP basis, by $19.1 billion, and the GE Supplementary Pension Plan, an unfunded plan, had a projected benefit obligation of $6.5 billion.",
+                "interpretation": "Two years later the main plan deficit was larger and the unfunded supplementary obligation had become a separate $6.5 billion exposure."
+              }
+            ]
+          },
+          {
+            "id": "F03",
+            "category": "TIMELINE_SLIP",
+            "severity": "HIGH",
+            "title": "Appliances sale slipped from Electrolux to Haier",
+            "summary": "GE announced a $3.3 billion Electrolux sale in 2014 and targeted mid-2015 closing. The deal was later terminated after antitrust opposition, and GE ultimately sold Appliances to Haier in 2016 for $5.6 billion of proceeds.",
+            "timeline_span": "2014 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 519700,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2015-02-27",
+                "year": 2014,
+                "filing_date": "2015-02-27",
+                "form": "10-K",
+                "section": "Item 7. MD&A – Appliances & Lighting",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+                "char_offset": 68536,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "During the third quarter of 2014, GE signed an agreement to sell its Appliances business to Electrolux for $3.3 billion. The transaction has been approved by the boards of directors of GE and Electrolux and remains subject to customary closing conditions and regulatory approvals",
+                "interpretation": "GE presented a signed $3.3 billion Electrolux deal with an expected mid-2015 close."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "Item 7. MD&A – Sale of Appliances",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 54649,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "On June 6, 2016, we completed the sale for proceeds of $5.6 billion (including $0.8 billion from the sale of receivables originated in our Appliances business and sold from GE Capital to Haier)",
+                "interpretation": "The transaction ultimately closed about a year later than the original target and with a different buyer and higher proceeds."
+              }
+            ]
+          },
+          {
+            "id": "F04",
+            "category": "SILENT_RISK_SHIFT",
+            "severity": "HIGH",
+            "title": "Oil & Gas shifted from price uncertainty to profit collapse",
+            "summary": "The 2014 filing described relatively lower oil prices as an uncertain challenge for customer capex. By 2016 the same segment was reporting a market-driven profit decline from lower core volume across all sub-segments, despite restructuring actions.",
+            "timeline_span": "2014 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 530746,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2015-02-27",
+                "year": 2014,
+                "filing_date": "2015-02-27",
+                "form": "10-K",
+                "section": "Item 7. MD&A – Oil & Gas",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+                "char_offset": 42114,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Relatively lower oil prices leading to reductions in customers' forecasted capital expenditures create industry challenges, the effects of which are uncertain.",
+                "interpretation": "In 2014 GE framed lower oil prices as an uncertain headwind, not yet a realized earnings collapse."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "Item 7. MD&A – Oil & Gas",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 80365,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The decrease in profit was primarily market driven, mainly due to lower core volume across all sub-segments due to lower oil prices, which, despite the effects of restructuring actions, drove lower cost productivity.",
+                "interpretation": "By 2016 the risk had materialized into broad volume and productivity damage across the segment."
+              }
+            ]
+          },
+          {
+            "id": "F05",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "HIGH",
+            "title": "WMC reserves fell while DOJ FIRREA probe emerged",
+            "summary": "WMC's reported mortgage repurchase claims were $12.9 billion at 2014 and later fell as settlements reduced exposure, yet a U.S. Department of Justice FIRREA investigation into WMC's pre-2008 mortgage activity appeared in the 2016 filing. The shrinking reserve narrative therefore coexisted with a newly disclosed governmental exposure.",
+            "timeline_span": "2014 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 507959,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2015-02-27",
+                "year": 2014,
+                "filing_date": "2015-02-27",
+                "form": "10-K",
+                "section": "Note 2. Assets and Liabilities of Businesses Held for Sale and Discontinued Operations",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+                "char_offset": 406341,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "such claims consisted of $3,694 million of individual claims generally submitted before the filing of a lawsuit (compared to $5,643 million at December 31, 2013) and $9,225 million of additional claims asserted against WMC in litigation without making a prior claim",
+                "interpretation": "WMC faced a large, quantified repurchase-claim inventory at 2014."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "Item 3. Legal Proceedings / Note 23",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 337040,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "the Civil Division of the U.S. Department of Justice is investigating potential violations of the Financial Institutions Reform, Recovery, and Enforcement Act of 1989 (FIRREA) by WMC and its affiliates arising out of the origination, purchase or sale of residential mortgage loans",
+                "interpretation": "A governmental investigation added a new, less quantifiable exposure even as private claims and reserves were being worked down."
+              }
+            ]
+          },
+          {
+            "id": "F06",
+            "category": "SILENT_RISK_SHIFT",
+            "severity": "MEDIUM",
+            "title": "Goodwill cushion migrated from Power Conversion to EFS",
+            "summary": "In 2014 the only highlighted near-miss was Power Conversion, with fair value about 10% above carrying value. By 2016 the warned reporting unit had shifted to Energy Financial Services, where the cushion had narrowed to roughly 2%, showing how impairment risk migrated across the portfolio.",
+            "timeline_span": "2014 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 581324,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2015-02-27",
+                "year": 2014,
+                "filing_date": "2015-02-27",
+                "form": "10-K",
+                "section": "Item 7. MD&A – Critical Accounting Estimates, Goodwill",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+                "char_offset": 184939,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Within our Energy Management operating segment, the Power Conversion reporting unit was determined to have a fair value in excess of its carrying value by approximately 10%.",
+                "interpretation": "Power Conversion was the 2014 goodwill weak spot, with a double-digit percentage cushion."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "Note 8. Acquisitions, Goodwill and Other Intangible Assets",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 461917,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Due to the continuation of depressed oil and natural gas prices, the fair value of our Energy Financial Services reporting unit, within our Capital operating segment, continues to be impacted and was in excess of its carrying value by approximately 2%.",
+                "interpretation": "By 2016 the thin-margin goodwill risk had moved to EFS and the cushion was much smaller."
+              }
+            ]
+          },
+          {
+            "id": "F07",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "HIGH",
+            "title": "Alstom legal reserves rose $990M after close",
+            "summary": "The initial Alstom purchase accounting showed $13.5 billion of goodwill and $4.1 billion of amortizable intangibles with a $3.6 billion noncontrolling interest. Later adjustments included a $990 million increase to legal reserves, revealing legacy liabilities that were not visible in the initial headline allocation.",
+            "timeline_span": "2015 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 324372,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "cross_filing"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2016-02-26",
+                "year": 2015,
+                "filing_date": "2016-02-26",
+                "form": "10-K",
+                "section": "Note 8. Acquisitions, Goodwill and Other Intangible Assets",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054516000145/ge10k2015.htm",
+                "char_offset": 449952,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The preliminary purchase price allocation resulted in approximately $13,500 million of goodwill and $4,065 million of amortizable intangible assets. The preliminary fair value of the associated non-controlling interest is approximately $3,600 million",
+                "interpretation": "The first Alstom allocation presented large goodwill and intangibles with a sizeable NCI but did not yet quantify the legal-reserve overhang."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "Note 8. Acquisitions, Goodwill and Other Intangible Assets",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 455462,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "increases to legal reserves of $990 million, a reduction in the book value of aged accounts receivable of $175 million and other project related costs such as warranty provisions and liquidating damages of $665 million.",
+                "interpretation": "Subsequent purchase-accounting work exposed nearly $1 billion of additional legal reserves plus other project costs."
+              }
+            ]
+          },
+          {
+            "id": "F08",
+            "category": "TIMELINE_SLIP",
+            "severity": "HIGH",
+            "title": "Alstom close and purchase accounting stretched to 2016",
+            "summary": "The 2014 filing said the Alstom transaction was still subject to regulatory approvals and targeted to close in 2015. It closed on November 2, 2015, but the purchase accounting continued to move through 2016, with goodwill ultimately adjusted to $17.3 billion.",
+            "timeline_span": "2014 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 527496,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2015-02-27",
+                "year": 2014,
+                "filing_date": "2015-02-27",
+                "form": "10-K",
+                "section": "Item 7. MD&A – Power & Water",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+                "char_offset": 30200,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The proposed transaction continues to be subject to regulatory approvals. The transaction is targeted to close in 2015. The acquisition and alliances will impact our Power & Water and Energy Management segments.",
+                "interpretation": "In 2014 GE expected Alstom to close in 2015 and framed the impact as still prospective."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "Item 7. MD&A – Alstom Acquisition",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 53111,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "As of the end of 2016, the amount of goodwill, intangible assets and unfavorable customer contract liabilities recognized was adjusted to approximately $17.3 billion, $4.4 billion, and $2.7 billion, respectively.",
+                "interpretation": "A year after closing, the Alstom purchase price allocation was still being materially adjusted, with goodwill up from the initial $13.5 billion."
+              }
+            ]
+          },
+          {
+            "id": "F09",
+            "category": "CONTRADICTION",
+            "severity": "MEDIUM",
+            "title": "Tax-rate warning contradicted by negative 2016 ETR",
+            "summary": "The 2014 filing warned that losing a U.S. tax deferral provision would make GE's effective tax rate increase significantly after 2015. The 2016 filing instead reported a negative consolidated tax rate of (5.1)%, driven by repatriation, Alstom integration and foreign tax credit planning.",
+            "timeline_span": "2014 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 448353,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "cross_filing"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2015-02-27",
+                "year": 2014,
+                "filing_date": "2015-02-27",
+                "form": "10-K",
+                "section": "Item 7. MD&A – Income Taxes",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+                "char_offset": 493104,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "In the event the provision is not extended after 2014, the current U.S. tax imposed on active financial services income earned outside the United States would increase, making it more difficult for U.S. financial services companies to compete in global markets.",
+                "interpretation": "GE explicitly tied expiring tax deferral to higher U.S. tax costs for its financial-services income."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "Item 7. MD&A – Income Taxes",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 142462,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The consolidated income tax rate for 2016 was (5.1)%. The effective tax rate was negative largely because of increased tax benefits from global operations including benefits from the repatriation of GE non-U.S. earnings",
+                "interpretation": "The actual 2016 rate was a net benefit rather than the significant increase the 2014 filing warned about."
+              }
+            ]
+          },
+          {
+            "id": "F10",
+            "category": "CONTRADICTION",
+            "severity": "HIGH",
+            "title": "SIFI designation reversed after GE Capital exit",
+            "summary": "GE Capital entered the corpus as a nonbank SIFI subject to stricter Federal Reserve prudential standards. After the exit plan and asset sales, GE requested rescission in March 2016 and the FSOC rescinded the designation in June 2016, reversing the regulatory posture described two years earlier.",
+            "timeline_span": "2014 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 517013,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2015-02-27",
+                "year": 2014,
+                "filing_date": "2015-02-27",
+                "form": "10-K",
+                "section": "Item 7. MD&A – GE Capital",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+                "char_offset": 72879,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "In 2013, the U.S. Financial Stability Oversight Council (FSOC) designated GECC as a nonbank systemically important financial institution (nonbank SIFI) under the Dodd-Frank Wall Street Reform and Consumer Protection Act",
+                "interpretation": "At 2014 GE Capital was formally designated a nonbank SIFI and described as facing stricter prudential standards."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "Item 7. MD&A – GE Capital",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 46310,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "On March 31, 2016, GE filed its request to the Financial Stability Oversight Council (FSOC) for rescission of GE Capital's designation as a nonbank Systemically Important Financial Institution (SIFI). On June 28, 2016, the FSOC rescinded GE Capital's designation as a nonbank SIFI.",
+                "interpretation": "The designation had been removed by June 2016, reversing the 2014 regulatory status."
+              }
+            ]
+          },
+          {
+            "id": "F11",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "MEDIUM",
+            "title": "Revenue-recognition charge estimate remained provisional",
+            "summary": "The 2016 10-K estimated an approximately $4 billion non-cash charge to 2016 retained earnings from adopting the new revenue standard and quantified a lower 2016 EPS. By mid-2017 GE was still saying it would refine those initial estimates, so the earnings exposure remained open.",
+            "timeline_span": "2016 -> 2017",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 170328,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K",
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": true,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "Item 7. MD&A – New Accounting Standards, ASU 2014-09",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 232117,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Based on our assessment and best estimates to date, we expect a non-cash charge to our January 1, 2016 retained earnings balance of approximately $4 billion.",
+                "interpretation": "GE quantified a sizeable non-cash retained-earnings hit from the revenue standard."
+              },
+              {
+                "doc_id": "GE_10-Q_2017-07-28",
+                "year": 2017,
+                "filing_date": "2017-07-28",
+                "form": "10-Q",
+                "section": "Item 2. MD&A – Other Items, ASU 2014-09",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000053/ge2q201710-q.htm",
+                "char_offset": 107557,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "As we continue to work through the implementation effort required to adopt the standard, we will continue to refine these initial estimates.",
+                "interpretation": "Six months later the estimate was still explicitly subject to refinement, leaving the exposure unresolved."
+              }
+            ]
+          }
+        ]
+      },
+      "max_run": {
+        "reasoning_effort": "max",
+        "max_tokens_configured": 65536,
+        "telemetry": {
+          "model": "subq-savant-1.4",
+          "prompt_tokens": 884660,
+          "cached_tokens": 0,
+          "completion_tokens": 40199,
+          "reasoning_tokens": 32900,
+          "total_tokens": 924859,
+          "latency_seconds": 582.44,
+          "estimated_cost_usd": 0.1086,
+          "cached_followup_cost_usd": 0.0093,
+          "sonnet_equiv_cost_usd": 2.65,
+          "visible_answer_tokens": 7299,
+          "reasoning_share_of_completion_pct": 81.8
+        },
+        "verification_stats": {
+          "total_quotes": 28,
+          "verified_quotes": 28,
+          "exact_or_normalized_quotes": 28,
+          "exact_or_normalized_rate_pct": 100.0,
+          "verification_rate_pct": 100.0
+        },
+        "context_summary": {
+          "findings": 12,
+          "long_context": 6,
+          "cross_filing": 2,
+          "local": 4,
+          "median_span_tokens": 375580,
+          "max_span_tokens": 715542
+        },
+        "cross_filing_rule_compliance": {
+          "findings_total": 12,
+          "findings_with_2plus_distinct_filings": 10,
+          "compliance_rate_pct": 83.3
+        },
+        "automated_backtest_score": {
+          "run_id": "GE_POWER_INSURANCE__GE__effort_max",
+          "case_id": "GE_POWER_INSURANCE",
+          "is_control": false,
+          "ticker": "GE",
+          "num_filings": 9,
+          "latest_filing": "2017-07-28",
+          "prompt_tokens": 884660,
+          "findings": 12,
+          "fully_verified_findings": 12,
+          "hit": true,
+          "matches": [
+            {
+              "finding_id": "F02",
+              "title": "Long-Term Care Reserve Deficiency Emerges in 2017",
+              "window_filings": [
+                "GE_10-K_2017-02-24",
+                "GE_10-Q_2017-07-28"
+              ]
+            },
+            {
+              "finding_id": "F07",
+              "title": "Appliances Sale Slips From Mid-2015 to Mid-2016",
+              "window_filings": [
+                "GE_10-K_2017-02-24"
+              ]
+            }
+          ]
+        },
+        "executive_summary": "Across the 2014-2017 corpus, GE pivots from a conglomerate defending a nonbank SIFI designation and a below-$300 billion GE Capital ENI target to a slimmer industrial company that completed most of a $197 billion GE Capital exit, rescinded SIFI status, and bought back tens of billions of shares largely with GE Capital dividends. The filings also show repeated accounting and actuarial revisions: Alstom goodwill rose from $13.5 billion to $17.3 billion, pension underfunding climbed from $15.8 billion to $19.1 billion, and a new long-term care reserve deficiency surfaced in 2017. Tax disclosures whipsaw from a greater-than-35% 2015 rate to a negative 2016 rate and then guide mid-teens in 1Q17 before dropping to about 10% in 2Q17, while WMC's possible-loss range stayed at $0-$500 million even as claims shrank and a FIRREA probe emerged.",
+        "findings": [
+          {
+            "id": "F01",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "HIGH",
+            "title": "Pension Funding Holiday Ends as GAAP Deficit Climbs",
+            "summary": "In 2014 GE invoked HATFA-driven ERISA relief and made no GE Pension Plan contribution, while the plan was already $15.8 billion underfunded on a GAAP basis at year-end 2014. By 2016 the GAAP deficit had grown to $19.1 billion, ERISA funding was about 95% versus 71% GAAP, and GE projected $1.7 billion of 2017 contributions and $1.6 billion in 2018.",
+            "timeline_span": "2014 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 530384,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2015-02-27",
+                "year": 2014,
+                "filing_date": "2015-02-27",
+                "form": "10-K",
+                "section": "MD&A – Postretirement Benefit Plans",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+                "char_offset": 102415,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "This change reduced our near-term annual cash funding requirements for the GE Pension Plan. We did not contribute to the GE Pension Plan in either 2014 or 2013.",
+                "interpretation": "HATFA relief and a contribution holiday reduced near-term cash needs despite a growing pension obligation."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "MD&A – Postretirement Benefit Plans",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 138960,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "We made a $0.3 billion contribution to the GE Pension Plan in 2016. We did not contribute to the GE Pension Plan in 2015. On an ERISA basis, our preliminary estimate is that the GE Pension Plan was approximately 95% funded at January 1, 2017.",
+                "interpretation": "Two years later contributions resumed and the ERISA estimate was far above the 71% GAAP funded status disclosed in the same filing."
+              }
+            ]
+          },
+          {
+            "id": "F02",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "HIGH",
+            "title": "Long-Term Care Reserve Deficiency Emerges in 2017",
+            "summary": "After years of treating run-off insurance impairment testing as routine, GE disclosed in 2Q17 that elevated long-term care claims may create a reserve deficiency and a second-half 2017 charge. The earlier 2016 10-K only described periodic impairment testing of deferred acquisition costs and present value of future profits, with no warning of a premium-deficiency review.",
+            "timeline_span": "2016 -> 2017",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 164467,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K",
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": true,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "MD&A – Critical Accounting Estimates",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 209283,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "For our insurance activities remaining in continuing operations, we periodically test for impairment our deferred acquisition costs and present value of future profits.",
+                "interpretation": "The 2016 disclosure framed insurance testing as routine DAC and PVFP impairment review."
+              },
+              {
+                "doc_id": "GE_10-Q_2017-07-28",
+                "year": 2017,
+                "filing_date": "2017-07-28",
+                "form": "10-Q",
+                "section": "Segment Operations | Capital",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000053/ge2q201710-q.htm",
+                "char_offset": 57057,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "We have recently experienced elevated claim experience for a portion of our long-term care insurance products, which may result in a deficiency in reserves plus future premiums compared to future benefit payments.",
+                "interpretation": "The 2017 filing newly warns of a possible reserve deficiency and charge from long-term care claims."
+              }
+            ]
+          },
+          {
+            "id": "F03",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "HIGH",
+            "title": "Alstom Purchase Accounting Drifts $3.8 Billion Higher",
+            "summary": "The Alstom deal was initially presented with $13.5 billion of goodwill, $5.2 billion of intangibles and $1.1 billion of unfavorable contract liabilities. Twelve months later GE had finalized $17.3 billion of goodwill, $4.4 billion of intangibles and $2.7 billion of unfavorable contract liabilities, plus higher legal reserves, meaning the acquisition's earnings drag and balance-sheet complexity were materially larger than first disclosed.",
+            "timeline_span": "2015 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 69,
+              "distinct_filings": 1,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": false,
+              "context_tier": "local"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2015,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "MD&A – Segment Operations | Alstom",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 52781,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "At year-end 2015, our preliminary allocation of purchase price resulted in recognition of approximately $13.5 billion of goodwill, $5.2 billion of intangible assets, and $1.1 billion of unfavorable customer contract liabilities.",
+                "interpretation": "The initial allocation showed $13.5 billion of goodwill and only $1.1 billion of unfavorable contract liabilities."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "MD&A – Segment Operations | Alstom",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 53111,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "As of the end of 2016, the amount of goodwill, intangible assets and unfavorable customer contract liabilities recognized was adjusted to approximately $17.3 billion, $4.4 billion, and $2.7 billion, respectively.",
+                "interpretation": "The final allocation added $3.8 billion of goodwill and $1.6 billion of unfavorable contract liabilities, increasing future revenue headwinds."
+              }
+            ]
+          },
+          {
+            "id": "F04",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "HIGH",
+            "title": "Alstom Legal Reserve Meets a $430 Million Arbitration",
+            "summary": "GE set aside $858 million in purchase accounting for Alstom legacy legal and compliance matters. By 1Q17 the Slovenian power-plant owner had filed a $430 million ICC arbitration claim over the same underlying conduct, a single matter that consumed half the reserve and left the rest of the legacy exposure uncertain.",
+            "timeline_span": "2016 -> 2017",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 41793,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K",
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": true,
+              "exceeds_128k_window": false,
+              "context_tier": "local"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "Note 23 – Commitments, Guarantees, Product Warranties and Other Loss Contingencies",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 588981,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "As part of GE's accounting for the acquisition, we established a reserve amounting to $858 million for legal and compliance matters related to the legacy business practices that were the subject of these and related cases in various jurisdictions.",
+                "interpretation": "The reserve was sized for legacy anti-competitive and improper-payment matters."
+              },
+              {
+                "doc_id": "GE_10-Q_2017-05-05",
+                "year": 2017,
+                "filing_date": "2017-05-05",
+                "form": "10-Q",
+                "section": "Legal Proceedings",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000028/ge10q1q2017.htm",
+                "char_offset": 117263,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "In January and February 2017, respectively, the power plant owner filed an arbitration claim for damages of approximately $430 million before the International Chamber of Commerce Court of Arbitration in Vienna, Austria",
+                "interpretation": "One successor claim alone sought $430 million, showing the reserve could be consumed by a single matter."
+              }
+            ]
+          },
+          {
+            "id": "F05",
+            "category": "CONTRADICTION",
+            "severity": "HIGH",
+            "title": "Tax Rate Whipsaws From Above 35% to Negative",
+            "summary": "The 2015 GE Capital Exit Plan charges pushed GE's consolidated tax rate above 35%. In 2016 the rate flipped to negative 5.1% as GE claimed benefits from repatriating non-U.S. earnings, integrating Alstom services, and foreign tax credit planning at GE Capital, making the tax line a major and unstable earnings driver rather than a stable percentage of pre-tax income.",
+            "timeline_span": "2015 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 324866,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "cross_filing"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2016-02-26",
+                "year": 2015,
+                "filing_date": "2016-02-26",
+                "form": "10-K",
+                "section": "MD&A – Other Consolidated Information | Income Taxes",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054516000145/ge10k2015.htm",
+                "char_offset": 134617,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The consolidated income tax rate for 2015 was greater than 35% due to charges associated with the GE Capital Exit Plan.",
+                "interpretation": "Exit-plan charges drove the 2015 rate above the U.S. statutory rate."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "MD&A – Other Consolidated Information | Income Taxes",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 142462,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The consolidated income tax rate for 2016 was (5.1)%. The effective tax rate was negative largely because of increased tax benefits from global operations including benefits from the repatriation of GE non-U.S. earnings, benefits of integrating our existing services business with Alstom's services business",
+                "interpretation": "A year later the rate was negative because of repatriation and foreign tax credit benefits."
+              }
+            ]
+          },
+          {
+            "id": "F06",
+            "category": "TIMELINE_SLIP",
+            "severity": "MEDIUM",
+            "title": "2017 Tax Rate Guidance Cut From Mid-Teens to 10%",
+            "summary": "In 1Q17 GE told investors to expect a mid-teens GE effective tax rate for 2017. Three months later it said the GE effective tax rate excluding GE Capital earnings would be about 10%, a sharp reduction in the tax-rate outlook that raises questions about the durability of the tax benefits supporting EPS.",
+            "timeline_span": "1Q17 -> 2Q17",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 58890,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": false,
+              "context_tier": "local"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-Q_2017-05-05",
+                "year": 2017,
+                "filing_date": "2017-05-05",
+                "form": "10-Q",
+                "section": "MD&A – Income Taxes",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000028/ge10q1q2017.htm",
+                "char_offset": 52727,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "due to changes in GE Capital earnings as we continue to execute on the GE Capital Exit Plan. We expect the GE effective tax rate to be in the mid-teens for the full year of 2017.",
+                "interpretation": "1Q17 guided to a mid-teens GE effective tax rate for the full year."
+              },
+              {
+                "doc_id": "GE_10-Q_2017-07-28",
+                "year": 2017,
+                "filing_date": "2017-07-28",
+                "form": "10-Q",
+                "section": "MD&A – Income Taxes",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000053/ge2q201710-q.htm",
+                "char_offset": 71166,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "We expect the GE effective tax rate excluding GE Capital earnings to be approximately 10% for the full year of 2017.",
+                "interpretation": "2Q17 guided to roughly 10% when excluding GE Capital earnings, materially below the prior message."
+              }
+            ]
+          },
+          {
+            "id": "F07",
+            "category": "TIMELINE_SLIP",
+            "severity": "MEDIUM",
+            "title": "Appliances Sale Slips From Mid-2015 to Mid-2016",
+            "summary": "GE signed a $3.3 billion Appliances sale to Electrolux in 2014 and targeted a mid-2015 close. The DOJ sued to block it in 2015, GE terminated the deal in December 2015, and it finally sold Appliances to Haier in June 2016 for $5.568 billion, a one-year slip that ended with a higher price and a $1.8 billion after-tax gain.",
+            "timeline_span": "2014 -> 2016",
+            "fully_verified": true,
+            "verified_count": 3,
+            "total_evidence": 3,
+            "context_metrics": {
+              "evidence_span_tokens": 597629,
+              "distinct_filings": 3,
+              "distinct_forms": [
+                "10-K",
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": true,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2015-02-27",
+                "year": 2014,
+                "filing_date": "2015-02-27",
+                "form": "10-K",
+                "section": "MD&A – Segment Operations | Appliances & Lighting",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+                "char_offset": 68657,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The transaction has been approved by the boards of directors of GE and Electrolux and remains subject to customary closing conditions and regulatory approvals, and is targeted to close in mid-2015.",
+                "interpretation": "The original Electrolux terms targeted a mid-2015 close."
+              },
+              {
+                "doc_id": "GE_10-Q_2015-11-02",
+                "year": 2015,
+                "filing_date": "2015-11-02",
+                "form": "10-Q",
+                "section": "MD&A – Segment Operations | Appliances & Lighting",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000114/ge10q3q15.htm",
+                "char_offset": 38680,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "On July 1, 2015, we were notified that the Department of Justice had initiated court proceedings seeking to enjoin the sale of Appliances to Electrolux. Electrolux and GE intend to defend the proposed transaction and a trial date has been set for November 9, 2015.",
+                "interpretation": "DOJ litigation made the mid-2015 target unachievable and put the deal on hold."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "Note 2 – Businesses Held for Sale and Discontinued Operations",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 422595,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "On June 6, 2016, we completed the sale for proceeds of $5,568 million (including $773 million from sale of receivables originated in our Appliances business and sold from GE Capital to Haier)",
+                "interpretation": "The eventual Haier sale closed a year later at a higher headline price."
+              }
+            ]
+          },
+          {
+            "id": "F08",
+            "category": "SILENT_RISK_SHIFT",
+            "severity": "HIGH",
+            "title": "Nonbank SIFI Status Rescinded After GE Capital Shrinks",
+            "summary": "GE spent 2014 describing the stricter Federal Reserve oversight and prudential standards that followed GECC's nonbank SIFI designation. After the April 2015 exit plan and a 56% reduction in GE Capital assets by mid-2016, FSOC rescinded the SIFI designation in June 2016, converting a regulatory burden into a self-help exit story.",
+            "timeline_span": "2014 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 375580,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K",
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": true,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2015-02-27",
+                "year": 2014,
+                "filing_date": "2015-02-27",
+                "form": "10-K",
+                "section": "MD&A – GE Capital | Competition & Regulation",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+                "char_offset": 72879,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "In 2013, the U.S. Financial Stability Oversight Council (FSOC) designated GECC as a nonbank systemically important financial institution (nonbank SIFI)",
+                "interpretation": "2014 framed nonbank SIFI status as a live supervisory constraint."
+              },
+              {
+                "doc_id": "GE_10-Q_2016-08-01",
+                "year": 2016,
+                "filing_date": "2016-08-01",
+                "form": "10-Q",
+                "section": "MD&A – Significant Developments",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054516000174/ge10q2q16.htm",
+                "char_offset": 31351,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "On June 28, 2016, we received approval of our request to the FSOC for rescission of GE Capital's designation as a nonbank SIFI.",
+                "interpretation": "2016 announced FSOC rescission after the exit plan shrank GE Capital."
+              }
+            ]
+          },
+          {
+            "id": "F09",
+            "category": "CONTRADICTION",
+            "severity": "HIGH",
+            "title": "Buybacks Rely on GE Capital Runoff Dividends",
+            "summary": "GE repeatedly cautions that GE Capital dividends are not representative of industrial operating cash flow, yet those dividends jumped from $3.0 billion in 2014 to $20.1 billion in 2016 while GE repurchased $22.0 billion of stock. That makes the buyback program dependent on the shrinking financial-services portfolio rather than the industrial cash engine.",
+            "timeline_span": "2014 -> 2016",
+            "fully_verified": true,
+            "verified_count": 3,
+            "total_evidence": 3,
+            "context_metrics": {
+              "evidence_span_tokens": 382955,
+              "distinct_filings": 2,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": true,
+              "context_tier": "cross_filing"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2016-02-26",
+                "year": 2015,
+                "filing_date": "2016-02-26",
+                "form": "10-K",
+                "section": "MD&A – Supplemental Information | Industrial CFOA",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054516000145/ge10k2015.htm",
+                "char_offset": 241084,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "We believe that investors may find it useful to compare GE's operating cash flows without the effect of GE Capital dividends, since these dividends are not representative of the operating cash flows of our industrial businesses",
+                "interpretation": "GE itself says GE Capital dividends should not be extrapolated from industrial cash flow."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "Note 15 – Shareowners' Equity | Other",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 523106,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Common dividends from GE Capital to GE totaled $20,118 million, $4,311 million and $3,000 million for the years ended 2016, 2015 and 2014, respectively.",
+                "interpretation": "GE Capital dividends rose to $20.1 billion in 2016, funding large capital returns."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "MD&A – Financial Resources and Liquidity",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 173361,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "During 2016, we repurchased $22.0 billion of our common stock, including $11.4 billion repurchased under accelerated share repurchase (ASR) agreements.",
+                "interpretation": "The buyback scale was comparable to the GE Capital dividends that helped fund it."
+              }
+            ]
+          },
+          {
+            "id": "F10",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "HIGH",
+            "title": "Restructuring Charges Double While Industrial Profit Falls",
+            "summary": "Restructuring and other charges rose from $1.7 billion in 2015 to $3.6 billion in 2016, concentrated at Power, Oil & Gas and Energy Connections & Lighting, even as total industrial segment profit fell 2%. The cost-out narrative is therefore accompanied by rising restructuring costs that were not yet translating into segment earnings growth.",
+            "timeline_span": "2015 -> 2016",
+            "fully_verified": true,
+            "verified_count": 2,
+            "total_evidence": 2,
+            "context_metrics": {
+              "evidence_span_tokens": 77,
+              "distinct_filings": 1,
+              "distinct_forms": [
+                "10-K"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": false,
+              "exceeds_128k_window": false,
+              "context_tier": "local"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2015,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "MD&A – Restructuring",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 127625,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "For 2015, restructuring and other charges were $1.7 billion of which approximately $1.0 billion was reported in cost of products/services and $0.6 billion was reported in other costs and expenses (SG&A).",
+                "interpretation": "2015 restructuring charges were $1.7 billion."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "MD&A – Restructuring",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 127257,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "For 2016, restructuring and other charges were $3.6 billion of which approximately $2.3 billion was reported in cost of products/services and $1.2 billion was reported in other costs and expenses (SG&A).",
+                "interpretation": "2016 restructuring charges more than doubled to $3.6 billion."
+              }
+            ]
+          },
+          {
+            "id": "F11",
+            "category": "SILENT_RISK_SHIFT",
+            "severity": "HIGH",
+            "title": "Oil & Gas Shift From Pricing Uncertainty to Profit Collapse",
+            "summary": "The 2014 10-K framed lower oil prices as an uncertain challenge for Oil & Gas. By 2016 the segment was reporting sharply lower core volume and profit despite restructuring, and in July 2017 GE completed the Baker Hughes combination, effectively conceding that the standalone oil and gas portfolio needed a different strategic structure.",
+            "timeline_span": "2014 -> 2017",
+            "fully_verified": true,
+            "verified_count": 3,
+            "total_evidence": 3,
+            "context_metrics": {
+              "evidence_span_tokens": 715542,
+              "distinct_filings": 3,
+              "distinct_forms": [
+                "10-K",
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": true,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2015-02-27",
+                "year": 2014,
+                "filing_date": "2015-02-27",
+                "form": "10-K",
+                "section": "MD&A – Segment Operations | Oil & Gas",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+                "char_offset": 42114,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "Relatively lower oil prices leading to reductions in customers' forecasted capital expenditures create industry challenges, the effects of which are uncertain.",
+                "interpretation": "2014 flagged lower oil prices as uncertain but not yet quantified."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "MD&A – Segment Operations | Oil & Gas",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 80365,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The decrease in profit was primarily market driven, mainly due to lower core volume across all sub-segments due to lower oil prices, which, despite the effects of restructuring actions, drove lower cost productivity.",
+                "interpretation": "2016 showed market-driven profit decline despite restructuring."
+              },
+              {
+                "doc_id": "GE_10-Q_2017-07-28",
+                "year": 2017,
+                "filing_date": "2017-07-28",
+                "form": "10-Q",
+                "section": "MD&A – Consolidated Results | Significant Transactions",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000053/ge2q201710-q.htm",
+                "char_offset": 24093,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "we combined our Oil & Gas business and Baker Hughes Incorporated (Baker Hughes) to create a new company in which GE holds a 62.5% interest",
+                "interpretation": "2017 responded by combining the business with Baker Hughes."
+              }
+            ]
+          },
+          {
+            "id": "F12",
+            "category": "HIDDEN_EXPOSURE",
+            "severity": "HIGH",
+            "title": "WMC Loss Range Stays $500 Million as Claims Shrink",
+            "summary": "WMC's repurchase claims fell from $12.9 billion at 2014 to $6.5 billion at 2016 and its recorded reserve fell from $809 million to $626 million, but GE kept the same $0-$500 million possible-loss range above the reserve in both years. A later DOJ FIRREA investigation was expressly excluded from that range, so the unchanged ceiling may not reflect the full WMC tail risk.",
+            "timeline_span": "2014 -> 2017",
+            "fully_verified": true,
+            "verified_count": 3,
+            "total_evidence": 3,
+            "context_metrics": {
+              "evidence_span_tokens": 602436,
+              "distinct_filings": 3,
+              "distinct_forms": [
+                "10-K",
+                "10-Q"
+              ],
+              "distinct_tickers": [
+                "GE"
+              ],
+              "cross_company": false,
+              "cross_form": true,
+              "exceeds_128k_window": true,
+              "context_tier": "long_context"
+            },
+            "evidence": [
+              {
+                "doc_id": "GE_10-K_2015-02-27",
+                "year": 2014,
+                "filing_date": "2015-02-27",
+                "form": "10-K",
+                "section": "Note 2 – Businesses Held for Sale and Discontinued Operations | WMC",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054515000030/ge10k2014.htm",
+                "char_offset": 408841,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "WMC estimates a range of reasonably possible loss from $0 to approximately $500 million over its recorded reserve at December 31, 2014.",
+                "interpretation": "The 2014 possible-loss range was $0-$500 million over reserve."
+              },
+              {
+                "doc_id": "GE_10-K_2017-02-24",
+                "year": 2016,
+                "filing_date": "2017-02-24",
+                "form": "10-K",
+                "section": "Note 23 – Commitments, Guarantees, Product Warranties and Other Loss Contingencies | WMC",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+                "char_offset": 584543,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "WMC estimates a range of reasonably possible loss from $0 to approximately $500 million over its recorded reserve at December 31, 2016.",
+                "interpretation": "The 2016 filing repeated the same range despite reduced claims and reserve."
+              },
+              {
+                "doc_id": "GE_10-Q_2017-05-05",
+                "year": 2017,
+                "filing_date": "2017-05-05",
+                "form": "10-Q",
+                "section": "Legal Proceedings",
+                "sec_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000028/ge10q1q2017.htm",
+                "char_offset": 116484,
+                "match_type": "exact",
+                "verified": true,
+                "quote": "The Justice Department subsequently issued subpoenas to WMC and GE Capital, and we are cooperating with the Justice Department's investigation, including providing documents and witnesses for interviews.",
+                "interpretation": "DOJ subpoenas added an investigation outside the quantified range."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

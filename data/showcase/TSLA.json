@@ -598,7 +598,8 @@
           "cross_form": false,
           "exceeds_128k_window": true,
           "context_tier": "cross_filing"
-        }
+        },
+        "display_title": "Key-person dependency risk narrowed from engineering leadership to CEO Elon Musk"
       },
       {
         "id": "F06",
@@ -700,7 +701,8 @@
           "cross_form": true,
           "exceeds_128k_window": true,
           "context_tier": "long_context"
-        }
+        },
+        "display_title": "Regulatory credit sales move from primary margin contributor to lower share of automotive profit"
       },
       {
         "id": "F07",
@@ -864,7 +866,8 @@
           "cross_form": false,
           "exceeds_128k_window": true,
           "context_tier": "long_context"
-        }
+        },
+        "display_title": "Solar Roof volume-production timeline revised across multi-year 10-K filings"
       },
       {
         "id": "F09",
@@ -946,7 +949,8 @@
           "cross_form": false,
           "exceeds_128k_window": true,
           "context_tier": "cross_filing"
-        }
+        },
+        "display_title": "2017 Model 3 production-ramp guidance followed by 2018 bottleneck disclosures"
       },
       {
         "id": "F10",

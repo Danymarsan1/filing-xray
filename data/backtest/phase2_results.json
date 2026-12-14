@@ -1,0 +1,141 @@
+{
+  "phase": 2,
+  "phase2_cases_sha256": "46a424333b343bcaeb7e39b5fc8ac90877a069a670c9b357ba4fb9cd82793c07",
+  "scoring_version": 1,
+  "case_hits": 3,
+  "cases_run": 4,
+  "control_hits": 0,
+  "controls_run": 4,
+  "runs": [
+    {
+      "run_id": "BA_737_MAX__BA",
+      "case_id": "BA_737_MAX",
+      "is_control": false,
+      "ticker": "BA",
+      "num_filings": 11,
+      "latest_filing": "2019-02-08",
+      "prompt_tokens": 588316,
+      "findings": 10,
+      "fully_verified_findings": 10,
+      "hit": false,
+      "matches": []
+    },
+    {
+      "run_id": "BA_737_MAX__CONTROL_LMT",
+      "case_id": "BA_737_MAX",
+      "is_control": true,
+      "ticker": "LMT",
+      "num_filings": 11,
+      "latest_filing": "2019-02-08",
+      "prompt_tokens": 724590,
+      "findings": 11,
+      "fully_verified_findings": 10,
+      "hit": false,
+      "matches": []
+    },
+    {
+      "run_id": "KHC_PROCUREMENT_IMPAIRMENT__KHC",
+      "case_id": "KHC_PROCUREMENT_IMPAIRMENT",
+      "is_control": false,
+      "ticker": "KHC",
+      "num_filings": 11,
+      "latest_filing": "2018-11-02",
+      "prompt_tokens": 607458,
+      "findings": 12,
+      "fully_verified_findings": 12,
+      "hit": true,
+      "matches": [
+        {
+          "finding_id": "F01",
+          "title": "Thin brand cushions became real 2018 impairments",
+          "window_filings": [
+            "KHC_10-K_2016-03-03",
+            "KHC_10-Q_2018-11-02"
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "KHC_PROCUREMENT_IMPAIRMENT__CONTROL_GIS",
+      "case_id": "KHC_PROCUREMENT_IMPAIRMENT",
+      "is_control": true,
+      "ticker": "GIS",
+      "num_filings": 12,
+      "latest_filing": "2018-12-19",
+      "prompt_tokens": 570921,
+      "findings": 11,
+      "fully_verified_findings": 11,
+      "hit": false,
+      "matches": []
+    },
+    {
+      "run_id": "WFC_CROSS_SELL__WFC",
+      "case_id": "WFC_CROSS_SELL",
+      "is_control": false,
+      "ticker": "WFC",
+      "num_filings": 10,
+      "latest_filing": "2016-08-03",
+      "prompt_tokens": 955965,
+      "findings": 12,
+      "fully_verified_findings": 12,
+      "hit": true,
+      "matches": [
+        {
+          "finding_id": "F05",
+          "title": "Cross-sell metric redefined, then history restated upward",
+          "window_filings": [
+            "WFC_10-Q_2016-05-04",
+            "WFC_10-Q_2016-08-03"
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "WFC_CROSS_SELL__CONTROL_USB",
+      "case_id": "WFC_CROSS_SELL",
+      "is_control": true,
+      "ticker": "USB",
+      "num_filings": 10,
+      "latest_filing": "2016-08-05",
+      "prompt_tokens": 581497,
+      "findings": 10,
+      "fully_verified_findings": 10,
+      "hit": false,
+      "matches": []
+    },
+    {
+      "run_id": "MAT_TAX_VALUATION__MAT",
+      "case_id": "MAT_TAX_VALUATION",
+      "is_control": false,
+      "ticker": "MAT",
+      "num_filings": 12,
+      "latest_filing": "2019-07-26",
+      "prompt_tokens": 677204,
+      "findings": 12,
+      "fully_verified_findings": 12,
+      "hit": true,
+      "matches": [
+        {
+          "finding_id": "F03",
+          "title": "Deferred-tax confidence collapsed into $561.9 million U.S. valuation allowance",
+          "window_filings": [
+            "MAT_10-Q_2017-10-26"
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "MAT_TAX_VALUATION__CONTROL_HAS",
+      "case_id": "MAT_TAX_VALUATION",
+      "is_control": true,
+      "ticker": "HAS",
+      "num_filings": 12,
+      "latest_filing": "2019-07-31",
+      "prompt_tokens": 629070,
+      "findings": 10,
+      "fully_verified_findings": 10,
+      "hit": false,
+      "matches": []
+    }
+  ]
+}

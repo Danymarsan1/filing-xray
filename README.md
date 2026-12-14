@@ -1,8 +1,13 @@
 # filing-xray
 
+[![CI](https://github.com/Danymarsan1/filing-xray/actions/workflows/ci.yml/badge.svg)](https://github.com/Danymarsan1/filing-xray/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-475569.svg)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-filing--xray.vercel.app-0F172A)](https://filing-xray.vercel.app)
+[![Tests](https://img.shields.io/badge/pytest-50_passed-067647)](tests/)
+
 **Cross-company, cross-form disclosure audits of SEC filings: up to 3.74M tokens in a single SubQ Savant request, with every quote verified against raw EDGAR filings and scored by SubQ Snap 1.3.**
 
-**Live Interactive Demo:** **[https://filing-xray.vercel.app](https://filing-xray.vercel.app)** *(zero install — explore all 5 precomputed audits in the browser)*
+**Live Interactive Demo:** **[https://filing-xray.vercel.app](https://filing-xray.vercel.app)** *(zero install — explore all 5 precomputed audits, or click **Audit your ticker** to stream a live BYOK audit on any US company directly from your browser)*
 
 ![filing-xray dashboard: 3.74M-token cross-company SEC disclosure map](docs/xray-dashboard.png)
 
@@ -16,8 +21,9 @@ Built for **The Contextmaxxing Competition** by [@subquadratic](https://x.com/su
 2. **Open the largest cross-company finding.** [AI_CONTAGION F01](https://filing-xray.vercel.app/?ticker=AI_CONTAGION&finding=F01): `$329.1B` (MSFT) and `$260B` (ORCL) of uncommenced data-center leases, quoted from two filings that sit **~2.06M tokens apart** in the prompt. Click **SEC.gov ↗** on either quote to read it on sec.gov.
 3. **Check how far apart the evidence is** for every finding: [table below](#how-far-apart-is-the-evidence). 46 of 61 findings are *long-context* (evidence more than 128K tokens apart and crossing companies or form types, or 500K+ apart); only 3 are local.
 4. **Check retrieval and multi-turn grep can't do it:** [co-retrieval table](#1-deterministic-evidence-co-retrieval-upper-bound-no-llm-judge). 64K/128K retrievers and a 15-turn forensic grep agent put both sides of a finding in the same window for only `2–6 / 61` findings (`0 / 14` on `BIGTECH_5`).
-5. **See the pre-registered SEC backtest:** [4 enforcement cases, 4 peer controls, blind point-in-time corpora](#point-in-time-sec-enforcement-backtest-pre-registered), including the misses.
-6. **Re-check everything offline:** `pip install -r requirements.txt && pytest -q` (47 tests, including integrity checks on every committed quote, offset, sec.gov link, span metric and README claim).
+5. **See the two-phase pre-registered SEC backtest:** [8 enforcement cases + 8 peer controls in blind point-in-time corpora](#point-in-time-sec-enforcement-backtest-pre-registered) (`5 / 8` pre-registered rule hits, `3 / 8` manual hits including NVIDIA crypto and Wells Fargo cross-sell KPI restatement 5 weeks pre-scandal, `0 / 8` peer controls), plus the [`reasoning_effort="max"` ablation](#3-reasoning-effort-ablation-low-vs-max-on-blind-sec-backtests) that recovers GE's Long-Term Care reserve warning.
+6. **Audit your own US ticker:** click **Audit your ticker** on [filing-xray.vercel.app](https://filing-xray.vercel.app) with your SubQ key (streams directly from your browser to `api.subq.ai`, then verifies every quote against EDGAR), or run `python -m filing_xray audit COST --years 10`.
+7. **Re-check everything offline:** `pip install -r requirements.txt && pytest -q` (50 tests, including integrity checks on every committed quote, offset, sec.gov link, span metric, backtest SHA-256 and README claim).
 
 ---
 
@@ -30,7 +36,17 @@ Two showcase findings line up with public records produced independently of this
 | **`NVDA` F01** | FY2018 10-K: OEM GeForce revenue rose *"by over 90% due primarily to strong demand for GPU products targeted for cryptocurrency mining"*. FY2022 10-K: crypto's impact cannot be estimated *"with any reasonable degree of precision"*. | [SEC settled order, May 6, 2022](https://www.sec.gov/news/press-release/2022-79) ($5.5M): NVIDIA did not disclose that crypto mining was a significant driver of FY2018 **Gaming** growth while attributing crypto demand in other business lines. | The order rests on FY2018 10-Qs, which were not in this corpus; NVIDIA settled without admitting or denying the findings. The audit surfaced the same disclosure area, not the Gaming-segment omission itself. |
 | **`TSLA_PROXIES` F01** | 2018 `DEF 14A`: the CEO award was discussed by a Compensation Committee *"all of whom are independent directors"*. 2024 `DEF 14A` (Annex I) reproduces the court's finding that the proxy *"failed to disclose"* members' conflicts. | [Tornetta v. Musk, Del. Ch. Jan. 30, 2024](https://courts.delaware.gov/Opinions/Download.aspx?id=372420) | The second quote is the court's own text, reproduced in a later proxy, which is how it entered the corpus. The Delaware Supreme Court reversed the rescission remedy in Dec. 2025 without adopting a single view on liability. |
 
-These are the only two findings we link to an outside record. The other 59 are verified quotes plus a model inference that still needs a human reader (see [Limitations](#limitations)).
+These are the only two showcase findings we link to an outside record. The other 59 are verified quotes plus a model inference that still needs a human reader (see [Limitations](#limitations)).
+
+## Internal numerical & baseline discrepancies across filings
+
+We also ran a targeted numerical consistency pass across our existing corpora followed by a two-stage anti-false-alarm filter (`filing_xray/empirical_studies.py`, full trace in [`docs/internal_discrepancies.json`](docs/internal_discrepancies.json)): `subq-savant-1.4` proposed 26 candidate same-period discrepancies, and programmatic quote verification plus manual `±1,800`-character raw-filing inspection rejected `21 / 26` (`80.8%`—explicit ASC 606/ASU 2023-08 recasts, preliminary ASC 805 purchase-price allocations, benign scope expansions). Four verified cross-filing discrepancies survived (`10 / 10` verified quotes):
+
+| Discrepancy (all quotes verified on `SEC.gov`) | Earlier / Form A disclosure | Later / Form B disclosure | Span & inspection note |
+| :--- | :--- | :--- | :--- |
+| **Tesla Dec 31, 2020 workforce set-inclusion inversion (`10-K` vs `DEF 14A`)** | `TSLA_10-K_2021-02-08` (Item 1, offset `#47,606`): **`70,757` full-time employees** across Tesla and its subsidiaries worldwide as of **Dec 31, 2020**. | `TSLA_DEF-14A_2021-08-26` (Pay Ratio, offset `#198,657`): **`68,854` full-time, part-time, and temporary employees** across Tesla and all subsidiaries as of **Dec 31, 2020** (`-1,903`). | `~141K` tok apart. Zero Reg S-K Item 402(u) 5% non-U.S. *de minimis* exclusions were taken (only third-party agency workers excluded). In 2021 (`+831`), 2023 (`+193`) and 2024 (`+842`), the proxy superset exceeds the 10-K full-time count as $\text{FT} \subseteq \text{FT} \cup \text{PT} \cup \text{Temp}$ requires. |
+| **Tesla 2025 CEO Award maximum expense ceiling vs. ASC 718 fair value** | `TSLA_DEF-14A_2025-09-17` (offsets `#314,788` & `#353,460`): *"the maximum stock-based compensation expense... that Tesla would ever recognize"* if all milestones are met is **`$79.10 billion to $87.75 billion`**. | `TSLA_DEF-14A_2026-10-19` (Summary Comp Table Note 2, offset `#151,268`): actual ASC 718 maximum grant-date fair value reported at **`$132,298,849,867`** (**`+$44.55B` / `+50.8%`**). | `~372K` tok apart. Unlike the 2018 proxy (which explicitly warned actual grant-date expense *"may be greater or lesser"*), the Sept 2025 proxy stated an unqualified ceiling before share appreciation prior to the Nov 6, 2025 vote/HSR date. |
+| **Microsoft repeated unbridged upward revisions of prior-year `"Microsoft Cloud"` KPI** | `MSFT_10-K_2022-07-28` (`Note 19`, `#310,017`): FY22 Microsoft Cloud **`$91.2B`**; `MSFT_10-K_2024-07-30` (`Note 19`, `#313,561`): FY24 Microsoft Cloud **`$137.4B`**. | `MSFT_10-K_2023-07-27` (`Note 19`, `#304,154`): FY22 revised to **`$91.4B` (`+$200M`)**; `MSFT_10-K_2025-07-30` (`Note 18`, `#278,081`): FY24 revised to **`$137.7B` (`+$300M`)**. | Identical word-for-word product list and unchanged consolidated GAAP revenue (`$198,270M` FY22; `$245,122M` FY24) in both years, with no bridge explaining the `+$200M` and `+$300M` historical baseline shifts. |
 
 ## Point-in-time SEC enforcement backtest (pre-registered)
 
@@ -48,7 +64,23 @@ Could filing-xray have pointed at an issue **before** it became public? We picke
 
 **What it does not show.** The META and Under Armour violations were facts the companies did *not* put in their filings (Facebook's 2015 knowledge of the misuse; undisclosed order pull-forwards), so a tool that only reads filings has no text to quote, and it did not find them. The GE "hit" is a false positive of our own regex (*"sale of receivables"* in the Appliances divestiture), which we report rather than re-score. The model may also know the later history from pre-training: the cutoff guarantees the evidence predates the public trigger, not that prior knowledge did not steer attention. Four cases is a small sample.
 
-**Takeaway.** filing-xray finds disclosure trajectories that the filings themselves contain, including ones a regulator later acted on. It does not find what was left out of the filings, and we do not claim it does. Reproduce: `python -m filing_xray backtest` (live, ~35 min) or `python -m filing_xray backtest-score` (offline re-score of the committed runs).
+**Takeaway (Phase 1).** On `NVDA`, filings through Aug 2018 flagged the crypto surge-and-collapse alongside `+44%` inventory purchase obligations three months pre-crash; `META` and `UAA` were undisclosed off-filing conduct; `GE` was a regex false positive at `reasoning_effort="low"` (see the [`reasoning_effort="max"` ablation](#3-reasoning-effort-ablation-low-vs-max-on-blind-sec-backtests) below, where `max` recovers GE's Long-Term Care reserve warning).
+
+### Phase 2 expansion: 4 disclosure-in-text SEC actions (separately pre-registered)
+
+Because two Phase 1 cases involved off-filing omissions, we pre-registered a separate four-case **Phase 2** expansion ([`data/backtest/phase2_cases.json`](data/backtest/phase2_cases.json), locked in commit `49d8b72`, SHA-256 `46a42433...`) without touching Phase 1:
+
+| Phase 2 case (SEC action) | Corpus before cutoff | Pre-registered rule | Manual adjudication | Peer control (same rule) |
+| :--- | :--- | :---: | :---: | :---: |
+| **WFC** retail cross-sell KPI ([2020, $500M](https://www.sec.gov/news/press-release/2020-38)), cutoff 2016-09-08 | 10 filings, `956K` tok | Hit | **Hit** (`F05`) | USB: miss |
+| **MAT** Q3 2017 tax valuation allowance ([2022, $3.5M](https://www.sec.gov/news/press-release/2022-189)), cutoff 2019-08-08 | 12 filings, `677K` tok | Hit | **Hit** (`F03`) | HAS: miss |
+| **KHC** procurement & impairment ([2021, $62M](https://www.sec.gov/news/press-release/2021-174)), cutoff 2019-02-21 | 11 filings, `607K` tok | Hit | **Miss** (goodwill vs. COGS rebates) | GIS: miss |
+| **BA** 737 MAX post-Lion Air disclosures ([2022, $200M](https://www.sec.gov/news/press-release/2022-170)), cutoff 2019-03-10 | 11 filings, `588K` tok | Miss | Miss | LMT: miss |
+| **Phase 2 total** | 8 blind requests, `571K–956K` tok each | **3 / 4** | **2 / 4** | **0 / 4** |
+| **Combined (Phase 1 + Phase 2)** | **16 blind requests (`0` cutoff leaks)** | **5 / 8** | **3 / 8** (`3 / 5` in-filing) | **0 / 8** |
+
+- **Wells Fargo (`WFC` F05, 5 weeks before the Sep 8, 2016 scandal):** Comparing Q1 2016 (`WFC_10-Q_2016-05-04`) to Q2 2016 (`WFC_10-Q_2016-08-03`), Savant caught retail household cross-sell slipping from `6.13` to `6.09` products/household in Feb 2016, followed immediately in Q2 2016 by management narrowing the household denominator to checking-account households and restating historical periods upward to `6.28–6.37` (`29/29` verified quotes; control `USB` had zero cross-sell hits).
+- **Mattel (`MAT` F03) & honest boundaries (`KHC`, `BA`):** `MAT` F03 pinpointed the abrupt Q3 2017 `$561.9M` U.S. deferred-tax valuation allowance reversal (`MAT_10-Q_2017-10-26`, Note 19) later sanctioned by the SEC (control `HAS`: zero hits), though the `$109M` internal workpaper error inside that `$561.9M` charge was not visible in public prose. We downgrade `KHC` F01 (`rule_hit: true -> on_topic: false`) because it flagged thin-cushion brand impairments rather than the `$208M` supplier-rebate COGS accounting sanctioned by the SEC, and `BA`'s Feb 2019 10-K contained zero mentions of Lion Air or MCAS (the sanctioned pre-March-2019 statements were Nov 2018 press releases). Reproduce: `python -m filing_xray backtest-score --phase 2`.
 
 ---
 
@@ -62,11 +94,23 @@ Could filing-xray have pointed at an issue **before** it became public? We picke
 
 Every finding requires verbatim evidence quotes. A local deterministic verifier (`filing_xray/verifier.py`) maps each quote to its exact character offset in the iXBRL-cleaned filing and enforces 100% numeric, currency and percentage parity. **SubQ Snap 1.3** (`/v1/systemone`) then acts as a fast System 1 scoring gate and builds a 10-year filing risk matrix.
 
-## Why this requires multi-million-token context
+## Why 4M tokens (and not 1M): empirical ablations & cache speed
 
-The largest showcase (`BIGTECH_5`) packs **60 complete filings across AAPL, MSFT, GOOGL, AMZN and META (2016–2026), totalling `3,744,773` prompt tokens (`93.6%` of Savant's 4M window) in a single HTTP request.** That exceeds a 1M-token window by 3.7×, so no smaller-context model can process the cohort without chunking or lossy summarization.
+The largest showcase (`BIGTECH_5`) packs **60 complete filings across AAPL, MSFT, GOOGL, AMZN and META (2016–2026), totalling `3,744,773` prompt tokens (`93.6%` of Savant's 4M window) in a single HTTP request.** Across our runs, streaming wall-clock latency scaled subquadratically (`715K` tok in `265s`, `1.06M` tok in `402s`, `2.48M` tok in `437s`, `3.45M` tok in `433s`, `3.74M` tok in `348s`). We ran three controlled experiments to test **1M vs. 4M context**, **prefix-cache follow-up latency**, and **`reasoning_effort="low"` vs. `"max"`**:
 
-Empirically on SubQ's API, streaming wall-clock latency scaled subquadratically across our runs (`715K` tok in `265s`, `1.06M` tok in `402s`, `2.48M` tok in `437s`, `3.45M` tok in `433s`), and prompt-cached follow-up Q&A over a `3.45M`-token corpus reused `3,452,928 / 3,453,006` cached tokens (`99.998%`) in `50.6s` for `$0.0362`.
+### 1. `1.0M` frontier window vs. `3.74M` full-decade window (`BIGTECH_5`)
+Packing the 5 hyperscalers into a fair **`1.0M`-token window** (`~200K` tokens/company recent-first = `19 / 60` filings, **`991,772` actual SubQ prompt tokens**, `99.2%` of 1M; full data in [`docs/ablation_1m_vs_4m.json`](docs/ablation_1m_vs_4m.json)) truncates `41` pre-2025 filings (`2.75M` tokens). Running the identical `subq-savant-1.4` model and prompt at `991,772` tokens (`33 / 33` verified quotes, `100%`):
+- **Full recovery drops to `5 / 14` (`35.7%`)** — all 5 survivors are static 2025–2026 balance-sheet snapshots (uncommenced leases, purchase obligations, OpenAI commitments, credit/residual guarantees, 2026 debt/equity raises); `4 / 14` survive only in degraded form without historical baselines, and `5 / 14` are missed completely.
+- **What 1M structurally loses:** the **`$7.46B` cumulative server useful-life earnings boost** (`BIGTECH_5` F02: `MSFT +$2.7B` FY21, `META +$860M` FY22, `GOOGL +$3.9B` FY23) disappears completely (`0 / 3` quotes in 1M) because under **ASC 250**, companies quantify the dollar earnings impact of a depreciation estimate change in Note 1 *only during the year of adoption*.
+
+### 2. Prefix-cached follow-up Q&A over `3.45M` tokens in `50.6s` (`$0.036`)
+Once a multi-million-token corpus is ingested, follow-up questions reuse SubQ's cached KV prefix (`$0.01/1M` cached vs. `$0.10/1M` cold):
+- On `AI_CONTAGION` (`48` filings, **`3,453,006` prompt tokens**), follow-up Q&A hit **`3,452,928 / 3,453,006` cached tokens (`99.998%`)**, returning verified multi-company citations in **`50.6s` for `$0.0362`** (`~90%` cheaper than re-reading cold). An interactive **10-query analyst session** over `BIGTECH_5` (`37.4M` effective tokens read + `462` Snap 1.3 gates) averages **`$0.024 / 1M` effective tokens**.
+
+### 3. Reasoning-effort ablation: `low` vs. `max` on blind SEC backtests
+SubQ's documentation recommends `reasoning_effort="max"` (with `max_tokens=65536`) for dense long-context reasoning, whereas our baseline runs used `low`. Holding the pre-cutoff prompt bytes strictly identical on `NVDA_CRYPTO` (`412,221` tok) and `GE_POWER_INSURANCE` (`884,660` tok) ([`docs/reasoning_effort_ablation.json`](docs/reasoning_effort_ablation.json)):
+- **Quote verification remained `100.0%` across all four runs** (`108 / 108` exact quotes: `38/38` and `20/20` on `NVDA`; `22/22` and `28/28` on `GE`).
+- **On `GE` (`885K` tok), `max` converted a Phase 1 false positive into a genuine SEC enforcement hit:** reasoning tokens rose `+66.1%` (`19,803 → 32,900`, `40,199` total completion tokens—requiring `max_tokens=65536`—at `+$0.0071` extra cost, `$0.1015 → $0.1086`), surfacing **`F02: Long-Term Care Reserve Deficiency Emerges in 2017`** (`GE_10-K_2017-02-24` vs. `GE_10-Q_2017-07-28`, three months before GE's Oct 2017 reset). Candidly, `max` still did not isolate the second GE enforcement leg (Power LTSA unbilled contract assets).
 
 ---
 
@@ -210,11 +254,12 @@ python -m filing_xray eval-rigor
 # Offline: recompute evidence-span metrics and apply the editorial layer to every showcase
 python -m filing_xray annotate
 
-# Pre-registered point-in-time SEC enforcement backtest (live), or re-score the committed runs offline
-python -m filing_xray backtest
-python -m filing_xray backtest-score
+# Pre-registered point-in-time SEC enforcement backtests (Phase 1 & Phase 2), or re-score offline
+python -m filing_xray backtest --phase 1
+python -m filing_xray backtest-score --phase 1
+python -m filing_xray backtest-score --phase 2
 
-# Run unit tests (47 tests, incl. integrity checks on every committed quote & README claim)
+# Run unit tests (50 tests, incl. integrity checks on every committed quote, backtest SHA-256 & README claim)
 pytest -v
 ```
 
@@ -228,16 +273,17 @@ filing_xray/
   snap_engine.py   Snap 1.3 (/v1/systemone) risk matrix & finding scoring gate
   rag_baseline.py  64K BM25 & 128K 6-query RRF retrieval baselines
   eval_rigor.py    LLM-free co-retrieval, hybrid TF-IDF RRF, 15-turn grep agent, external benchmark & negative controls
-  context_metrics.py  Evidence-span metrics (token distance in the packed prompt) & editorial layer
-  backtest.py      Point-in-time SEC enforcement backtest: cutoff corpora, blind audits, pre-registered scoring
-  pipeline.py      End-to-end audit orchestration
-  server.py        FastAPI server & showcase API
-web/index.html     Single-file interactive dashboard
-data/showcase/     5 precomputed verified audits (JSON)
-data/editorial.json  Neutral display titles & external validation links (model output untouched)
-data/backtest/     Pre-registered cases, 8 blind runs, automatic score & separate manual adjudication
-docs/              Screenshots & reproducible rigor_eval.json output
-tests/             Automated unit test suite (pytest)
+  context_metrics.py    Evidence-span metrics (token distance in the packed prompt) & editorial layer
+  backtest.py           Point-in-time SEC enforcement backtest: cutoff corpora, blind audits, pre-registered scoring
+  empirical_studies.py  Internal numerical discrepancy filter, 1M-vs-3.74M window ablation & low-vs-max reasoning study
+  pipeline.py           End-to-end audit orchestration
+  server.py             FastAPI server, browser-direct BYOK EDGAR packer & inline quote verifier
+web/index.html          Single-file interactive dashboard
+data/showcase/          5 precomputed verified audits (JSON)
+data/editorial.json     Neutral display titles & external validation links (model output untouched)
+data/backtest/          Phase 1 & Phase 2 pre-registered cases, 16 blind runs, scores & manual adjudications
+docs/                   Screenshots & reproducible JSON artifacts (rigor_eval, internal_discrepancies, ablations)
+tests/                  Automated unit test suite (50 pytest tests)
 ```
 
 ## License

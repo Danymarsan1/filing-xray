@@ -727,4 +727,146 @@ def test_readme_claims_match_json_artifacts() -> None:
     assert f"**{bt_res['control_hits']} / {bt_res['controls_run']}**" in readme
 
 
+def test_byok_runtime_and_inline_verifier_endpoints(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    from filing_xray import edgar as edgar_mod
+
+    monkeypatch.setattr(edgar_mod, "FILINGS_DIR", tmp_path)
+    tdir = tmp_path / "COST"
+    tdir.mkdir(parents=True, exist_ok=True)
+    (tdir / "COST_10-K_2022-10-05.txt").write_text(
+        "Item 7. Membership fee revenue totaled $4,224 million in fiscal 2022 with renewal rates at 92.6% in the US and Canada. "
+        + ("Standard retail warehouse operations disclosure text. " * 25),
+        encoding="utf-8",
+    )
+    (tdir / "COST_10-K_2025-10-08.txt").write_text(
+        "Item 7. Membership fee revenue reached $5,180 million following the September 2024 annual fee increase. "
+        + ("Standard retail warehouse operations disclosure text. " * 25),
+        encoding="utf-8",
+    )
+
+    client = TestClient(app)
+    rt = client.get("/api/runtime")
+    assert rt.status_code == 200
+    assert "serverless" in rt.json() and "default_model" in rt.json()
+
+    raw_llm_json = json.dumps(
+        {
+            "executive_summary": "Costco expanded membership revenue across FY2022-FY2025.",
+            "findings": [
+                {
+                    "id": "F01",
+                    "category": "SILENT_RISK_SHIFT",
+                    "severity": "MEDIUM",
+                    "title": "Membership fee revenue trajectory across fee increase",
+                    "summary": "Comparison of FY2022 and FY2025 membership fee disclosures.",
+                    "why_rag_misses_this": "Spans multi-year 10-Ks.",
+                    "timeline_span": "2022 -> 2025",
+                    "topic": "Membership Fees",
+                    "tickers_involved": ["COST"],
+                    "evidence": [
+                        {
+                            "doc_id": "COST_10-K_2022-10-05",
+                            "ticker": "COST",
+                            "year": 2022,
+                            "section": "Item 7. MD&A",
+                            "quote": "Membership fee revenue totaled $4,224 million in fiscal 2022 with renewal rates at 92.6% in the US and Canada.",
+                            "interpretation": "FY2022 baseline.",
+                        },
+                        {
+                            "doc_id": "COST_10-K_2025-10-08",
+                            "ticker": "COST",
+                            "year": 2025,
+                            "section": "Item 7. MD&A",
+                            "quote": "Membership fee revenue reached $5,180 million following the September 2024 annual fee increase.",
+                            "interpretation": "FY2025 post-increase figure.",
+                        },
+                    ],
+                }
+            ],
+            "evolution_tracks": [],
+        }
+    )
+
+    ver = client.post(
+        "/api/verify-inline",
+        json={
+            "ticker": "COST",
+            "company_name": "COSTCO WHOLESALE CORP",
+            "cik": "0000909832",
+            "corpus_stats": {"num_filings": 2, "year_start": 2022, "year_end": 2025, "est_tokens": 120},
+            "filings": [
+                {
+                    "doc_id": "COST_10-K_2022-10-05",
+                    "ticker": "COST",
+                    "company_name": "COSTCO WHOLESALE CORP",
+                    "form": "10-K",
+                    "year": 2022,
+                    "filing_date": "2022-10-05",
+                    "report_date": "2022-08-28",
+                    "sec_url": "https://www.sec.gov/Archives/edgar/data/909832/cost22.htm",
+                    "chars": 118,
+                    "est_tokens": 30,
+                },
+                {
+                    "doc_id": "COST_10-K_2025-10-08",
+                    "ticker": "COST",
+                    "company_name": "COSTCO WHOLESALE CORP",
+                    "form": "10-K",
+                    "year": 2025,
+                    "filing_date": "2025-10-08",
+                    "report_date": "2025-08-31",
+                    "sec_url": "https://www.sec.gov/Archives/edgar/data/909832/cost25.htm",
+                    "chars": 103,
+                    "est_tokens": 26,
+                },
+            ],
+            "raw_output": raw_llm_json,
+            "usage": {"prompt_tokens": 120, "completion_tokens": 90},
+            "latency_seconds": 12.4,
+        },
+    )
+    assert ver.status_code == 200
+    body = ver.json()
+    assert body["report"]["verification_stats"]["verified_quotes"] == 2
+    assert body["context_summary"]["findings"] == 1
+    assert "context_metrics" in body["report"]["findings"][0]
+
+
+def test_empirical_ablation_and_discrepancy_artifacts_match_readme() -> None:
+    repo_root = Path(__file__).resolve().parent.parent
+    readme = (repo_root / "README.md").read_text(encoding="utf-8")
+
+    disc = json.loads((repo_root / "docs" / "internal_discrepancies.json").read_text(encoding="utf-8"))
+    ab1m = json.loads((repo_root / "docs" / "ablation_1m_vs_4m.json").read_text(encoding="utf-8"))
+    re_ab = json.loads((repo_root / "docs" / "reasoning_effort_ablation.json").read_text(encoding="utf-8"))
+    p2_res = json.loads((repo_root / "data" / "backtest" / "phase2_results.json").read_text(encoding="utf-8"))
+    p2_adj = json.loads((repo_root / "data" / "backtest" / "phase2_adjudication.json").read_text(encoding="utf-8"))
+
+    # 1. Internal discrepancies: all retained quotes must be verified=True
+    discoveries = disc["verified_discoveries"]
+    assert len(discoveries) == 4
+    for item in discoveries:
+        evs = item["evidence"]
+        assert len(evs) >= 2
+        assert all(ev.get("verified") is True for ev in evs)
+    assert "70,757" in readme and "68,854" in readme and "132,298,849,867" in readme
+
+    # 2. 1M vs 3.74M ablation claims match README
+    ptok_1m = ab1m["live_1m_audit_output"]["telemetry"]["prompt_tokens"]
+    rec_full = ab1m["headline_comparison"]["live_1m_recovery_of_4m_findings"]["full_recovery_count"]
+    assert f"{ptok_1m:,}" in readme
+    assert f"`{rec_full} / 14`" in readme
+
+    # 3. reasoning_effort low vs max claims match README
+    ge_cmp = re_ab["aggregate_comparison"]["ge_power_insurance_885k_tokens"]
+    assert f"{ge_cmp['reasoning_tokens_low']:,} → {ge_cmp['reasoning_tokens_max']:,}" in readme
+    assert "108 / 108" in readme
+
+    # 4. Phase 2 backtest claims match README
+    assert f"**{p2_res['case_hits']} / {p2_res['cases_run']}**" in readme
+    assert f"**{p2_adj['adjudicated_case_hits']} / {p2_res['cases_run']}**" in readme
+
+
+
+
 

@@ -1,0 +1,1108 @@
+{
+  "run_id": "KHC_PROCUREMENT_IMPAIRMENT__CONTROL_GIS",
+  "case_id": "KHC_PROCUREMENT_IMPAIRMENT",
+  "is_control": true,
+  "ticker": "GIS",
+  "company_name": "GENERAL MILLS INC",
+  "cik": "0000040704",
+  "is_sector_audit": false,
+  "filed_before": "2019-02-21",
+  "generated_at": "2026-12-14T19:50:19.258158+00:00",
+  "filings": [
+    {
+      "doc_id": "GIS_10-K_2015-07-06",
+      "ticker": "GIS",
+      "company_name": "GENERAL MILLS INC",
+      "form": "10-K",
+      "year": 2015,
+      "filing_date": "2015-07-06",
+      "report_date": "2015-05-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312515245476/d947722d10k.htm",
+      "chars": 322619,
+      "est_tokens": 68351
+    },
+    {
+      "doc_id": "GIS_10-K_2016-06-30",
+      "ticker": "GIS",
+      "company_name": "GENERAL MILLS INC",
+      "form": "10-K",
+      "year": 2016,
+      "filing_date": "2016-06-30",
+      "report_date": "2016-05-29",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312516638404/d221637d10k.htm",
+      "chars": 331358,
+      "est_tokens": 70202
+    },
+    {
+      "doc_id": "GIS_10-Q_2016-09-21",
+      "ticker": "GIS",
+      "company_name": "GENERAL MILLS INC",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-09-21",
+      "report_date": "2016-08-28",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312516716004/d260815d10q.htm",
+      "chars": 95358,
+      "est_tokens": 20202
+    },
+    {
+      "doc_id": "GIS_10-Q_2016-12-20",
+      "ticker": "GIS",
+      "company_name": "GENERAL MILLS INC",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-12-20",
+      "report_date": "2016-11-27",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312516798939/d310172d10q.htm",
+      "chars": 120945,
+      "est_tokens": 25623
+    },
+    {
+      "doc_id": "GIS_10-Q_2017-03-21",
+      "ticker": "GIS",
+      "company_name": "GENERAL MILLS INC",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-03-21",
+      "report_date": "2017-02-26",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312517090879/d334728d10q.htm",
+      "chars": 133018,
+      "est_tokens": 28181
+    },
+    {
+      "doc_id": "GIS_10-K_2017-06-29",
+      "ticker": "GIS",
+      "company_name": "GENERAL MILLS INC",
+      "form": "10-K",
+      "year": 2017,
+      "filing_date": "2017-06-29",
+      "report_date": "2017-05-28",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312517217396/d363051d10k.htm",
+      "chars": 354681,
+      "est_tokens": 75144
+    },
+    {
+      "doc_id": "GIS_10-Q_2017-09-20",
+      "ticker": "GIS",
+      "company_name": "GENERAL MILLS INC",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-09-20",
+      "report_date": "2017-08-27",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312517289410/d450967d10q.htm",
+      "chars": 101695,
+      "est_tokens": 21545
+    },
+    {
+      "doc_id": "GIS_10-Q_2017-12-20",
+      "ticker": "GIS",
+      "company_name": "GENERAL MILLS INC",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-12-20",
+      "report_date": "2017-11-26",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312517374688/d466309d10q.htm",
+      "chars": 128511,
+      "est_tokens": 27226
+    },
+    {
+      "doc_id": "GIS_10-Q_2018-03-21",
+      "ticker": "GIS",
+      "company_name": "GENERAL MILLS INC",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-03-21",
+      "report_date": "2018-02-25",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312518090832/d428439d10q.htm",
+      "chars": 151530,
+      "est_tokens": 32103
+    },
+    {
+      "doc_id": "GIS_10-K_2018-06-29",
+      "ticker": "GIS",
+      "company_name": "GENERAL MILLS INC",
+      "form": "10-K",
+      "year": 2018,
+      "filing_date": "2018-06-29",
+      "report_date": "2018-05-27",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312518209377/d564680d10k.htm",
+      "chars": 373437,
+      "est_tokens": 79118
+    },
+    {
+      "doc_id": "GIS_10-Q_2018-09-18",
+      "ticker": "GIS",
+      "company_name": "GENERAL MILLS INC",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-09-18",
+      "report_date": "2018-08-26",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312518276507/d626825d10q.htm",
+      "chars": 111802,
+      "est_tokens": 23686
+    },
+    {
+      "doc_id": "GIS_10-Q_2018-12-19",
+      "ticker": "GIS",
+      "company_name": "GENERAL MILLS INC",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-12-19",
+      "report_date": "2018-11-25",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312518353281/d676726d10q.htm",
+      "chars": 134184,
+      "est_tokens": 28428
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 570921,
+    "cached_tokens": 0,
+    "completion_tokens": 24355,
+    "reasoning_tokens": 17946,
+    "total_tokens": 595276,
+    "latency_seconds": 397.39,
+    "estimated_cost_usd": 0.0693,
+    "cached_followup_cost_usd": 0.0062,
+    "sonnet_equiv_cost_usd": 1.71
+  },
+  "report": {
+    "executive_summary": "Across the 2015-2019 filings, General Mills moved from a three-segment packaged-foods portfolio with a small Venezuela exposure and an 8.53% pension return assumption to a five-segment, $15.8 billion-debt company following the Blue Buffalo acquisition. Brand-impairment language shifted from a single Green Giant caveat to repeated risk disclosures and then $96.9 million and $192.6 million write-downs, while the company repeatedly characterized foreign earnings as indefinitely reinvested before the TCJA forced reassessment. The corpus also shows restructuring savings targets escalating from $260-$280 million to $700 million, and media/advertising cuts recurring as a margin lever while sales stagnated. These cross-filing arcs are only visible when distant risk factors, notes, and MD&A tables are read together.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Green Giant: no impairment, then $260 million write-down and divestiture",
+        "summary": "In fiscal 2015 the company carved out Green Giant as one of only three brands without substantial fair-value cushion but still concluded no impairment. By fiscal 2016 it had recorded a $260 million Green Giant impairment and sold the North American product lines for $822.7 million, retaining only a $30.1 million brand asset for limited markets outside North America.",
+        "why_rag_misses_this": "The 2015 caveat sits in the intangible-asset estimate discussion, while the 2016 outcome is split between the divestiture note and MD&A; top-K retrieval from either year alone would miss the reversal.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Green Giant",
+        "tickers_involved": [
+          "GIS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GIS_10-K_2015-07-06",
+            "ticker": "GIS",
+            "year": 2015,
+            "section": "Item 7. MD&A – Significant Accounting Estimates (Intangible Assets)",
+            "quote": "As of our annual assessment date, there was no impairment of any of our intangible assets as their related fair values were substantially in excess of the carrying values, except for the Mountain High, Uncle Toby’s, and Green Giant brands.",
+            "interpretation": "2015 disclosure names Green Giant among the only brands without a large fair-value cushion yet says no impairment.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 117277,
+            "matched_excerpt": "as of November 24, 2014. As of our annual assessment date, there was no impairment of any of our intangible assets as their related fair values were substantially in excess of the carrying values, except for the Mountain High, Uncle Tobys, and Green Giant brands.",
+            "context_before": "nt weighted-average cost of capital (WACC) could result in significant impairment losses and amortization expense. We performed our fiscal 2015 assessment of our intangible assets ",
+            "context_after": " The excess fair value above the carrying value of these brand assets were as follows: In Millions Carrying Value Excess Fair Value Above Carrying Value Mountain High $35.4 3% Uncl",
+            "context_snippet": "nt weighted-average cost of capital (WACC) could result in significant impairment losses and amortization expense. We performed our fiscal 2015 assessment of our intangible assets as of November 24, 2014. As of our annual assessment date, there was no impairment of any of our intangible assets as their related fair values were substantially in excess of the carrying values, except for the Mountain High, Uncle Tobys, and Green Giant brands. The excess fair value above the carrying value of these brand assets were as follows: In Millions Carrying Value Excess Fair Value Above Carrying Value Mountain High $35.4 3% Uncl",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312515245476/d947722d10k.htm",
+            "filing_date": "2015-07-06",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GIS_10-K_2016-06-30",
+            "ticker": "GIS",
+            "year": 2016,
+            "section": "Note 3. Acquisition and Divestitures",
+            "quote": "After the divestiture, we retained a brand intangible asset on our Consolidated Balance Sheets of $30.1 million related to our continued use of the Green Giant brand in certain markets outside of North America.",
+            "interpretation": "2016 filing shows the North American Green Giant lines sold and only a limited-market brand retained.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 196529,
+            "matched_excerpt": "After the divestiture, we retained a brand intangible asset on our Consolidated Balance Sheets of $30.1 million related to our continued use of the Green Giant brand in certain markets outside of North America.",
+            "context_before": " Giant product lines for $822.7 million in cash, and we recorded a pre-tax gain of $199.1 million. We received net cash proceeds of $788.0 million after transaction related costs. ",
+            "context_after": " During the second quarter of fiscal 2015, we acquired Annies, a publicly traded food company headquartered in Berkeley, California, for an aggregate purchase price of $821.2 mill",
+            "context_snippet": " Giant product lines for $822.7 million in cash, and we recorded a pre-tax gain of $199.1 million. We received net cash proceeds of $788.0 million after transaction related costs. After the divestiture, we retained a brand intangible asset on our Consolidated Balance Sheets of $30.1 million related to our continued use of the Green Giant brand in certain markets outside of North America. During the second quarter of fiscal 2015, we acquired Annies, a publicly traded food company headquartered in Berkeley, California, for an aggregate purchase price of $821.2 mill",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312516638404/d221637d10k.htm",
+            "filing_date": "2016-06-30",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 85222,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GIS"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F02",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Venezuela: sub-1% exposure ends in $37.6 million exit loss",
+        "summary": "The 2015 filing minimized Venezuela as less than 1% of assets, liabilities, sales, and segment profit, with only $0.3 million of non-dollar cash. In fiscal 2016 the company sold the Venezuelan subsidiary and exited the country, recording a $37.6 million pre-tax loss.",
+        "why_rag_misses_this": "The 2015 exposure note and the 2016 exit loss are in different sections and years; a query for Venezuela risk may retrieve only one or the other.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Venezuela Exit",
+        "tickers_involved": [
+          "GIS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GIS_10-K_2015-07-06",
+            "ticker": "GIS",
+            "year": 2015,
+            "section": "Item 7. MD&A – Unallocated Corporate Items (Venezuela)",
+            "quote": "Our Venezuela operations represent less than 1 percent of our consolidated assets, liabilities, net sales, and segment operating profit. As of May 31, 2015, we had $0.3 million of non-U.S. dollar cash balances in Venezuela.",
+            "interpretation": "2015 frames Venezuela as immaterial by every operating measure.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 95094,
+            "matched_excerpt": "Our Venezuela operations represent less than 1 percent of our consolidated assets, liabilities, net sales, and segment operating profit. As of May 31, 2015, we had $0.3 million of non-U.S. dollar cash balances in Venezuela.",
+            "context_before": "nge loss in unallocated corporate items resulting from the remeasurement of assets and liabilities of our Venezuelan subsidiary at the SIMADI rate of 199 bolivars per U.S. dollar. ",
+            "context_after": " IMPACT OF INFLATION Our gross margin performance in fiscal 2015 reflects the impact of 2 percent input cost inflation, primarily on commodities inputs. We expect input cost inflat",
+            "context_snippet": "nge loss in unallocated corporate items resulting from the remeasurement of assets and liabilities of our Venezuelan subsidiary at the SIMADI rate of 199 bolivars per U.S. dollar. Our Venezuela operations represent less than 1 percent of our consolidated assets, liabilities, net sales, and segment operating profit. As of May 31, 2015, we had $0.3 million of non-U.S. dollar cash balances in Venezuela. IMPACT OF INFLATION Our gross margin performance in fiscal 2015 reflects the impact of 2 percent input cost inflation, primarily on commodities inputs. We expect input cost inflat",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312515245476/d947722d10k.htm",
+            "filing_date": "2015-07-06",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GIS_10-K_2016-06-30",
+            "ticker": "GIS",
+            "year": 2016,
+            "section": "Note 3. Acquisition and Divestitures",
+            "quote": "During the fourth quarter of fiscal 2016, we sold our General Mills de Venezuela CA subsidiary to a third party and exited our business in Venezuela. As a result of this transaction, we recorded a pre-tax loss of $37.6 million.",
+            "interpretation": "2016 reveals a material exit loss despite the prior-year immateriality framing.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 195896,
+            "matched_excerpt": "During the fourth quarter of fiscal 2016, we sold our General Mills de Venezuela CA subsidiary to a third party and exited our business in Venezuela. As a result of this transaction, we recorded a pre-tax loss of $37.6 million.",
+            "context_before": "resentation change has been implemented retroactively. The adoption of this guidance did not have a material impact on our financial position. NOTE 3. ACQUISITION AND DIVESTITURES ",
+            "context_after": " In addition, we sold our General Mills Argentina S.A. foodservice business in Argentina to a third party and recorded a pre-tax loss of $14.8 million. During the second quarter of",
+            "context_snippet": "resentation change has been implemented retroactively. The adoption of this guidance did not have a material impact on our financial position. NOTE 3. ACQUISITION AND DIVESTITURES During the fourth quarter of fiscal 2016, we sold our General Mills de Venezuela CA subsidiary to a third party and exited our business in Venezuela. As a result of this transaction, we recorded a pre-tax loss of $37.6 million. In addition, we sold our General Mills Argentina S.A. foodservice business in Argentina to a third party and recorded a pre-tax loss of $14.8 million. During the second quarter of",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312516638404/d221637d10k.htm",
+            "filing_date": "2016-06-30",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 89787,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GIS"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F03",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Pension return assumption held at 8.53% then cut to 7.88%",
+        "summary": "The company used an 8.53% weighted-average expected return for fiscal 2013-2015 and repeated it for fiscal 2016. By fiscal 2018 the assumption had fallen to 7.88%, exposing how long the optimistic rate persisted while actuarial losses accumulated.",
+        "why_rag_misses_this": "The 8.53% figure appears in separate annual MD&As with identical wording, so chunk-level retrieval sees repetition rather than the later downward revision and its cumulative effect.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Pension Assumptions",
+        "tickers_involved": [
+          "GIS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GIS_10-K_2015-07-06",
+            "ticker": "GIS",
+            "year": 2015,
+            "section": "Item 7. MD&A – Significant Accounting Estimates (Defined Benefit Plans)",
+            "quote": "On a weighted-average basis, the expected rate of return for all defined benefit plans was 8.53 percent for fiscal 2015, 8.53 percent for fiscal 2014, and 8.53 percent for fiscal 2013.",
+            "interpretation": "2015 shows the same 8.53% assumption repeated for three years.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 125606,
+            "matched_excerpt": "On a weighted-average basis, the expected rate of return for all defined benefit plans was 8.53 percent for fiscal 2015, 8.53 percent for fiscal 2014, and 8.53 percent for fiscal 2013.",
+            "context_before": "nd other postretirement benefit plan assets were 6.5 percent, 11.7 percent, 8.1 percent, 7.8 percent, and 9.6 percent for the 1, 5, 10, 15, and 20 year periods ended May 31, 2015. ",
+            "context_after": " Lowering the expected long-term rate of return on assets by 100 basis points would increase our net pension and postretirement expense by $62 million for fiscal 2016. A market-rel",
+            "context_snippet": "nd other postretirement benefit plan assets were 6.5 percent, 11.7 percent, 8.1 percent, 7.8 percent, and 9.6 percent for the 1, 5, 10, 15, and 20 year periods ended May 31, 2015. On a weighted-average basis, the expected rate of return for all defined benefit plans was 8.53 percent for fiscal 2015, 8.53 percent for fiscal 2014, and 8.53 percent for fiscal 2013. Lowering the expected long-term rate of return on assets by 100 basis points would increase our net pension and postretirement expense by $62 million for fiscal 2016. A market-rel",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312515245476/d947722d10k.htm",
+            "filing_date": "2015-07-06",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GIS_10-K_2018-06-29",
+            "ticker": "GIS",
+            "year": 2018,
+            "section": "Item 7. MD&A – Significant Accounting Estimates (Defined Benefit Plans)",
+            "quote": "On a weighted-average basis, the expected rate of return for all defined benefit plans was 7.88 percent for fiscal 2018, 8.17 percent for fiscal 2017, and 8.53 percent for fiscal 2016.",
+            "interpretation": "2018 shows the assumption cut twice after being held flat.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 144188,
+            "matched_excerpt": "On a weighted-average basis, the expected rate of return for all defined benefit plans was 7.88 percent for fiscal 2018, 8.17 percent for fiscal 2017, and 8.53 percent for fiscal 2016.",
+            "context_before": "and other postretirement benefit plan assets were 8.5 percent, 8.5 percent, 6.5 percent, 9.1 percent, and 8.0 percent for the 1, 5, 10, 15, and 20 year periods ended May 27, 2018. ",
+            "context_after": " For fiscal 2019, we lowered our weighted-average expected rate of return on plan assets for our principal defined benefit pension and other postretirement plans in the United Stat",
+            "context_snippet": "and other postretirement benefit plan assets were 8.5 percent, 8.5 percent, 6.5 percent, 9.1 percent, and 8.0 percent for the 1, 5, 10, 15, and 20 year periods ended May 27, 2018. On a weighted-average basis, the expected rate of return for all defined benefit plans was 7.88 percent for fiscal 2018, 8.17 percent for fiscal 2017, and 8.53 percent for fiscal 2016. For fiscal 2019, we lowered our weighted-average expected rate of return on plan assets for our principal defined benefit pension and other postretirement plans in the United Stat",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312518209377/d564680d10k.htm",
+            "filing_date": "2018-06-29",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 373241,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GIS"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F04",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "CRITICAL",
+        "title": "Debt jumps $6.1 billion for Blue Buffalo despite no pet experience",
+        "summary": "From fiscal 2017 to fiscal 2018 total debt, redeemable interests, and noncontrolling interests rose from $10.8 billion to $16.9 billion, largely for the $8.0 billion Blue Buffalo acquisition. The company simultaneously warned that it had never operated in pet food, making the leverage increase and integration risk inseparable.",
+        "why_rag_misses_this": "The debt numbers sit in Item 1A across annual filings, while the inexperience warning is a risk factor in an interim 10-Q; no single top-K chunk links the financing to the integration admission.",
+        "timeline_span": "2017 -> 2018",
+        "topic": "Blue Buffalo Leverage",
+        "tickers_involved": [
+          "GIS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GIS_10-K_2017-06-29",
+            "ticker": "GIS",
+            "year": 2017,
+            "section": "Item 1A. Risk Factors",
+            "quote": "As of May 28, 2017, we had total debt, redeemable interests, and noncontrolling interests of $10.8 billion. The agreements under which we have issued indebtedness do not prevent us from incurring additional unsecured indebtedness in the future.",
+            "interpretation": "2017 establishes the pre-deal leverage base and open-ended debt capacity.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 42188,
+            "matched_excerpt": "As of May 28, 2017, we had total debt, redeemable interests, and noncontrolling interests of $10.8 billion. The agreements under which we have issued indebtedness do not prevent us from incurring additional unsecured indebtedness in the future.",
+            "context_before": "results of operations. We have a substantial amount of indebtedness, which could limit financing and other options and in some cases adversely affect our ability to pay dividends. ",
+            "context_after": " Our level of indebtedness may limit our:  ability to obtain additional financing for working capital, capital expenditures, or general corporate purposes, particularly if the rat",
+            "context_snippet": "results of operations. We have a substantial amount of indebtedness, which could limit financing and other options and in some cases adversely affect our ability to pay dividends. As of May 28, 2017, we had total debt, redeemable interests, and noncontrolling interests of $10.8 billion. The agreements under which we have issued indebtedness do not prevent us from incurring additional unsecured indebtedness in the future. Our level of indebtedness may limit our:  ability to obtain additional financing for working capital, capital expenditures, or general corporate purposes, particularly if the rat",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312517217396/d363051d10k.htm",
+            "filing_date": "2017-06-29",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "GIS_10-K_2018-06-29",
+            "ticker": "GIS",
+            "year": 2018,
+            "section": "Item 1A. Risk Factors",
+            "quote": "As of May 27, 2018, we had total debt, redeemable interests, and noncontrolling interests of $16.9 billion. The agreements under which we have issued indebtedness do not prevent us from incurring additional unsecured indebtedness in the future.",
+            "interpretation": "2018 shows roughly $6.1 billion of added leverage after the Pet acquisition.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 43598,
+            "matched_excerpt": "As of May 27, 2018, we had total debt, redeemable interests, and noncontrolling interests of $16.9 billion. The agreements under which we have issued indebtedness do not prevent us from incurring additional unsecured indebtedness in the future.",
+            "context_before": "results of operations. We have a substantial amount of indebtedness, which could limit financing and other options and in some cases adversely affect our ability to pay dividends. ",
+            "context_after": " Our level of indebtedness may limit our:  ability to obtain additional financing for working capital, capital expenditures, or general corporate purposes, particularly if the rat",
+            "context_snippet": "results of operations. We have a substantial amount of indebtedness, which could limit financing and other options and in some cases adversely affect our ability to pay dividends. As of May 27, 2018, we had total debt, redeemable interests, and noncontrolling interests of $16.9 billion. The agreements under which we have issued indebtedness do not prevent us from incurring additional unsecured indebtedness in the future. Our level of indebtedness may limit our:  ability to obtain additional financing for working capital, capital expenditures, or general corporate purposes, particularly if the rat",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312518209377/d564680d10k.htm",
+            "filing_date": "2018-06-29",
+            "form": "10-K",
+            "period_label": "FY2018"
+          },
+          {
+            "doc_id": "GIS_10-Q_2018-03-21",
+            "ticker": "GIS",
+            "year": 2018,
+            "section": "Item 1A. Risk Factors",
+            "quote": "We have never operated in the pet food sector and our lack of experience in this sector may hinder our ability to manage Blue Buffalo successfully following the Acquisition.",
+            "interpretation": "The same deal carried an explicit admission of unfamiliarity with the new sector.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 143268,
+            "matched_excerpt": "We have never operated in the pet food sector and our lack of experience in this sector may hinder our ability to manage Blue Buffalo successfully following the Acquisition.",
+            "context_before": "ealize the anticipated benefits of the Acquisition will depend, to a large extent, on our ability to integrate Blue Buffalo, which is a complex, costly and time-consuming process. ",
+            "context_after": " The integration process may disrupt our business and, if implemented ineffectively, could restrict the realization of the full expected benefits. The failure to meet the challenge",
+            "context_snippet": "ealize the anticipated benefits of the Acquisition will depend, to a large extent, on our ability to integrate Blue Buffalo, which is a complex, costly and time-consuming process. We have never operated in the pet food sector and our lack of experience in this sector may hinder our ability to manage Blue Buffalo successfully following the Acquisition. The integration process may disrupt our business and, if implemented ineffectively, could restrict the realization of the full expected benefits. The failure to meet the challenge",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312518090832/d428439d10q.htm",
+            "filing_date": "2018-03-21",
+            "form": "10-Q",
+            "period_label": "2018 Q1"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 156639,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "GIS"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F05",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Walmart concentration stays 21% and 30% through portfolio overhaul",
+        "summary": "Even after divesting Green Giant, exiting Venezuela, acquiring Annie’s and Blue Buffalo, and reorganizing segments, Walmart remained 21% of consolidated sales and 30% of the North America Retail segment in fiscal 2018, essentially matching fiscal 2015. This is a persistent single-customer exposure hidden by changing segment names.",
+        "why_rag_misses_this": "The 2015 and 2018 statements use near-identical sentences in different segment structures; retrieval by topic may return one year and miss that the percentage did not improve.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Customer Concentration",
+        "tickers_involved": [
+          "GIS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GIS_10-K_2015-07-06",
+            "ticker": "GIS",
+            "year": 2015,
+            "section": "Item 1. Business – Customers",
+            "quote": "During fiscal 2015, Wal-Mart Stores, Inc. and its affiliates (Wal-Mart) accounted for 21 percent of our consolidated net sales and 30 percent of our net sales in the U.S. Retail segment.",
+            "interpretation": "2015 shows Walmart at 21% consolidated and 30% of the then-U.S. Retail segment.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 7658,
+            "matched_excerpt": "During fiscal 2015, Wal-Mart Stores, Inc. and its affiliates (Wal-Mart) accounted for 21 percent of our consolidated net sales and 30 percent of our net sales in the U.S. Retail segment.",
+            "context_before": "f customers. For further information on our customer credit and product return practices, please refer to Note 2 to the Consolidated Financial Statements in Item 8 of this report. ",
+            "context_after": " No other customer accounted for 10 percent or more of our consolidated net sales. Wal-Mart also represented 7 percent of our net sales in the International segment and 9 percent o",
+            "context_snippet": "f customers. For further information on our customer credit and product return practices, please refer to Note 2 to the Consolidated Financial Statements in Item 8 of this report. During fiscal 2015, Wal-Mart Stores, Inc. and its affiliates (Wal-Mart) accounted for 21 percent of our consolidated net sales and 30 percent of our net sales in the U.S. Retail segment. No other customer accounted for 10 percent or more of our consolidated net sales. Wal-Mart also represented 7 percent of our net sales in the International segment and 9 percent o",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312515245476/d947722d10k.htm",
+            "filing_date": "2015-07-06",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GIS_10-K_2018-06-29",
+            "ticker": "GIS",
+            "year": 2018,
+            "section": "Item 1. Business – Customers",
+            "quote": "During fiscal 2018, Walmart Inc. and its affiliates (Walmart) accounted for 21 percent of our consolidated net sales and 30 percent of net sales of our North America Retail segment.",
+            "interpretation": "2018 shows the same percentages after years of portfolio and segment changes.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 9088,
+            "matched_excerpt": "During fiscal 2018, Walmart Inc. and its affiliates (Walmart) accounted for 21 percent of our consolidated net sales and 30 percent of net sales of our North America Retail segment.",
+            "context_before": "f customers. For further information on our customer credit and product return practices, please refer to Note 2 to the Consolidated Financial Statements in Item 8 of this report. ",
+            "context_after": " No other customer accounted for 10 percent or more of our consolidated net sales. For further information on significant customers, please refer to Note 7 to the Consolidated Fina",
+            "context_snippet": "f customers. For further information on our customer credit and product return practices, please refer to Note 2 to the Consolidated Financial Statements in Item 8 of this report. During fiscal 2018, Walmart Inc. and its affiliates (Walmart) accounted for 21 percent of our consolidated net sales and 30 percent of net sales of our North America Retail segment. No other customer accounted for 10 percent or more of our consolidated net sales. For further information on significant customers, please refer to Note 7 to the Consolidated Fina",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312518209377/d564680d10k.htm",
+            "filing_date": "2018-06-29",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 369607,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GIS"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F06",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Repeated brand-risk warnings precede $192.6 million impairment",
+        "summary": "In fiscal 2016 Progresso and Food Should Taste Good were explicitly flagged as having risk of decreasing coverage but no impairment. In fiscal 2019 Q2 the company recorded $192.6 million of impairments across Progresso, Food Should Taste Good, and Mountain High.",
+        "why_rag_misses_this": "The warning is a quiet sensitivity sentence in one 10-K; the charge appears two years later in a quarterly MD&A, so similarity search for impairment may not connect the named brands.",
+        "timeline_span": "2016 -> 2019",
+        "topic": "Brand Impairment",
+        "tickers_involved": [
+          "GIS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GIS_10-K_2016-06-30",
+            "ticker": "GIS",
+            "year": 2016,
+            "section": "Item 7. MD&A – Significant Accounting Estimates (Intangible Assets)",
+            "quote": "We performed a sensitivity analysis for certain brand intangible assets and determined that, while not impaired as of May 29, 2016, the Progresso and Food Should Taste Good brands had risk of decreasing coverage.",
+            "interpretation": "2016 names the exact brands later impaired but concludes no impairment.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 120284,
+            "matched_excerpt": "We performed a sensitivity analysis for certain brand intangible assets and determined that, while not impaired as of May 29, 2016, the Progresso and Food Should Taste Good brands had risk of decreasing coverage.",
+            "context_before": "n our brands and platforms with the strongest profitable growth potential. As a result, certain parts of our U.S. Retail segment could experience reduced future sales projections. ",
+            "context_after": " We will continue to monitor these businesses. Redeemable Interest In fiscal 2016, we adjusted the redemption value of Sodiaals redeemable interest in Yoplait SAS based on a disco",
+            "context_snippet": "n our brands and platforms with the strongest profitable growth potential. As a result, certain parts of our U.S. Retail segment could experience reduced future sales projections. We performed a sensitivity analysis for certain brand intangible assets and determined that, while not impaired as of May 29, 2016, the Progresso and Food Should Taste Good brands had risk of decreasing coverage. We will continue to monitor these businesses. Redeemable Interest In fiscal 2016, we adjusted the redemption value of Sodiaals redeemable interest in Yoplait SAS based on a disco",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312516638404/d221637d10k.htm",
+            "filing_date": "2016-06-30",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "GIS_10-Q_2018-12-19",
+            "ticker": "GIS",
+            "year": 2019,
+            "section": "Item 2. MD&A – Significant Accounting Estimates",
+            "quote": "As a result of lower sales projections in our long-range plans for the businesses supporting the Progresso, Food Should Taste Good, and Mountain High brand intangible assets, we recorded the following impairment charges:",
+            "interpretation": "Fiscal 2019 Q2 confirms the earlier risk language had turned into charges.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 20360,
+            "matched_excerpt": "As a result of lower sales projections in our long-range plans for the businesses supporting the Progresso, Food Should Taste Good, and Mountain High brand intangible assets, we recorded the following impairment charges:",
+            "context_before": "ance as of Nov. 25, 2018 $7,202.7 We performed our annual goodwill and indefinite-lived intangible assets impairment test as of the first day of the second quarter of fiscal 2019. ",
+            "context_after": " In Millions Impairment Charge Fair Value as of Nov. 25, 2018 (a) Progresso $132.1 $330.0 Food Should Taste Good 45.1 - Mountain High 15.4 - Total $192.6 $330.0 (a) Level 3 assets ",
+            "context_snippet": "ance as of Nov. 25, 2018 $7,202.7 We performed our annual goodwill and indefinite-lived intangible assets impairment test as of the first day of the second quarter of fiscal 2019. As a result of lower sales projections in our long-range plans for the businesses supporting the Progresso, Food Should Taste Good, and Mountain High brand intangible assets, we recorded the following impairment charges: In Millions Impairment Charge Fair Value as of Nov. 25, 2018 (a) Progresso $132.1 $330.0 Food Should Taste Good 45.1 - Mountain High 15.4 - Total $192.6 $330.0 (a) Level 3 assets ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312518353281/d676726d10q.htm",
+            "filing_date": "2018-12-19",
+            "form": "10-Q",
+            "period_label": "2018 Q4"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 382667,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "GIS"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F07",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "Restructuring savings target escalates from $280 million to $700 million",
+        "summary": "Fiscal 2015 guidance pointed to $260-$280 million of fiscal 2016 savings from three initiatives; fiscal 2016 raised the target to $600 million by fiscal 2018; fiscal 2018 cited roughly $700 million versus fiscal 2015. The moving target makes year-over-year savings hard to compare and obscures cumulative charges.",
+        "why_rag_misses_this": "Each target appears in a different annual MD&A table with different program names and bases, so retrieval by savings returns one number without the sequence.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Restructuring Savings",
+        "tickers_involved": [
+          "GIS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GIS_10-K_2015-07-06",
+            "ticker": "GIS",
+            "year": 2015,
+            "section": "Item 7. MD&A – Executive Overview",
+            "quote": "Together, these three initiatives generated more than $75 million in cost savings during fiscal 2015, and they are expected to produce a cumulative $260 to $280 million in savings in fiscal 2016.",
+            "interpretation": "2015 sets a $260-$280 million near-term savings expectation.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 62326,
+            "matched_excerpt": "Together, these three initiatives generated more than $75 million in cost savings during fiscal 2015, and they are expected to produce a cumulative $260 to $280 million in savings in fiscal 2016.",
+            "context_before": "ing the agility and effectiveness of our U.S. Retail and corporate organizations, and we are making changes to various corporate policies and practices to reduce overhead expense. ",
+            "context_after": "  We delivered strong cash returns to stockholders through dividends of $1.67 per share and share repurchases totaling $1.2 billion. Share repurchase activity in fiscal 2015 and 2",
+            "context_snippet": "ing the agility and effectiveness of our U.S. Retail and corporate organizations, and we are making changes to various corporate policies and practices to reduce overhead expense. Together, these three initiatives generated more than $75 million in cost savings during fiscal 2015, and they are expected to produce a cumulative $260 to $280 million in savings in fiscal 2016.  We delivered strong cash returns to stockholders through dividends of $1.67 per share and share repurchases totaling $1.2 billion. Share repurchase activity in fiscal 2015 and 2",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312515245476/d947722d10k.htm",
+            "filing_date": "2015-07-06",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GIS_10-K_2016-06-30",
+            "ticker": "GIS",
+            "year": 2016,
+            "section": "Item 7. MD&A – Executive Overview",
+            "quote": "we now expect our previously announced organizational restructuring and cost-reduction initiatives, including Projects Century, Catalyst, and Compass, as well as administrative cost reductions, to generate total annual savings of $600 million by fiscal 2018.",
+            "interpretation": "2016 more than doubles the target to $600 million.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 64306,
+            "matched_excerpt": "we now expect our previously announced organizational restructuring and cost-reduction initiatives, including Projects Century, Catalyst, and Compass, as well as administrative cost reductions, to generate total annual savings of $600 million by fiscal 2018.",
+            "context_before": "appears below in the section titled Fiscal 2016 Consolidated Results of Operations. With strong savings in Fiscal 2016 and visibility to further savings over the next two years, ",
+            "context_after": " We are also undertaking further efforts to prioritize investments, reduce complexity, and streamline our operations to drive profitable sales growth. As a result, we are increasin",
+            "context_snippet": "appears below in the section titled Fiscal 2016 Consolidated Results of Operations. With strong savings in Fiscal 2016 and visibility to further savings over the next two years, we now expect our previously announced organizational restructuring and cost-reduction initiatives, including Projects Century, Catalyst, and Compass, as well as administrative cost reductions, to generate total annual savings of $600 million by fiscal 2018. We are also undertaking further efforts to prioritize investments, reduce complexity, and streamline our operations to drive profitable sales growth. As a result, we are increasin",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312516638404/d221637d10k.htm",
+            "filing_date": "2016-06-30",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "GIS_10-K_2017-06-29",
+            "ticker": "GIS",
+            "year": 2018,
+            "section": "Item 7. MD&A – Executive Overview",
+            "quote": "We also expect to deliver approximately $160 million in incremental savings from our other restructuring and cost-reduction initiatives, which equates to approximately $700 million in savings versus fiscal 2015 levels.",
+            "interpretation": "2018 raises the comparison to roughly $700 million versus fiscal 2015.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 66348,
+            "matched_excerpt": "We also expect to deliver approximately $160 million in incremental savings from our other restructuring and cost-reduction initiatives, which equates to approximately $700 million in savings versus fiscal 2015 levels.",
+            "context_before": "drive efficiency in fiscal 2018, including delivering approximately $390 million in supply chain productivity savings through our ongoing Holistic Margin Management (HMM) efforts. ",
+            "context_after": " These savings should more than offset our estimate of 3 percent input cost inflation. This cost management discipline has helped us significantly expand our adjusted operating pro",
+            "context_snippet": "drive efficiency in fiscal 2018, including delivering approximately $390 million in supply chain productivity savings through our ongoing Holistic Margin Management (HMM) efforts. We also expect to deliver approximately $160 million in incremental savings from our other restructuring and cost-reduction initiatives, which equates to approximately $700 million in savings versus fiscal 2015 levels. These savings should more than offset our estimate of 3 percent input cost inflation. This cost management discipline has helped us significantly expand our adjusted operating pro",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312517217396/d363051d10k.htm",
+            "filing_date": "2017-06-29",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 213815,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GIS"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F08",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Media cuts recur as a margin lever while sales stagnate",
+        "summary": "Advertising and media expense fell from $823.1 million in fiscal 2015 to $575.9 million in fiscal 2018, and each annual MD&A framed the cut as a driver of SG&A reduction. The repeated use of media cuts to protect profit margins coincides with the company’s later multi-year sales declines.",
+        "why_rag_misses_this": "The cuts are reported as one-line explanations inside annual SG&A discussions; retrieving any single year shows cost discipline rather than a multi-year pattern of underinvestment.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Media & Margin",
+        "tickers_involved": [
+          "GIS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GIS_10-K_2015-07-06",
+            "ticker": "GIS",
+            "year": 2015,
+            "section": "Item 7. MD&A – Fiscal 2015 Consolidated Results of Operations",
+            "quote": "SG&A expenses decreased $146 million in fiscal 2015 versus fiscal 2014 primarily due to a 5 percent decrease in advertising and media expense",
+            "interpretation": "2015 already frames media reduction as a primary SG&A driver.",
+            "verified": true,
+            "match_type": "normalized",
+            "char_offset": 67626,
+            "matched_excerpt": "SG&A) expenses decreased $146 million in fiscal 2015 versus fiscal 2014 primarily due to a 5 percent decrease in advertising and media expense",
+            "context_before": "nt in fiscal 2015 versus fiscal 2014. Gross margin as a percent of net sales of 34 percent decreased 190 basis points compared to fiscal 2014. Selling, general and administrative (",
+            "context_after": ", and savings from Project Catalyst (please refer to Note 4 to the Consolidated Financial Statements in Item 8 of this report) and our other cost management initiatives. In fiscal ",
+            "context_snippet": "nt in fiscal 2015 versus fiscal 2014. Gross margin as a percent of net sales of 34 percent decreased 190 basis points compared to fiscal 2014. Selling, general and administrative (SG&A) expenses decreased $146 million in fiscal 2015 versus fiscal 2014 primarily due to a 5 percent decrease in advertising and media expense, and savings from Project Catalyst (please refer to Note 4 to the Consolidated Financial Statements in Item 8 of this report) and our other cost management initiatives. In fiscal ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312515245476/d947722d10k.htm",
+            "filing_date": "2015-07-06",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GIS_10-K_2018-06-29",
+            "ticker": "GIS",
+            "year": 2018,
+            "section": "Item 7. MD&A – Fiscal 2018 Consolidated Results of Operations",
+            "quote": "The decrease in SG&A expenses primarily reflects savings from cost management initiatives and an 8 percentage point decrease in media and advertising expense.",
+            "interpretation": "2018 repeats the same lever after several years of weak topline performance.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 77440,
+            "matched_excerpt": "The decrease in SG&A expenses primarily reflects savings from cost management initiatives and an 8 percentage point decrease in media and advertising expense.",
+            "context_before": "eased 110 basis points compared to fiscal 2017. Selling, general and administrative (SG&A) expenses decreased $49 million to $2,753 million in fiscal 2018 compared to fiscal 2017. ",
+            "context_after": " In addition, we recorded $34 million of transaction and integration costs related to our acquisition of Blue Buffalo. SG&A expenses as a percent of net sales in fiscal 2018 decrea",
+            "context_snippet": "eased 110 basis points compared to fiscal 2017. Selling, general and administrative (SG&A) expenses decreased $49 million to $2,753 million in fiscal 2018 compared to fiscal 2017. The decrease in SG&A expenses primarily reflects savings from cost management initiatives and an 8 percentage point decrease in media and advertising expense. In addition, we recorded $34 million of transaction and integration costs related to our acquisition of Blue Buffalo. SG&A expenses as a percent of net sales in fiscal 2018 decrea",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312518209377/d564680d10k.htm",
+            "filing_date": "2018-06-29",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 371383,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GIS"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F09",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Segment count quietly moves from three to five",
+        "summary": "The 2015 10-K described three operating segments. A fiscal 2017 reorganization created four, and the fiscal 2018 10-K reported five including Pet, restating prior segment data without changing consolidated totals.",
+        "why_rag_misses_this": "The changes are announced in a quarterly footnote and then reflected in later annual tables; single-year retrieval sees a stable segment list, not the cumulative reporting-structure drift.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Segment Reporting",
+        "tickers_involved": [
+          "GIS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GIS_10-K_2015-07-06",
+            "ticker": "GIS",
+            "year": 2015,
+            "section": "Item 1. Business – Company Overview",
+            "quote": "We manage and review the financial results of our business under three operating segments: U.S. Retail; International; and Convenience Stores and Foodservice.",
+            "interpretation": "2015 presents a simple three-segment structure.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 6609,
+            "matched_excerpt": "We manage and review the financial results of our business under three operating segments: U.S. Retail; International; and Convenience Stores and Foodservice.",
+            "context_before": "er-premium ice cream category in Japan. For net sales contributed by each class of similar products, see Note 16 to the Consolidated Financial Statements in Item 8 of this report. ",
+            "context_after": " See Managements Discussion and Analysis of Financial Condition and Results of Operations (MD&A) in Item 7 of this report for a description of our segments. For financial informat",
+            "context_snippet": "er-premium ice cream category in Japan. For net sales contributed by each class of similar products, see Note 16 to the Consolidated Financial Statements in Item 8 of this report. We manage and review the financial results of our business under three operating segments: U.S. Retail; International; and Convenience Stores and Foodservice. See Managements Discussion and Analysis of Financial Condition and Results of Operations (MD&A) in Item 7 of this report for a description of our segments. For financial informat",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312515245476/d947722d10k.htm",
+            "filing_date": "2015-07-06",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GIS_10-Q_2017-03-21",
+            "ticker": "GIS",
+            "year": 2017,
+            "section": "Item 2. MD&A – Segment Operating Results",
+            "quote": "In the third quarter of fiscal 2017, we announced a new global organization structure to streamline our leadership, enhance global scale, and drive improved operational agility to maximize our growth capabilities.",
+            "interpretation": "Fiscal 2017 Q3 announces the reorganization that reshaped reporting.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 50750,
+            "matched_excerpt": "In the third quarter of fiscal 2017, we announced a new global organization structure to streamline our leadership, enhance global scale, and drive improved operational agility to maximize our growth capabilities.",
+            "context_before": "curtailment losses 4.4 11.3 0.7 0.2   Net expense (income) $37.7 $91.3 $ (2.9 ) $16.1 $20.7 $20.3 21 (15) Business Segment Information We operate in the consumer foods industry. ",
+            "context_after": " This global reorganization required us to reevaluate our operating segments. Under our new organization structure, our chief operating decision maker assesses performance and make",
+            "context_snippet": "curtailment losses 4.4 11.3 0.7 0.2   Net expense (income) $37.7 $91.3 $ (2.9 ) $16.1 $20.7 $20.3 21 (15) Business Segment Information We operate in the consumer foods industry. In the third quarter of fiscal 2017, we announced a new global organization structure to streamline our leadership, enhance global scale, and drive improved operational agility to maximize our growth capabilities. This global reorganization required us to reevaluate our operating segments. Under our new organization structure, our chief operating decision maker assesses performance and make",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312517090879/d334728d10q.htm",
+            "filing_date": "2017-03-21",
+            "form": "10-Q",
+            "period_label": "2017 Q1"
+          },
+          {
+            "doc_id": "GIS_10-K_2018-06-29",
+            "ticker": "GIS",
+            "year": 2018,
+            "section": "Item 1. Business – Company Overview",
+            "quote": "We manage and review the financial results of our business under five operating segments: North America Retail; Convenience Stores & Foodservice; Europe & Australia; Asia & Latin America; and Pet.",
+            "interpretation": "2018 reports five segments after adding Pet.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 6903,
+            "matched_excerpt": "We manage and review the financial results of our business under five operating segments: North America Retail; Convenience Stores & Foodservice; Europe & Australia; Asia & Latin America; and Pet.",
+            "context_before": "ude Pet operating segment results. For further information on the acquisition of Blue Buffalo, please see Note 3 to the Consolidated Financial Statements in Item 8 of this report. ",
+            "context_after": " See Managements Discussion and Analysis of Financial Condition and Results of Operations (MD&A) in Item 7 of this report for a description of our segments and certain changes mad",
+            "context_snippet": "ude Pet operating segment results. For further information on the acquisition of Blue Buffalo, please see Note 3 to the Consolidated Financial Statements in Item 8 of this report. We manage and review the financial results of our business under five operating segments: North America Retail; Convenience Stores & Foodservice; Europe & Australia; Asia & Latin America; and Pet. See Managements Discussion and Analysis of Financial Condition and Results of Operations (MD&A) in Item 7 of this report for a description of our segments and certain changes mad",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312518209377/d564680d10k.htm",
+            "filing_date": "2018-06-29",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 369366,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "GIS"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F10",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Permanent reinvestment assertion reversed after $606 million repatriation",
+        "summary": "In fiscal 2015 the company repatriated $606 million but insisted foreign earnings remained permanently reinvested and would only be repatriated tax-neutrally. After the TCJA, the fiscal 2018 10-K says it is re-evaluating indefinite reinvestment for most U.S.-owned foreign entities and may accrue more deferred taxes.",
+        "why_rag_misses_this": "The 2015 assertion is buried in a tax note and the 2018 reassessment in another tax note; retrieval for repatriation may surface the one-time charge without the later policy reversal.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Foreign Reinvestment",
+        "tickers_involved": [
+          "GIS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GIS_10-K_2015-07-06",
+            "ticker": "GIS",
+            "year": 2015,
+            "section": "Note 14. Income Taxes",
+            "quote": "We have previously asserted that our foreign earnings are permanently reinvested and will only be repatriated in a tax-neutral manner, and this one-time repatriation does not change this ongoing assertion.",
+            "interpretation": "2015 insists the $606 million repatriation does not alter permanent-reinvestment policy.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 96835,
+            "matched_excerpt": "We have previously asserted that our foreign earnings are permanently reinvested and will only be repatriated in a tax-neutral manner, and this one-time repatriation does not change this ongoing assertion.",
+            "context_before": "income tax charge of $79 million in fiscal 2015 related to this action, and we expect to make approximately $24 million in related cash income tax payments related to this action. ",
+            "context_after": " Cash Flows from Operations Fiscal Year In Millions 2015 2014 2013 Net earnings, including earnings attributable to redeemable and noncontrolling interests $1,259.4 $1,861.3 $1,892",
+            "context_snippet": "income tax charge of $79 million in fiscal 2015 related to this action, and we expect to make approximately $24 million in related cash income tax payments related to this action. We have previously asserted that our foreign earnings are permanently reinvested and will only be repatriated in a tax-neutral manner, and this one-time repatriation does not change this ongoing assertion. Cash Flows from Operations Fiscal Year In Millions 2015 2014 2013 Net earnings, including earnings attributable to redeemable and noncontrolling interests $1,259.4 $1,861.3 $1,892",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312515245476/d947722d10k.htm",
+            "filing_date": "2015-07-06",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "GIS_10-K_2018-06-29",
+            "ticker": "GIS",
+            "year": 2018,
+            "section": "Note 14. Income Taxes",
+            "quote": "As a result of the TCJA, we are re-evaluating our assertion regarding the indefinite reinvestment of foreign earnings for most legal entities owned directly by our U.S. subsidiaries",
+            "interpretation": "2018 reverses the policy stance after tax reform.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 322312,
+            "matched_excerpt": "As a result of the TCJA, we are re-evaluating our assertion regarding the indefinite reinvestment of foreign earnings for most legal entities owned directly by our U.S. subsidiaries",
+            "context_before": "mitted in a tax-neutral transaction. Deferred taxes are recorded for earnings of our foreign operations when we determine that such earnings are no longer indefinitely reinvested. ",
+            "context_after": ", and as such, we may need to accrue additional deferred taxes related to any future changes in our assertion. As of May 27, 2018, we have recorded a provisional estimate for local",
+            "context_snippet": "mitted in a tax-neutral transaction. Deferred taxes are recorded for earnings of our foreign operations when we determine that such earnings are no longer indefinitely reinvested. As a result of the TCJA, we are re-evaluating our assertion regarding the indefinite reinvestment of foreign earnings for most legal entities owned directly by our U.S. subsidiaries, and as such, we may need to accrue additional deferred taxes related to any future changes in our assertion. As of May 27, 2018, we have recorded a provisional estimate for local",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312518209377/d564680d10k.htm",
+            "filing_date": "2018-06-29",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 417075,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "GIS"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F11",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "Pet results arrive on a lag, limiting first-year visibility",
+        "summary": "The Blue Buffalo acquisition closed in April 2018, but the fiscal 2018 10-K said Pet would be reported on a one-month lag and excluded it from fiscal 2018 earnings. The fiscal 2019 Q1 10-Q then reported Pet sales of $343 million from only seven days of the acquisition month plus a $53 million inventory fair-value charge.",
+        "why_rag_misses_this": "The lag policy is in an annual note and the seven-day detail in a later quarterly note; a top-K search for Pet revenue can miss the timing mismatch between deal close and reported results.",
+        "timeline_span": "2018 -> 2019",
+        "topic": "Pet Reporting Lag",
+        "tickers_involved": [
+          "GIS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "GIS_10-K_2018-06-29",
+            "ticker": "GIS",
+            "year": 2018,
+            "section": "Item 1. Business – Company Overview",
+            "quote": "The consolidated results of Blue Buffalo will be reported as our Pet operating segment in future periods on a one-month lag. Accordingly, in fiscal 2018, our Consolidated Statements of Earnings do not include Pet operating segment results.",
+            "interpretation": "The 2018 annual report excludes Pet from earnings despite the April close.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 6518,
+            "matched_excerpt": "The consolidated results of Blue Buffalo will be reported as our Pet operating segment in future periods on a one-month lag. Accordingly, in fiscal 2018, our Consolidated Statements of Earnings do not include Pet operating segment results.",
+            "context_before": "red Blue Buffalo for an aggregate purchase price of $8.0 billion. We financed the transaction with a combination of $6.0 billion in debt, $1.0 billion in equity, and cash on hand. ",
+            "context_after": " For further information on the acquisition of Blue Buffalo, please see Note 3 to the Consolidated Financial Statements in Item 8 of this report. We manage and review the financial",
+            "context_snippet": "red Blue Buffalo for an aggregate purchase price of $8.0 billion. We financed the transaction with a combination of $6.0 billion in debt, $1.0 billion in equity, and cash on hand. The consolidated results of Blue Buffalo will be reported as our Pet operating segment in future periods on a one-month lag. Accordingly, in fiscal 2018, our Consolidated Statements of Earnings do not include Pet operating segment results. For further information on the acquisition of Blue Buffalo, please see Note 3 to the Consolidated Financial Statements in Item 8 of this report. We manage and review the financial",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312518209377/d564680d10k.htm",
+            "filing_date": "2018-06-29",
+            "form": "10-K",
+            "period_label": "FY2018"
+          },
+          {
+            "doc_id": "GIS_10-Q_2018-09-18",
+            "ticker": "GIS",
+            "year": 2019,
+            "section": "Item 2. MD&A – Pet Segment Results",
+            "quote": "Pet net sales and operating profit in the first quarter of fiscal 2019 totaled $343 million and $14 million respectively. The first quarter of fiscal 2019 includes results for 7 days of the month of acquisition.",
+            "interpretation": "The first reported Pet quarter is only a partial month and includes purchase-accounting noise.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 72815,
+            "matched_excerpt": "Pet net sales and operating profit in the first quarter of fiscal 2019 totaled $343 million and $14 million respectively. The first quarter of fiscal 2019 includes results for 7 days of the month of acquisition.",
+            "context_before": "for our use of this measure not defined by GAAP. 27 Pet Segment Results Pet net sales were as follows: Quarter Ended Aug. 26, 2018 Aug. 27, 2017 Net sales (in millions) $343.3 $ - ",
+            "context_after": " Segment operating profit in the first quarter includes a $53 million charge related to the fair value adjustment on inventory acquired and $3 million of amortization of the custom",
+            "context_snippet": "for our use of this measure not defined by GAAP. 27 Pet Segment Results Pet net sales were as follows: Quarter Ended Aug. 26, 2018 Aug. 27, 2017 Net sales (in millions) $343.3 $ - Pet net sales and operating profit in the first quarter of fiscal 2019 totaled $343 million and $14 million respectively. The first quarter of fiscal 2019 includes results for 7 days of the month of acquisition. Segment operating profit in the first quarter includes a $53 million charge related to the fair value adjustment on inventory acquired and $3 million of amortization of the custom",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/40704/000119312518276507/d626825d10q.htm",
+            "filing_date": "2018-09-18",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 93244,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "GIS"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "Brand Impairment & Portfolio Pruning",
+        "trajectory": "From a single flagged Green Giant brand in 2015 to repeated impairment warnings and a $192.6 million write-down by fiscal 2019.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "GIS_10-K_2015-07-06",
+            "stance": "Green Giant flagged; no impairment recorded"
+          },
+          {
+            "year": 2016,
+            "doc_id": "GIS_10-K_2016-06-30",
+            "stance": "Green Giant North America divested; $30.1 million retained"
+          },
+          {
+            "year": 2018,
+            "doc_id": "GIS_10-K_2018-06-29",
+            "stance": "Yoki, Mountain High, Immaculate impaired $96.9 million"
+          },
+          {
+            "year": 2019,
+            "doc_id": "GIS_10-Q_2018-12-19",
+            "stance": "Progresso, Food Should Taste Good, Mountain High impaired $192.6 million"
+          }
+        ]
+      },
+      {
+        "theme": "Leverage & Pet Acquisition",
+        "trajectory": "Debt and redeemable interests rose from $10.8 billion in fiscal 2017 to $16.9 billion after the $8.0 billion Blue Buffalo deal, with Pet results reported on a lag.",
+        "milestones": [
+          {
+            "year": 2017,
+            "doc_id": "GIS_10-K_2017-06-29",
+            "stance": "Total debt, redeemable interests $10.8 billion"
+          },
+          {
+            "year": 2018,
+            "doc_id": "GIS_10-Q_2018-03-21",
+            "stance": "$8.5 billion bridge facility for Blue Buffalo"
+          },
+          {
+            "year": 2018,
+            "doc_id": "GIS_10-K_2018-06-29",
+            "stance": "Blue Buffalo closed; total debt $15.8 billion"
+          },
+          {
+            "year": 2019,
+            "doc_id": "GIS_10-Q_2018-12-19",
+            "stance": "Pet contributes $678.5 million first-half sales"
+          }
+        ]
+      },
+      {
+        "theme": "Pension Assumptions & Demographics",
+        "trajectory": "Expected asset returns stayed at 8.53% through fiscal 2016, then fell to 7.88% by fiscal 2018 as mortality and freeze adjustments reshaped obligations.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "GIS_10-K_2015-07-06",
+            "stance": "8.53% return; mortality adds $437 million"
+          },
+          {
+            "year": 2017,
+            "doc_id": "GIS_10-K_2017-06-29",
+            "stance": "Pension freeze cuts obligation $130.9 million"
+          },
+          {
+            "year": 2018,
+            "doc_id": "GIS_10-K_2018-06-29",
+            "stance": "Expected return 7.88%; 2019 cut to 7.35%"
+          }
+        ]
+      },
+      {
+        "theme": "Segment Reporting & Global Reorganization",
+        "trajectory": "Three segments in 2015 became four in fiscal 2017 and five with Pet by fiscal 2018, following a global reorganization.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "GIS_10-K_2015-07-06",
+            "stance": "Three segments: U.S. Retail, International, Foodservice"
+          },
+          {
+            "year": 2017,
+            "doc_id": "GIS_10-Q_2017-03-21",
+            "stance": "Four segments after fiscal 2017 reorganization"
+          },
+          {
+            "year": 2018,
+            "doc_id": "GIS_10-K_2018-06-29",
+            "stance": "Five segments including new Pet segment"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 25,
+      "verified_quotes": 25,
+      "exact_or_normalized_quotes": 24,
+      "exact_or_normalized_rate_pct": 96.0,
+      "verification_rate_pct": 100.0
+    }
+  }
+}

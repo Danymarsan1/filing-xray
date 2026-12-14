@@ -1,0 +1,536 @@
+{
+  "study_id": "INTERNAL_NUMERICAL_AND_BASELINE_DISCREPANCY_DISCOVERY",
+  "title": "Full-Corpus Internal Numerical, Table, and Baseline Discrepancy Discovery with ±1,800-Char Skeptical CPA Verification",
+  "generated_at": "2026-12-14T20:12:41.132134+00:00",
+  "methodology": {
+    "model": "subq-savant-1.4",
+    "discovery_passes_run": 3,
+    "cumulative_prompt_tokens_scanned": 8411754,
+    "cumulative_latency_seconds": 1737.23,
+    "cumulative_estimated_cost_usd": 0.9176,
+    "two_stage_anti_false_alarm_protocol": [
+      "Stage 1 — Programmatic Quote & Numeric Verifier (`verify_quote_in_text` / `verify_audit_report`): Every quote must resolve to an exact character offset (`char_offset`) in the raw SEC `.txt` filing on disk with 100% numeric-token and magnitude-scale fidelity. Caught and blocked 2 column-shift/unverified candidates (`Pass1-C05` and `Pass3-C04`, where Savant shifted a Dec 31, 2016 `$67.2M` deferred lease figure onto Dec 31, 2017).",
+      "Stage 2 — Skeptical ±1,800-Character Raw-Filing CPA Audit (`extract_surrounding_window`, 3,600+ char context per quote): Every verified candidate was audited in both raw `.txt` files on disk to eliminate benign accounting standard restatements (ASC 606, ASU 2023-08), explicit ASC 805 preliminary purchase-accounting adjustments, benign definitional scope expansions (where `FT + PT + Temp > FT`), explicit preliminary valuation disclaimers, and subsequent appellate court orders. Rejected 21 of 26 raw candidates (80.8% rejection rate; 2 merged into DISC_03), retaining 4 genuinely non-trivial discoveries with 10/10 (100.0%) verified quotes."
+    ]
+  },
+  "summary_metrics": {
+    "raw_candidates_generated": 26,
+    "raw_quotes_generated": 52,
+    "raw_quotes_verified": 43,
+    "raw_quote_verification_rate_pct": 82.7,
+    "candidates_rejected_by_verifier_or_skeptical_cpa_audit": 21,
+    "skeptical_rejection_rate_pct": 80.8,
+    "final_retained_discoveries": 4,
+    "final_retained_quotes": 10,
+    "final_retained_quotes_verified": 10,
+    "final_retained_verification_rate_pct": 100.0
+  },
+  "discovery_passes_telemetry": [
+    {
+      "pass_id": "PASS_1_TSLA_PROXIES",
+      "corpus": "TSLA_PROXIES (34 filings: 10x 10-K, 10x DEF 14A, 14x 10-Q)",
+      "telemetry": {
+        "model": "subq-savant-1.4",
+        "prompt_tokens": 2479630,
+        "cached_tokens": 0,
+        "completion_tokens": 33694,
+        "reasoning_tokens": 29185,
+        "total_tokens": 2513324,
+        "latency_seconds": 385.95,
+        "estimated_cost_usd": 0.2648,
+        "cached_followup_cost_usd": 0.0253,
+        "sonnet_equiv_cost_usd": 7.44
+      },
+      "raw_verification_stats": {
+        "total_quotes": 20,
+        "verified_quotes": 19,
+        "exact_or_normalized_quotes": 17,
+        "exact_or_normalized_rate_pct": 85.0,
+        "verification_rate_pct": 95.0
+      },
+      "candidates_generated": 10,
+      "candidates_fully_verified": 9,
+      "candidates_retained_after_cpa_audit": 1
+    },
+    {
+      "pass_id": "PASS_2_AI_CONTAGION",
+      "corpus": "AI_CONTAGION (48 filings across NVDA, MSFT, META, ORCL, AMD, AVGO)",
+      "telemetry": {
+        "model": "subq-savant-1.4",
+        "prompt_tokens": 3452277,
+        "cached_tokens": 0,
+        "completion_tokens": 44897,
+        "reasoning_tokens": 40408,
+        "total_tokens": 3497174,
+        "latency_seconds": 546.98,
+        "estimated_cost_usd": 0.3677,
+        "cached_followup_cost_usd": 0.035,
+        "sonnet_equiv_cost_usd": 10.36
+      },
+      "raw_verification_stats": {
+        "total_quotes": 16,
+        "verified_quotes": 9,
+        "exact_or_normalized_quotes": 9,
+        "exact_or_normalized_rate_pct": 56.2,
+        "verification_rate_pct": 56.2
+      },
+      "candidates_generated": 8,
+      "candidates_fully_verified": 3,
+      "candidates_retained_after_cpa_audit": 1,
+      "note": "Candidates C07 (+$200M FY22 MSFT Cloud) and C08 (+$300M FY24 MSFT Cloud) were merged into a single stronger multi-period discovery (DISC_03)."
+    },
+    {
+      "pass_id": "PASS_3_TSLA_PROXIES_DIVERSE",
+      "corpus": "TSLA_PROXIES (34 filings, topic-diversity constrained excluding headcount & SolarCity Note 3)",
+      "telemetry": {
+        "model": "subq-savant-1.4",
+        "prompt_tokens": 2479847,
+        "cached_tokens": 0,
+        "completion_tokens": 74231,
+        "reasoning_tokens": 69804,
+        "total_tokens": 2554078,
+        "latency_seconds": 804.3,
+        "estimated_cost_usd": 0.2851,
+        "cached_followup_cost_usd": 0.0253,
+        "sonnet_equiv_cost_usd": 7.44
+      },
+      "raw_verification_stats": {
+        "total_quotes": 16,
+        "verified_quotes": 15,
+        "exact_or_normalized_quotes": 14,
+        "exact_or_normalized_rate_pct": 87.5,
+        "verification_rate_pct": 93.8
+      },
+      "candidates_generated": 8,
+      "candidates_fully_verified": 7,
+      "candidates_retained_after_cpa_audit": 2
+    }
+  ],
+  "verified_discoveries": [
+    {
+      "rank": 1,
+      "discovery_id": "DISC_01_TSLA_2020_WORKFORCE_SET_INVERSION",
+      "source_pass": "PASS_1_TSLA_PROXIES (Candidate C04)",
+      "corpus": "TSLA_PROXIES",
+      "tickers_involved": [
+        "TSLA"
+      ],
+      "discrepancy_type": "CROSS_FORM_10K_VS_DEF14A_SET_INCLUSION_CONTRADICTION",
+      "headline": "Tesla Dec 31, 2020 Workforce Set-Inclusion Paradox: Form 10-K Reports 70,757 Full-Time Employees Worldwide While DEF 14A Proxy Reports Only 68,854 Full-Time + Part-Time + Temporary Employees (-1,903)",
+      "shared_period_or_date": "As of December 31, 2020 (identical measurement date and consolidated subsidiary scope)",
+      "metric_compared": "Worldwide employee headcount of Tesla, Inc. and all subsidiaries as of December 31, 2020",
+      "filing_a_figure": "70,757 (full-time employees worldwide across Tesla and subsidiaries)",
+      "filing_b_figure": "68,854 (full-time, part-time, and temporary employees across Tesla and all subsidiaries, excluding Mr. Musk)",
+      "exact_delta": "-1,903 individuals (-2.69%) in the strictly broader FT+PT+Temp proxy superset relative to FT-only 10-K headcount",
+      "evidence_span_tokens": 141473,
+      "context_metrics": {
+        "evidence_span_tokens": 141473,
+        "distinct_filings": 2,
+        "distinct_forms": [
+          "10-K",
+          "DEF 14A"
+        ],
+        "distinct_tickers": [
+          "TSLA"
+        ],
+        "cross_company": false,
+        "cross_form": true,
+        "exceeds_128k_window": true,
+        "context_tier": "long_context"
+      },
+      "forensic_summary": "In Item 1 (Human Capital Resources) of its FY2020 Form 10-K (filed Feb 8, 2021), Tesla reported that as of December 31, 2020, its full-time count for Tesla and its subsidiaries' employees worldwide was 70,757. Six months later, in its 2021 DEF 14A Proxy Statement (filed Aug 26, 2021), Tesla stated that as of the exact same date (December 31, 2020), Tesla and all of its subsidiaries had only 68,854 qualifying individuals across full-time, part-time, AND temporary employees combined (excluding only CEO Elon Musk and third-party staffing-agency workers). Because full-time employees are a mathematical subset of full-time + part-time + temporary employees, the proxy figure must be >= 70,756 if both filings measure the same direct-employee population.",
+      "skeptical_1800_char_cpa_verification": "PASSED SKEPTICAL AUDIT (while 2021, 2023, and 2024 headcount pairs C01-C03 were REJECTED). 1) Checked ±1,800 chars around char_offset=198657 in TSLA_DEF-14A_2021-08-26 to inspect 'subject to the following bullet' for any Reg S-K Item 402(u) 5% non-U.S. de minimis exclusion or acquired-company carve-out. Confirmed ZERO geographic or subsidiary exclusions: the proxy explicitly includes non-U.S. staff (~33% of the 68,854 total) and states in the following bullet ONLY: 'We did not include in the population of qualifying individuals any employees of staffing agencies whose compensation is determined by such agencies.' 2) Cross-checked later years in the exact same corpus: on Dec 31, 2021 (99,290 FT vs 100,121 Proxy = +831), Dec 31, 2023 (140,473 vs 140,666 = +193), and Dec 31, 2024 (125,665 vs 126,507 = +842), the proxy count exceeds the 10-K count as set inclusion requires. Only on Dec 31, 2020 does the sign invert by -1,903.",
+      "honest_caveat": "The discrepancy implies either (a) the FY2020 Form 10-K 'full-time count for our and our subsidiaries' employees' silently included >=1,904 external staffing-agency workers whose pay was set by third-party agencies, or (b) HR payroll vs. active-roster snapshots as of Dec 31, 2020 differed by ~1,903+ workers without disclosure in either filing.",
+      "evidence": [
+        {
+          "doc_id": "TSLA_10-K_2021-02-08",
+          "ticker": "TSLA",
+          "form": "10-K",
+          "year": 2020,
+          "filing_date": "2021-02-08",
+          "period_label": "FY2020",
+          "section": "Item 1. Business—Human Capital Resources",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/tsla-10k_20201231.htm",
+          "verified": true,
+          "match_type": "near_verbatim",
+          "char_offset": 47606,
+          "audit_window_chars": [
+            45806,
+            49659
+          ],
+          "quote": "As of December 31, 2020, our full-time count for our and our subsidiaries’ employees worldwide was 70,757. To date, we have not experienced any work stoppages, and we consider our relationship with our employees to be good.",
+          "matched_excerpt_on_disk": "As of December 31, 2020, our full-time count for our and our subsidiaries’ employees worldwide was 70,757. To date, we have not experienced any work stoppages as a result of labor disputes, and we consider our relationship with our employees to be good.",
+          "interpretation": "The 10-K reports 70,757 full-time employees at December 31, 2020."
+        },
+        {
+          "doc_id": "TSLA_DEF-14A_2021-08-26",
+          "ticker": "TSLA",
+          "form": "DEF 14A",
+          "year": 2021,
+          "filing_date": "2021-08-26",
+          "period_label": "2021 Proxy",
+          "section": "Executive Compensation for Fiscal Year 2021—Pay Ratio Disclosure",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021045926/tsla-def14a_20210826.htm",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 198657,
+          "audit_window_chars": [
+            196857,
+            200686
+          ],
+          "quote": "We determined that as of December 31, 2020, Tesla and all of our subsidiaries had 68,854 individuals qualifying for this analysis (full-time, part-time and temporary employees other than Mr. Musk, subject to the following bullet)",
+          "matched_excerpt_on_disk": "We determined that as of December 31, 2020, Tesla and all of our subsidiaries had 68,854 individuals qualifying for this analysis (full-time, part-time and temporary employees other than Mr. Musk, subject to the following bullet)",
+          "interpretation": "The proxy reports 68,854 qualifying individuals at the same December 31, 2020 date."
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "discovery_id": "DISC_02_TSLA_2025_CEO_AWARD_MAX_EXPENSE_CEILING_OVERSHOOT",
+      "source_pass": "PASS_3_TSLA_PROXIES_DIVERSE (Candidate C01)",
+      "corpus": "TSLA_PROXIES",
+      "tickers_involved": [
+        "TSLA"
+      ],
+      "discrepancy_type": "CROSS_PROXY_NUMERIC_CEILING_CONTRADICTION",
+      "headline": "Tesla 2025 CEO Performance Award 'Maximum Expense Tesla Would Ever Recognize': 2025 Proxy Ceiling of $79.10B-$87.75B Overshot by +$44.55 Billion (+50.8%) at $132.30B in 2026 Proxy",
+      "shared_period_or_date": "2025 CEO Performance Award granted Sep 3, 2025 / approved by shareholders Nov 6, 2025",
+      "metric_compared": "Maximum aggregate ASC Topic 718 grant-date fair value / stock-based compensation expense of the 2025 CEO Performance Award",
+      "filing_a_figure": "$79.10 billion to $87.75 billion (stated ceiling of maximum expense Tesla 'would ever recognize')",
+      "filing_b_figure": "$132,298,849,867 (actual maximum grant-date fair value reported in 2025 Summary Compensation Table)",
+      "exact_delta": "+$44,548,849,867 (+50.77%) above the top of the $87.75 billion maximum ceiling stated to voting shareholders",
+      "evidence_span_tokens": 371700,
+      "context_metrics": {
+        "evidence_span_tokens": 371700,
+        "distinct_filings": 2,
+        "distinct_forms": [
+          "DEF 14A"
+        ],
+        "distinct_tickers": [
+          "TSLA"
+        ],
+        "cross_company": false,
+        "cross_form": false,
+        "exceeds_128k_window": true,
+        "context_tier": "cross_filing"
+      },
+      "forensic_summary": "In Proposal Four Risk Factors (page 77) and Note 3 to the Pro Forma Summary Compensation Table of the 2025 DEF 14A Proxy Statement (filed Sep 17, 2025), Tesla told voting shareholders that 'The maximum stock-based compensation expense in respect of the 2025 CEO Performance Award that Tesla would ever recognize, assuming the actual achievement of all performance milestones, would be the actual maximum aggregate fair value of the possible range of estimated fair values of approximately $79.10 billion to $87.75 billion.' In the 2026 DEF 14A Proxy Statement (filed Oct 19, 2026), Note 2 to the 2025 Summary Compensation Table reports the actual maximum grant-date fair value of that exact same 2025 CEO Performance Award as $132,298,849,867—exceeding the stated '$87.75 billion' ceiling by $44.55 billion.",
+      "skeptical_1800_char_cpa_verification": "PASSED SKEPTICAL AUDIT WITH ASC 718 MEASUREMENT-DATE CAVEAT (while 2018 CEO Award C07 was REJECTED). Inspected ±1,800 chars around both occurrences of '$79.10 billion to $87.75 billion' in TSLA_DEF-14A_2025-09-17 (char_offset=314788 and char_offset=353460) and compared them against the 2018 proxy's 2018 CEO Award disclosure (TSLA_DEF-14A_2018-02-08, char_offset=123276). In 2018, Tesla explicitly warned that the final accounting grant-date value upon shareholder approval 'may be greater or lesser than the value shown below' (leading us to REJECT C07). In 2025, Note 3 states that fair values 'are to be computed on the date that the 2025 CEO Performance Award is issued to Mr. Musk after (i) HSR... and (ii) approval... by Tesla's shareholders,' yet BOTH page 77 Risk Factors and Note 3 unqualifiedly assert that $79.10B-$87.75B is 'the maximum stock-based compensation expense... that Tesla would ever recognize' without warning that pre-meeting stock appreciation could push the accounting ceiling 50.8% higher to $132.30B.",
+      "honest_caveat": "Under ASC Topic 718, because shareholder approval (Nov 6, 2025) and HSR clearance occurred nearly two months after the Board's Sep 3, 2025 preliminary Monte Carlo valuation, appreciation in Tesla's share price between Sep 3 and the accounting grant date mechanically drove the $44.55B jump; the discrepancy lies in the 2025 proxy's unqualified 'that Tesla would ever recognize' ceiling phrasing.",
+      "evidence": [
+        {
+          "doc_id": "TSLA_DEF-14A_2025-09-17",
+          "ticker": "TSLA",
+          "form": "DEF 14A",
+          "year": 2025,
+          "filing_date": "2025-09-17",
+          "period_label": "2025 Proxy",
+          "section": "Proposal Four - Accounting and Tax Considerations",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925090866/tm252289-12_def14a.htm",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 314788,
+          "audit_window_chars": [
+            312988,
+            316797
+          ],
+          "quote": "assuming the actual achievement of all performance milestones, would be the actual maximum aggregate fair value of the possible range of estimated fair values of approximately $79.10 billion to $87.75 billion.",
+          "matched_excerpt_on_disk": "assuming the actual achievement of all performance milestones, would be the actual maximum aggregate fair value of the possible range of estimated fair values of approximately $79.10 billion to $87.75 billion.",
+          "interpretation": "The 2025 proxy caps the potential accounting value of the 2025 CEO Performance Award at $87.75 billion."
+        },
+        {
+          "doc_id": "TSLA_DEF-14A_2026-10-19",
+          "ticker": "TSLA",
+          "form": "DEF 14A",
+          "year": 2026,
+          "filing_date": "2026-10-19",
+          "period_label": "2026 Proxy",
+          "section": "Executive Compensation - 2025 Summary Compensation Table, note (3)",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 151268,
+          "audit_window_chars": [
+            149468,
+            153369
+          ],
+          "quote": "Includes $132,298,849,867, the maximum grant date fair value attributed to the 2025 CEO Performance Award (assuming all performance conditions will be achieved), and $26,060,160,000, the grant date fair value attributed to the 2025 CEO Interim Award, which was forfeited in its entirety in April 2026.",
+          "matched_excerpt_on_disk": "Includes $132,298,849,867, the maximum grant date fair value attributed to the 2025 CEO Performance Award (assuming all performance conditions will be achieved), and $26,060,160,000, the grant date fair value attributed to the 2025 CEO Interim Award, which was forfeited in its entirety in April 2026.",
+          "interpretation": "The 2026 proxy reports a $132.30 billion maximum grant-date fair value for the same 2025 award."
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "discovery_id": "DISC_03_MSFT_CLOUD_REPEATED_UNBRIDGED_UPWARD_BASELINE_RECASTS",
+      "source_pass": "PASS_2_AI_CONTAGION (Candidates C07 & C08 combined)",
+      "corpus": "AI_CONTAGION (also present in BIGTECH_5)",
+      "tickers_involved": [
+        "MSFT"
+      ],
+      "discrepancy_type": "REPEATED_UNBRIDGED_HISTORICAL_KPI_REVISION",
+      "headline": "Microsoft Cloud Historical Revenue Baseline Revised Upward Twice (+$200M for FY2022 Under Identical Component Text; +$300M for FY2024) Without Reconciliation Bridge While Consolidated GAAP Revenue Stayed Fixed",
+      "shared_period_or_date": "FY2022 (Year Ended June 30, 2022) and FY2024 (Year Ended June 30, 2024)",
+      "metric_compared": "Microsoft Cloud annual revenue disclosed in Segment Information & Geographic Data footnote (Note 19 / Note 18)",
+      "filing_a_figure": "FY2022 = $91.2 billion (in FY22 10-K); FY2024 = $137.4 billion (in FY24 10-K)",
+      "filing_b_figure": "FY2022 = $91.4 billion (in FY23 10-K); FY2024 = $137.7 billion (in FY25 10-K)",
+      "exact_delta": "+$200 million (+0.22%) upward revision to FY2022 baseline, followed by +$300 million (+0.22%) upward revision to FY2024 baseline ($500M cumulative upward baseline shifts)",
+      "evidence_span_tokens": 71299,
+      "corroborating_pair_span_tokens": 67536,
+      "context_metrics": {
+        "evidence_span_tokens": 71299,
+        "distinct_filings": 2,
+        "distinct_forms": [
+          "10-K"
+        ],
+        "distinct_tickers": [
+          "MSFT"
+        ],
+        "cross_company": false,
+        "cross_form": false,
+        "exceeds_128k_window": false,
+        "context_tier": "local"
+      },
+      "forensic_summary": "In Note 19 of MSFT_10-K_2022-07-28, Microsoft reported FY2022 'Microsoft Cloud' revenue of $91.2 billion. One year later, in Note 19 of MSFT_10-K_2023-07-27, using the exact same word-for-word component list ('Azure and other cloud services, Office 365 Commercial, the commercial portion of LinkedIn, Dynamics 365, and other commercial cloud properties'), Microsoft reported FY2022 Microsoft Cloud revenue as $91.4 billion (+$200 million), while consolidated FY2022 GAAP revenue ($198,270 million) and FY2021 Microsoft Cloud revenue ($69.1 billion) were unchanged. Two years later, between MSFT_10-K_2024-07-30 (Note 19) and MSFT_10-K_2025-07-30 (Note 18), FY2024 Microsoft Cloud revenue was similarly revised upward by +$300 million from $137.4 billion to $137.7 billion while consolidated FY2024 GAAP revenue ($245,122 million) and FY2023 Microsoft Cloud revenue ($111.6 billion) stayed unchanged.",
+      "skeptical_1800_char_cpa_verification": "PASSED SKEPTICAL AUDIT (while MSFT FY2017 ASC 606 candidates C01-C06 were REJECTED because they had an explicit 'As Previously Reported / Adjustment / As Restated' table). Inspected ±1,800 chars around offsets 310017, 304154, 313561, and 278081, plus the top of Note 19 (FY23) and Note 18 (FY25). Confirmed: 1) At the very top of Note 19 (FY23) and Note 18 (FY25), ~3,000 chars earlier, Microsoft includes a generic one-sentence boilerplate notice ('We have recast certain prior period amounts to conform to the way we internally manage and monitor our business') tied to segment realignments (e.g., Aug 2024 M365 Commercial realignment). 2) However, 'Microsoft Cloud' is a cross-segment rollup metric spanning all 3 segments, and in FY2023 Microsoft deleted the local recast notice immediately above the Microsoft Cloud paragraph, left the component wording 100% unchanged, and provided zero dollar reconciliation showing why only the immediately preceding year (+$200M in FY22; +$300M in FY24) moved upward while two-year-prior comparatives ($69.1B in FY21; $111.6B in FY23) did not move.",
+      "honest_caveat": "Both upward baseline revisions (+0.22% each) coincide with internal product/segment portfolio realignments (such as Nuance/commercial cloud properties in FY23 and EMS/Power BI/Windows Commercial cloud alignment into M365 Commercial cloud in FY25) noted generically at the start of the segment footnote; they are unbridged KPI recasts rather than GAAP revenue misstatements.",
+      "evidence": [
+        {
+          "doc_id": "MSFT_10-K_2022-07-28",
+          "ticker": "MSFT",
+          "form": "10-K",
+          "year": 2022,
+          "filing_date": "2022-07-28",
+          "period_label": "FY2022",
+          "section": "Note 19 - Segment Information and Geographic Data",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 310017,
+          "audit_window_chars": [
+            308217,
+            312135
+          ],
+          "quote": "Our Microsoft Cloud (formerly commercial cloud) revenue, which includes Azure and other cloud services, Office 365 Commercial, the commercial portion of LinkedIn, Dynamics 365, and other commercial cloud properties, was $91.2 billion, $69.1 billion and $51.7 billion in fiscal years 2022, 2021, and 2020, respectively.",
+          "matched_excerpt_on_disk": "Our Microsoft Cloud (formerly commercial cloud) revenue, which includes Azure and other cloud services, Office 365 Commercial, the commercial portion of LinkedIn, Dynamics 365, and other commercial cloud properties, was $91.2 billion, $69.1 billion and $51.7 billion in fiscal years 2022, 2021, and 2020, respectively.",
+          "interpretation": "The FY2022 10-K reports Microsoft Cloud revenue of $91.2 billion for fiscal 2022."
+        },
+        {
+          "doc_id": "MSFT_10-K_2023-07-27",
+          "ticker": "MSFT",
+          "form": "10-K",
+          "year": 2023,
+          "filing_date": "2023-07-27",
+          "period_label": "FY2023",
+          "section": "Note 19 - Segment Information and Geographic Data",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 304154,
+          "audit_window_chars": [
+            302354,
+            306246
+          ],
+          "quote": "Our Microsoft Cloud revenue, which includes Azure and other cloud services, Office 365 Commercial, the commercial portion of LinkedIn, Dynamics 365, and other commercial cloud properties, was $111.6 billion, $91.4 billion, and $69.1 billion in fiscal years 2023, 2022, and 2021, respectively.",
+          "matched_excerpt_on_disk": "Our Microsoft Cloud revenue, which includes Azure and other cloud services, Office 365 Commercial, the commercial portion of LinkedIn, Dynamics 365, and other commercial cloud properties, was $111.6 billion, $91.4 billion, and $69.1 billion in fiscal years 2023, 2022, and 2021, respectively.",
+          "interpretation": "The FY2023 10-K presents fiscal 2022 Microsoft Cloud revenue as $91.4 billion."
+        },
+        {
+          "doc_id": "MSFT_10-K_2024-07-30",
+          "ticker": "MSFT",
+          "form": "10-K",
+          "year": 2024,
+          "filing_date": "2024-07-30",
+          "period_label": "FY2024",
+          "section": "Note 19 - Segment Information and Geographic Data",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 313561,
+          "audit_window_chars": [
+            311761,
+            315654
+          ],
+          "quote": "Our Microsoft Cloud revenue, which includes Azure and other cloud services, Office 365 Commercial, the commercial portion of LinkedIn, Dynamics 365, and other commercial cloud properties, was $137.4 billion, $111.6 billion, and $91.4 billion in fiscal years 2024, 2023, and 2022, respectively.",
+          "matched_excerpt_on_disk": "Our Microsoft Cloud revenue, which includes Azure and other cloud services, Office 365 Commercial, the commercial portion of LinkedIn, Dynamics 365, and other commercial cloud properties, was $137.4 billion, $111.6 billion, and $91.4 billion in fiscal years 2024, 2023, and 2022, respectively.",
+          "interpretation": "The FY2024 10-K reports Microsoft Cloud revenue of $137.4 billion for fiscal 2024."
+        },
+        {
+          "doc_id": "MSFT_10-K_2025-07-30",
+          "ticker": "MSFT",
+          "form": "10-K",
+          "year": 2025,
+          "filing_date": "2025-07-30",
+          "period_label": "FY2025",
+          "section": "Note 18 - Segment Information and Geographic Data",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 278081,
+          "audit_window_chars": [
+            276281,
+            280149
+          ],
+          "quote": "Our Microsoft Cloud revenue, which includes Microsoft 365 Commercial cloud, Azure and other cloud services, the commercial portion of LinkedIn, and Dynamics 365, was $168.9 billion, $137.7 billion, and $111.6 billion in fiscal years 2025, 2024, and 2023, respectively.",
+          "matched_excerpt_on_disk": "Our Microsoft Cloud revenue, which includes Microsoft 365 Commercial cloud, Azure and other cloud services, the commercial portion of LinkedIn, and Dynamics 365, was $168.9 billion, $137.7 billion, and $111.6 billion in fiscal years 2025, 2024, and 2023, respectively.",
+          "interpretation": "The FY2025 10-K presents fiscal 2024 Microsoft Cloud revenue as $137.7 billion."
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "discovery_id": "DISC_04_TSLA_BUFFALO_BUILD_TO_SUIT_73M_CAP_REALLOCATION",
+      "source_pass": "PASS_3_TSLA_PROXIES_DIVERSE (Candidate C03)",
+      "corpus": "TSLA_PROXIES",
+      "tickers_involved": [
+        "TSLA"
+      ],
+      "discrepancy_type": "SILENT_COMMITMENTS_FOOTNOTE_SUBCAP_REALLOCATION",
+      "headline": "Tesla Gigafactory New York (Buffalo) Commitments Footnote Silently Shifts $73.4M Out of SUNY Manufacturing-Equipment Funding Cap ($348.1M -> $274.7M) Into Additional Scope Costs ($51.9M -> $125.3M)",
+      "shared_period_or_date": "Assumed SUNY Foundation build-to-suit lease arrangement for Gigafactory 2 (Buffalo, NY)",
+      "metric_compared": "SUNY Foundation contractual funding caps for (ii) manufacturing equipment vs. (iii) additional specified scope costs in Note 17 (Commitments and Contingencies)",
+      "filing_a_figure": "(i) $350.0M facility construction, (ii) $348.1M manufacturing equipment, (iii) $51.9M additional specified scope costs",
+      "filing_b_figure": "(i) $350.0M facility construction, (ii) $274.7M manufacturing equipment, (iii) $125.3M additional specified scope costs",
+      "exact_delta": "-$73.4 million (-21.09%) in manufacturing equipment cap offset by +$73.4 million (+141.43%) in additional specified scope costs ($750.0M total unchanged)",
+      "evidence_span_tokens": 330426,
+      "context_metrics": {
+        "evidence_span_tokens": 330426,
+        "distinct_filings": 2,
+        "distinct_forms": [
+          "10-K"
+        ],
+        "distinct_tickers": [
+          "TSLA"
+        ],
+        "cross_company": false,
+        "cross_form": false,
+        "exceeds_128k_window": true,
+        "context_tier": "cross_filing"
+      },
+      "forensic_summary": "In Note 17 of TSLA_10-K_2017-03-01, Tesla disclosed that under the Buffalo, NY build-to-suit lease assumed from SolarCity, the SUNY Foundation covered up to $350.0 million for facility construction, up to $348.1 million for manufacturing equipment acquisition/commissioning, and $51.9 million for additional specified scope costs—with Tesla responsible for any construction and equipment costs in excess of those caps. Beginning in TSLA_10-K_2018-02-23 and continuing verbatim in TSLA_10-K_2019-02-19 (Note 17), the exact same clause states $274.7 million for manufacturing equipment and $125.3 million for additional specified scope costs, shifting $73.4 million out of equipment funding without disclosing any lease amendment or modification.",
+      "skeptical_1800_char_cpa_verification": "PASSED SKEPTICAL AUDIT. Inspected ±1,800 chars around char_offset=441563 in TSLA_10-K_2017-03-01, the intermediate TSLA_10-K_2018-02-23 Buffalo note, and char_offset=507904 in TSLA_10-K_2019-02-19. Confirmed: 1) Total State of New York funding across (i)+(ii)+(iii) remained $750.0 million ($350.0M + $400.0M), and the $5.00 billion 10-year spend commitment and $41.2 million annual penalty payment were unchanged. 2) Neither the FY2017 10-K nor the FY2018 10-K mentions any contract amendment explaining why the equipment sub-cap—above which Tesla bears 100% of equipment cost overruns—dropped by $73.4 million.",
+      "honest_caveat": "Because the combined total of clauses (ii) and (iii) remained exactly $400.0 million ($348.1M + $51.9M = $274.7M + $125.3M), this likely reflects an unflagged bilateral budget reallocation between SUNY facility scope improvements and manufacturing equipment under the fixed $750M New York State grant rather than a reduction in aggregate state funding.",
+      "evidence": [
+        {
+          "doc_id": "TSLA_10-K_2017-03-01",
+          "ticker": "TSLA",
+          "form": "10-K",
+          "year": 2017,
+          "filing_date": "2017-03-01",
+          "period_label": "FY2016",
+          "section": "Note 17 - Commitments and Contingencies - Build-to-Suit Lease Arrangement in Buffalo, New York",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459017003118/tsla-10k_20161231.htm",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 441563,
+          "audit_window_chars": [
+            439763,
+            443649
+          ],
+          "quote": "The Foundation will cover (i) construction costs related to the manufacturing facility in an amount up to $350.0 million, (ii) the acquisition and commissioning of the manufacturing equipment in an amount up to $348.1 million and (iii) $51.9 million for additional specified scope costs",
+          "matched_excerpt_on_disk": "The Foundation will cover (i) construction costs related to the manufacturing facility in an amount up to $350.0 million, (ii) the acquisition and commissioning of the manufacturing equipment in an amount up to $348.1 million and (iii) $51.9 million for additional specified scope costs",
+          "interpretation": "The 2017 10-K states a $348.1 million equipment allocation and a $51.9 million scope allocation."
+        },
+        {
+          "doc_id": "TSLA_10-K_2019-02-19",
+          "ticker": "TSLA",
+          "form": "10-K",
+          "year": 2019,
+          "filing_date": "2019-02-19",
+          "period_label": "FY2018",
+          "section": "Note 17 - Commitments and Contingencies - Build-to-Suit Lease Arrangement in Buffalo, New York",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/tsla-10k_20181231.htm",
+          "verified": true,
+          "match_type": "exact",
+          "char_offset": 507904,
+          "audit_window_chars": [
+            506104,
+            509979
+          ],
+          "quote": "The SUNY Foundation covers (i) construction costs related to the manufacturing facility up to $350.0 million, (ii) the acquisition and commissioning of the manufacturing equipment in an amount up to $274.7 million and (iii) $125.3 million for additional specified scope costs",
+          "matched_excerpt_on_disk": "The SUNY Foundation covers (i) construction costs related to the manufacturing facility up to $350.0 million, (ii) the acquisition and commissioning of the manufacturing equipment in an amount up to $274.7 million and (iii) $125.3 million for additional specified scope costs",
+          "interpretation": "The 2019 10-K states a $274.7 million equipment allocation and a $125.3 million scope allocation for the same arrangement."
+        }
+      ]
+    }
+  ],
+  "skeptical_audit_rejection_log": [
+    {
+      "pass": "PASS_1_TSLA_PROXIES",
+      "candidate_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "topic": "Dec 31, 2024 (125,665 vs 126,507), Dec 31, 2023 (140,473 vs 140,666), and Dec 31, 2021 (99,290 vs 100,121) 10-K Headcount vs DEF 14A Pay-Ratio Population",
+      "rejection_reason": "BENIGN_DEFINITIONAL_SCOPE_DIFFERENCE: In all three years, the DEF 14A pay-ratio population (full-time + part-time + temporary employees) is slightly LARGER (+193 to +842) than 10-K full-time/employee headcount, which is mathematically consistent with including part-time and temporary workers. Contrasts directly with retained Rank #1 (Dec 31, 2020 C04), where the broader superset was 1,903 SMALLER than full-time headcount."
+    },
+    {
+      "pass": "PASS_1_TSLA_PROXIES",
+      "candidate_ids": [
+        "C05"
+      ],
+      "topic": "Dec 31, 2019 10-K Headcount (48,016) vs 2020 DEF 14A Pay-Ratio Population (48,817)",
+      "rejection_reason": "QUOTE_VERIFICATION_REJECTED_PLUS_BENIGN_DIRECTION: Ev2 quote failed programmatic verification in TSLA_DEF-14A_2020-05-28 (`not_found`), and +801 direction (Proxy > 10-K FT) is benign scope inclusion."
+    },
+    {
+      "pass": "PASS_1_TSLA_PROXIES",
+      "candidate_ids": [
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10"
+      ],
+      "topic": "SolarCity Nov 21, 2016 Purchase-Price Allocation & Bargain-Purchase Gain ($88,727K -> $30,981K, -65.1%)",
+      "rejection_reason": "EXPLICIT_ASC_805_MEASUREMENT_PERIOD_ADJUSTMENT: ±1,800-char inspection of TSLA_10-K_2017-03-01 (offset 347674) and TSLA_10-K_2018-02-23 (offset 349839) confirmed the 2016 10-K explicitly labeled the allocation 'preliminary' and the 2017 10-K explicitly disclosed the -$11.6M MyPower receivable and +$46.2M accrued liability revisions as ASC 805 measurement-period adjustments recognized in 2017 other income (expense), net (note: the accompanying intangible table did silently shorten SolarCity Trade Name useful life from 5 years to 3 years without narrative mention, but the dollar bargain-purchase revision itself was explicitly explained)."
+    },
+    {
+      "pass": "PASS_2_AI_CONTAGION",
+      "candidate_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06"
+      ],
+      "topic": "Microsoft FY2017 Revenue ($89,950M -> $96,571M), Gross Margin, Operating Income, Tax Provision ($1,945M -> $4,412M), Net Income ($21,204M -> $25,489M), and Diluted EPS ($2.71 -> $3.25)",
+      "rejection_reason": "EXPLICIT_RETROSPECTIVE_ACCOUNTING_STANDARD_RESTATEMENT: ±1,800-char inspection of MSFT_10-K_2018-08-03 (offset 236830) found a dedicated reconciliation table titled 'Impacts to Previously Reported Results' with columns 'As Previously Reported / New Revenue Standard Adjustment / As Restated' for full-retrospective ASC 606 adoption (plus multi-column table formatting caused 5/6 FY17 income-statement quotes to fail strict verbatim span check)."
+    },
+    {
+      "pass": "PASS_3_TSLA_PROXIES_DIVERSE",
+      "candidate_ids": [
+        "C02",
+        "C05",
+        "C06"
+      ],
+      "topic": "2018 CEO Award Holding Period under 2026 Implementation Agreement (C02); Tornetta Fee Award $345M -> $65M (C05); Director Settlement Fee Award $176M -> $71M (C06)",
+      "rejection_reason": "SUBSEQUENT_LEGAL_EVENT_OR_CONTRACT_MODIFICATION: ±1,800-char audit confirmed all three reflect subsequent 2026 Delaware Supreme Court appellate reversals/reductions or a new 2026 Implementation Agreement rather than contradictory reporting of an unchanged historical fact."
+    },
+    {
+      "pass": "PASS_3_TSLA_PROXIES_DIVERSE",
+      "candidate_ids": [
+        "C04"
+      ],
+      "topic": "Direct Vehicle Leasing Deferred Upfront Payments at Dec 31, 2017 ($67.2M vs $96.6M)",
+      "rejection_reason": "VERIFIER_CAUGHT_COLUMN_SHIFT_HALLUCINATION: `verify_quote_in_text` rejected Ev1 (`not_found` in TSLA_10-K_2018-02-23). Raw-file check at char_offset=295582 proved TSLA_10-K_2018-02-23 actually reported 'As of December 31, 2017 and 2016, we had deferred $96.6 million and $67.2 million, respectively'—matching the 2018 10-K's $96.6M figure for Dec 31, 2017 identically. Programmatic verification prevented a false alarm."
+    },
+    {
+      "pass": "PASS_3_TSLA_PROXIES_DIVERSE",
+      "candidate_ids": [
+        "C07"
+      ],
+      "topic": "2018 CEO Performance Award Preliminary ($2.615B in 2018 Proxy) vs Actual ($2.284B in 2019 Proxy) ASC 718 Value",
+      "rejection_reason": "EXPLICIT_PRELIMINARY_VALUATION_DISCLAIMER: ±1,800-char inspection of TSLA_DEF-14A_2018-02-08 (offset 123276) found an explicit warning immediately above the table that the final shareholder-approval grant-date fair value 'may be greater or lesser than the value shown below' (unlike the 2025 Proxy's 'maximum... that Tesla would ever recognize' language in retained Rank #2)."
+    },
+    {
+      "pass": "PASS_3_TSLA_PROXIES_DIVERSE",
+      "candidate_ids": [
+        "C08"
+      ],
+      "topic": "Tesla Q1 2024 Net Income ($1.13B in Q1 2024 10-Q vs $1.39B Recast in Q1 2025 10-Q)",
+      "rejection_reason": "EXPLICIT_ACCOUNTING_STANDARD_RECAST: Ev2 itself explicitly states Q1 2024 financial statements 'have been recast' following modified-retrospective adoption of ASU 2023-08 (crypto fair-value accounting)."
+    }
+  ]
+}

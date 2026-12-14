@@ -18,6 +18,8 @@ WEB_DIR = ROOT_DIR / "web"
 import tempfile
 
 try:
+    if os.getenv("VERCEL") or not os.access(ROOT_DIR, os.W_OK):
+        raise OSError("Read-only deployment root")
     for d in (DATA_DIR, FILINGS_DIR, SHOWCASE_DIR):
         d.mkdir(parents=True, exist_ok=True)
 except OSError:

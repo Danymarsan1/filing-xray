@@ -1,0 +1,989 @@
+{
+  "run_id": "MAT_TAX_VALUATION__CONTROL_HAS",
+  "case_id": "MAT_TAX_VALUATION",
+  "is_control": true,
+  "ticker": "HAS",
+  "company_name": "HASBRO, INC.",
+  "cik": "0000046080",
+  "is_sector_audit": false,
+  "filed_before": "2019-08-08",
+  "generated_at": "2026-12-14T15:09:10.798025+00:00",
+  "filings": [
+    {
+      "doc_id": "HAS_10-K_2016-02-24",
+      "ticker": "HAS",
+      "company_name": "HASBRO, INC.",
+      "form": "10-K",
+      "year": 2015,
+      "filing_date": "2016-02-24",
+      "report_date": "2015-12-27",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312516475520/d120433d10k.htm",
+      "chars": 392437,
+      "est_tokens": 83143
+    },
+    {
+      "doc_id": "HAS_10-K_2017-02-22",
+      "ticker": "HAS",
+      "company_name": "HASBRO, INC.",
+      "form": "10-K",
+      "year": 2016,
+      "filing_date": "2017-02-22",
+      "report_date": "2016-12-25",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312517052143/d317222d10k.htm",
+      "chars": 402541,
+      "est_tokens": 85284
+    },
+    {
+      "doc_id": "HAS_10-Q_2017-05-10",
+      "ticker": "HAS",
+      "company_name": "HASBRO, INC.",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-05-10",
+      "report_date": "2017-04-02",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000004608017000060/form10q1q.htm",
+      "chars": 115388,
+      "est_tokens": 24446
+    },
+    {
+      "doc_id": "HAS_10-Q_2017-08-02",
+      "ticker": "HAS",
+      "company_name": "HASBRO, INC.",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-08-02",
+      "report_date": "2017-07-02",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000004608017000095/form10q2q.htm",
+      "chars": 138613,
+      "est_tokens": 29367
+    },
+    {
+      "doc_id": "HAS_10-Q_2017-11-08",
+      "ticker": "HAS",
+      "company_name": "HASBRO, INC.",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-11-08",
+      "report_date": "2017-10-01",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000004608017000121/form10q3q.htm",
+      "chars": 142965,
+      "est_tokens": 30289
+    },
+    {
+      "doc_id": "HAS_10-K_2018-02-26",
+      "ticker": "HAS",
+      "company_name": "HASBRO, INC.",
+      "form": "10-K",
+      "year": 2017,
+      "filing_date": "2018-02-26",
+      "report_date": "2017-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312518058659/d501434d10k.htm",
+      "chars": 405556,
+      "est_tokens": 85922
+    },
+    {
+      "doc_id": "HAS_10-Q_2018-05-02",
+      "ticker": "HAS",
+      "company_name": "HASBRO, INC.",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-05-02",
+      "report_date": "2018-04-01",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000004608018000079/maindocument001.htm",
+      "chars": 133523,
+      "est_tokens": 28288
+    },
+    {
+      "doc_id": "HAS_10-Q_2018-08-01",
+      "ticker": "HAS",
+      "company_name": "HASBRO, INC.",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-08-01",
+      "report_date": "2018-07-01",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000004608018000118/maindocument001.htm",
+      "chars": 160828,
+      "est_tokens": 34073
+    },
+    {
+      "doc_id": "HAS_10-Q_2018-11-01",
+      "ticker": "HAS",
+      "company_name": "HASBRO, INC.",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-11-01",
+      "report_date": "2018-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000004608018000142/maindocument001.htm",
+      "chars": 175638,
+      "est_tokens": 37211
+    },
+    {
+      "doc_id": "HAS_10-K_2019-02-26",
+      "ticker": "HAS",
+      "company_name": "HASBRO, INC.",
+      "form": "10-K",
+      "year": 2018,
+      "filing_date": "2019-02-26",
+      "report_date": "2018-12-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312519052025/d678728d10k.htm",
+      "chars": 431341,
+      "est_tokens": 91385
+    },
+    {
+      "doc_id": "HAS_10-Q_2019-05-01",
+      "ticker": "HAS",
+      "company_name": "HASBRO, INC.",
+      "form": "10-Q",
+      "year": 2019,
+      "filing_date": "2019-05-01",
+      "report_date": "2019-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000004608019000059/maindocument001.htm",
+      "chars": 131934,
+      "est_tokens": 27952
+    },
+    {
+      "doc_id": "HAS_10-Q_2019-07-31",
+      "ticker": "HAS",
+      "company_name": "HASBRO, INC.",
+      "form": "10-Q",
+      "year": 2019,
+      "filing_date": "2019-07-31",
+      "report_date": "2019-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000004608019000100/has-20190630x10q.htm",
+      "chars": 154753,
+      "est_tokens": 32786
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 629070,
+    "cached_tokens": 0,
+    "completion_tokens": 17598,
+    "reasoning_tokens": 12279,
+    "total_tokens": 646668,
+    "latency_seconds": 189.69,
+    "estimated_cost_usd": 0.0717,
+    "cached_followup_cost_usd": 0.0068,
+    "sonnet_equiv_cost_usd": 1.89
+  },
+  "report": {
+    "executive_summary": "Across the 2015-2019 filings, Hasbro shifts from a four-category toy reporter into a brand-portfolio and digital-gaming operator while absorbing the Toys“R”Us liquidation. The corpus shows rising dependence on Walmart even as Toys“R”Us disappears, a China sourcing base that is publicly diversified only gradually, and repeated Backflip goodwill write-downs after earlier clean impairment conclusions. Pension and tax disclosures also reverse course: frozen plans end in a $110.8 million settlement charge, and indefinitely reinvested foreign earnings become subject to deemed repatriation. These are cross-filing shifts that a short-context retriever would struggle to connect.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "CRITICAL",
+        "title": "Toys“R”Us concentration converts into liquidation shock",
+        "summary": "The 2016 filing still treats Toys“R”Us as a top-three customer representing about 9% of global revenue. By the 2018 10-K, Toys“R”Us has liquidated, cutting sales and dumping discounted inventory into the market, a much larger exposure than the earlier concentration disclosure implied.",
+        "why_rag_misses_this": "The concentration data sits in a business section years before the liquidation discussion in a later annual report; top-k retrieval would surface one or the other, not the causal chain.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Retail Concentration",
+        "tickers_involved": [
+          "HAS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HAS_10-K_2017-02-22",
+            "ticker": "HAS",
+            "year": 2016,
+            "section": "Item 1. Business",
+            "quote": "net revenues from our top five customers accounted for approximately 41% of our consolidated global net revenues, including our three largest customers, Wal-Mart Stores, Inc., Toys “R” Us, Inc. and Target Corporation",
+            "interpretation": "Toys“R”Us is disclosed as one of three customers driving a large share of global revenue.",
+            "verified": true,
+            "match_type": "normalized",
+            "char_offset": 36347,
+            "matched_excerpt": "net revenues from our top five customers accounted for approximately 41% of our consolidated global net revenues, including our three largest customers, Wal-Mart Stores, Inc., Toys R Us, Inc. and Target Corporation",
+            "context_before": "entration may also decrease the prices we are able to obtain for some of our products and reduce the number of products we would otherwise be able to bring to market. During 2016, ",
+            "context_after": " who represented 18%, 9% and 9%, respectively, of consolidated global net revenues. In the U.S. and Canada segment, approximately 62% of our net revenues were derived from these to",
+            "context_snippet": "entration may also decrease the prices we are able to obtain for some of our products and reduce the number of products we would otherwise be able to bring to market. During 2016, net revenues from our top five customers accounted for approximately 41% of our consolidated global net revenues, including our three largest customers, Wal-Mart Stores, Inc., Toys R Us, Inc. and Target Corporation who represented 18%, 9% and 9%, respectively, of consolidated global net revenues. In the U.S. and Canada segment, approximately 62% of our net revenues were derived from these to",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312517052143/d317222d10k.htm",
+            "filing_date": "2017-02-22",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "HAS_10-K_2019-02-26",
+            "ticker": "HAS",
+            "year": 2018,
+            "section": "Item 1. Business",
+            "quote": "Prior to 2018, Toys“R”Us was Hasbro’s third largest U.S. customer and our second largest customer in Europe. In addition to lost sales, the Toys“R”Us liquidation in 2018 led to a significant amount of inventory sold at significant discount.",
+            "interpretation": "The same customer relationship turns into a liquidation event that harms sales and pricing.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 37882,
+            "matched_excerpt": "Prior to 2018, ToysRUs was Hasbros third largest U.S. customer and our second largest customer in Europe. In addition to lost sales, the ToysRUs liquidation in 2018 led to a significant amount of inventory sold at significant discount.",
+            "context_before": "were derived from our top three customers. The bankruptcy filing and subsequent liquidation of ToysRUs, had a significant negative impact on our sales and profitability in 2018. ",
+            "context_after": " We believe the bankruptcy of ToysRUs was partially a product of underlying changes in the industry including the rapid growth of on-line retail globally. In Europe, the bankrupt",
+            "context_snippet": "were derived from our top three customers. The bankruptcy filing and subsequent liquidation of ToysRUs, had a significant negative impact on our sales and profitability in 2018. Prior to 2018, ToysRUs was Hasbros third largest U.S. customer and our second largest customer in Europe. In addition to lost sales, the ToysRUs liquidation in 2018 led to a significant amount of inventory sold at significant discount. We believe the bankruptcy of ToysRUs was partially a product of underlying changes in the industry including the rapid growth of on-line retail globally. In Europe, the bankrupt",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312519052025/d678728d10k.htm",
+            "filing_date": "2019-02-26",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 355851,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "HAS"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F02",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Backflip goodwill defended then fully written off",
+        "summary": "In the 2016 10-K, Hasbro says its 2015 Backflip impairment test found no goodwill impairment. The 2018 10-K then records an $86.3 million charge that wipes out the remaining Backflip goodwill, after a $32.9 million charge in 2016.",
+        "why_rag_misses_this": "The clean opinion and the final write-off are in separate annual reports and separate notes; a chunk retriever would not follow the same reporting unit across three years.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Goodwill Impairment",
+        "tickers_involved": [
+          "HAS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HAS_10-K_2017-02-22",
+            "ticker": "HAS",
+            "year": 2016,
+            "section": "Note 1. Summary of Significant Accounting Policies",
+            "quote": "the Company performed the quantitative two-step impairment test during the fourth quarter of 2015 for this reporting unit. At that time, the Company concluded that there was no goodwill impairment related to Backflip.",
+            "interpretation": "The 2015 test is presented as supporting the Backflip carrying value.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 211754,
+            "matched_excerpt": "the Company performed the quantitative two-step impairment test during the fourth quarter of 2015 for this reporting unit. At that time, the Company concluded that there was no goodwill impairment related to Backflip.",
+            "context_before": "d and to develop and market games based on Hasbro brands. Because Backflip was a recent acquisition and to date had been investment spending in anticipation of 2016 game releases, ",
+            "context_after": " During the fourth quarter of 2016 in conjunction with the Companys annual review for impairment, we completed step one of the annual goodwill impairment test for the Backflip rep",
+            "context_snippet": "d and to develop and market games based on Hasbro brands. Because Backflip was a recent acquisition and to date had been investment spending in anticipation of 2016 game releases, the Company performed the quantitative two-step impairment test during the fourth quarter of 2015 for this reporting unit. At that time, the Company concluded that there was no goodwill impairment related to Backflip. During the fourth quarter of 2016 in conjunction with the Companys annual review for impairment, we completed step one of the annual goodwill impairment test for the Backflip rep",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312517052143/d317222d10k.htm",
+            "filing_date": "2017-02-22",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "HAS_10-K_2019-02-26",
+            "ticker": "HAS",
+            "year": 2018,
+            "section": "Item 7. MD&A",
+            "quote": "The Company recorded an impairment charge of $86.3 million within administrative expense and in the Company’s Entertainment and Licensing segment, during the fourth quarter of 2018, which was the full amount of remaining goodwill associated with the Backflip reporting unit.",
+            "interpretation": "The remaining goodwill is eliminated, contradicting the earlier no-impairment conclusion.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 232453,
+            "matched_excerpt": "The Company recorded an impairment charge of $86.3 million within administrative expense and in the Companys Entertainment and Licensing segment, during the fourth quarter of 2018, which was the full amount of remaining goodwill associated with the Backflip reporting unit.",
+            "context_before": "rage cost of capital. Based on the results of the impairment test, the Company determined that the carrying value of the Backflip reporting unit exceeded its estimated fair value. ",
+            "context_after": " As of December 27, 2015 the Company had $119.1 million of goodwill related to its 2013 acquisition of Backflip, which represents a separate reporting unit. The Company recorded an",
+            "context_snippet": "rage cost of capital. Based on the results of the impairment test, the Company determined that the carrying value of the Backflip reporting unit exceeded its estimated fair value. The Company recorded an impairment charge of $86.3 million within administrative expense and in the Companys Entertainment and Licensing segment, during the fourth quarter of 2018, which was the full amount of remaining goodwill associated with the Backflip reporting unit. As of December 27, 2015 the Company had $119.1 million of goodwill related to its 2013 acquisition of Backflip, which represents a separate reporting unit. The Company recorded an",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312519052025/d678728d10k.htm",
+            "filing_date": "2019-02-26",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 359911,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "HAS"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F03",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "China manufacturing risk recast as diversification effort",
+        "summary": "The 2015 10-K states that the substantial majority of toy products are made in China. The 2018 10-K reframes the issue around ongoing efforts to diversify sourcing into India and Vietnam, a subtle shift from a static dependence disclosure to a mitigation narrative.",
+        "why_rag_misses_this": "The two statements sit in risk-factor and business sections of different 10-Ks, with no explicit reconciliation of how much sourcing actually moved.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "China Sourcing",
+        "tickers_involved": [
+          "HAS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HAS_10-K_2016-02-24",
+            "ticker": "HAS",
+            "year": 2015,
+            "section": "Item 1. Business",
+            "quote": "The countries of the Far East, particularly China, constitute the largest manufacturing center of toys in the world and the substantial majority of our toy products are manufactured in China.",
+            "interpretation": "China is disclosed as the core manufacturing base.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 39292,
+            "matched_excerpt": "The countries of the Far East, particularly China, constitute the largest manufacturing center of toys in the world and the substantial majority of our toy products are manufactured in China.",
+            "context_before": "otiation with our suppliers during the year. The manufacturing processes of our vendors include injection molding, blow molding, spray painting, printing, box making and assembly. ",
+            "context_after": " The 1996 implementation of the General Agreement on Tariffs and Trade reduced or eliminated customs duties on many of the products imported by us. Competition We are a worldwide l",
+            "context_snippet": "otiation with our suppliers during the year. The manufacturing processes of our vendors include injection molding, blow molding, spray painting, printing, box making and assembly. The countries of the Far East, particularly China, constitute the largest manufacturing center of toys in the world and the substantial majority of our toy products are manufactured in China. The 1996 implementation of the General Agreement on Tariffs and Trade reduced or eliminated customs duties on many of the products imported by us. Competition We are a worldwide l",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312516475520/d120433d10k.htm",
+            "filing_date": "2016-02-24",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "HAS_10-K_2019-02-26",
+            "ticker": "HAS",
+            "year": 2018,
+            "section": "Item 1. Business",
+            "quote": "We are continuing our efforts to diversify our global sourcing mix and decrease our dependence on Chinese manufacturing by increasing production of our products in other countries, including India and Vietnam.",
+            "interpretation": "The later disclosure emphasizes diversification while still acknowledging dependence.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 40666,
+            "matched_excerpt": "We are continuing our efforts to diversify our global sourcing mix and decrease our dependence on Chinese manufacturing by increasing production of our products in other countries, including India and Vietnam.",
+            "context_before": "h August 2015, at which point they were sold to Cartamundi, who continues to manufacture significant quantities of game products for us under a multi-year manufacturing agreement. ",
+            "context_after": " We believe that the manufacturing capacity of our third-party manufacturers, as well as the supply of components, accessories and completed products which we purchase from unaffil",
+            "context_snippet": "h August 2015, at which point they were sold to Cartamundi, who continues to manufacture significant quantities of game products for us under a multi-year manufacturing agreement. We are continuing our efforts to diversify our global sourcing mix and decrease our dependence on Chinese manufacturing by increasing production of our products in other countries, including India and Vietnam. We believe that the manufacturing capacity of our third-party manufacturers, as well as the supply of components, accessories and completed products which we purchase from unaffil",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312519052025/d678728d10k.htm",
+            "filing_date": "2019-02-26",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 439040,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "HAS"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F04",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Indefinite reinvestment assertion reversed by tax reform",
+        "summary": "For years Hasbro said foreign earnings were indefinitely reinvested and therefore not available for U.S. cash needs. After the Tax Cuts and Jobs Act, the 2018 10-K says the company now intends to repatriate substantially all accumulated foreign earnings and has recorded a deemed repatriation liability.",
+        "why_rag_misses_this": "The reinvestment policy is buried in tax and liquidity notes across multiple filings; the reversal is only visible when the before-and-after language is compared directly.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Tax Repatriation",
+        "tickers_involved": [
+          "HAS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HAS_10-K_2016-02-24",
+            "ticker": "HAS",
+            "year": 2015,
+            "section": "Item 7. MD&A",
+            "quote": "Deferred income taxes have not been provided on the majority of undistributed earnings of international subsidiaries as such earnings are indefinitely reinvested by the Company.",
+            "interpretation": "The company asserts that foreign earnings are permanently reinvested.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 180914,
+            "matched_excerpt": "Deferred income taxes have not been provided on the majority of undistributed earnings of international subsidiaries as such earnings are indefinitely reinvested by the Company.",
+            "context_before": "orking capital purposes. As of December 27, 2015, the Companys cash and cash equivalents totaled $976.8 million, substantially all of which is held by international subsidiaries. ",
+            "context_after": " Accordingly, such international cash balances are not available to fund cash requirements in the United States unless the Company changes its reinvestment policy. The Company has ",
+            "context_snippet": "orking capital purposes. As of December 27, 2015, the Companys cash and cash equivalents totaled $976.8 million, substantially all of which is held by international subsidiaries. Deferred income taxes have not been provided on the majority of undistributed earnings of international subsidiaries as such earnings are indefinitely reinvested by the Company. Accordingly, such international cash balances are not available to fund cash requirements in the United States unless the Company changes its reinvestment policy. The Company has ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312516475520/d120433d10k.htm",
+            "filing_date": "2016-02-24",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "HAS_10-K_2019-02-26",
+            "ticker": "HAS",
+            "year": 2018,
+            "section": "Note 11. Income Taxes",
+            "quote": "The Tax Act eliminates the deferral of U.S. income tax on these foreign earnings by imposing a transition tax which is a one-time mandatory deemed repatriation tax. As a result we now intend to repatriate substantially all of our accumulated foreign earnings.",
+            "interpretation": "The prior reinvestment position is explicitly reversed after tax reform.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 337687,
+            "matched_excerpt": "The Tax Act eliminates the deferral of U.S. income tax on these foreign earnings by imposing a transition tax which is a one-time mandatory deemed repatriation tax. As a result we now intend to repatriate substantially all of our accumulated foreign earnings.",
+            "context_before": "uld expire beginning in 2019. We previously considered the earnings in our non-U.S. subsidiaries to be indefinitely reinvested and, accordingly, recorded no deferred income taxes. ",
+            "context_after": " The Company still has significant cash needs outside the United States and continues to consistently monitor and analyze its global working capital and cash requirements. However,",
+            "context_snippet": "uld expire beginning in 2019. We previously considered the earnings in our non-U.S. subsidiaries to be indefinitely reinvested and, accordingly, recorded no deferred income taxes. The Tax Act eliminates the deferral of U.S. income tax on these foreign earnings by imposing a transition tax which is a one-time mandatory deemed repatriation tax. As a result we now intend to repatriate substantially all of our accumulated foreign earnings. The Company still has significant cash needs outside the United States and continues to consistently monitor and analyze its global working capital and cash requirements. However,",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312519052025/d678728d10k.htm",
+            "filing_date": "2019-02-26",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 471963,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "HAS"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F05",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Frozen pension plans end in $110.8 million settlement",
+        "summary": "The 2015 10-K describes the long-standing freeze of the major U.S. pension plans. The 2019 second-quarter 10-Q discloses that the U.S. plan was settled in May 2019 with a $110.8 million non-operating charge, moving pension risk from an ongoing obligation to a realized accounting event.",
+        "why_rag_misses_this": "The freeze disclosure is in a pension note years before the settlement charge appears in an interim filing; retrieving either passage alone misses the transition.",
+        "timeline_span": "2015 -> 2019",
+        "topic": "Pension De-risking",
+        "tickers_involved": [
+          "HAS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HAS_10-K_2016-02-24",
+            "ticker": "HAS",
+            "year": 2015,
+            "section": "Note 14. Pension, Postretirement and Postemployment Benefits",
+            "quote": "In 2007, for the two major plans covering its non-union employees, the Company froze benefits being accrued effective at the end of December 2007.",
+            "interpretation": "The pension obligations are presented as frozen but still ongoing.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 320374,
+            "matched_excerpt": "In 2007, for the two major plans covering its non-union employees, the Company froze benefits being accrued effective at the end of December 2007.",
+            "context_before": "Benefits under the remaining plans are based primarily on fixed amounts for specified years of service. Of these remaining plans, the plan covering union employees is also funded. ",
+            "context_after": " Following the August 2015 sale of its manufacturing facility in East Longmeadow, MA, the Company elected to freeze benefits related to its major plan covering union employees. At ",
+            "context_snippet": "Benefits under the remaining plans are based primarily on fixed amounts for specified years of service. Of these remaining plans, the plan covering union employees is also funded. In 2007, for the two major plans covering its non-union employees, the Company froze benefits being accrued effective at the end of December 2007. Following the August 2015 sale of its manufacturing facility in East Longmeadow, MA, the Company elected to freeze benefits related to its major plan covering union employees. At ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312516475520/d120433d10k.htm",
+            "filing_date": "2016-02-24",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "HAS_10-Q_2019-07-31",
+            "ticker": "HAS",
+            "year": 2019,
+            "section": "Note 8. Pension and Postretirement Benefits",
+            "quote": "the Company recognized a non-operating settlement charge of $110,777 related to pension losses, reclassified from accumulated other comprehensive loss to other (income) expense",
+            "interpretation": "The frozen plan is ultimately settled, crystallizing a large charge.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 38994,
+            "matched_excerpt": "the Company recognized a non-operating settlement charge of $110,777 related to pension losses, reclassified from accumulated other comprehensive loss to other (income) expense",
+            "context_before": " of administrative expenses for the Company's future matching contributions under the Company's 401(k) plan. Upon settlement of the pension liability, which occurred in May, 2019, ",
+            "context_after": " in the Company's consolidated statements of operations, adjusted for market conditions and settlement costs at benefit distribution. As of June 30, 2019, the Company had unrecogni",
+            "context_snippet": " of administrative expenses for the Company's future matching contributions under the Company's 401(k) plan. Upon settlement of the pension liability, which occurred in May, 2019, the Company recognized a non-operating settlement charge of $110,777 related to pension losses, reclassified from accumulated other comprehensive loss to other (income) expense in the Company's consolidated statements of operations, adjusted for market conditions and settlement costs at benefit distribution. As of June 30, 2019, the Company had unrecogni",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000004608019000100/has-20190630x10q.htm",
+            "filing_date": "2019-07-31",
+            "form": "10-Q",
+            "period_label": "2019 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 498634,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "HAS"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F06",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Segment and brand KPIs repeatedly redefined",
+        "summary": "The 2015 10-K still organizes revenue around boys, games, girls and preschool. By the 2017 10-K, Hasbro reports by brand portfolio, and by the 2019 first-quarter 10-Q it has realigned segments to put all digital gaming into Entertainment, Licensing and Digital. Long-term comparisons are therefore not on a consistent basis.",
+        "why_rag_misses_this": "Each change is disclosed locally in its own filing; a retriever would not automatically detect that the KPI definitions no longer match across years.",
+        "timeline_span": "2015 -> 2019",
+        "topic": "Segment Reporting",
+        "tickers_involved": [
+          "HAS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HAS_10-K_2016-02-24",
+            "ticker": "HAS",
+            "year": 2015,
+            "section": "Item 1. Business",
+            "quote": "Each of our four product categories, namely boys, games, girls and preschool, generate greater than 10% of our net revenues.",
+            "interpretation": "Revenue is framed around four traditional product categories.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 27406,
+            "matched_excerpt": "Each of our four product categories, namely boys, games, girls and preschool, generate greater than 10% of our net revenues.",
+            "context_before": "omer is geographically located. Certain of our products are licensed to other companies for sale in selected countries where we do not otherwise have a direct business presence. 5 ",
+            "context_after": " For more information, including the amount of net revenues attributable to each of our four product categories, see note 19 to our consolidated financial statements, which are inc",
+            "context_snippet": "omer is geographically located. Certain of our products are licensed to other companies for sale in selected countries where we do not otherwise have a direct business presence. 5 Each of our four product categories, namely boys, games, girls and preschool, generate greater than 10% of our net revenues. For more information, including the amount of net revenues attributable to each of our four product categories, see note 19 to our consolidated financial statements, which are inc",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312516475520/d120433d10k.htm",
+            "filing_date": "2016-02-24",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "HAS_10-Q_2019-05-01",
+            "ticker": "HAS",
+            "year": 2019,
+            "section": "Note 11. Segment Reporting",
+            "quote": "During the first quarter of 2019, the Company realigned its financial reporting segments to include all digital gaming businesses within the re-named Entertainment, Licensing and Digital reporting segment.",
+            "interpretation": "The later segment structure is materially different from the earlier category presentation.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 44285,
+            "matched_excerpt": "During the first quarter of 2019, the Company realigned its financial reporting segments to include all digital gaming businesses within the re-named Entertainment, Licensing and Digital reporting segment.",
+            "context_before": " and television entertainment operations. The Global Operations segment is responsible for sourcing finished products for the Company's U.S. and Canada and International segments. ",
+            "context_after": " As a result of the realignment, U.S. and Canada and the former Entertainment and Licensing segment results for the first quarter of 2018 have been restated to reflect the change. ",
+            "context_snippet": " and television entertainment operations. The Global Operations segment is responsible for sourcing finished products for the Company's U.S. and Canada and International segments. During the first quarter of 2019, the Company realigned its financial reporting segments to include all digital gaming businesses within the re-named Entertainment, Licensing and Digital reporting segment. As a result of the realignment, U.S. and Canada and the former Entertainment and Licensing segment results for the first quarter of 2018 have been restated to reflect the change. ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000004608019000059/maindocument001.htm",
+            "filing_date": "2019-05-01",
+            "form": "10-Q",
+            "period_label": "2019 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 533792,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "HAS"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F07",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Walmart dependence rises as Toys“R”Us disappears",
+        "summary": "In 2016, Walmart was 18% of global revenue and Toys“R”Us was 9%. By 2018, Walmart is 20% and Toys“R”Us is no longer listed, leaving Hasbro even more concentrated in a smaller set of large retailers after the liquidation.",
+        "why_rag_misses_this": "The relevant percentages appear in separate annual reports, and the shift is numerical rather than described as a strategic change.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Customer Concentration",
+        "tickers_involved": [
+          "HAS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HAS_10-K_2017-02-22",
+            "ticker": "HAS",
+            "year": 2016,
+            "section": "Item 1. Business",
+            "quote": "Wal-Mart Stores, Inc., Toys “R” Us, Inc. and Target Corporation who represented 18%, 9% and 9%, respectively, of consolidated global net revenues.",
+            "interpretation": "The 2016 customer mix includes Toys“R”Us at 9% and Walmart at 18%.",
+            "verified": true,
+            "match_type": "normalized",
+            "char_offset": 36500,
+            "matched_excerpt": "Wal-Mart Stores, Inc., Toys R Us, Inc. and Target Corporation who represented 18%, 9% and 9%, respectively, of consolidated global net revenues.",
+            "context_before": "ng to market. During 2016, net revenues from our top five customers accounted for approximately 41% of our consolidated global net revenues, including our three largest customers, ",
+            "context_after": " In the U.S. and Canada segment, approximately 62% of our net revenues were derived from these top three customers. 6 We advertise many of our toy and game products extensively on ",
+            "context_snippet": "ng to market. During 2016, net revenues from our top five customers accounted for approximately 41% of our consolidated global net revenues, including our three largest customers, Wal-Mart Stores, Inc., Toys R Us, Inc. and Target Corporation who represented 18%, 9% and 9%, respectively, of consolidated global net revenues. In the U.S. and Canada segment, approximately 62% of our net revenues were derived from these top three customers. 6 We advertise many of our toy and game products extensively on ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312517052143/d317222d10k.htm",
+            "filing_date": "2017-02-22",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "HAS_10-K_2019-02-26",
+            "ticker": "HAS",
+            "year": 2018,
+            "section": "Note 21. Segment Reporting",
+            "quote": "In 2018 the Company’s largest customers were Wal-Mart Stores, Inc. and Target Corporation. Sales to these customers amounted to 20% and 9%, respectively of consolidated net revenues in 2018.",
+            "interpretation": "Walmart rises to 20% while Toys“R”Us has vanished from the customer list.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 395771,
+            "matched_excerpt": "In 2018 the Companys largest customers were Wal-Mart Stores, Inc. and Target Corporation. Sales to these customers amounted to 20% and 9%, respectively of consolidated net revenues in 2018. In",
+            "context_before": "es and limits as deemed appropriate, a substantial portion of its customers ability to discharge amounts owed is generally dependent upon the overall retail economic environment. ",
+            "context_after": " 2017 and 2016 the Companys largest customers were Wal-Mart Stores, Inc., ToysRUs, Inc. and Target Corporation. Sales to these customers amounted to 19%, 9% and 9%, respectively",
+            "context_snippet": "es and limits as deemed appropriate, a substantial portion of its customers ability to discharge amounts owed is generally dependent upon the overall retail economic environment. In 2018 the Companys largest customers were Wal-Mart Stores, Inc. and Target Corporation. Sales to these customers amounted to 20% and 9%, respectively of consolidated net revenues in 2018. In 2017 and 2016 the Companys largest customers were Wal-Mart Stores, Inc., ToysRUs, Inc. and Target Corporation. Sales to these customers amounted to 19%, 9% and 9%, respectively",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312519052025/d678728d10k.htm",
+            "filing_date": "2019-02-26",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 431642,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "HAS"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F08",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "Power Rangers deal price and payments extend past announcement",
+        "summary": "The first-quarter 2018 filing announces a $522 million Power Rangers purchase. The second-quarter filing shows $534.37 million allocated to the intangible, and the 2019 first-quarter filing shows $87.5 million of deferred and escrow payments still being settled.",
+        "why_rag_misses_this": "The deal is disclosed in pieces across an announcement, a purchase accounting note and later cash-flow payment disclosures; no single passage contains the full timeline.",
+        "timeline_span": "2018 -> 2019",
+        "topic": "Acquisition Accounting",
+        "tickers_involved": [
+          "HAS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HAS_10-Q_2018-05-02",
+            "ticker": "HAS",
+            "year": 2018,
+            "section": "Note 11. Subsequent Event",
+            "quote": "On May 1, 2018, the Company announced that it has entered into a definitive agreement with Saban Properties LLC to purchase Saban’s Power Rangers and several other entertainment brands for $522,000 to be paid in a combination of cash and stock.",
+            "interpretation": "The initial public announcement sets the deal at $522 million.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 52471,
+            "matched_excerpt": "On May 1, 2018, the Company announced that it has entered into a definitive agreement with Saban Properties LLC to purchase Saban’s Power Rangers and several other entertainment brands for $522,000 to be paid in a combination of cash and stock.",
+            "context_before": "THERING and MONOPOLY, totaled $203,542 for the first quarter of 2018, compared to revenues of $253,289 for the first quarter of 2017. (11) Subsequent Event Power Rangers Agreement ",
+            "context_after": " Hasbro has previously paid Saban Brands $22,250 pursuant to the Power Rangers master toy license agreement, announced by the parties in February of 2018, that was scheduled to beg",
+            "context_snippet": "THERING and MONOPOLY, totaled $203,542 for the first quarter of 2018, compared to revenues of $253,289 for the first quarter of 2017. (11) Subsequent Event Power Rangers Agreement On May 1, 2018, the Company announced that it has entered into a definitive agreement with Saban Properties LLC to purchase Saban’s Power Rangers and several other entertainment brands for $522,000 to be paid in a combination of cash and stock. Hasbro has previously paid Saban Brands $22,250 pursuant to the Power Rangers master toy license agreement, announced by the parties in February of 2018, that was scheduled to beg",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000004608018000079/maindocument001.htm",
+            "filing_date": "2018-05-02",
+            "form": "10-Q",
+            "period_label": "2018 Q2"
+          },
+          {
+            "doc_id": "HAS_10-Q_2018-08-01",
+            "ticker": "HAS",
+            "year": 2018,
+            "section": "Note 3. Asset Acquisition",
+            "quote": "$534,370 was recorded as an intangible asset – Power Rangers IP rights, which will be amortized over a period of 25 years",
+            "interpretation": "The completed allocation is larger and includes a 25-year amortization period.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 29535,
+            "matched_excerpt": "$534,370 was recorded as an intangible asset – Power Rangers IP rights, which will be amortized over a period of 25 years",
+            "context_before": "alued at $280,397. 4. An additional $75,000 will be paid in January 2019 with no contingencies. The total purchase price was allocated on a relative fair value basis as follows: • ",
+            "context_after": "; • $7,884 as current assets; • $325 as capitalized production costs; and • $6,729 as other current liabilities. (4) Earnings (Loss) Per Share Net earnings per share data for the q",
+            "context_snippet": "alued at $280,397. 4. An additional $75,000 will be paid in January 2019 with no contingencies. The total purchase price was allocated on a relative fair value basis as follows: • $534,370 was recorded as an intangible asset – Power Rangers IP rights, which will be amortized over a period of 25 years; • $7,884 as current assets; • $325 as capitalized production costs; and • $6,729 as other current liabilities. (4) Earnings (Loss) Per Share Net earnings per share data for the q",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000004608018000118/maindocument001.htm",
+            "filing_date": "2018-08-01",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          },
+          {
+            "doc_id": "HAS_10-Q_2019-05-01",
+            "ticker": "HAS",
+            "year": 2019,
+            "section": "Item 7. MD&A",
+            "quote": "During the first quarter of 2019, related to the 2018 POWER RANGERS acquisition, the Company paid $87.5 million to Saban Properties which consisted of a $75.0 million deferred purchase price payment and $12.5 million released from escrow.",
+            "interpretation": "Cash settlement of the acquisition continues into 2019.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 96919,
+            "matched_excerpt": "During the first quarter of 2019, related to the 2018 POWER RANGERS acquisition, the Company paid $87.5 million to Saban Properties which consisted of a $75.0 million deferred purchase price payment and $12.5 million released from escrow.",
+            "context_before": "lion compared to $70.8 million in the first quarter of 2018 reflecting a higher dividend rate on the February 2019 dividend payment compared to the February 2018 dividend payment. ",
+            "context_after": " As of March 31, 2019, $12.5 million remains held in escrow and is scheduled to be paid to Saban Properties in June 2019. Financing activities in the first quarter of 2019 and 2018",
+            "context_snippet": "lion compared to $70.8 million in the first quarter of 2018 reflecting a higher dividend rate on the February 2019 dividend payment compared to the February 2018 dividend payment. During the first quarter of 2019, related to the 2018 POWER RANGERS acquisition, the Company paid $87.5 million to Saban Properties which consisted of a $75.0 million deferred purchase price payment and $12.5 million released from escrow. As of March 31, 2019, $12.5 million remains held in escrow and is scheduled to be paid to Saban Properties in June 2019. Financing activities in the first quarter of 2019 and 2018",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000004608019000059/maindocument001.htm",
+            "filing_date": "2019-05-01",
+            "form": "10-Q",
+            "period_label": "2019 Q1"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 200699,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "HAS"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F09",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "MEDIUM",
+        "title": "Excess retail inventory carries from 2018 into 2019",
+        "summary": "The 2018 10-K attributes higher inventories partly to sales declines and new markets while noting European inventory reductions and obsolescence. The 2019 first-quarter 10-Q says the company is still clearing higher-than-normal U.S. inventory left from the fourth quarter of 2018.",
+        "why_rag_misses_this": "Inventory commentary is spread across annual and interim MD&A, and the carryover is described with different wording in each filing.",
+        "timeline_span": "2018 -> 2019",
+        "topic": "Inventory Risk",
+        "tickers_involved": [
+          "HAS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HAS_10-K_2019-02-26",
+            "ticker": "HAS",
+            "year": 2018,
+            "section": "Item 7. MD&A",
+            "quote": "The increase in inventories, excluding the impact of foreign exchange, is due in part to sales declines as well as new markets, partially offset by reduced inventory levels in Europe and higher inventory obsolescence in 2018.",
+            "interpretation": "Year-end inventory is elevated and partly tied to weaker sales.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 213534,
+            "matched_excerpt": "The increase in inventories, excluding the impact of foreign exchange, is due in part to sales declines as well as new markets, partially offset by reduced inventory levels in Europe and higher inventory obsolescence in 2018.",
+            "context_before": "nventories increased 2% at the end of 2018 compared to 2017. Excluding the unfavorable foreign currency impact of $20.2 million, inventories increased 7% in 2018 compared to 2017. ",
+            "context_after": " The Company continues to work to improve inventory management with a focus on ensuring we have the right levels of inventory in new and growing brands. Inventories increased 12% a",
+            "context_snippet": "nventories increased 2% at the end of 2018 compared to 2017. Excluding the unfavorable foreign currency impact of $20.2 million, inventories increased 7% in 2018 compared to 2017. The increase in inventories, excluding the impact of foreign exchange, is due in part to sales declines as well as new markets, partially offset by reduced inventory levels in Europe and higher inventory obsolescence in 2018. The Company continues to work to improve inventory management with a focus on ensuring we have the right levels of inventory in new and growing brands. Inventories increased 12% a",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312519052025/d678728d10k.htm",
+            "filing_date": "2019-02-26",
+            "form": "10-K",
+            "period_label": "FY2018"
+          },
+          {
+            "doc_id": "HAS_10-Q_2019-05-01",
+            "ticker": "HAS",
+            "year": 2019,
+            "section": "Item 7. MD&A",
+            "quote": "inventories at March 31, 2019 increased slightly as a result of higher inventories in the U.S. as the Company continues to clear though higher than normal inventories levels remaining from the fourth quarter of 2018",
+            "interpretation": "The excess inventory problem persists into the next fiscal year.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 92270,
+            "matched_excerpt": "inventories at March 31, 2019 increased slightly as a result of higher inventories in the U.S. as the Company continues to clear though higher than normal inventories levels remaining from the fourth quarter of 2018",
+            "context_before": " the timing of collections. Inventories decreased 5% to $491.8 million at March 31, 2019 from $517.4 million at April 1, 2018. Absent the $28.4 million impact of foreign exchange, ",
+            "context_after": ", offset by inventory reductions in the Company’s European and Latin America markets. Prepaid expenses and other current assets increased 4% to $305.1 million at March 31, 2019 fro",
+            "context_snippet": " the timing of collections. Inventories decreased 5% to $491.8 million at March 31, 2019 from $517.4 million at April 1, 2018. Absent the $28.4 million impact of foreign exchange, inventories at March 31, 2019 increased slightly as a result of higher inventories in the U.S. as the Company continues to clear though higher than normal inventories levels remaining from the fourth quarter of 2018, offset by inventory reductions in the Company’s European and Latin America markets. Prepaid expenses and other current assets increased 4% to $305.1 million at March 31, 2019 fro",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000004608019000059/maindocument001.htm",
+            "filing_date": "2019-05-01",
+            "form": "10-Q",
+            "period_label": "2019 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 65775,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "HAS"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F10",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Pension return assumption cut from 7.00% to 4.75%",
+        "summary": "The 2015 10-K uses a 7.00% expected return on U.S. pension assets. The 2018 10-K lowers the long-term total return goal to 4.75%, a major assumption shift that raises the cost of maintaining the remaining plans before their termination.",
+        "why_rag_misses_this": "The assumption changes are small numbers inside multi-year pension notes; retrieval would need to compare the same assumption across filings.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Pension Assumptions",
+        "tickers_involved": [
+          "HAS"
+        ],
+        "evidence": [
+          {
+            "doc_id": "HAS_10-K_2016-02-24",
+            "ticker": "HAS",
+            "year": 2015,
+            "section": "Item 7. MD&A",
+            "quote": "the Company’s estimate of expected return on plan assets used in the calculation of 2015 pension expense for the U.S. plans was 7.00%",
+            "interpretation": "The 2015 expected-return assumption is 7.00%.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 209891,
+            "matched_excerpt": "the Companys estimate of expected return on plan assets used in the calculation of 2015 pension expense for the U.S. plans was 7.00%.",
+            "context_before": "r the investment classes of assets held by the plan, the allocation of plan assets among those investment classes, and the current economic environment. Based on this information, ",
+            "context_after": " A decrease in the estimate used for expected return on plan assets would increase pension expense, while an increase in this estimate would decrease pension expense. A decrease of",
+            "context_snippet": "r the investment classes of assets held by the plan, the allocation of plan assets among those investment classes, and the current economic environment. Based on this information, the Companys estimate of expected return on plan assets used in the calculation of 2015 pension expense for the U.S. plans was 7.00%. A decrease in the estimate used for expected return on plan assets would increase pension expense, while an increase in this estimate would decrease pension expense. A decrease of",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312516475520/d120433d10k.htm",
+            "filing_date": "2016-02-24",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "HAS_10-K_2019-02-26",
+            "ticker": "HAS",
+            "year": 2018,
+            "section": "Note 15. Pension, Postretirement and Postemployment Benefits",
+            "quote": "The shared long-term total return goal, presently 4.75%, includes income plus realized and unrealized gains and/or losses on the Plan’s assets.",
+            "interpretation": "The return assumption has been cut by 225 basis points by 2018.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 365121,
+            "matched_excerpt": "The shared long-term total return goal, presently 4.75%, includes income plus realized and unrealized gains and/or losses on the Plans assets.",
+            "context_before": "ble laws and regulations. The Plan Assets allocations are structured to meet a long-term targeted total return consistent with the ongoing nature of the pension plan liabilities. ",
+            "context_after": " Utilizing generally accepted diversification techniques, the Plan Assets, in aggregate and at the individual portfolio level, are invested so that the total portfolio risk exposur",
+            "context_snippet": "ble laws and regulations. The Plan Assets allocations are structured to meet a long-term targeted total return consistent with the ongoing nature of the pension plan liabilities. The shared long-term total return goal, presently 4.75%, includes income plus realized and unrealized gains and/or losses on the Plans assets. Utilizing generally accepted diversification techniques, the Plan Assets, in aggregate and at the individual portfolio level, are invested so that the total portfolio risk exposur",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/46080/000119312519052025/d678728d10k.htm",
+            "filing_date": "2019-02-26",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 471637,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "HAS"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "Retail Concentration & Toys“R”Us",
+        "trajectory": "From a diversified top-customer base that still included Toys“R”Us to a Walmart-led base after Toys“R”Us liquidation.",
+        "milestones": [
+          {
+            "year": 2016,
+            "doc_id": "HAS_10-K_2017-02-22",
+            "stance": "Toys“R”Us was 9% of global revenues"
+          },
+          {
+            "year": 2018,
+            "doc_id": "HAS_10-K_2019-02-26",
+            "stance": "Liquidation cuts sales and discounts inventory"
+          },
+          {
+            "year": 2019,
+            "doc_id": "HAS_10-Q_2019-05-01",
+            "stance": "Securities class action follows retail collapse"
+          }
+        ]
+      },
+      {
+        "theme": "Brand Portfolio & Segment Reporting",
+        "trajectory": "From four product categories to brand portfolios and finally a digital-gaming realigned segment structure.",
+        "milestones": [
+          {
+            "year": 2016,
+            "doc_id": "HAS_10-K_2016-02-24",
+            "stance": "Four product categories dominate revenue reporting"
+          },
+          {
+            "year": 2017,
+            "doc_id": "HAS_10-K_2017-02-22",
+            "stance": "Brand portfolio reporting replaces historical categories"
+          },
+          {
+            "year": 2019,
+            "doc_id": "HAS_10-Q_2019-05-01",
+            "stance": "Digital gaming realigned into Entertainment, Licensing and Digital"
+          }
+        ]
+      },
+      {
+        "theme": "China Manufacturing & Sourcing",
+        "trajectory": "From explicit China dependence to gradual diversification into India and Vietnam, with tariff-driven inventory timing.",
+        "milestones": [
+          {
+            "year": 2016,
+            "doc_id": "HAS_10-K_2016-02-24",
+            "stance": "Substantial majority of toys made in China"
+          },
+          {
+            "year": 2018,
+            "doc_id": "HAS_10-K_2019-02-26",
+            "stance": "Sourcing diversified toward India and Vietnam"
+          },
+          {
+            "year": 2019,
+            "doc_id": "HAS_10-Q_2019-07-31",
+            "stance": "Tariff fear pulls imports forward, raising warehousing"
+          }
+        ]
+      },
+      {
+        "theme": "Pension De-risking & Tax Repatriation",
+        "trajectory": "From frozen pension plans and indefinitely reinvested foreign cash to plan settlement and mandatory repatriation tax.",
+        "milestones": [
+          {
+            "year": 2016,
+            "doc_id": "HAS_10-K_2016-02-24",
+            "stance": "Major U.S. pension benefits frozen since 2007"
+          },
+          {
+            "year": 2018,
+            "doc_id": "HAS_10-K_2019-02-26",
+            "stance": "Pension termination approved; repatriation tax recorded"
+          },
+          {
+            "year": 2019,
+            "doc_id": "HAS_10-Q_2019-07-31",
+            "stance": "U.S. pension settled with $110.8 million charge"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 21,
+      "verified_quotes": 21,
+      "exact_or_normalized_quotes": 16,
+      "exact_or_normalized_rate_pct": 76.2,
+      "verification_rate_pct": 100.0
+    }
+  }
+}

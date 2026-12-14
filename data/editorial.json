@@ -23,15 +23,21 @@
     "TSLA_PROXIES": {
       "F01": "2018 proxy called the pay committee independent; the 2024 proxy reproduces a court finding of undisclosed conflicts",
       "F06": "2024 proxy calls Texas and Delaware law 'substantially equivalent'; a later proxy documents a 3% derivative-suit threshold",
-      "F08": "Tornetta fee request disclosed at 29.4M shares, later at about $65 million"
+      "F08": "Tornetta fee request disclosed at 29.4M shares, later at about $65 million",
+      "F09": "Multi-year proxy proposals to remove supermajority voting requirements discontinued after 2025 vote"
     },
     "TSLA": {
       "F02": "2016 'full self-driving hardware' language versus later 'driver must remain fully engaged' language",
       "F03": "Buffalo program payment described as immaterial in later filings",
+      "F05": "Key-person dependency risk narrowed from engineering leadership to CEO Elon Musk",
+      "F06": "Regulatory credit sales move from primary margin contributor to lower share of automotive profit",
+      "F08": "Solar Roof volume-production timeline revised across multi-year 10-K filings",
+      "F09": "2017 Model 3 production-ramp guidance followed by 2018 bottleneck disclosures",
       "F10": "2017 'no material exposure' on cash-equivalent rates versus $1.68B of interest income in 2025"
     },
     "NVDA": {
       "F01": "FY2018 10-K credits crypto mining for OEM GPU growth; FY2022 10-K says the impact cannot be estimated",
+      "F02": "China export-control risk disclosures shift from general trade language to data-center market restrictions",
       "F05": "Supply commitments disclosed at $9B (FY2022) and $95B (FY2026)",
       "F07": "Inventory provisions disclosed at $354M and later $7.2B",
       "F09": "Risk factors move from IP litigation to securities and governance proceedings",

@@ -167,3 +167,49 @@ def test_committed_runs_rescore_to_committed_results_and_adjudication() -> None:
     controls = [adj["runs"][r["run_id"]] for r in fresh["runs"] if r["is_control"]]
     assert adj["adjudicated_case_hits"] == sum(a["on_topic"] for a in cases)
     assert adj["adjudicated_control_hits"] == sum(a["on_topic"] for a in controls)
+
+
+def test_phase2_preregistered_runs_rescore_and_have_zero_cutoff_leaks() -> None:
+    import hashlib
+
+    base = ROOT / "data" / "backtest"
+    p2_cases_path = base / "phase2_cases.json"
+    p2_results_path = base / "phase2_results.json"
+    p2_adj_path = base / "phase2_adjudication.json"
+    p2_runs_dir = base / "phase2_runs"
+    if not p2_results_path.exists():
+        pytest.skip("no committed phase 2 backtest runs")
+
+    p2_cases = load_cases(p2_cases_path)
+    assert len(p2_cases) == 4
+    for c in p2_cases:
+        re.compile(c["topic_regex"])
+        start, end = c["violation_window"]
+        assert start <= end <= c["filed_before"]
+        assert c["enforcement"]["url"].startswith("https://www.sec.gov/")
+        assert c["ticker"] != c["control_ticker"]
+
+    expected_sha = hashlib.sha256(p2_cases_path.read_bytes()).hexdigest()
+    committed = json.loads(p2_results_path.read_text(encoding="utf-8"))
+    adj = json.loads(p2_adj_path.read_text(encoding="utf-8"))
+    assert committed["phase2_cases_sha256"] == expected_sha
+    assert adj["phase2_cases_sha256"] == expected_sha
+
+    fresh = score_all(runs_dir=p2_runs_dir, cases=p2_cases)
+    assert {"phase": 2, "phase2_cases_sha256": expected_sha, **fresh} == committed
+
+    case_by_id = {c["id"]: c for c in p2_cases}
+    for r in fresh["runs"]:
+        run_payload = json.loads((p2_runs_dir / f"{r['run_id']}.json").read_text(encoding="utf-8"))
+        cutoff = case_by_id[r["case_id"]]["filed_before"]
+        assert all(f["filing_date"] < cutoff for f in run_payload["filings"])
+
+        a = adj["runs"][r["run_id"]]
+        assert a["rule_hit"] == r["hit"]
+        assert not a["on_topic"] or a["rule_hit"]
+
+    cases = [adj["runs"][r["run_id"]] for r in fresh["runs"] if not r["is_control"]]
+    controls = [adj["runs"][r["run_id"]] for r in fresh["runs"] if r["is_control"]]
+    assert adj["adjudicated_case_hits"] == sum(a["on_topic"] for a in cases)
+    assert adj["adjudicated_control_hits"] == sum(a["on_topic"] for a in controls)
+

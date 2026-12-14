@@ -1,0 +1,1142 @@
+{
+  "run_id": "MAT_TAX_VALUATION__MAT",
+  "case_id": "MAT_TAX_VALUATION",
+  "is_control": false,
+  "ticker": "MAT",
+  "company_name": "MATTEL INC /DE/",
+  "cik": "0000063276",
+  "is_sector_audit": false,
+  "filed_before": "2019-08-08",
+  "generated_at": "2026-12-14T15:07:18.300033+00:00",
+  "filings": [
+    {
+      "doc_id": "MAT_10-K_2016-02-25",
+      "ticker": "MAT",
+      "company_name": "MATTEL INC /DE/",
+      "form": "10-K",
+      "year": 2015,
+      "filing_date": "2016-02-25",
+      "report_date": "2015-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828016011701/mat1231201510-k.htm",
+      "chars": 377652,
+      "est_tokens": 80011
+    },
+    {
+      "doc_id": "MAT_10-K_2017-02-23",
+      "ticker": "MAT",
+      "company_name": "MATTEL INC /DE/",
+      "form": "10-K",
+      "year": 2016,
+      "filing_date": "2017-02-23",
+      "report_date": "2016-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828017001638/mat1231201610-k.htm",
+      "chars": 377076,
+      "est_tokens": 79888
+    },
+    {
+      "doc_id": "MAT_10-Q_2017-04-27",
+      "ticker": "MAT",
+      "company_name": "MATTEL INC /DE/",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-04-27",
+      "report_date": "2017-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828017004404/mat3311710-q.htm",
+      "chars": 136332,
+      "est_tokens": 28883
+    },
+    {
+      "doc_id": "MAT_10-Q_2017-08-02",
+      "ticker": "MAT",
+      "company_name": "MATTEL INC /DE/",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-08-02",
+      "report_date": "2017-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828017007840/mat6301710-q.htm",
+      "chars": 156142,
+      "est_tokens": 33080
+    },
+    {
+      "doc_id": "MAT_10-Q_2017-10-26",
+      "ticker": "MAT",
+      "company_name": "MATTEL INC /DE/",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-10-26",
+      "report_date": "2017-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828017010230/mat9301710-q.htm",
+      "chars": 183004,
+      "est_tokens": 38772
+    },
+    {
+      "doc_id": "MAT_10-K_2018-02-27",
+      "ticker": "MAT",
+      "company_name": "MATTEL INC /DE/",
+      "form": "10-K",
+      "year": 2017,
+      "filing_date": "2018-02-27",
+      "report_date": "2017-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828018002322/mat1231201710-k.htm",
+      "chars": 423787,
+      "est_tokens": 89785
+    },
+    {
+      "doc_id": "MAT_10-Q_2018-04-26",
+      "ticker": "MAT",
+      "company_name": "MATTEL INC /DE/",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-04-26",
+      "report_date": "2018-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828018005116/mat3311810-q.htm",
+      "chars": 149131,
+      "est_tokens": 31595
+    },
+    {
+      "doc_id": "MAT_10-Q_2018-07-25",
+      "ticker": "MAT",
+      "company_name": "MATTEL INC /DE/",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-07-25",
+      "report_date": "2018-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828018009592/mat6301810-q.htm",
+      "chars": 176986,
+      "est_tokens": 37497
+    },
+    {
+      "doc_id": "MAT_10-Q_2018-10-25",
+      "ticker": "MAT",
+      "company_name": "MATTEL INC /DE/",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-10-25",
+      "report_date": "2018-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828018012921/mat9301810-q.htm",
+      "chars": 188453,
+      "est_tokens": 39926
+    },
+    {
+      "doc_id": "MAT_10-K_2019-02-22",
+      "ticker": "MAT",
+      "company_name": "MATTEL INC /DE/",
+      "form": "10-K",
+      "year": 2018,
+      "filing_date": "2019-02-22",
+      "report_date": "2018-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828019001744/mat1231201810-k.htm",
+      "chars": 427054,
+      "est_tokens": 90477
+    },
+    {
+      "doc_id": "MAT_10-Q_2019-04-26",
+      "ticker": "MAT",
+      "company_name": "MATTEL INC /DE/",
+      "form": "10-Q",
+      "year": 2019,
+      "filing_date": "2019-04-26",
+      "report_date": "2019-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828019004744/mat3311910-q.htm",
+      "chars": 146240,
+      "est_tokens": 30983
+    },
+    {
+      "doc_id": "MAT_10-Q_2019-07-26",
+      "ticker": "MAT",
+      "company_name": "MATTEL INC /DE/",
+      "form": "10-Q",
+      "year": 2019,
+      "filing_date": "2019-07-26",
+      "report_date": "2019-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828019009058/mat6301910-q.htm",
+      "chars": 172672,
+      "est_tokens": 36583
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 677204,
+    "cached_tokens": 0,
+    "completion_tokens": 20334,
+    "reasoning_tokens": 13678,
+    "total_tokens": 697538,
+    "latency_seconds": 206.87,
+    "estimated_cost_usd": 0.0779,
+    "cached_followup_cost_usd": 0.0073,
+    "sonnet_equiv_cost_usd": 2.03
+  },
+  "report": {
+    "executive_summary": "Mattel's multi-year record shows a premium toy maker with an unsecured revolver, a $1.52 dividend, and confident deferred-tax assumptions turning into a leveraged, secured-borrowing, IP-licensing turnaround after the Toys \"R\" Us liquidation, the Disney Princess license loss, credit downgrades, a dividend suspension, and a $561.9 million U.S. tax valuation allowance. Across the filings, repeated cost programs and disclosure restructurings partly mask a structural revenue decline and a sharply higher interest burden. The most important cross-year signal is that balance-sheet flexibility and tax confidence eroded well before the 2017 loss was fully visible in headline earnings.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Dividend policy reversed from return-cash framework to suspension",
+        "summary": "The 2016 10-K still framed dividends and buybacks as the default use of free cash flow, but by the third quarter of 2017 the board suspended the quarterly dividend. The reversal came after the Toys \"R\" Us bankruptcy and as leverage and restructuring charges rose.",
+        "why_rag_misses_this": "A top-K search for \"dividend\" would retrieve the later suspension, but not necessarily the earlier capital-framework sentence in a different section of a different year's 10-K.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Dividend Policy",
+        "tickers_involved": [
+          "MAT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "MAT_10-K_2017-02-23",
+            "ticker": "MAT",
+            "year": 2016,
+            "section": "Item 7. MD&A - Capital and Investment Framework",
+            "quote": "Over the long term, assuming annual cash flows from operating activities remain strong, Mattel plans to use its free cash flows to invest in strategic acquisitions and to return funds to stockholders through cash dividends and share repurchases.",
+            "interpretation": "The 2016 filing presented dividends and repurchases as the normal destination for free cash flow.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 135747,
+            "matched_excerpt": "Over the long term, assuming annual cash flows from operating activities remain strong, Mattel plans to use its free cash flows to invest in strategic acquisitions and to return funds to stockholders through cash dividends and share repurchases.",
+            "context_before": "s annually to maintain and grow the business; • To make strategic opportunistic acquisitions; and • To return excess funds to stockholders through dividends and share repurchases. ",
+            "context_after": " Mattel’s share repurchase program has no expiration date and repurchases will take place from time to time, depending on market conditions. The ability to successfully implement t",
+            "context_snippet": "s annually to maintain and grow the business; • To make strategic opportunistic acquisitions; and • To return excess funds to stockholders through dividends and share repurchases. Over the long term, assuming annual cash flows from operating activities remain strong, Mattel plans to use its free cash flows to invest in strategic acquisitions and to return funds to stockholders through cash dividends and share repurchases. Mattel’s share repurchase program has no expiration date and repurchases will take place from time to time, depending on market conditions. The ability to successfully implement t",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828017001638/mat1231201610-k.htm",
+            "filing_date": "2017-02-23",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "MAT_10-Q_2017-10-26",
+            "ticker": "MAT",
+            "year": 2017,
+            "section": "Note 23. Subsequent Event",
+            "quote": "On October 26, 2017, Mattel announced that its Board of Directors determined to suspend the Company's quarterly dividend beginning in the fourth quarter of 2017.",
+            "interpretation": "The 2017 suspension directly contradicts the prior capital-return framework and signals a liquidity shift.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 101459,
+            "matched_excerpt": "On October 26, 2017, Mattel announced that its Board of Directors determined to suspend the Company's quarterly dividend beginning in the fourth quarter of 2017.",
+            "context_before": "period after issuance of the update. Mattel is currently evaluating the impact of the adoption of ASU 2017-12 on its operating results and financial position. 23. Subsequent Event ",
+            "context_after": " 30 Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations. In the discussion that follows, “Mattel” refers to Mattel, Inc. and/or one or mor",
+            "context_snippet": "period after issuance of the update. Mattel is currently evaluating the impact of the adoption of ASU 2017-12 on its operating results and financial position. 23. Subsequent Event On October 26, 2017, Mattel announced that its Board of Directors determined to suspend the Company's quarterly dividend beginning in the fourth quarter of 2017. 30 Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations. In the discussion that follows, “Mattel” refers to Mattel, Inc. and/or one or mor",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828017010230/mat9301710-q.htm",
+            "filing_date": "2017-10-26",
+            "form": "10-Q",
+            "period_label": "2017 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 134830,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "MAT"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F02",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "Credit rating slid from investment-grade A- to speculative Ba2",
+        "summary": "At the start of 2016 Mattel was still describing an A- to BBB+ investment-grade downgrade, but by December 2017 Moody's had cut it to Ba2 with a non-prime short-term rating. The two-year slide preceded the secured-credit-facility pivot and the dividend suspension.",
+        "why_rag_misses_this": "The rating history is scattered across annual financing notes; retrieval of one year's rating sentence does not automatically surface the later speculative-grade downgrade.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Credit Ratings",
+        "tickers_involved": [
+          "MAT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "MAT_10-K_2017-02-23",
+            "ticker": "MAT",
+            "year": 2016,
+            "section": "Note 5. Seasonal Financing and Debt",
+            "quote": "In January 2016, a major credit rating agency changed Mattel's long-term credit rating from A- to BBB+, maintained its short-term credit rating of F2, and changed its outlook from negative to stable.",
+            "interpretation": "The 2016 disclosure still treated Mattel as investment grade with a stable outlook.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 277701,
+            "matched_excerpt": "In January 2016, a major credit rating agency changed Mattel's long-term credit rating from A- to BBB+, maintained its short-term credit rating of F2, and changed its outlook from negative to stable.",
+            "context_before": "r credit rating agency placed Mattel’s Senior Unsecured Debt rating of Baa1 on negative watch. Another major credit rating agency changed Mattel's outlook from stable to negative. ",
+            "context_after": " In January 2015, a major credit rating agency changed Mattel’s long-term credit rating from BBB+ to BBB and maintained its short-term credit rating of A-2 and outlook at stable. A",
+            "context_snippet": "r credit rating agency placed Mattel’s Senior Unsecured Debt rating of Baa1 on negative watch. Another major credit rating agency changed Mattel's outlook from stable to negative. In January 2016, a major credit rating agency changed Mattel's long-term credit rating from A- to BBB+, maintained its short-term credit rating of F2, and changed its outlook from negative to stable. In January 2015, a major credit rating agency changed Mattel’s long-term credit rating from BBB+ to BBB and maintained its short-term credit rating of A-2 and outlook at stable. A",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828017001638/mat1231201610-k.htm",
+            "filing_date": "2017-02-23",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "MAT_10-K_2018-02-27",
+            "ticker": "MAT",
+            "year": 2017,
+            "section": "Item 7. MD&A - Credit Rating",
+            "quote": "In December 2017, Moody's changed Mattel's long-term credit rating to Ba2, changed its short-term credit rating to NP, and changed its outlook to stable.",
+            "interpretation": "By the 2017 filing the rating had crossed into speculative grade, a major change from the prior year.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 156093,
+            "matched_excerpt": "In December 2017, Moody's changed Mattel's long-term credit rating to Ba2, changed its short-term credit rating to NP, and changed its outlook to stable.",
+            "context_before": "ectively. 39 Seasonal Financing See Item 8 \"Financial Statements and Supplementary Data—Note 5 to the Consolidated Financial Statements—Seasonal Financing and Debt.\" Credit Rating ",
+            "context_after": " Standard & Poor's changed Mattel's long-term credit rating to BB-. Fitch changed Mattel's long-term credit rating to BB and changed its short-term credit rating to B. In July 2017",
+            "context_snippet": "ectively. 39 Seasonal Financing See Item 8 \"Financial Statements and Supplementary Data—Note 5 to the Consolidated Financial Statements—Seasonal Financing and Debt.\" Credit Rating In December 2017, Moody's changed Mattel's long-term credit rating to Ba2, changed its short-term credit rating to NP, and changed its outlook to stable. Standard & Poor's changed Mattel's long-term credit rating to BB-. Fitch changed Mattel's long-term credit rating to BB and changed its short-term credit rating to B. In July 2017",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828018002322/mat1231201710-k.htm",
+            "filing_date": "2018-02-27",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 155183,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "MAT"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F03",
+        "category": "CONTRADICTION",
+        "severity": "CRITICAL",
+        "title": "Deferred-tax confidence collapsed into $561.9 million U.S. valuation allowance",
+        "summary": "The 2016 10-K asserted that $450.6 million of net deferred tax assets were more-likely-than-not realizable. Less than a year later, the third-quarter 2017 10-Q recorded a $561.9 million valuation allowance on U.S. federal and state deferred tax assets after a 36-month cumulative U.S. operating loss.",
+        "why_rag_misses_this": "The earlier confidence sentence sits in the tax note of one 10-K, while the later allowance charge appears in a quarterly tax note; a RAG system retrieving only the latest tax discussion would miss the reversal in judgment.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Tax Valuation",
+        "tickers_involved": [
+          "MAT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "MAT_10-K_2017-02-23",
+            "ticker": "MAT",
+            "year": 2016,
+            "section": "Note 3. Income Taxes",
+            "quote": "Management believes it is more-likely-than-not (a greater than 50 percent likelihood) that Mattel will generate sufficient taxable income in the appropriate future periods to realize the benefit of the remaining net deferred income tax assets of $450.6 million.",
+            "interpretation": "The 2016 filing judged the net deferred tax assets to be realizable.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 244861,
+            "matched_excerpt": "Management believes it is more-likely-than-not (a greater than 50 percent likelihood) that Mattel will generate sufficient taxable income in the appropriate future periods to realize the benefit of the remaining net deferred income tax assets of $450.6 million.",
+            "context_before": "nce related to losses without benefits, offset by decreases in the valuation allowance for certain deferred tax assets and expirations of tax loss and/or tax credit carryforwards. ",
+            "context_after": " Changes in enacted tax laws, audits in various jurisdictions around the world, settlements, or acquisitions could negatively impact Mattel’s ability to fully realize all of the be",
+            "context_snippet": "nce related to losses without benefits, offset by decreases in the valuation allowance for certain deferred tax assets and expirations of tax loss and/or tax credit carryforwards. Management believes it is more-likely-than-not (a greater than 50 percent likelihood) that Mattel will generate sufficient taxable income in the appropriate future periods to realize the benefit of the remaining net deferred income tax assets of $450.6 million. Changes in enacted tax laws, audits in various jurisdictions around the world, settlements, or acquisitions could negatively impact Mattel’s ability to fully realize all of the be",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828017001638/mat1231201610-k.htm",
+            "filing_date": "2017-02-23",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "MAT_10-Q_2017-10-26",
+            "ticker": "MAT",
+            "year": 2017,
+            "section": "Note 19. Income Taxes",
+            "quote": "As a result, in the third quarter Mattel established a valuation allowance on its U.S. federal and state deferred tax assets.",
+            "interpretation": "The 2017 quarterly filing reversed that judgment and recognized a large non-cash charge.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 60712,
+            "matched_excerpt": "As a result, in the third quarter Mattel established a valuation allowance on its U.S. federal and state deferred tax assets.",
+            "context_before": "7. The 36-month cumulative U.S. loss from operations is considered strong negative evidence and outweighs other positive subjective evidence, such as projections of future income. ",
+            "context_after": " This results in a discrete charge to the quarter of $561.9 million for the balance of these net deferred tax assets as of December 31, 2016. Further, Mattel has provided zero tax ",
+            "context_snippet": "7. The 36-month cumulative U.S. loss from operations is considered strong negative evidence and outweighs other positive subjective evidence, such as projections of future income. As a result, in the third quarter Mattel established a valuation allowance on its U.S. federal and state deferred tax assets. This results in a discrete charge to the quarter of $561.9 million for the balance of these net deferred tax assets as of December 31, 2016. Further, Mattel has provided zero tax ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828017010230/mat9301710-q.htm",
+            "filing_date": "2017-10-26",
+            "form": "10-Q",
+            "period_label": "2017 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 103080,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "MAT"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F04",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "CRITICAL",
+        "title": "Toys \"R\" Us concentration turned into liquidation write-offs",
+        "summary": "Mattel disclosed Toys \"R\" Us as one of three customers representing 39% of 2016 net sales, then in 2017 reversed sales after its bankruptcy and in 2018 recorded bad debt charges after liquidation. The customer-concentration warning was quantified but its credit exposure was not visible in the sales table alone.",
+        "why_rag_misses_this": "The sales-concentration sentence and the later bad-debt write-off live in different notes and years; chunk retrieval tends to return only the bankruptcy discussion, not the earlier customer mix.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Toys R Us",
+        "tickers_involved": [
+          "MAT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "MAT_10-K_2017-02-23",
+            "ticker": "MAT",
+            "year": 2016,
+            "section": "Item 1. Business - Sales",
+            "quote": "During 2016, Mattel’s three largest customers (Wal-Mart at $1.1 billion, Toys “R” Us at $0.6 billion, and Target at $0.4 billion) accounted for approximately 39% of worldwide consolidated net sales.",
+            "interpretation": "Toys \"R\" Us was a quantified, material customer before its bankruptcy.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 27411,
+            "matched_excerpt": "During 2016, Mattel’s three largest customers (Wal-Mart at $1.1 billion, Toys “R” Us at $0.6 billion, and Target at $0.4 billion) accounted for approximately 39% of worldwide consolidated net sales.",
+            "context_before": "f which features children’s products from the American Girl segment. Additionally, Mattel sells certain of its products online through websites of one or more of its subsidiaries. ",
+            "context_after": " Within countries in the International segment, there is also a concentration of sales to certain large customers that do not operate in the US, none of which exceed 10% of net sal",
+            "context_snippet": "f which features children’s products from the American Girl segment. Additionally, Mattel sells certain of its products online through websites of one or more of its subsidiaries. During 2016, Mattel’s three largest customers (Wal-Mart at $1.1 billion, Toys “R” Us at $0.6 billion, and Target at $0.4 billion) accounted for approximately 39% of worldwide consolidated net sales. Within countries in the International segment, there is also a concentration of sales to certain large customers that do not operate in the US, none of which exceed 10% of net sal",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828017001638/mat1231201610-k.htm",
+            "filing_date": "2017-02-23",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "MAT_10-Q_2018-04-26",
+            "ticker": "MAT",
+            "year": 2018,
+            "section": "Note 2. Accounts Receivable",
+            "quote": "Further, Mattel recorded bad debt expense of approximately $57 million related to outstanding Toys “R” Us receivables as of December 31, 2017.",
+            "interpretation": "The later filing shows that the concentrated customer relationship became a material receivable loss.",
+            "verified": true,
+            "match_type": "normalized",
+            "char_offset": 16458,
+            "matched_excerpt": "Further, Mattel recorded bad debt expense of approximately $57 million related to outstanding Toys \"R\" Us receivables as of December 31, 2017.",
+            "context_before": "As a result of the Toys \"R\" Us liquidation, Mattel reversed net sales which occurred during the first quarter of 2018 and related accounts receivable of approximately $30 million. ",
+            "context_after": " 3. Inventories Inventories include the following: March 31, 2018 March 31, 2017 December 31, 2017 (In thousands) Raw materials and work in process $ 119,704 $ 121,746 $ 101,690 Fi",
+            "context_snippet": "As a result of the Toys \"R\" Us liquidation, Mattel reversed net sales which occurred during the first quarter of 2018 and related accounts receivable of approximately $30 million. Further, Mattel recorded bad debt expense of approximately $57 million related to outstanding Toys \"R\" Us receivables as of December 31, 2017. 3. Inventories Inventories include the following: March 31, 2018 March 31, 2017 December 31, 2017 (In thousands) Raw materials and work in process $ 119,704 $ 121,746 $ 101,690 Fi",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828018005116/mat3311810-q.htm",
+            "filing_date": "2018-04-26",
+            "form": "10-Q",
+            "period_label": "2018 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 268492,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "MAT"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F05",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Disney Princess license exit removed a major sales block",
+        "summary": "The 2015 10-K disclosed that the Disney Princess license expired and was not renewed, with $455.6 million of 2015 gross sales at stake. The 2016 10-K then attributed 47 percentage points of the 52% Other Girls decline to lower Disney Princess sales.",
+        "why_rag_misses_this": "The license expiration is in the business section of one 10-K, while the quantified sales fallout appears in the next year's MD&A; top-K retrieval may return only one side.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Licensing Loss",
+        "tickers_involved": [
+          "MAT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "MAT_10-K_2016-02-25",
+            "ticker": "MAT",
+            "year": 2015,
+            "section": "Item 1. Business - Licenses and Distribution Agreements",
+            "quote": "Mattel’s license agreement with Disney Enterprises, Inc. for the global rights to produce and sell toys based on Disney Princess® characters expired at the end of 2015 and was not renewed.",
+            "interpretation": "The 2015 filing disclosed the loss of a significant licensed property.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 28563,
+            "matched_excerpt": "Mattel’s license agreement with Disney Enterprises, Inc. for the global rights to produce and sell toys based on Disney Princess® characters expired at the end of 2015 and was not renewed.",
+            "context_before": ", respectively. See “Commitments” and Part II, Item 8 “Financial Statements and Supplementary Data—Note 11 to the Consolidated Financial Statements—Commitments and Contingencies.\" ",
+            "context_after": " Gross sales of Disney Princess products were $455.6 million in 2015. However, as evidence of Mattel's continuing relationship with Disney, Mattel recently announced important rene",
+            "context_snippet": ", respectively. See “Commitments” and Part II, Item 8 “Financial Statements and Supplementary Data—Note 11 to the Consolidated Financial Statements—Commitments and Contingencies.\" Mattel’s license agreement with Disney Enterprises, Inc. for the global rights to produce and sell toys based on Disney Princess® characters expired at the end of 2015 and was not renewed. Gross sales of Disney Princess products were $455.6 million in 2015. However, as evidence of Mattel's continuing relationship with Disney, Mattel recently announced important rene",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828016011701/mat1231201510-k.htm",
+            "filing_date": "2016-02-25",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "MAT_10-K_2017-02-23",
+            "ticker": "MAT",
+            "year": 2016,
+            "section": "Item 7. MD&A - Sales",
+            "quote": "The decrease in gross sales was due to lower sales of Other Girls products, partially offset by higher sales of Entertainment products. Of the 52% decrease in Other Girls gross sales, 47% was due to lower sales of Disney Princess products.",
+            "interpretation": "The 2016 filing quantified how much of the brand decline came from that lost license.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 103842,
+            "matched_excerpt": "The decrease in gross sales was due to lower sales of Other Girls products, partially offset by higher sales of Entertainment products. Of the 52% decrease in Other Girls gross sales, 47% was due to lower sales of Disney Princess products.",
+            "context_before": "lion in 2016, a decrease of $209.9 million, or 3%, as compared to $6.28 billion in 2015, with an unfavorable impact from changes in currency exchange rates of 3 percentage points. ",
+            "context_after": " Of the 13% increase in Entertainment gross sales, 12% was due to higher sales of DC Comics products. Cost of Sales Cost of sales as a percentage of net sales was 53.2% in 2016, as",
+            "context_snippet": "lion in 2016, a decrease of $209.9 million, or 3%, as compared to $6.28 billion in 2015, with an unfavorable impact from changes in currency exchange rates of 3 percentage points. The decrease in gross sales was due to lower sales of Other Girls products, partially offset by higher sales of Entertainment products. Of the 52% decrease in Other Girls gross sales, 47% was due to lower sales of Disney Princess products. Of the 13% increase in Entertainment gross sales, 12% was due to higher sales of DC Comics products. Cost of Sales Cost of sales as a percentage of net sales was 53.2% in 2016, as",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828017001638/mat1231201610-k.htm",
+            "filing_date": "2017-02-23",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 96040,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "MAT"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F06",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "Covenant headroom eroded from 2.43x to a modified 4.50x ceiling",
+        "summary": "At the end of 2015 Mattel reported a 2.43x debt-to-EBITDA ratio against a 3.50x maximum. By September 2017 it had negotiated a covenant modification that removed the third-quarter test and raised the allowed ratio to 4.50x for the fourth quarter and 4.25x thereafter.",
+        "why_rag_misses_this": "The initial headroom is in a 2015 financing note, while the later waiver is buried in a 2017 quarterly note; retrieval by \"debt\" does not necessarily connect them.",
+        "timeline_span": "2015 -> 2017",
+        "topic": "Debt Covenants",
+        "tickers_involved": [
+          "MAT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "MAT_10-K_2016-02-25",
+            "ticker": "MAT",
+            "year": 2015,
+            "section": "Note 5. Seasonal Financing and Debt",
+            "quote": "As of December 31, 2015, Mattel’s consolidated debt-to-EBITDA ratio, as calculated per the terms of the credit agreement, was 2.43 to 1 (compared to a maximum allowed of 3.50 to 1)",
+            "interpretation": "The 2015 filing showed substantial covenant headroom.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 275457,
+            "matched_excerpt": "As of December 31, 2015, Mattel’s consolidated debt-to-EBITDA ratio, as calculated per the terms of the credit agreement, was 2.43 to 1 (compared to a maximum allowed of 3.50 to 1)",
+            "context_before": "ing the formulae specified in the credit agreement to calculate the ratios. Mattel was in compliance with such covenants at the end of each fiscal quarter and fiscal year in 2015. ",
+            "context_after": ", and Mattel’s interest coverage ratio was 10.22 to 1 (compared to a minimum required of 3.50 to 1). The credit agreement is a material agreement, and failure to comply with the fi",
+            "context_snippet": "ing the formulae specified in the credit agreement to calculate the ratios. Mattel was in compliance with such covenants at the end of each fiscal quarter and fiscal year in 2015. As of December 31, 2015, Mattel’s consolidated debt-to-EBITDA ratio, as calculated per the terms of the credit agreement, was 2.43 to 1 (compared to a maximum allowed of 3.50 to 1), and Mattel’s interest coverage ratio was 10.22 to 1 (compared to a minimum required of 3.50 to 1). The credit agreement is a material agreement, and failure to comply with the fi",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828016011701/mat1231201510-k.htm",
+            "filing_date": "2016-02-25",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "MAT_10-Q_2017-10-26",
+            "ticker": "MAT",
+            "year": 2017,
+            "section": "Note 8. Seasonal Financing",
+            "quote": "increase the consolidated debt-to-consolidated EBITDA ratio during a covenant modification period to 4.50 to 1.00 for the fourth fiscal quarter of 2017 and 4.25 to 1.00 for each fiscal quarter thereafter.",
+            "interpretation": "The 2017 amendment shows that headroom had deteriorated enough to require a higher ceiling and a modification period.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 24340,
+            "matched_excerpt": "increase the consolidated debt-to-consolidated EBITDA ratio during a covenant modification period to 4.50 to 1.00 for the fourth fiscal quarter of 2017 and 4.25 to 1.00 for each fiscal quarter thereafter.",
+            "context_before": "ditionally, the Credit Facility was amended on September 20, 2017 to remove the consolidated debt-to-consolidated EBITDA ratio requirement for the third fiscal quarter of 2017 and ",
+            "context_after": " The covenant modification period commenced on September 20, 2017 and continues, at a minimum, through the fourth fiscal quarter of 2017 and thereafter until such time as Mattel (i",
+            "context_snippet": "ditionally, the Credit Facility was amended on September 20, 2017 to remove the consolidated debt-to-consolidated EBITDA ratio requirement for the third fiscal quarter of 2017 and increase the consolidated debt-to-consolidated EBITDA ratio during a covenant modification period to 4.50 to 1.00 for the fourth fiscal quarter of 2017 and 4.25 to 1.00 for each fiscal quarter thereafter. The covenant modification period commenced on September 20, 2017 and continues, at a minimum, through the fourth fiscal quarter of 2017 and thereafter until such time as Mattel (i",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828017010230/mat9301710-q.htm",
+            "filing_date": "2017-10-26",
+            "form": "10-Q",
+            "period_label": "2017 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 168983,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "MAT"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F07",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Unsecured revolver became secured by receivables and inventory",
+        "summary": "The 2015 filing described a domestic unsecured committed revolving credit facility. The 2017 filing describes a new senior secured facility under which the U.S. subfacility is secured by substantially all U.S. borrower and guarantor receivables and inventory, a structural shift in creditor priority.",
+        "why_rag_misses_this": "Both passages discuss the \"credit facility\" and would rank similarly in retrieval, but only the cross-year comparison reveals the change from unsecured to asset-backed borrowing.",
+        "timeline_span": "2015 -> 2017",
+        "topic": "Secured Debt",
+        "tickers_involved": [
+          "MAT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "MAT_10-K_2016-02-25",
+            "ticker": "MAT",
+            "year": 2015,
+            "section": "Note 5. Seasonal Financing and Debt",
+            "quote": "Mattel maintains and periodically amends or replaces its domestic unsecured committed revolving credit facility with a commercial bank group. The facility is used as a back-up to Mattel’s commercial paper program",
+            "interpretation": "The 2015 facility was unsecured and supported the commercial paper program.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 273445,
+            "matched_excerpt": "Mattel maintains and periodically amends or replaces its domestic unsecured committed revolving credit facility with a commercial bank group. The facility is used as a back-up to Mattel’s commercial paper program",
+            "context_before": " The fair values of the market-related component were estimated at the grant dates using a Monte Carlo valuation methodology. Note 5—Seasonal Financing and Debt Seasonal Financing ",
+            "context_after": ", which is used as the primary source of financing for the seasonal working capital requirements of its domestic subsidiaries. The agreement governing the credit facility was amend",
+            "context_snippet": " The fair values of the market-related component were estimated at the grant dates using a Monte Carlo valuation methodology. Note 5—Seasonal Financing and Debt Seasonal Financing Mattel maintains and periodically amends or replaces its domestic unsecured committed revolving credit facility with a commercial bank group. The facility is used as a back-up to Mattel’s commercial paper program, which is used as the primary source of financing for the seasonal working capital requirements of its domestic subsidiaries. The agreement governing the credit facility was amend",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828016011701/mat1231201510-k.htm",
+            "filing_date": "2016-02-25",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "MAT_10-K_2018-02-27",
+            "ticker": "MAT",
+            "year": 2017,
+            "section": "Note 5. Seasonal Financing and Debt",
+            "quote": "The U.S. Subfacility is secured by liens on substantially all of the U.S. Borrowers’ and the U.S. Guarantors’ accounts receivable and inventory",
+            "interpretation": "The later facility pledged working-capital assets, materially changing lender priority.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 290993,
+            "matched_excerpt": "The U.S. Subfacility is secured by liens on substantially all of the U.S. Borrowers’ and the U.S. Guarantors’ accounts receivable and inventory",
+            "context_before": " Borrowers”), will respectively each be guaranteed by the obligations of the other Foreign Borrowers, as well as certain additional foreign subsidiaries (“Foreign Guarantors”). 76 ",
+            "context_after": " (the “U.S. Current Assets Collateral”). The Canadian Subfacility is, and the French Subfacility, the Spanish Subfacility, the European (GNU) Subfacility and the Australian Subfaci",
+            "context_snippet": " Borrowers”), will respectively each be guaranteed by the obligations of the other Foreign Borrowers, as well as certain additional foreign subsidiaries (“Foreign Guarantors”). 76 The U.S. Subfacility is secured by liens on substantially all of the U.S. Borrowers’ and the U.S. Guarantors’ accounts receivable and inventory (the “U.S. Current Assets Collateral”). The Canadian Subfacility is, and the French Subfacility, the Spanish Subfacility, the European (GNU) Subfacility and the Australian Subfaci",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828018002322/mat1231201710-k.htm",
+            "filing_date": "2018-02-27",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 264757,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "MAT"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F08",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "International goodwill cushion shrank from 1.39x to 1.24x",
+        "summary": "In the third quarter of 2017 Mattel flagged its International reporting unit as at risk with fair value about 1.39x carrying value. A year later the same unit was still at risk but the cushion had fallen to about 1.24x, and the 2017 10-K later showed an even thinner 1.08x in the fourth-quarter interim test.",
+        "why_rag_misses_this": "Each 10-Q contains a nearly identical sentence with only the multiple changed; a top-K search returns one version and the numeric drift is easy to miss.",
+        "timeline_span": "2017 -> 2018",
+        "topic": "Goodwill Risk",
+        "tickers_involved": [
+          "MAT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "MAT_10-Q_2017-10-26",
+            "ticker": "MAT",
+            "year": 2017,
+            "section": "Item 2. MD&A - Critical Accounting Policies",
+            "quote": "Mattel’s International reporting unit was deemed to be at risk of failing the goodwill impairment test. The estimated fair value was approximately 1.39x its carrying value.",
+            "interpretation": "The 2017 quarterly filing identified the unit as at risk but with a sizable cushion.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 160879,
+            "matched_excerpt": "Mattel’s International reporting unit was deemed to be at risk of failing the goodwill impairment test. The estimated fair value was approximately 1.39x its carrying value.",
+            "context_before": "eporting unit's fair value exceeded its carrying value. The fair value of the North America and American Girl reporting units were substantially in excess of their carrying value. ",
+            "context_after": " Based on year-to-date performance and business outlook, the International reporting unit has achieved lower-than-expected earnings resulting in a downward revision of future years",
+            "context_snippet": "eporting unit's fair value exceeded its carrying value. The fair value of the North America and American Girl reporting units were substantially in excess of their carrying value. Mattel’s International reporting unit was deemed to be at risk of failing the goodwill impairment test. The estimated fair value was approximately 1.39x its carrying value. Based on year-to-date performance and business outlook, the International reporting unit has achieved lower-than-expected earnings resulting in a downward revision of future years",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828017010230/mat9301710-q.htm",
+            "filing_date": "2017-10-26",
+            "form": "10-Q",
+            "period_label": "2017 Q3"
+          },
+          {
+            "doc_id": "MAT_10-Q_2018-10-25",
+            "ticker": "MAT",
+            "year": 2018,
+            "section": "Item 2. MD&A - Critical Accounting Policies",
+            "quote": "Mattel’s International reporting unit was deemed to be at risk of failing the goodwill impairment test. The estimated fair value was approximately 1.24x its carrying value.",
+            "interpretation": "The 2018 filing shows the cushion narrowed materially, increasing impairment sensitivity.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 170214,
+            "matched_excerpt": "Mattel’s International reporting unit was deemed to be at risk of failing the goodwill impairment test. The estimated fair value was approximately 1.24x its carrying value.",
+            "context_before": "eporting unit's fair value exceeded its carrying value. The fair value of the North America and American Girl reporting units were substantially in excess of their carrying value. ",
+            "context_after": " The valuation model assumes incremental growth in sales and gross margin from current levels. If Mattel is unable to successfully execute its plans in international markets to ach",
+            "context_snippet": "eporting unit's fair value exceeded its carrying value. The fair value of the North America and American Girl reporting units were substantially in excess of their carrying value. Mattel’s International reporting unit was deemed to be at risk of failing the goodwill impairment test. The estimated fair value was approximately 1.24x its carrying value. The valuation model assumes incremental growth in sales and gross margin from current levels. If Mattel is unable to successfully execute its plans in international markets to ach",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828018012921/mat9301810-q.htm",
+            "filing_date": "2018-10-25",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 199949,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "MAT"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F09",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Interest burden more than doubled as debt was refinanced higher",
+        "summary": "The 2015 filing described $85.3 million of interest expense, up only $6 million from 2014. By 2018 interest expense reached $181.9 million, driven by higher rates and higher outstanding borrowings after the 2017 and 2018 note issuances.",
+        "why_rag_misses_this": "Interest expense is a single line item in different annual MD&A sections; retrieval rarely links the modest 2015 increase to the later post-refinancing doubling.",
+        "timeline_span": "2015 -> 2018",
+        "topic": "Interest Burden",
+        "tickers_involved": [
+          "MAT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "MAT_10-K_2016-02-25",
+            "ticker": "MAT",
+            "year": 2015,
+            "section": "Item 7. MD&A - Non-Operating Items",
+            "quote": "Interest expense increased $6.0 million from $79.3 million in 2014 to $85.3 million in 2015, primarily due to higher average outstanding long-term borrowings.",
+            "interpretation": "The 2015 filing described a modest, manageable interest increase.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 103496,
+            "matched_excerpt": "Interest expense increased $6.0 million from $79.3 million in 2014 to $85.3 million in 2015, primarily due to higher average outstanding long-term borrowings.",
+            "context_before": "s, in 2015. The decrease in adjusted other selling and administrative expenses was primarily due to Funding Our Future savings of approximately $70 million. 24 Non-Operating Items ",
+            "context_after": " Provision for Income Taxes Mattel’s effective tax rate on income before income taxes in 2015 was 20.4%, as compared to 15.0% in 2014. The 2015 and 2014 income tax provisions inclu",
+            "context_snippet": "s, in 2015. The decrease in adjusted other selling and administrative expenses was primarily due to Funding Our Future savings of approximately $70 million. 24 Non-Operating Items Interest expense increased $6.0 million from $79.3 million in 2014 to $85.3 million in 2015, primarily due to higher average outstanding long-term borrowings. Provision for Income Taxes Mattel’s effective tax rate on income before income taxes in 2015 was 20.4%, as compared to 15.0% in 2014. The 2015 and 2014 income tax provisions inclu",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828016011701/mat1231201510-k.htm",
+            "filing_date": "2016-02-25",
+            "form": "10-K",
+            "period_label": "FY2015"
+          },
+          {
+            "doc_id": "MAT_10-K_2019-02-22",
+            "ticker": "MAT",
+            "year": 2018,
+            "section": "Item 7. MD&A - Interest Expense",
+            "quote": "Interest expense was $181.9 million in 2018, as compared to $105.2 million in 2017. The increase in interest expense was due to higher interest rates on outstanding debt and higher outstanding borrowings throughout 2018.",
+            "interpretation": "The 2018 filing shows the interest burden had more than doubled from the 2015 level.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 123416,
+            "matched_excerpt": "Interest expense was $181.9 million in 2018, as compared to $105.2 million in 2017. The increase in interest expense was due to higher interest rates on outstanding debt and higher outstanding borrowings throughout 2018.",
+            "context_before": "ance and restructuring costs of approximately $39 million, and bad debt expense, net, of approximately $32 million related to the Toys \"R\" Us liquidation in 2018. Interest Expense ",
+            "context_after": " Other Non-Operating Expense, Net Other non-operating expense, net, was $7.3 million in 2018, as compared to $68.1 million in 2017. The decrease in other non-operating expense, net",
+            "context_snippet": "ance and restructuring costs of approximately $39 million, and bad debt expense, net, of approximately $32 million related to the Toys \"R\" Us liquidation in 2018. Interest Expense Interest expense was $181.9 million in 2018, as compared to $105.2 million in 2017. The increase in interest expense was due to higher interest rates on outstanding debt and higher outstanding borrowings throughout 2018. Other Non-Operating Expense, Net Other non-operating expense, net, was $7.3 million in 2018, as compared to $68.1 million in 2017. The decrease in other non-operating expense, net",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828019001744/mat1231201810-k.htm",
+            "filing_date": "2019-02-22",
+            "form": "10-K",
+            "period_label": "FY2018"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 464386,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "MAT"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F10",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Cost-savings treadmill reset from Funding Our Future to Structural Simplification",
+        "summary": "The 2016 10-K reported $142 million of gross savings from the Funding Our Future phase. The 2017 10-K then launched a much larger Structural Simplification program targeting over $650 million by 2020, implying that earlier savings had not restored the earnings base.",
+        "why_rag_misses_this": "Each year's cost-program discussion is self-contained; without comparing the programs across filings, the repeated restart looks like ordinary cost discipline rather than a sign of persistent margin pressure.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Restructuring Cycle",
+        "tickers_involved": [
+          "MAT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "MAT_10-K_2017-02-23",
+            "ticker": "MAT",
+            "year": 2016,
+            "section": "Item 7. MD&A - Cost Savings Programs",
+            "quote": "During 2016, Mattel realized gross cost savings before severance charges and investments of approximately $142 million (or approximately $123 million in net cost savings).",
+            "interpretation": "The 2016 filing reported the tail end of the Funding Our Future savings phase.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 127763,
+            "matched_excerpt": "During 2016, Mattel realized gross cost savings before severance charges and investments of approximately $142 million (or approximately $123 million in net cost savings).",
+            "context_before": "lected within gross profit, approximately $73 million within other selling and administrative expenses, and approximately $10 million within advertising and promotion expenses. 32 ",
+            "context_after": " Of the gross cost savings realized in 2016, approximately $74 million was reflected within gross profit, approximately $60 million within other selling and administrative expenses",
+            "context_snippet": "lected within gross profit, approximately $73 million within other selling and administrative expenses, and approximately $10 million within advertising and promotion expenses. 32 During 2016, Mattel realized gross cost savings before severance charges and investments of approximately $142 million (or approximately $123 million in net cost savings). Of the gross cost savings realized in 2016, approximately $74 million was reflected within gross profit, approximately $60 million within other selling and administrative expenses",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828017001638/mat1231201610-k.htm",
+            "filing_date": "2017-02-23",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "MAT_10-K_2018-02-27",
+            "ticker": "MAT",
+            "year": 2017,
+            "section": "Item 7. MD&A - Cost Savings Programs",
+            "quote": "During the third quarter of 2017, Mattel initiated its Structural Simplification cost savings program and expects to exceed $650 million in cost savings by 2020.",
+            "interpretation": "The 2017 filing reset the program at a much larger target, suggesting earlier savings were insufficient.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 144689,
+            "matched_excerpt": "During the third quarter of 2017, Mattel initiated its Structural Simplification Cost Savings program, with plans to target at least $650 million in net cost savings by 2020, with one third of the savings",
+            "context_before": "3 million within other selling and administrative expenses, and approximately $18 million within advertising and promotion expenses. Structural Simplification Cost Savings Program ",
+            "context_after": " expected to be achieved in 2018 and the remaining two thirds in 2019. In December 2017, Mattel announced that it had identified additional opportunities for cost savings that incr",
+            "context_snippet": "3 million within other selling and administrative expenses, and approximately $18 million within advertising and promotion expenses. Structural Simplification Cost Savings Program During the third quarter of 2017, Mattel initiated its Structural Simplification Cost Savings program, with plans to target at least $650 million in net cost savings by 2020, with one third of the savings expected to be achieved in 2018 and the remaining two thirds in 2019. In December 2017, Mattel announced that it had identified additional opportunities for cost savings that incr",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828018002322/mat1231201710-k.htm",
+            "filing_date": "2018-02-27",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 184533,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "MAT"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F11",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Inventory reserve judged adequate before 2017 obsolescence spike",
+        "summary": "The 2016 10-K stated that the obsolescence allowance was adequate at year-end 2016. The 2017 10-K then recorded $58.3 million, $22.4 million, and $46.9 million of obsolescence expense in North America, International, and American Girl, respectively, tied to declining sales and discontinued lines.",
+        "why_rag_misses_this": "The adequacy statement and the later segment-level obsolescence charge are in different annual filings and different note sections; retrieval tends to return the numeric charge, not the prior-year assurance.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Inventory Risk",
+        "tickers_involved": [
+          "MAT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "MAT_10-K_2017-02-23",
+            "ticker": "MAT",
+            "year": 2016,
+            "section": "Item 7. MD&A - Inventories, Allowance for Obsolescence",
+            "quote": "Management believes that its allowance for obsolescence at December 31, 2016 is adequate and proper. However, the impact resulting from the aforementioned factors could cause actual results to vary.",
+            "interpretation": "The 2016 filing judged the inventory reserve adequate while acknowledging estimation risk.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 158413,
+            "matched_excerpt": "Management believes that its allowance for obsolescence at December 31, 2016 is adequate and proper. However, the impact resulting from the aforementioned factors could cause actual results to vary.",
+            "context_before": "cember 31, 2015 December 31, 2014 (In millions, except percentage information) Allowance for obsolescence $ 36.8 $ 45.7 $ 46.9 As a percentage of total inventory 5.5 % 7.2 % 7.7 % ",
+            "context_after": " Any incremental obsolescence charges would negatively affect the results of operations of one or more of Mattel’s business segments. Goodwill and Nonamortizable Intangible Assets ",
+            "context_snippet": "cember 31, 2015 December 31, 2014 (In millions, except percentage information) Allowance for obsolescence $ 36.8 $ 45.7 $ 46.9 As a percentage of total inventory 5.5 % 7.2 % 7.7 % Management believes that its allowance for obsolescence at December 31, 2016 is adequate and proper. However, the impact resulting from the aforementioned factors could cause actual results to vary. Any incremental obsolescence charges would negatively affect the results of operations of one or more of Mattel’s business segments. Goodwill and Nonamortizable Intangible Assets ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828017001638/mat1231201610-k.htm",
+            "filing_date": "2017-02-23",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "MAT_10-K_2018-02-27",
+            "ticker": "MAT",
+            "year": 2017,
+            "section": "Item 7. MD&A - Inventories, Allowance for Obsolescence",
+            "quote": "During 2017, Mattel recorded obsolescence expense of $58.3 million, $22.4 million, and $46.9 million in the North America, International, and American Girl segments, respectively, due to a decline in 2017 sales and expected demand and the discontinuation of certain product lines.",
+            "interpretation": "The 2017 filing shows the reserve had to absorb a large multi-segment charge.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 176307,
+            "matched_excerpt": "During 2017, Mattel recorded obsolescence expense of $58.3 million, $22.4 million, and $46.9 million in the North America, International, and American Girl segments, respectively, due to a decline in sales and expected demand and the discontinuation of certain product lines.",
+            "context_before": "ed factors could cause actual results to vary. Any incremental obsolescence charges would negatively affect the results of operations of one or more of Mattel’s business segments. ",
+            "context_after": " Goodwill and Nonamortizable Intangible Assets Mattel tests goodwill and nonamortizable intangible assets for impairment annually or more often if an event or circumstance indicate",
+            "context_snippet": "ed factors could cause actual results to vary. Any incremental obsolescence charges would negatively affect the results of operations of one or more of Mattel’s business segments. During 2017, Mattel recorded obsolescence expense of $58.3 million, $22.4 million, and $46.9 million in the North America, International, and American Girl segments, respectively, due to a decline in sales and expected demand and the discontinuation of certain product lines. Goodwill and Nonamortizable Intangible Assets Mattel tests goodwill and nonamortizable intangible assets for impairment annually or more often if an event or circumstance indicate",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828018002322/mat1231201710-k.htm",
+            "filing_date": "2018-02-27",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 184738,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "MAT"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F12",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "CEO and CFO turnover reset strategy and financial leadership",
+        "summary": "The 2017 10-K was signed by Margaret Georgiadis as principal executive officer and Joseph Euteneuer as principal financial officer. By April 2018 Ynon Kreiz had been appointed CEO, with Georgiadis serving only briefly as an advisor, a leadership reset during the leverage and tax crisis.",
+        "why_rag_misses_this": "Executive changes are spread across signatures, controls reports, and quarterly subsequent-event notes; a RAG query for strategy or controls may not retrieve the transition.",
+        "timeline_span": "2017 -> 2018",
+        "topic": "CEO Succession",
+        "tickers_involved": [
+          "MAT"
+        ],
+        "evidence": [
+          {
+            "doc_id": "MAT_10-K_2018-02-27",
+            "ticker": "MAT",
+            "year": 2017,
+            "section": "Item 9A. Controls and Procedures",
+            "quote": "Mattel’s management, including Margaret H. Georgiadis, its principal executive officer, and Joseph J. Euteneuer, its principal financial officer, evaluated the effectiveness of Mattel’s internal control over financial reporting using the framework",
+            "interpretation": "The 2017 filing identifies Georgiadis and Euteneuer as the senior executive pair.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 213587,
+            "matched_excerpt": "Mattel’s management, including Margaret H. Georgiadis, its principal executive officer, and Joseph J. Euteneuer, its principal financial officer, evaluated the effectiveness of Mattel’s internal control over financial reporting using the framework",
+            "context_before": "REPORTING Management is responsible for establishing and maintaining adequate internal control over financial reporting (as defined in Exchange Act Rules 13a-15(f) and 15d-15(f)). ",
+            "context_after": " in Internal Control—Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission (COSO). Based on this evaluation, management conclud",
+            "context_snippet": "REPORTING Management is responsible for establishing and maintaining adequate internal control over financial reporting (as defined in Exchange Act Rules 13a-15(f) and 15d-15(f)). Mattel’s management, including Margaret H. Georgiadis, its principal executive officer, and Joseph J. Euteneuer, its principal financial officer, evaluated the effectiveness of Mattel’s internal control over financial reporting using the framework in Internal Control—Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission (COSO). Based on this evaluation, management conclud",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828018002322/mat1231201710-k.htm",
+            "filing_date": "2018-02-27",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "MAT_10-Q_2018-04-26",
+            "ticker": "MAT",
+            "year": 2018,
+            "section": "Note 25. Subsequent Event",
+            "quote": "On April 17, 2018, Ynon Kreiz was appointed as CEO of Mattel, effective as of the Transition Date. Ms. Georgiadis will serve as an Executive Advisor to the CEO of Mattel until May 10, 2018.",
+            "interpretation": "The 2018 filing shows a rapid CEO replacement during the financial restructuring.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 98437,
+            "matched_excerpt": "On April 17, 2018, Ynon Kreiz was appointed as CEO of Mattel, effective as of the Transition Date. Ms. Georgiadis will serve as an Executive Advisor to the CEO of Mattel until May 10, 2018.",
+            "context_before": " notified the Board of Directors (the “Board”) of her intention to resign from her role as CEO and as a director of the Board, effective on April 26, 2018 (the “Transition Date”). ",
+            "context_after": " 30 Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations. In the discussion that follows, \"Mattel\" refers to Mattel, Inc. and/or one or mor",
+            "context_snippet": " notified the Board of Directors (the “Board”) of her intention to resign from her role as CEO and as a director of the Board, effective on April 26, 2018 (the “Transition Date”). On April 17, 2018, Ynon Kreiz was appointed as CEO of Mattel, effective as of the Transition Date. Ms. Georgiadis will serve as an Executive Advisor to the CEO of Mattel until May 10, 2018. 30 Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations. In the discussion that follows, \"Mattel\" refers to Mattel, Inc. and/or one or mor",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/63276/000162828018005116/mat3311810-q.htm",
+            "filing_date": "2018-04-26",
+            "form": "10-Q",
+            "period_label": "2018 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 65469,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "MAT"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "Brand Portfolio and Licensing Concentration",
+        "trajectory": "Mattel moved from a licensed-portfolio model exposed to Disney Princess loss toward a Power Brands/Toy Box framing and then to new revenue categories, while Barbie and American Girl absorbed much of the volatility.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "MAT_10-K_2016-02-25",
+            "stance": "Disney Princess license expired with $455.6M at stake"
+          },
+          {
+            "year": 2016,
+            "doc_id": "MAT_10-K_2017-02-23",
+            "stance": "Other Girls fell 52%; Disney Princess drove 47%"
+          },
+          {
+            "year": 2018,
+            "doc_id": "MAT_10-K_2019-02-22",
+            "stance": "Power Brands reframed; Barbie rose 14%"
+          },
+          {
+            "year": 2019,
+            "doc_id": "MAT_10-Q_2019-04-26",
+            "stance": "Reporting shifted to Dolls, Infant, Vehicles, Action"
+          }
+        ]
+      },
+      {
+        "theme": "Capital Structure and Credibility",
+        "trajectory": "The company moved from an unsecured revolver and investment-grade ratings to a secured borrowing base, speculative-grade ratings, a suspended dividend, and $2.9 billion of debt.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "MAT_10-K_2016-02-25",
+            "stance": "Unsecured facility; debt-to-EBITDA 2.43x"
+          },
+          {
+            "year": 2016,
+            "doc_id": "MAT_10-K_2017-02-23",
+            "stance": "Credit rating cut from A- to BBB+"
+          },
+          {
+            "year": 2017,
+            "doc_id": "MAT_10-Q_2017-10-26",
+            "stance": "Dividend suspended; covenant ratio relaxed"
+          },
+          {
+            "year": 2017,
+            "doc_id": "MAT_10-K_2018-02-27",
+            "stance": "Senior secured facilities replace unsecured revolver"
+          },
+          {
+            "year": 2018,
+            "doc_id": "MAT_10-K_2019-02-22",
+            "stance": "$2.9B debt; 6.75% notes outstanding"
+          }
+        ]
+      },
+      {
+        "theme": "Cost-Restructuring Cycle",
+        "trajectory": "Mattel repeatedly reset cost programs from Funding Our Future to Structural Simplification and then Capital Light, with each phase accompanied by severance and restructuring charges.",
+        "milestones": [
+          {
+            "year": 2016,
+            "doc_id": "MAT_10-K_2017-02-23",
+            "stance": "Funding Our Future yields $123M net savings"
+          },
+          {
+            "year": 2017,
+            "doc_id": "MAT_10-K_2018-02-27",
+            "stance": "Structural Simplification targets >$650M"
+          },
+          {
+            "year": 2018,
+            "doc_id": "MAT_10-K_2019-02-22",
+            "stance": "$372M savings; $109.8M restructuring charges"
+          },
+          {
+            "year": 2019,
+            "doc_id": "MAT_10-Q_2019-07-26",
+            "stance": "Run-rate $754M; Capital Light begins"
+          }
+        ]
+      },
+      {
+        "theme": "Tax-Asset Confidence",
+        "trajectory": "Mattel went from asserting that its U.S. deferred tax assets were realizable to recording a large U.S. valuation allowance, then to a foreign-driven tax expense profile after U.S. Tax Reform and an indefinite-reinvestment charge.",
+        "milestones": [
+          {
+            "year": 2016,
+            "doc_id": "MAT_10-K_2017-02-23",
+            "stance": "Net deferred tax assets $450.6M realizable"
+          },
+          {
+            "year": 2017,
+            "doc_id": "MAT_10-Q_2017-10-26",
+            "stance": "$561.9M U.S. valuation allowance established"
+          },
+          {
+            "year": 2017,
+            "doc_id": "MAT_10-K_2018-02-27",
+            "stance": "Tax Reform remeasurement; $454.4M net tax expense"
+          },
+          {
+            "year": 2018,
+            "doc_id": "MAT_10-K_2019-02-22",
+            "stance": "Foreign-driven tax; $14.6M reinvestment charge"
+          },
+          {
+            "year": 2019,
+            "doc_id": "MAT_10-Q_2019-04-26",
+            "stance": "No U.S. benefit; foreign tax drives expense"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 24,
+      "verified_quotes": 24,
+      "exact_or_normalized_quotes": 22,
+      "exact_or_normalized_rate_pct": 91.7,
+      "verification_rate_pct": 100.0
+    }
+  }
+}

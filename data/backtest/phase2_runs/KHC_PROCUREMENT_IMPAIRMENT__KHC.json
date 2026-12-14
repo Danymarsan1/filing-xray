@@ -1,0 +1,1121 @@
+{
+  "run_id": "KHC_PROCUREMENT_IMPAIRMENT__KHC",
+  "case_id": "KHC_PROCUREMENT_IMPAIRMENT",
+  "is_control": false,
+  "ticker": "KHC",
+  "company_name": "Kraft Heinz Co",
+  "cik": "0001637459",
+  "is_sector_audit": false,
+  "filed_before": "2019-02-21",
+  "generated_at": "2026-12-14T15:19:40.615175+00:00",
+  "filings": [
+    {
+      "doc_id": "KHC_10-K_2016-03-03",
+      "ticker": "KHC",
+      "company_name": "Kraft Heinz Co",
+      "form": "10-K",
+      "year": 2016,
+      "filing_date": "2016-03-03",
+      "report_date": "2016-01-03",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm",
+      "chars": 434136,
+      "est_tokens": 91977
+    },
+    {
+      "doc_id": "KHC_10-Q_2016-08-05",
+      "ticker": "KHC",
+      "company_name": "Kraft Heinz Co",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-08-05",
+      "report_date": "2016-07-03",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000179/khc10q7316.htm",
+      "chars": 169668,
+      "est_tokens": 35946
+    },
+    {
+      "doc_id": "KHC_10-Q_2016-11-04",
+      "ticker": "KHC",
+      "company_name": "Kraft Heinz Co",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-11-04",
+      "report_date": "2016-10-02",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000207/khc10q10216.htm",
+      "chars": 174843,
+      "est_tokens": 37043
+    },
+    {
+      "doc_id": "KHC_10-K_2017-02-23",
+      "ticker": "KHC",
+      "company_name": "Kraft Heinz Co",
+      "form": "10-K",
+      "year": 2016,
+      "filing_date": "2017-02-23",
+      "report_date": "2016-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000007/khc201610k.htm",
+      "chars": 410526,
+      "est_tokens": 86975
+    },
+    {
+      "doc_id": "KHC_10-Q_2017-05-04",
+      "ticker": "KHC",
+      "company_name": "Kraft Heinz Co",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-05-04",
+      "report_date": "2017-04-01",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000081/khc2017q110q.htm",
+      "chars": 118231,
+      "est_tokens": 25048
+    },
+    {
+      "doc_id": "KHC_10-Q_2017-08-04",
+      "ticker": "KHC",
+      "company_name": "Kraft Heinz Co",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-08-04",
+      "report_date": "2017-07-01",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000101/form10-qq22017.htm",
+      "chars": 144453,
+      "est_tokens": 30604
+    },
+    {
+      "doc_id": "KHC_10-Q_2017-11-07",
+      "ticker": "KHC",
+      "company_name": "Kraft Heinz Co",
+      "form": "10-Q",
+      "year": 2017,
+      "filing_date": "2017-11-07",
+      "report_date": "2017-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000118/form10-qq32017.htm",
+      "chars": 156156,
+      "est_tokens": 33083
+    },
+    {
+      "doc_id": "KHC_10-K_2018-02-16",
+      "ticker": "KHC",
+      "company_name": "Kraft Heinz Co",
+      "form": "10-K",
+      "year": 2017,
+      "filing_date": "2018-02-16",
+      "report_date": "2017-12-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000015/form10-k2017.htm",
+      "chars": 418162,
+      "est_tokens": 88593
+    },
+    {
+      "doc_id": "KHC_10-Q_2018-05-03",
+      "ticker": "KHC",
+      "company_name": "Kraft Heinz Co",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-05-03",
+      "report_date": "2018-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000099/form10-qq12018.htm",
+      "chars": 139364,
+      "est_tokens": 29526
+    },
+    {
+      "doc_id": "KHC_10-Q_2018-08-03",
+      "ticker": "KHC",
+      "company_name": "Kraft Heinz Co",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-08-03",
+      "report_date": "2018-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000116/form10-qq22018.htm",
+      "chars": 173167,
+      "est_tokens": 36687
+    },
+    {
+      "doc_id": "KHC_10-Q_2018-11-02",
+      "ticker": "KHC",
+      "company_name": "Kraft Heinz Co",
+      "form": "10-Q",
+      "year": 2018,
+      "filing_date": "2018-11-02",
+      "report_date": "2018-09-29",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000124/form10-qq32018.htm",
+      "chars": 196234,
+      "est_tokens": 41575
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 607458,
+    "cached_tokens": 0,
+    "completion_tokens": 29504,
+    "reasoning_tokens": 22343,
+    "total_tokens": 636962,
+    "latency_seconds": 418.23,
+    "estimated_cost_usd": 0.0755,
+    "cached_followup_cost_usd": 0.0066,
+    "sonnet_equiv_cost_usd": 1.82
+  },
+  "report": {
+    "executive_summary": "Kraft Heinz's multi-year record is a story of a merger-era balance sheet slowly meeting reality: purchase accounting swung billions within measurement periods, the Series A 9% preferred was refinanced into debt, and cash-flow presentation was restated so sharply that a reported $891 million operating inflow for first-half 2017 became a $178 million outflow in the next year's comparative. Disclosures evolved from integration mechanics and a clean impairment record to 2018 goodwill and brand write-downs of $499 million in nine months, repeated Venezuela remeasurement losses, and Walmart rising to roughly a fifth of net sales. Management first certified controls effective, then disclosed a material weakness tied to ASU 2016-15 and restated two quarters. By 2018, organic declines and margin pressure replaced synergy targets as the dominant narrative.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "CONTRADICTION",
+        "severity": "CRITICAL",
+        "title": "Thin brand cushions became real 2018 impairments",
+        "summary": "The 2015 annual test showed no goodwill impairment but flagged 21 brands with less than a 10% cushion; by 2018 Kraft Heinz recorded $164 million of goodwill impairment, $101 million of Quero brand impairment, and a further $215 million Smart Ones write-down. The earlier disclosure treated the gap as a sensitivity, while later filings show the sensitivity crystallized.",
+        "why_rag_misses_this": "The warning sits in a 2016 annual-test footnote while the actual charges appear in 2018 quarterly footnotes, so top-K retrieval would surface either the warning or the charge, not the connection between them.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Goodwill and Brands",
+        "tickers_involved": [
+          "KHC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "KHC_10-K_2016-03-03",
+            "ticker": "KHC",
+            "year": 2016,
+            "section": "Note 7. Goodwill and Intangible Assets",
+            "quote": "Additionally, as of the date of our 2015 annual impairment test, 21 brands, with an aggregate carrying value of $2.5 billion, had excess fair values over their carrying values of less than 10%.",
+            "interpretation": "A large block of brand value was already within a 10% cushion of impairment in the first post-merger year.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 275931,
+            "matched_excerpt": "Additionally, as of the date of our 2015 annual impairment test, 21 brands, with an aggregate carrying value of $2.5 billion, had excess fair values over their carrying values of less than 10%.",
+            "context_before": "re primarily related to declines within frozen soup in the United States, frozen meals and snacks primarily in the United Kingdom, and pasta sauce in the United States and Canada. ",
+            "context_after": " If our current expectations of future growth rates are not met or if valuation factors outside of our control, such as discount rates, change unfavorably, the estimated fair value",
+            "context_snippet": "re primarily related to declines within frozen soup in the United States, frozen meals and snacks primarily in the United Kingdom, and pasta sauce in the United States and Canada. Additionally, as of the date of our 2015 annual impairment test, 21 brands, with an aggregate carrying value of $2.5 billion, had excess fair values over their carrying values of less than 10%. If our current expectations of future growth rates are not met or if valuation factors outside of our control, such as discount rates, change unfavorably, the estimated fair value",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm",
+            "filing_date": "2016-03-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "KHC_10-Q_2018-11-02",
+            "ticker": "KHC",
+            "year": 2018,
+            "section": "Note 6. Goodwill and Intangible Assets",
+            "quote": "In the third quarter of 2018, we recognized a non-cash impairment loss of $215 million in SG&A related to the Smart Ones brand. This impairment loss was primarily due to reduced future investment expectations and continued sales declines in the third quarter of 2018.",
+            "interpretation": "The thin-cushion warning turned into an actual write-down within two years.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 62174,
+            "matched_excerpt": "In the third quarter of 2018, we recognized a non-cash impairment loss of $215 million in SG&A related to the Smart Ones brand. This impairment loss was primarily due to reduced future investment expectations and continued sales declines in the third quarter of 2018.",
+            "context_before": " brands (ABC and Smart Ones) each had excess fair value over its carrying value of less than 10%. These brands had an aggregate carrying value of $665 million as of April 1, 2018. ",
+            "context_after": " We transferred the remaining carrying value of Smart Ones to definite-lived intangible assets. No events occurred during the period ended September 29, 2018 that indicated it was ",
+            "context_snippet": " brands (ABC and Smart Ones) each had excess fair value over its carrying value of less than 10%. These brands had an aggregate carrying value of $665 million as of April 1, 2018. In the third quarter of 2018, we recognized a non-cash impairment loss of $215 million in SG&A related to the Smart Ones brand. This impairment loss was primarily due to reduced future investment expectations and continued sales declines in the third quarter of 2018. We transferred the remaining carrying value of Smart Ones to definite-lived intangible assets. No events occurred during the period ended September 29, 2018 that indicated it was ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000124/form10-qq32018.htm",
+            "filing_date": "2018-11-02",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 451009,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "KHC"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F02",
+        "category": "CONTRADICTION",
+        "severity": "CRITICAL",
+        "title": "Operating cash flow flipped from +$891M to -$178M",
+        "summary": "The second quarter of 2017 reported $891 million of operating cash flow for the first half of 2017, but the second quarter of 2018, applying ASU 2016-15, recast the same half-year as $178 million used in operating activities. Roughly a billion-dollar swing came from reclassifying securitization receipts to investing, meaning the earlier liquidity picture depended on a presentation later deemed incorrect.",
+        "why_rag_misses_this": "The two sentences are in different annual reporting cycles and different MD&A sections, and the later filing never labels the earlier figure as wrong; only the comparative reveals the sign change.",
+        "timeline_span": "2017 -> 2018",
+        "topic": "Cash Flow Restatement",
+        "tickers_involved": [
+          "KHC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "KHC_10-Q_2017-08-04",
+            "ticker": "KHC",
+            "year": 2017,
+            "section": "Item 2. MD&A - Liquidity and Capital Resources",
+            "quote": "Net cash provided by operating activities was $891 million for the six months ended July 1, 2017 compared to $2.1 billion for the six months ended July 3, 2016.",
+            "interpretation": "The contemporaneous filing presented the first half of 2017 as strongly cash-generative.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 118586,
+            "matched_excerpt": "Net cash provided by operating activities was $891 million for the six months ended July 1, 2017 compared to $2.1 billion for the six months ended July 3, 2016.",
+            "context_before": "urces that would have a material effect on our short-term or long-term liquidity. Cash Flow Activity for 2017 compared to 2016: Net Cash Provided by/Used for Operating Activities: ",
+            "context_after": " The decrease in cash provided by operating activities was primarily driven by the timing of payments related to customer promotional activities, income taxes, and employee bonuses",
+            "context_snippet": "urces that would have a material effect on our short-term or long-term liquidity. Cash Flow Activity for 2017 compared to 2016: Net Cash Provided by/Used for Operating Activities: Net cash provided by operating activities was $891 million for the six months ended July 1, 2017 compared to $2.1 billion for the six months ended July 3, 2016. The decrease in cash provided by operating activities was primarily driven by the timing of payments related to customer promotional activities, income taxes, and employee bonuses",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000101/form10-qq22017.htm",
+            "filing_date": "2017-08-04",
+            "form": "10-Q",
+            "period_label": "2017 Q3"
+          },
+          {
+            "doc_id": "KHC_10-Q_2018-08-03",
+            "ticker": "KHC",
+            "year": 2018,
+            "section": "Item 2. MD&A - Liquidity and Capital Resources",
+            "quote": "Net cash provided by operating activities was $229 million for the six months ended June 30, 2018 compared to net cash used for operating activities of $178 million for the six months ended July 1, 2017.",
+            "interpretation": "The same 2017 period is restated as an operating cash outflow, contradicting the earlier positive figure.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 145130,
+            "matched_excerpt": "Net cash provided by operating activities was $229 million for the six months ended June 30, 2018 compared to net cash used for operating activities of $178 million for the six months ended July 1, 2017.",
+            "context_before": "es that would have a material effect on our short-term or long-term liquidity. 47 Cash Flow Activity for 2018 compared to 2017: Net Cash Provided by/Used for Operating Activities: ",
+            "context_after": " This change was primarily driven by a federal tax refund received in the first quarter of 2018 and decreased cash payments for employee bonuses in 2018. These increases in cash pr",
+            "context_snippet": "es that would have a material effect on our short-term or long-term liquidity. 47 Cash Flow Activity for 2018 compared to 2017: Net Cash Provided by/Used for Operating Activities: Net cash provided by operating activities was $229 million for the six months ended June 30, 2018 compared to net cash used for operating activities of $178 million for the six months ended July 1, 2017. This change was primarily driven by a federal tax refund received in the first quarter of 2018 and decreased cash payments for employee bonuses in 2018. These increases in cash pr",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000116/form10-qq22018.htm",
+            "filing_date": "2018-08-03",
+            "form": "10-Q",
+            "period_label": "2018 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 187756,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "KHC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F03",
+        "category": "CONTRADICTION",
+        "severity": "CRITICAL",
+        "title": "Controls certified effective, then material weakness and restatement",
+        "summary": "In the first quarter of 2017 the CEO and CFO concluded disclosure controls were effective; by the third quarter of 2017 they concluded controls were not effective because of a material weakness in adopting ASU 2016-15, and the first two quarters were restated. The same control environment was described as sound and then as deficient within six months.",
+        "why_rag_misses_this": "The effective conclusion appears in an early-2017 Item 4 section while the weakness and restatement appear in a late-2017 filing; short-context retrieval rarely pulls both control statements together.",
+        "timeline_span": "2017 Q1 -> 2017 Q3",
+        "topic": "Internal Controls",
+        "tickers_involved": [
+          "KHC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "KHC_10-Q_2017-05-04",
+            "ticker": "KHC",
+            "year": 2017,
+            "section": "Item 4. Controls and Procedures",
+            "quote": "the Chief Executive Officer and Chief Financial Officer concluded that our disclosure controls and procedures as of the period covered by this report, were effective and provided reasonable assurance that the information required to be disclosed by us in reports filed",
+            "interpretation": "Management initially certified the control environment as effective.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 114125,
+            "matched_excerpt": "the Chief Executive Officer and Chief Financial Officer concluded that our disclosure controls and procedures as of the period covered by this report, were effective and provided reasonable assurance that the information required to be disclosed by us in reports filed",
+            "context_before": "er and Chief Financial Officer, evaluated the effectiveness of our disclosure controls and procedures as of the end of the period covered by this report. Based on that evaluation, ",
+            "context_after": " or submitted under the Exchange Act is (i) recorded, processed, summarized, and reported within the time periods specified in the SEC’s rules and forms, and (ii) accumulated and c",
+            "context_snippet": "er and Chief Financial Officer, evaluated the effectiveness of our disclosure controls and procedures as of the end of the period covered by this report. Based on that evaluation, the Chief Executive Officer and Chief Financial Officer concluded that our disclosure controls and procedures as of the period covered by this report, were effective and provided reasonable assurance that the information required to be disclosed by us in reports filed or submitted under the Exchange Act is (i) recorded, processed, summarized, and reported within the time periods specified in the SEC’s rules and forms, and (ii) accumulated and c",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000081/khc2017q110q.htm",
+            "filing_date": "2017-05-04",
+            "form": "10-Q",
+            "period_label": "2017 Q2"
+          },
+          {
+            "doc_id": "KHC_10-Q_2017-11-07",
+            "ticker": "KHC",
+            "year": 2017,
+            "section": "Item 4. Controls and Procedures",
+            "quote": "Based on this evaluation, we concluded that our disclosure controls and procedures were not effective as of September 30, 2017 due to the material weakness in internal control over financial reporting related to the misapplication of ASU 2016-15, as described below.",
+            "interpretation": "Six months later the same controls were deemed ineffective and the prior quarters were restated.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 147772,
+            "matched_excerpt": "Based on this evaluation, we concluded that our disclosure controls and procedures were not effective as of September 30, 2017 due to the material weakness in internal control over financial reporting related to the misapplication of ASU 2016-15, as described below.",
+            "context_before": "ated and communicated to our management, including the Chief Executive Officer and Chief Financial Officer, as appropriate to allow timely decisions regarding required disclosure. ",
+            "context_after": " Material Weakness in Internal Control Over Financial Reporting A material weakness is a deficiency, or combination of deficiencies, in internal control over financial reporting, s",
+            "context_snippet": "ated and communicated to our management, including the Chief Executive Officer and Chief Financial Officer, as appropriate to allow timely decisions regarding required disclosure. Based on this evaluation, we concluded that our disclosure controls and procedures were not effective as of September 30, 2017 due to the material weakness in internal control over financial reporting related to the misapplication of ASU 2016-15, as described below. Material Weakness in Internal Control Over Financial Reporting A material weakness is a deficiency, or combination of deficiencies, in internal control over financial reporting, s",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000118/form10-qq32017.htm",
+            "filing_date": "2017-11-07",
+            "form": "10-Q",
+            "period_label": "2017 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 62944,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "KHC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F04",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Purchase accounting swung $5.4B up, then $2.0B down",
+        "summary": "Within a year of the 2015 merger, Kraft Heinz first increased indefinite-lived trademarks by $5.4 billion, raised deferred tax liabilities by $2.0 billion, and cut goodwill by $3.4 billion; six months later it reversed $2.0 billion of trademarks, reduced deferred taxes by $564 million, and added $1.4 billion back to goodwill. The swings are measurement-period revisions, but their size shows how provisional the initial merger balance sheet was.",
+        "why_rag_misses_this": "The two revisions are disclosed in separate filings and separate notes, and each is framed as a routine measurement adjustment rather than as a reversal of the other.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Purchase Accounting",
+        "tickers_involved": [
+          "KHC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "KHC_10-K_2016-03-03",
+            "ticker": "KHC",
+            "year": 2016,
+            "section": "Note 2. Merger and Acquisition",
+            "quote": "These adjustments included a $5.4 billion increase in indefinite-lived trademarks, a related $2.0 billion increase in deferred tax liabilities, and a $3.4 billion decrease in goodwill.",
+            "interpretation": "The initial merger allocation was revised sharply in the first annual report.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 249856,
+            "matched_excerpt": "These adjustments included a $5.4 billion increase in indefinite-lived trademarks, a related $2.0 billion increase in deferred tax liabilities, and a $3.4 billion decrease in goodwill.",
+            "context_before": "ncome tax accounts and goodwill. During our fourth quarter 2015, we made measurement period adjustments to reflect facts and circumstances in existence as of the acquisition date. ",
+            "context_after": " In addition, we reflected a correction to our third quarter foreign currency exchange rate assumptions impacting foreign currency translation and goodwill by approximately $100 mi",
+            "context_snippet": "ncome tax accounts and goodwill. During our fourth quarter 2015, we made measurement period adjustments to reflect facts and circumstances in existence as of the acquisition date. These adjustments included a $5.4 billion increase in indefinite-lived trademarks, a related $2.0 billion increase in deferred tax liabilities, and a $3.4 billion decrease in goodwill. In addition, we reflected a correction to our third quarter foreign currency exchange rate assumptions impacting foreign currency translation and goodwill by approximately $100 mi",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm",
+            "filing_date": "2016-03-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "KHC_10-Q_2016-08-05",
+            "ticker": "KHC",
+            "year": 2016,
+            "section": "Note 2. Merger and Acquisition",
+            "quote": "we made measurement period adjustments to the preliminary purchase price allocation primarily reflecting (i) a decrease in indefinite-lived intangible assets of $2.0 billion, (ii) a decrease in deferred income tax liabilities of $564 million, and (iii) an increase in goodwill of $1.4 billion",
+            "interpretation": "The next quarter partly reversed the prior revision, showing the estimates were highly unstable.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 19290,
+            "matched_excerpt": "we made measurement period adjustments to the preliminary purchase price allocation primarily reflecting (i) a decrease in indefinite-lived intangible assets of $2.0 billion, (ii) a decrease in deferred income tax liabilities of $564 million, and (iii) an increase in goodwill of $1.4 billion",
+            "context_before": "hanged to the net tangible and intangible assets acquired and liabilities assumed. Such allocation was final as of the issuance date of this report. During the first half of 2016, ",
+            "context_after": ". We made these measurement period adjustments to reflect facts and circumstances that existed as of the 2015 Merger Date and did not result from intervening events subsequent to s",
+            "context_snippet": "hanged to the net tangible and intangible assets acquired and liabilities assumed. Such allocation was final as of the issuance date of this report. During the first half of 2016, we made measurement period adjustments to the preliminary purchase price allocation primarily reflecting (i) a decrease in indefinite-lived intangible assets of $2.0 billion, (ii) a decrease in deferred income tax liabilities of $564 million, and (iii) an increase in goodwill of $1.4 billion. We made these measurement period adjustments to reflect facts and circumstances that existed as of the 2015 Merger Date and did not result from intervening events subsequent to s",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000179/khc10q7316.htm",
+            "filing_date": "2016-08-05",
+            "form": "10-Q",
+            "period_label": "2016 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 43209,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "KHC"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F05",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Retail risk reframed from consolidation to e-commerce deflation",
+        "summary": "The 2016 filing described retailer consolidation and larger customers as the main channel risk; the 2017 filing introduced e-commerce as a source of consumer price deflation and technology as a force reshaping the retail landscape. The risk language shifted from customer bargaining power to channel disruption without any change in the underlying business description.",
+        "why_rag_misses_this": "Both passages are in Item 1A but in different annual filings, and the later language is embedded inside a renamed risk factor, so similarity search is unlikely to pair them.",
+        "timeline_span": "2016 -> 2017",
+        "topic": "Retail and E-commerce",
+        "tickers_involved": [
+          "KHC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "KHC_10-K_2016-03-03",
+            "ticker": "KHC",
+            "year": 2016,
+            "section": "Item 1A. Risk Factors",
+            "quote": "Retail customers, such as supermarkets, warehouse clubs and food distributors in our major markets, may consolidate, resulting in fewer customers for our business. Consolidation also produces larger retail customers that may seek to leverage their position to improve their profitability",
+            "interpretation": "Retail concentration and customer leverage were the framing in the first post-merger annual report.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 40598,
+            "matched_excerpt": "Retail customers, such as supermarkets, warehouse clubs and food distributors in our major markets, may consolidate, resulting in fewer customers for our business. Consolidation also produces larger retail customers that may seek to leverage their position to improve their profitability",
+            "context_before": "itures, which could materially and adversely affect our product sales, financial condition, and operating results. The consolidation of retail customers could adversely affect us. ",
+            "context_after": " by demanding improved efficiency, lower pricing, increased promotional programs, or specifically tailored product offerings. In addition, larger retailers have the scale to develo",
+            "context_snippet": "itures, which could materially and adversely affect our product sales, financial condition, and operating results. The consolidation of retail customers could adversely affect us. Retail customers, such as supermarkets, warehouse clubs and food distributors in our major markets, may consolidate, resulting in fewer customers for our business. Consolidation also produces larger retail customers that may seek to leverage their position to improve their profitability by demanding improved efficiency, lower pricing, increased promotional programs, or specifically tailored product offerings. In addition, larger retailers have the scale to develo",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm",
+            "filing_date": "2016-03-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "KHC_10-K_2018-02-16",
+            "ticker": "KHC",
+            "year": 2017,
+            "section": "Item 1A. Risk Factors",
+            "quote": "In addition, technology-based systems, which give consumers the ability to shop through e-commerce websites and mobile commerce applications, are also significantly altering the retail landscape in many of our markets.",
+            "interpretation": "Two years later the same risk factor emphasized e-commerce and technology rather than retail consolidation.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 35383,
+            "matched_excerpt": "In addition, technology-based systems, which give consumers the ability to shop through e-commerce websites and mobile commerce applications, are also significantly altering the retail landscape in many of our markets.",
+            "context_before": "ases of our products, or delay or fail to pay us for previous purchases, which could materially and adversely affect our product sales, financial condition, and operating results. ",
+            "context_after": " If we are unable to adjust to developments in these changing landscapes, we may be disadvantaged in key channels and with certain consumers, which could materially and adversely a",
+            "context_snippet": "ases of our products, or delay or fail to pay us for previous purchases, which could materially and adversely affect our product sales, financial condition, and operating results. In addition, technology-based systems, which give consumers the ability to shop through e-commerce websites and mobile commerce applications, are also significantly altering the retail landscape in many of our markets. If we are unable to adjust to developments in these changing landscapes, we may be disadvantaged in key channels and with certain consumers, which could materially and adversely a",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000015/form10-k2017.htm",
+            "filing_date": "2018-02-16",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 340140,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "KHC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F06",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Walmart dependence doubled to roughly a fifth of sales",
+        "summary": "Walmart was about 10% of net sales in 2014, about 20% in 2015, about 22% in 2016, and about 21% in 2017. The concentration roughly doubled in one year without a corresponding structural change in the customer base, making the company materially more dependent on one retailer.",
+        "why_rag_mishes_this": "The percentages appear in different annual filings and in a routine customer-concentration sentence, so a top-K search for Walmart would not automatically compare the 10% and 22% data points.",
+        "why_rag_misses_this": "The percentages appear in different annual filings and in a routine customer-concentration sentence, so a top-K search for Walmart would not automatically compare the 10% and 22% data points.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Customer Concentration",
+        "tickers_involved": [
+          "KHC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "KHC_10-K_2016-03-03",
+            "ticker": "KHC",
+            "year": 2016,
+            "section": "Item 1. Business - Sales and Customers",
+            "quote": "Wal-Mart Stores Inc., our largest customer, represented approximately 20% of our net sales. For the year ended December 28, 2014, the 2013 Successor Period, the 2013 Predecessor Period, and Fiscal 2013 Wal-Mart Stores Inc., represented approximately 10% of our net sales.",
+            "interpretation": "The first combined year doubled Walmart's share from about 10% to about 20%.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 16237,
+            "matched_excerpt": "Wal-Mart Stores Inc., our largest customer, represented approximately 20% of our net sales. For the year ended December 28, 2014, the 2013 Successor Period, the 2013 Predecessor Period, and Fiscal 2013 Wal-Mart Stores Inc., represented approximately 10% of our net sales.",
+            "context_before": "s, foodservice distributors and institutions, including hotels, restaurants, hospitals, health care facilities, and certain government agencies. For the year ended January 3, 2016 ",
+            "context_after": " Additionally, we have significant customers in different regions around the world; however, none of these customers individually are material to our consolidated business. For the",
+            "context_snippet": "s, foodservice distributors and institutions, including hotels, restaurants, hospitals, health care facilities, and certain government agencies. For the year ended January 3, 2016 Wal-Mart Stores Inc., our largest customer, represented approximately 20% of our net sales. For the year ended December 28, 2014, the 2013 Successor Period, the 2013 Predecessor Period, and Fiscal 2013 Wal-Mart Stores Inc., represented approximately 10% of our net sales. Additionally, we have significant customers in different regions around the world; however, none of these customers individually are material to our consolidated business. For the",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm",
+            "filing_date": "2016-03-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "KHC_10-K_2018-02-16",
+            "ticker": "KHC",
+            "year": 2017,
+            "section": "Item 1. Business - Sales and Customers",
+            "quote": "Our largest customer, Walmart Inc., represented approximately 21% of our net sales in 2017, approximately 22% of our net sales in 2016, and approximately 20% of our net sales in 2015.",
+            "interpretation": "The dependence persisted at over a fifth of net sales two years later.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 14880,
+            "matched_excerpt": "Our largest customer, Walmart Inc., represented approximately 21% of our net sales in 2017, approximately 22% of our net sales in 2016, and approximately 20% of our net sales in 2015.",
+            "context_before": "ding hotels, restaurants, hospitals, health care facilities, and certain government agencies. Our products are also sold online through various e-commerce platforms and retailers. ",
+            "context_after": " Additionally, we have significant customers in different regions around the world; however, none of these customers individually are material to our consolidated business. In 2017",
+            "context_snippet": "ding hotels, restaurants, hospitals, health care facilities, and certain government agencies. Our products are also sold online through various e-commerce platforms and retailers. Our largest customer, Walmart Inc., represented approximately 21% of our net sales in 2017, approximately 22% of our net sales in 2016, and approximately 20% of our net sales in 2015. Additionally, we have significant customers in different regions around the world; however, none of these customers individually are material to our consolidated business. In 2017",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000015/form10-k2017.htm",
+            "filing_date": "2018-02-16",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 340958,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "KHC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F07",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Earnings-and-profits dividend risk moved from hypothetical to realized",
+        "summary": "The 2016 filing warned only that earnings as determined under U.S. tax principles 'may not be sufficient' to treat distributions as dividends; the 2018 filing states that 2016 distributions, including the $8.3 billion preferred redemption, significantly exceeded earnings and profits and that future sufficiency cannot be anticipated. The risk changed from boilerplate to an acknowledged tax consequence for shareholders.",
+        "why_rag_misses_this": "The two statements are tax risk factors in different annual reports, and the later one concedes a past event rather than repeating the earlier conditional language.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Dividend and Tax",
+        "tickers_involved": [
+          "KHC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "KHC_10-K_2016-03-03",
+            "ticker": "KHC",
+            "year": 2016,
+            "section": "Item 1A. Risk Factors",
+            "quote": "our earnings (as determined under U.S. tax principles) may not be sufficient for all or a portion of these distributions to be treated as dividends for U.S. federal income tax purposes",
+            "interpretation": "The initial disclosure framed the earnings-and-profits shortfall as a possibility.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 86398,
+            "matched_excerpt": "our earnings (as determined under U.S. tax principles) may not be sufficient for all or a portion of these distributions to be treated as dividends for U.S. federal income tax purposes",
+            "context_before": "aid to shareholders to be treated as dividends for U.S. federal income tax purposes. Although it is currently anticipated that we will continue to pay regular quarterly dividends, ",
+            "context_after": ". If our earnings and profits are not sufficient, these distributions would be treated as a return of capital to each shareholder, up to the extent of the shareholder’s tax basis. ",
+            "context_snippet": "aid to shareholders to be treated as dividends for U.S. federal income tax purposes. Although it is currently anticipated that we will continue to pay regular quarterly dividends, our earnings (as determined under U.S. tax principles) may not be sufficient for all or a portion of these distributions to be treated as dividends for U.S. federal income tax purposes. If our earnings and profits are not sufficient, these distributions would be treated as a return of capital to each shareholder, up to the extent of the shareholder’s tax basis. ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm",
+            "filing_date": "2016-03-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "KHC_10-K_2017-02-23",
+            "ticker": "KHC",
+            "year": 2017,
+            "section": "Item 1A. Risk Factors",
+            "quote": "we cannot currently anticipate whether our future earnings and profits will be sufficient for all or a portion of future year distributions to be treated as dividends (as determined under U.S. tax principles)",
+            "interpretation": "After the preferred redemption and large dividends, the company could no longer assert sufficiency even prospectively.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 89375,
+            "matched_excerpt": "we cannot currently anticipate whether our future earnings and profits will be sufficient for all or a portion of future year distributions to be treated as dividends (as determined under U.S. tax principles)",
+            "context_before": "ent tax basis, these distributions could result in taxable gains to the stockholder. Although it is currently anticipated that we will continue to pay regular quarterly dividends, ",
+            "context_after": ". Stockholders should consult their tax advisors for a full understanding of all of the tax consequences of the receipt of dividends, including distributions in excess of our earni",
+            "context_snippet": "ent tax basis, these distributions could result in taxable gains to the stockholder. Although it is currently anticipated that we will continue to pay regular quarterly dividends, we cannot currently anticipate whether our future earnings and profits will be sufficient for all or a portion of future year distributions to be treated as dividends (as determined under U.S. tax principles). Stockholders should consult their tax advisors for a full understanding of all of the tax consequences of the receipt of dividends, including distributions in excess of our earni",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000007/khc201610k.htm",
+            "filing_date": "2017-02-23",
+            "form": "10-K",
+            "period_label": "FY2016"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 165839,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "KHC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F08",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "Integration costs outran the promised savings",
+        "summary": "The program was introduced as a $1.9 billion cost with $1.5 billion of pre-tax savings by 2017; later filings raised costs to $2.0 billion, then $2.1 billion, with cumulative costs of $2,055 million by the end of 2017 against cumulative savings of $1,725 million. By the third quarter of 2018 costs reached $2,145 million, meaning the program consumed more than it delivered.",
+        "why_rag_misses_this": "The cost and savings figures are reported in different sections and years, and the savings target was repeatedly restated rather than explicitly labeled a miss.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Cost Synergies",
+        "tickers_involved": [
+          "KHC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "KHC_10-K_2016-03-03",
+            "ticker": "KHC",
+            "year": 2016,
+            "section": "Item 7. MD&A",
+            "quote": "The Integration Program is designed to reduce costs, integrate and optimize our combined organization and is expected to achieve $1.5 billion of pre-tax savings by 2017, primarily benefiting the United States and Canada segments.",
+            "interpretation": "The original promise was $1.5 billion of savings against a $1.9 billion cost base.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 99894,
+            "matched_excerpt": "The Integration Program is designed to reduce costs, integrate and optimize our combined organization and is expected to achieve $1.5 billion of pre-tax savings by 2017, primarily benefiting the United States and Canada segments.",
+            "context_before": "ditionally, we anticipate capital expenditures of approximately $1.1 billion related to the Integration Program and have recognized $225 million in the year ended January 3, 2016. ",
+            "context_after": " We realized approximately $125 million of pre-tax savings in the year ended January 3, 2016. These expenses also include costs associated with other restructuring activities focus",
+            "context_snippet": "ditionally, we anticipate capital expenditures of approximately $1.1 billion related to the Integration Program and have recognized $225 million in the year ended January 3, 2016. The Integration Program is designed to reduce costs, integrate and optimize our combined organization and is expected to achieve $1.5 billion of pre-tax savings by 2017, primarily benefiting the United States and Canada segments. We realized approximately $125 million of pre-tax savings in the year ended January 3, 2016. These expenses also include costs associated with other restructuring activities focus",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm",
+            "filing_date": "2016-03-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "KHC_10-K_2018-02-16",
+            "ticker": "KHC",
+            "year": 2017,
+            "section": "Note 3. Integration and Restructuring Expenses",
+            "quote": "As of December 30, 2017, we have incurred cumulative pre-tax costs of $2,055 million related to the Integration Program. These costs primarily included severance and employee benefit costs (including cash and non-cash severance), costs to exit facilities (including non-cash costs such as accelerated depreciation)",
+            "interpretation": "Cumulative costs exceeded the original budget and the disclosed savings.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 100744,
+            "matched_excerpt": "As of December 30, 2017, we have incurred cumulative pre-tax costs of $2,055 million related to the Integration Program. These costs primarily included severance and employee benefit costs (including cash and non-cash severance), costs to exit facilities (including non-cash costs such as accelerated depreciation)",
+            "context_before": "erger (the “Integration Program”), for which we expect to incur cumulative pre-tax costs of approximately $2.1 billion. Approximately 60% of these costs will be cash expenditures. ",
+            "context_after": ", and other costs incurred as a direct result of integration activities related to the 2015 Merger. Total expenses related to our restructuring activities, including the Integratio",
+            "context_snippet": "erger (the “Integration Program”), for which we expect to incur cumulative pre-tax costs of approximately $2.1 billion. Approximately 60% of these costs will be cash expenditures. As of December 30, 2017, we have incurred cumulative pre-tax costs of $2,055 million related to the Integration Program. These costs primarily included severance and employee benefit costs (including cash and non-cash severance), costs to exit facilities (including non-cash costs such as accelerated depreciation), and other costs incurred as a direct result of integration activities related to the 2015 Merger. Total expenses related to our restructuring activities, including the Integratio",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000015/form10-k2017.htm",
+            "filing_date": "2018-02-16",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 341425,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K"
+          ],
+          "distinct_tickers": [
+            "KHC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F09",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "Factory closures reversed and headcount targets drifted",
+        "summary": "Seven factory closures were announced in late 2015, but by September 2016 the Fullerton, California factory was said to remain open, and the final program description is 'net six factories.' Position eliminations moved from 5,150 to about 5,200, with 4,900 actually gone at year-end 2017, illustrating repeated scope revisions.",
+        "why_rag_misses_this": "The reversal is in a quarterly note while the final tally is in a later annual note, and each statement is locally reasonable without the other.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Restructuring Scope",
+        "tickers_involved": [
+          "KHC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "KHC_10-Q_2016-11-04",
+            "ticker": "KHC",
+            "year": 2016,
+            "section": "Note 3. Integration and Restructuring Expenses",
+            "quote": "On September 13, 2016, we announced that one of the previously announced seven factories, our Fullerton, California factory, would remain open.",
+            "interpretation": "One of the seven announced closures was reversed a year after announcement.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 23751,
+            "matched_excerpt": "On September 13, 2016, we announced that one of the previously announced seven factories, our Fullerton, California factory, would remain open.",
+            "context_before": "of new facilities, and severance and employee benefits. On November 4, 2015, we announced our plans to close seven factories and began a consolidation of our distribution network. ",
+            "context_after": " In a staged process, production in the other six locations is shifting to 8 other existing factories in the United States and Canada. Overall, we expect to close six factories and",
+            "context_snippet": "of new facilities, and severance and employee benefits. On November 4, 2015, we announced our plans to close seven factories and began a consolidation of our distribution network. On September 13, 2016, we announced that one of the previously announced seven factories, our Fullerton, California factory, would remain open. In a staged process, production in the other six locations is shifting to 8 other existing factories in the United States and Canada. Overall, we expect to close six factories and",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000207/khc10q10216.htm",
+            "filing_date": "2016-11-04",
+            "form": "10-Q",
+            "period_label": "2016 Q4"
+          },
+          {
+            "doc_id": "KHC_10-K_2018-02-16",
+            "ticker": "KHC",
+            "year": 2017,
+            "section": "Note 3. Integration and Restructuring Expenses",
+            "quote": "Overall, as part of the Integration Program, we have closed net six factories and consolidated our distribution network. We expect to eliminate approximately 5,200 positions, 4,900 of whom have left the Company as of December 30, 2017.",
+            "interpretation": "The final scope settled at six factories and about 5,200 positions, with 300 not yet exited.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 257312,
+            "matched_excerpt": "Overall, as part of the Integration Program, we have closed net six factories and consolidated our distribution network. We expect to eliminate approximately 5,200 positions, 4,900 of whom have left the Company as of December 30, 2017.",
+            "context_before": " Integration Program costs will be reflected in cost of products sold and approximately 60% will be cash expenditures. In 2017, we substantially completed our Integration Program. ",
+            "context_after": " The Integration Program liability at December 30, 2017 related primarily to the elimination of general salaried and factory positions across the United States and Canada. As of De",
+            "context_snippet": " Integration Program costs will be reflected in cost of products sold and approximately 60% will be cash expenditures. In 2017, we substantially completed our Integration Program. Overall, as part of the Integration Program, we have closed net six factories and consolidated our distribution network. We expect to eliminate approximately 5,200 positions, 4,900 of whom have left the Company as of December 30, 2017. The Integration Program liability at December 30, 2017 related primarily to the elimination of general salaried and factory positions across the United States and Canada. As of De",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000015/form10-k2017.htm",
+            "filing_date": "2018-02-16",
+            "form": "10-K",
+            "period_label": "FY2017"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 262643,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "KHC"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F10",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Venezuela exchange-rate collapse and deconsolidation risk",
+        "summary": "In 2016 the company described three legal Venezuelan rates with SIMADI averaging about BsF198 per dollar; by September 2018 the only legal rate cited was DICOM at BsS62.79 per dollar after redenomination, with repeated remeasurement losses of $131 million in nine months of 2018 and recurring language that the subsidiary could be deconsolidated. The exposure is a controlled subsidiary whose currency lost orders of magnitude while the company kept asserting control.",
+        "why_rag_misses_this": "The rate mechanics and losses are buried in a Venezuela note that changes every period, and no single filing states the cumulative collapse from ~198 to BsS62.79.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Venezuela and Hyperinflation",
+        "tickers_involved": [
+          "KHC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "KHC_10-K_2016-03-03",
+            "ticker": "KHC",
+            "year": 2016,
+            "section": "Note 17. Venezuela - Foreign Currency and Inflation",
+            "quote": "the Marginal Currency System (“SIMADI”) rate, which has averaged approximately BsF198 per U.S. dollar since commencement of trading and is an open-market exchange format that allows for legal trading of foreign currency based upon supply and demand",
+            "interpretation": "The initial post-merger disclosure anchored Venezuelan remeasurement near 198 bolivars per dollar.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 365951,
+            "matched_excerpt": "the Marginal Currency System (“SIMADI”) rate, which has averaged approximately BsF198 per U.S. dollar since commencement of trading and is an open-market exchange format that allows for legal trading of foreign currency based upon supply and demand",
+            "context_before": "12 per U.S. dollar, which operates similar to an auction system and allows entities in specific sectors to bid for U.S. dollars to be used for specified import transactions; and • ",
+            "context_after": ". 108 Prior to February 2015, a fourth foreign exchange market mechanism (SICAD II) was available to us. SICAD II became effective on March 24, 2014 and was the market through whic",
+            "context_snippet": "12 per U.S. dollar, which operates similar to an auction system and allows entities in specific sectors to bid for U.S. dollars to be used for specified import transactions; and • the Marginal Currency System (“SIMADI”) rate, which has averaged approximately BsF198 per U.S. dollar since commencement of trading and is an open-market exchange format that allows for legal trading of foreign currency based upon supply and demand. 108 Prior to February 2015, a fourth foreign exchange market mechanism (SICAD II) was available to us. SICAD II became effective on March 24, 2014 and was the market through whic",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm",
+            "filing_date": "2016-03-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "KHC_10-Q_2018-11-02",
+            "ticker": "KHC",
+            "year": 2018,
+            "section": "Note 12. Venezuela - Foreign Currency and Inflation",
+            "quote": "The DICOM rate at September 29, 2018 was BsS62.79 per U.S. dollar compared to BsS0.03 at December 30, 2017.",
+            "interpretation": "After redenomination the rate is thousands of times higher, and the 2018 remeasurement loss was $131 million for nine months.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 98627,
+            "matched_excerpt": "The DICOM rate at September 29, 2018 was BsS62.79 per U.S. dollar compared to BsS0.03 at December 30, 2017.",
+            "context_before": "8, the published DICOM rate was BsF6,000,000 (BsS60.00) per U.S. dollar compared to approximately BsF249,000 (BsS2.49) per U.S. dollar immediately preceding the conversion to BsS. ",
+            "context_after": " We remeasured the bolivar denominated assets and liabilities of our Venezuelan subsidiary at September 29, 2018 using the DICOM spot rate of BsS62.79 per U.S. dollar. We remeasure",
+            "context_snippet": "8, the published DICOM rate was BsF6,000,000 (BsS60.00) per U.S. dollar compared to approximately BsF249,000 (BsS2.49) per U.S. dollar immediately preceding the conversion to BsS. The DICOM rate at September 29, 2018 was BsS62.79 per U.S. dollar compared to BsS0.03 at December 30, 2017. We remeasured the bolivar denominated assets and liabilities of our Venezuelan subsidiary at September 29, 2018 using the DICOM spot rate of BsS62.79 per U.S. dollar. We remeasure",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000124/form10-qq32018.htm",
+            "filing_date": "2018-11-02",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 439660,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "KHC"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F11",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Receivables securitization supplied liquidity, then was unwound with debt",
+        "summary": "The deferred purchase price tied to receivables securitization grew from $161 million at year-end 2014 to $583 million at January 3, 2016, and the carrying value of receivables removed from the balance sheet was $1.0 billion at both year-end 2016 and 2017. In the second quarter of 2018 the U.S. securitization program, described as the majority of the programs, was unwound using proceeds from $3.0 billion of new long-term debt, converting a rolling working-capital source into permanent leverage.",
+        "why_rag_misses_this": "The mechanism is split across a financing-arrangements note, a cash-flow section, and a debt note in different years, and the unwinding is described as routine liquidity management.",
+        "timeline_span": "2016 -> 2018",
+        "topic": "Securitization and Liquidity",
+        "tickers_involved": [
+          "KHC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "KHC_10-K_2016-03-03",
+            "ticker": "KHC",
+            "year": 2016,
+            "section": "Note 15. Financing Arrangements",
+            "quote": "The fair value of the Deferred Purchase Price for the programs was $583 million at January 3, 2016 and $161 million at December 28, 2014.",
+            "interpretation": "The receivables program became a much larger source of liquidity in one year.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 351421,
+            "matched_excerpt": "The fair value of the Deferred Purchase Price for the programs was $583 million at January 3, 2016 and $161 million at December 28, 2014.",
+            "context_before": "mount of receivables removed from the consolidated balance sheets in connection with the above programs were $267 million at January 3, 2016 and $284 million at December 28, 2014. ",
+            "context_after": " The Deferred Purchase Price is included in sold receivables on the consolidated balance sheets and had a carrying value which approximated its fair value at January 3, 2016 and De",
+            "context_snippet": "mount of receivables removed from the consolidated balance sheets in connection with the above programs were $267 million at January 3, 2016 and $284 million at December 28, 2014. The fair value of the Deferred Purchase Price for the programs was $583 million at January 3, 2016 and $161 million at December 28, 2014. The Deferred Purchase Price is included in sold receivables on the consolidated balance sheets and had a carrying value which approximated its fair value at January 3, 2016 and De",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm",
+            "filing_date": "2016-03-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "KHC_10-K_2018-02-16",
+            "ticker": "KHC",
+            "year": 2017,
+            "section": "Note 14. Financing Arrangements",
+            "quote": "The carrying value of trade receivables removed from our condensed consolidated balance sheets in connection with the Programs was $1.0 billion at December 30, 2017 and $1.0 billion at December 31, 2016.",
+            "interpretation": "A full billion dollars of receivables were off-balance sheet at year-end.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 343580,
+            "matched_excerpt": "The carrying value of trade receivables removed from our condensed consolidated balance sheets in connection with the Programs was $1.0 billion at December 30, 2017 and $1.0 billion at December 31, 2016.",
+            "context_before": " who will be entitled, upon its liquidation, to be satisfied out of the SPE's assets prior to any assets or value in the SPE becoming available to Kraft Heinz or its subsidiaries. ",
+            "context_after": " In exchange for the sale of trade receivables, we received cash of $673 million at December 30, 2017 and $904 million at December 31, 2016 and recorded sold receivables of $353 mi",
+            "context_snippet": " who will be entitled, upon its liquidation, to be satisfied out of the SPE's assets prior to any assets or value in the SPE becoming available to Kraft Heinz or its subsidiaries. The carrying value of trade receivables removed from our condensed consolidated balance sheets in connection with the Programs was $1.0 billion at December 30, 2017 and $1.0 billion at December 31, 2016. In exchange for the sale of trade receivables, we received cash of $673 million at December 30, 2017 and $904 million at December 31, 2016 and recorded sold receivables of $353 mi",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000015/form10-k2017.htm",
+            "filing_date": "2018-02-16",
+            "form": "10-K",
+            "period_label": "FY2017"
+          },
+          {
+            "doc_id": "KHC_10-Q_2018-11-02",
+            "ticker": "KHC",
+            "year": 2018,
+            "section": "Note 13. Financing Arrangements",
+            "quote": "In the second quarter of 2018, we unwound our U.S. securitization program, which represented the majority of our Programs, using proceeds from the issuance of long-term debt in June 2018.",
+            "interpretation": "The liquidity source was replaced by long-term debt, changing the risk from rollover to fixed leverage.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 101800,
+            "matched_excerpt": "In the second quarter of 2018, we unwound our U.S. securitization program, which represented the majority of our Programs, using proceeds from the issuance of long-term debt in June 2018.",
+            "context_before": "g programs (the “Programs”) globally for our working capital needs and to provide efficient liquidity. During 2018, we had Programs in place in various countries across the globe. ",
+            "context_after": " Additionally, as of September 29, 2018, we had substantially unwound all of our international Programs. We operated the Programs such that we generally utilized the majority of th",
+            "context_snippet": "g programs (the “Programs”) globally for our working capital needs and to provide efficient liquidity. During 2018, we had Programs in place in various countries across the globe. In the second quarter of 2018, we unwound our U.S. securitization program, which represented the majority of our Programs, using proceeds from the issuance of long-term debt in June 2018. Additionally, as of September 29, 2018, we had substantially unwound all of our international Programs. We operated the Programs such that we generally utilized the majority of th",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000124/form10-qq32018.htm",
+            "filing_date": "2018-11-02",
+            "form": "10-Q",
+            "period_label": "2018 Q3"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 443411,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "KHC"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F12",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "9% preferred redeemed into debt while common dividend rose",
+        "summary": "The Series A preferred carried a 9.00% annual cash dividend on an $8.3 billion balance; it was redeemed on June 7, 2016 using $6.8 billion of new long-term debt plus commercial paper and securitization. The preferred dividend disappeared, but interest expense and common dividends rose, and the annualized common dividend later reached $2.40 per share, so the capital structure merely exchanged one claim for another.",
+        "why_rag_misses_this": "The preferred terms are in one year's MD&A, the redemption in a later quarterly note, and the dividend increase in yet another filing; no single passage nets the before-and-after claims.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Preferred and Debt",
+        "tickers_involved": [
+          "KHC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "KHC_10-K_2016-03-03",
+            "ticker": "KHC",
+            "year": 2016,
+            "section": "Item 7. MD&A - Equity and Dividends",
+            "quote": "Our Series A Preferred Stock entitles holders to a 9.00% annual dividend to be paid quarterly in arrears on each March 7, June 7, September 7, and December 7, in cash.",
+            "interpretation": "The preferred was an expensive perpetual claim on cash in the first post-merger year.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 167542,
+            "matched_excerpt": "Our Series A Preferred Stock entitles holders to a 9.00% annual dividend to be paid quarterly in arrears on each March 7, June 7, September 7, and December 7, in cash.",
+            "context_before": "ith taxing authorities may occur; therefore, we have excluded the amount of gross unrecognized tax benefits from the above table. 37 Equity and Dividends Series A Preferred Stock: ",
+            "context_after": " While the Series A Preferred Stock remains outstanding, if we declare or pay a dividend on our common stock, we must also declare and pay in full the dividend on the Series A Pref",
+            "context_snippet": "ith taxing authorities may occur; therefore, we have excluded the amount of gross unrecognized tax benefits from the above table. 37 Equity and Dividends Series A Preferred Stock: Our Series A Preferred Stock entitles holders to a 9.00% annual dividend to be paid quarterly in arrears on each March 7, June 7, September 7, and December 7, in cash. While the Series A Preferred Stock remains outstanding, if we declare or pay a dividend on our common stock, we must also declare and pay in full the dividend on the Series A Pref",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm",
+            "filing_date": "2016-03-03",
+            "form": "10-K",
+            "period_label": "FY2016"
+          },
+          {
+            "doc_id": "KHC_10-Q_2016-08-05",
+            "ticker": "KHC",
+            "year": 2016,
+            "section": "Note 12. Commitments, Contingencies and Debt",
+            "quote": "On June 7, 2016, we redeemed all outstanding shares of our Series A Preferred Stock. We funded this redemption primarily through the issuance of the U.S. Dollar Notes and Euro Notes",
+            "interpretation": "The preferred was retired into long-term debt, keeping overall leverage high.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 91536,
+            "matched_excerpt": "On June 7, 2016, we redeemed all outstanding shares of our Series A Preferred Stock. We funded this redemption primarily through the issuance of the U.S. Dollar Notes and Euro Notes",
+            "context_before": "ximately $660 million. See Note 3, Integration and Restructuring Expenses, to the condensed consolidated financial statements for additional information. Series A Preferred Stock: ",
+            "context_after": ", as well as other sources of liquidity, including our commercial paper program, U.S. securitization program, and cash on hand. Results of Operations Due to the size of Kraft's bus",
+            "context_snippet": "ximately $660 million. See Note 3, Integration and Restructuring Expenses, to the condensed consolidated financial statements for additional information. Series A Preferred Stock: On June 7, 2016, we redeemed all outstanding shares of our Series A Preferred Stock. We funded this redemption primarily through the issuance of the U.S. Dollar Notes and Euro Notes, as well as other sources of liquidity, including our commercial paper program, U.S. securitization program, and cash on hand. Results of Operations Due to the size of Kraft's bus",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000179/khc10q7316.htm",
+            "filing_date": "2016-08-05",
+            "form": "10-Q",
+            "period_label": "2016 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 75955,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "KHC"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "Impairment and Brand Portfolio",
+        "trajectory": "Annual tests shifted from clean goodwill results with thin brand cushions to $499 million of impairment charges in nine months of 2018 as brand performance weakened.",
+        "milestones": [
+          {
+            "year": 2016,
+            "doc_id": "KHC_10-K_2016-03-03",
+            "stance": "No goodwill impairment; 21 brands below 10% cushion"
+          },
+          {
+            "year": 2017,
+            "doc_id": "KHC_10-K_2018-02-16",
+            "stance": "No impairment; all goodwill units above 10%"
+          },
+          {
+            "year": 2018,
+            "doc_id": "KHC_10-Q_2018-11-02",
+            "stance": "$499M impairments; Smart Ones written down"
+          }
+        ]
+      },
+      {
+        "theme": "Leverage and Capital Returns",
+        "trajectory": "The company moved from an $8.3 billion 9% preferred claim to roughly $32 billion of debt while raising the common dividend, so the capital structure became more, not less, cash-consuming.",
+        "milestones": [
+          {
+            "year": 2016,
+            "doc_id": "KHC_10-K_2016-03-03",
+            "stance": "$8.3B 9% preferred; $25.2B long-term debt"
+          },
+          {
+            "year": 2016,
+            "doc_id": "KHC_10-Q_2016-08-05",
+            "stance": "Preferred redeemed with $6.8B new debt"
+          },
+          {
+            "year": 2018,
+            "doc_id": "KHC_10-K_2018-02-16",
+            "stance": "$7.0B tax benefit; $1.2B plan pre-funding"
+          }
+        ]
+      },
+      {
+        "theme": "Integration Program",
+        "trajectory": "The integration budget grew from $1.9 billion to over $2.1 billion while realized savings, though eventually above $1.7 billion, never caught up with cumulative costs.",
+        "milestones": [
+          {
+            "year": 2016,
+            "doc_id": "KHC_10-K_2016-03-03",
+            "stance": "$1.9B costs; $1.5B savings by 2017"
+          },
+          {
+            "year": 2017,
+            "doc_id": "KHC_10-K_2017-02-23",
+            "stance": "$2.0B costs; six factories to close"
+          },
+          {
+            "year": 2018,
+            "doc_id": "KHC_10-K_2018-02-16",
+            "stance": "$2,055M costs vs $1,725M savings"
+          }
+        ]
+      },
+      {
+        "theme": "Venezuela and Hyperinflation",
+        "trajectory": "Venezuelan remeasurement moved from a roughly 198-bolivar SIMADI rate to a post-redenomination DICOM rate of BsS62.79, with repeated devaluation losses and continuing deconsolidation warnings.",
+        "milestones": [
+          {
+            "year": 2016,
+            "doc_id": "KHC_10-K_2016-03-03",
+            "stance": "Three rates; SIMADI about 198"
+          },
+          {
+            "year": 2017,
+            "doc_id": "KHC_10-K_2018-02-16",
+            "stance": "DICOM BsF3,345; no Q4 dollar access"
+          },
+          {
+            "year": 2018,
+            "doc_id": "KHC_10-Q_2018-11-02",
+            "stance": "BsS62.79; $131M nine-month loss"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 25,
+      "verified_quotes": 25,
+      "exact_or_normalized_quotes": 25,
+      "exact_or_normalized_rate_pct": 100.0,
+      "verification_rate_pct": 100.0
+    }
+  }
+}

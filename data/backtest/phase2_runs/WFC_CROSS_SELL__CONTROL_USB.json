@@ -1,0 +1,944 @@
+{
+  "run_id": "WFC_CROSS_SELL__CONTROL_USB",
+  "case_id": "WFC_CROSS_SELL",
+  "is_control": true,
+  "ticker": "USB",
+  "company_name": "US BANCORP DE",
+  "cik": "0000036104",
+  "is_sector_audit": false,
+  "filed_before": "2016-09-08",
+  "generated_at": "2026-12-14T19:52:48.985640+00:00",
+  "filings": [
+    {
+      "doc_id": "USB_10-K_2013-02-22",
+      "ticker": "USB",
+      "company_name": "US BANCORP DE",
+      "form": "10-K",
+      "year": 2012,
+      "filing_date": "2013-02-22",
+      "report_date": "2012-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312513071069/d445313d10k.htm",
+      "chars": 92589,
+      "est_tokens": 19616
+    },
+    {
+      "doc_id": "USB_10-K_2014-02-21",
+      "ticker": "USB",
+      "company_name": "US BANCORP DE",
+      "form": "10-K",
+      "year": 2013,
+      "filing_date": "2014-02-21",
+      "report_date": "2013-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312514062530/d633758d10k.htm",
+      "chars": 104855,
+      "est_tokens": 22215
+    },
+    {
+      "doc_id": "USB_10-Q_2014-11-06",
+      "ticker": "USB",
+      "company_name": "US BANCORP DE",
+      "form": "10-Q",
+      "year": 2014,
+      "filing_date": "2014-11-06",
+      "report_date": "2014-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312514400765/d772448d10q.htm",
+      "chars": 346391,
+      "est_tokens": 73387
+    },
+    {
+      "doc_id": "USB_10-K_2015-02-27",
+      "ticker": "USB",
+      "company_name": "US BANCORP DE",
+      "form": "10-K",
+      "year": 2014,
+      "filing_date": "2015-02-27",
+      "report_date": "2014-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312515068728/d826004d10k.htm",
+      "chars": 105034,
+      "est_tokens": 22252
+    },
+    {
+      "doc_id": "USB_10-Q_2015-05-06",
+      "ticker": "USB",
+      "company_name": "US BANCORP DE",
+      "form": "10-Q",
+      "year": 2015,
+      "filing_date": "2015-05-06",
+      "report_date": "2015-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312515174506/d897379d10q.htm",
+      "chars": 311411,
+      "est_tokens": 65976
+    },
+    {
+      "doc_id": "USB_10-Q_2015-08-05",
+      "ticker": "USB",
+      "company_name": "US BANCORP DE",
+      "form": "10-Q",
+      "year": 2015,
+      "filing_date": "2015-08-05",
+      "report_date": "2015-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312515278501/d938086d10q.htm",
+      "chars": 339436,
+      "est_tokens": 71914
+    },
+    {
+      "doc_id": "USB_10-Q_2015-11-04",
+      "ticker": "USB",
+      "company_name": "US BANCORP DE",
+      "form": "10-Q",
+      "year": 2015,
+      "filing_date": "2015-11-04",
+      "report_date": "2015-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312515366273/d50444d10q.htm",
+      "chars": 343537,
+      "est_tokens": 72783
+    },
+    {
+      "doc_id": "USB_10-K_2016-02-25",
+      "ticker": "USB",
+      "company_name": "US BANCORP DE",
+      "form": "10-K",
+      "year": 2015,
+      "filing_date": "2016-02-25",
+      "report_date": "2015-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516478568/d69262d10k.htm",
+      "chars": 116845,
+      "est_tokens": 24755
+    },
+    {
+      "doc_id": "USB_10-Q_2016-05-06",
+      "ticker": "USB",
+      "company_name": "US BANCORP DE",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-05-06",
+      "report_date": "2016-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516581459/d150924d10q.htm",
+      "chars": 312526,
+      "est_tokens": 66213
+    },
+    {
+      "doc_id": "USB_10-Q_2016-08-05",
+      "ticker": "USB",
+      "company_name": "US BANCORP DE",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-08-05",
+      "report_date": "2016-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516673126/d176571d10q.htm",
+      "chars": 342126,
+      "est_tokens": 72484
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 581497,
+    "cached_tokens": 0,
+    "completion_tokens": 22092,
+    "reasoning_tokens": 16497,
+    "total_tokens": 603589,
+    "latency_seconds": 261.98,
+    "estimated_cost_usd": 0.0692,
+    "cached_followup_cost_usd": 0.0063,
+    "sonnet_equiv_cost_usd": 1.74
+  },
+  "report": {
+    "executive_summary": "Across the 2012-2016 filings, U.S. Bancorp moves from Basel I capital management into Basel III, LCR and SLR compliance while its credit narrative shifts from post-crisis cleanup to energy-portfolio deterioration, covered-asset runoff and discrete legal/regulatory remediation. The most forensically important cross-year pattern is that stable headline capital and allowance ratios conceal changing risk composition: energy criticized commitments and nonperforming loans rise sharply, FDIC loss-share protection narrows, and student-loan sale accounting reverses. Visa Class B monetization also slips as litigation settlement approval is reversed on appeal. These are exactly the connections a top-K RAG system misses because the confirming language sits in distant quarters, notes and regulatory boilerplate.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "CONTRADICTION",
+        "severity": "CRITICAL",
+        "title": "Energy credit stance flips from immaterial to deteriorating",
+        "summary": "In 2015 U.S. Bancorp described energy-related commercial-loan deterioration as not material. By 2016 it disclosed further deterioration, rising criticized commitments and higher energy nonperforming loans, with the 2016 second-quarter table showing criticized commitments of $3.7 billion versus $1.9 billion and energy NPAs of $222 million versus $19 million at year-end 2015.",
+        "why_rag_misses_this": "The initial reassurance and later deterioration appear in different quarterly MD&A sections, and the quantitative reversal is buried in an energy-loan table rather than the headline provision discussion.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Energy Credit",
+        "tickers_involved": [
+          "USB"
+        ],
+        "evidence": [
+          {
+            "doc_id": "USB_10-Q_2015-05-06",
+            "ticker": "USB",
+            "year": 2015,
+            "section": "Corporate Risk Profile - Credit Risk Management",
+            "quote": "The recent decline in energy prices has resulted in deterioration to some of these loans; however, its impact has not been material to the Company.",
+            "interpretation": "The 2015 filing framed energy credit deterioration as contained and immaterial.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 42883,
+            "matched_excerpt": "The recent decline in energy prices has resulted in deterioration to some of these loans; however, its impact has not been material to the Company.",
+            "context_before": " At March 31, 2015, approximately $3.3 billion of the commercial loans outstanding were to customers in energy-related businesses, compared with $3.1 billion at December 31, 2014. ",
+            "context_after": " The consumer lending segment represents loans and leases made to consumer customers including residential mortgages, credit card loans, and other retail loans such as revolving co",
+            "context_snippet": " At March 31, 2015, approximately $3.3 billion of the commercial loans outstanding were to customers in energy-related businesses, compared with $3.1 billion at December 31, 2014. The recent decline in energy prices has resulted in deterioration to some of these loans; however, its impact has not been material to the Company. The consumer lending segment represents loans and leases made to consumer customers including residential mortgages, credit card loans, and other retail loans such as revolving co",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312515174506/d897379d10q.htm",
+            "filing_date": "2015-05-06",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          },
+          {
+            "doc_id": "USB_10-Q_2016-08-05",
+            "ticker": "USB",
+            "year": 2016,
+            "section": "Corporate Risk Profile - Credit Risk Management",
+            "quote": "Continued low energy prices during 2016 has resulted in further deterioration of a portion of these loans, which has led to an increase in criticized commitments and nonperforming loans at June 30, 2016, compared with December 31, 2015.",
+            "interpretation": "The 2016 filing confirms the earlier immateriality stance did not hold as energy credit risk escalated.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 49077,
+            "matched_excerpt": "Continued low energy prices during 2016 has resulted in further deterioration of a portion of these loans, which has led to an increase in criticized commitments and nonperforming loans at June 30, 2016, compared with December 31, 2015.",
+            "context_before": " segment. 10 U.S. Bancorp Included within the commercial lending segment are energy loans, which represented 1.1 percent of the Companys total loans outstanding at June 30, 2016. ",
+            "context_after": " The following table provides a summary of amounts outstanding and credit quality statistics for the Companys energy loans: (Dollars in Millions) June 30, 2016 December 31, 2015 L",
+            "context_snippet": " segment. 10 U.S. Bancorp Included within the commercial lending segment are energy loans, which represented 1.1 percent of the Companys total loans outstanding at June 30, 2016. Continued low energy prices during 2016 has resulted in further deterioration of a portion of these loans, which has led to an increase in criticized commitments and nonperforming loans at June 30, 2016, compared with December 31, 2015. The following table provides a summary of amounts outstanding and credit quality statistics for the Companys energy loans: (Dollars in Millions) June 30, 2016 December 31, 2015 L",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516673126/d176571d10q.htm",
+            "filing_date": "2016-08-05",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 303355,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "USB"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F02",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Student-loan sale reverses into held-for-investment write-down",
+        "summary": "First-quarter 2015 disclosures said roughly $3 billion of student loans were moved to held for sale because the Company intended to sell them. Third-quarter 2015 then recorded a $58 million market valuation adjustment and transferred the loans back to held for investment after securitization-market disruption.",
+        "why_rag_misses_this": "The initial sale intent and later reversal are in different 10-Q filings, and the write-down appears only as a brief notable item in the quarterly overview.",
+        "timeline_span": "2015 Q1 -> 2015 Q3",
+        "topic": "Student Loans",
+        "tickers_involved": [
+          "USB"
+        ],
+        "evidence": [
+          {
+            "doc_id": "USB_10-Q_2015-05-06",
+            "ticker": "USB",
+            "year": 2015,
+            "section": "MD&A - Balance Sheet Analysis",
+            "quote": "The decrease was driven primarily by the transfer of approximately $3 billion of student loans from the loan portfolio to loans held for sale at the end of the first quarter of 2015",
+            "interpretation": "The Company signaled an intent to sell the student-loan portfolio by moving it to held for sale.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 21080,
+            "matched_excerpt": "The decrease was driven primarily by the transfer of approximately $3 billion of student loans from the loan portfolio to loans held for sale at the end of the first quarter of 2015",
+            "context_before": "HEET ANALYSIS Loans The Companys loan portfolio was $245.3 billion at March 31, 2015, compared with $247.9 billion at December 31, 2014, a decrease of $2.6 billion (1.0 percent). ",
+            "context_after": ", based on the Companys intent to sell these loans. Credit card loans decreased $1.0 billion (5.5 percent) at March 31, 2015, compared with December 31, 2014, primarily the result",
+            "context_snippet": "HEET ANALYSIS Loans The Companys loan portfolio was $245.3 billion at March 31, 2015, compared with $247.9 billion at December 31, 2014, a decrease of $2.6 billion (1.0 percent). The decrease was driven primarily by the transfer of approximately $3 billion of student loans from the loan portfolio to loans held for sale at the end of the first quarter of 2015, based on the Companys intent to sell these loans. Credit card loans decreased $1.0 billion (5.5 percent) at March 31, 2015, compared with December 31, 2014, primarily the result",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312515174506/d897379d10q.htm",
+            "filing_date": "2015-05-06",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          },
+          {
+            "doc_id": "USB_10-Q_2015-11-04",
+            "ticker": "USB",
+            "year": 2015,
+            "section": "MD&A - Overview",
+            "quote": "a $58 million market valuation adjustment to write down the value of student loans previously held for sale prior to transferring them back to held for investment, as a result of a recent disruption in the student loan securitization market",
+            "interpretation": "The later filing reverses the sale path and recognizes a valuation loss, contradicting the earlier sale intent.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 11351,
+            "matched_excerpt": "a $58 million market valuation adjustment to write down the value of student loans previously held for sale prior to transferring them back to held for investment, as a result of a recent disruption in the student loan securitization market",
+            "context_before": "e third quarter of 2014. The results for the third quarter of 2015 included a gain from the sale of Visa Inc. Class B common stock of approximately $135 million (Visa sale), and ",
+            "context_after": " (student loan market adjustment). Total net revenue, on a taxable-equivalent basis, for the third quarter of 2015 was $157 million (3.1 percent) higher than the third quarter of",
+            "context_snippet": "e third quarter of 2014. The results for the third quarter of 2015 included a gain from the sale of Visa Inc. Class B common stock of approximately $135 million (Visa sale), and a $58 million market valuation adjustment to write down the value of student loans previously held for sale prior to transferring them back to held for investment, as a result of a recent disruption in the student loan securitization market (student loan market adjustment). Total net revenue, on a taxable-equivalent basis, for the third quarter of 2015 was $157 million (3.1 percent) higher than the third quarter of",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312515366273/d50444d10q.htm",
+            "filing_date": "2015-11-04",
+            "form": "10-Q",
+            "period_label": "2015 Q3"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 135990,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "USB"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F03",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "Visa Class B conversion slips as settlement appeal reverses",
+        "summary": "In 2014 the Company said remaining Visa Class B shares would become convertible upon final settlement of the Visa litigation. By June 2016 the Second Circuit reversed approval of the settlement and remanded the case, postponing conversion and monetization while the remaining Class B stake had fallen to 5.9 million shares.",
+        "why_rag_misses_this": "The expected conversion trigger is disclosed years earlier, while the appellate reversal appears in a later note to financial statements; top-K retrieval rarely pairs those passages.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Visa Litigation",
+        "tickers_involved": [
+          "USB"
+        ],
+        "evidence": [
+          {
+            "doc_id": "USB_10-Q_2014-11-06",
+            "ticker": "USB",
+            "year": 2014,
+            "section": "Note 16 - Guarantees and Contingent Liabilities",
+            "quote": "The remaining 9.2 million Class B shares held by the Company will be eligible for conversion to Class A shares of Visa Inc., and thereby become marketable, upon final settlement of the Visa Litigation.",
+            "interpretation": "The 2014 filing tied conversion to final settlement of the Visa litigation.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 315695,
+            "matched_excerpt": "The remaining 9.2 million Class B shares held by the Company will be eligible for conversion to Class A shares of Visa Inc., and thereby become marketable, upon final settlement of the Visa Litigation.",
+            "context_before": "second and third quarters of 2014, respectively. These sales do not impact the Companys liability for the Visa Litigation matters or the receivable related to the escrow account. ",
+            "context_after": " These shares are excluded from the Companys financial instruments disclosures included in Note 15. Other Guarantees and Contingent Liabilities The following table is a summary of",
+            "context_snippet": "second and third quarters of 2014, respectively. These sales do not impact the Companys liability for the Visa Litigation matters or the receivable related to the escrow account. The remaining 9.2 million Class B shares held by the Company will be eligible for conversion to Class A shares of Visa Inc., and thereby become marketable, upon final settlement of the Visa Litigation. These shares are excluded from the Companys financial instruments disclosures included in Note 15. Other Guarantees and Contingent Liabilities The following table is a summary of",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312514400765/d772448d10q.htm",
+            "filing_date": "2014-11-06",
+            "form": "10-Q",
+            "period_label": "2014 Q3"
+          },
+          {
+            "doc_id": "USB_10-Q_2016-08-05",
+            "ticker": "USB",
+            "year": 2016,
+            "section": "Note 15 - Guarantees and Contingent Liabilities",
+            "quote": "On June 30, 2016, the United States Court of Appeals for the Second Circuit reversed the approval of the settlement and remanded the case to the district court for further proceedings.",
+            "interpretation": "The 2016 appellate reversal extends the timeline and undermines the earlier final-settlement assumption.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 306332,
+            "matched_excerpt": "On June 30, 2016, the United States Court of Appeals for the Second Circuit reversed the approval of the settlement and remanded the case to the district court for further proceedings.",
+            "context_before": " interchange litigation, the largest of the remaining Visa Litigation matters. The district court approved the settlement, but that approval was appealed by certain class members. ",
+            "context_after": " At June 30, 2016, the carrying amount of the Companys liability related to the Visa Litigation matters, net of its share of the escrow fundings, was $19 million. During the six m",
+            "context_snippet": " interchange litigation, the largest of the remaining Visa Litigation matters. The district court approved the settlement, but that approval was appealed by certain class members. On June 30, 2016, the United States Court of Appeals for the Second Circuit reversed the approval of the settlement and remanded the case to the district court for further proceedings. At June 30, 2016, the carrying amount of the Companys liability related to the Visa Litigation matters, net of its share of the escrow fundings, was $19 million. During the six m",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516673126/d176571d10q.htm",
+            "filing_date": "2016-08-05",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 395860,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "USB"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F04",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "BSA/AML consent order moves from disclosure to remediation",
+        "summary": "The 2015 third-quarter filing disclosed an October 2015 OCC Consent Order over Bank Secrecy Act/anti-money laundering compliance deficiencies. The 2016 annual filing then described implemented program enhancements and significant remediation steps, shifting the risk from a disclosed order to embedded operational and compliance cost.",
+        "why_rag_misses_this": "The consent order is a brief note in one 10-Q, while the remediation language is buried in the 10-K's supervision section; retrieval by topic tends to return only the latest boilerplate.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "BSA/AML Compliance",
+        "tickers_involved": [
+          "USB"
+        ],
+        "evidence": [
+          {
+            "doc_id": "USB_10-Q_2015-11-04",
+            "ticker": "USB",
+            "year": 2015,
+            "section": "Note 15 - Guarantees and Contingent Liabilities",
+            "quote": "On October 23, 2015, the Company entered into a Consent Order with the Office of the Comptroller of the Currency (the “OCC”) concerning deficiencies in its Bank Secrecy Act/anti-money laundering compliance program, and requiring an ongoing review of that program.",
+            "interpretation": "The 2015 filing discloses a formal consent order and ongoing compliance review.",
+            "verified": true,
+            "match_type": "normalized",
+            "char_offset": 317788,
+            "matched_excerpt": "On October 23, 2015, the Company entered into a Consent Order with the Office of the Comptroller of the Currency (the OCC) concerning deficiencies in its Bank Secrecy Act/anti-money laundering compliance program, and requiring an ongoing review of that program.",
+            "context_before": "ors and law enforcement with respect to Bank Secrecy Act/anti-money laundering and Office of Foreign Assets Control requirements and compliance program adequacy and effectiveness. ",
+            "context_after": " Some of the compliance program enhancements and other actions required by the Consent Order have already been, or are currently in the process of being, implemented, and are not e",
+            "context_snippet": "ors and law enforcement with respect to Bank Secrecy Act/anti-money laundering and Office of Foreign Assets Control requirements and compliance program adequacy and effectiveness. On October 23, 2015, the Company entered into a Consent Order with the Office of the Comptroller of the Currency (the OCC) concerning deficiencies in its Bank Secrecy Act/anti-money laundering compliance program, and requiring an ongoing review of that program. Some of the compliance program enhancements and other actions required by the Consent Order have already been, or are currently in the process of being, implemented, and are not e",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312515366273/d50444d10q.htm",
+            "filing_date": "2015-11-04",
+            "form": "10-Q",
+            "period_label": "2015 Q3"
+          },
+          {
+            "doc_id": "USB_10-K_2016-02-25",
+            "ticker": "USB",
+            "year": 2016,
+            "section": "Item 1. Business - Anti-Money Laundering and Suspicious Activity",
+            "quote": "U.S. Bank National Association has implemented a number of Bank Secrecy Act/AML compliance program enhancements and is taking significant steps to remediate the issues identified in the Consent Order.",
+            "interpretation": "The 2016 filing shows the matter became an active remediation program, not just a disclosed legal contingency.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 53587,
+            "matched_excerpt": "U.S. Bank National Association has implemented a number of Bank Secrecy Act/AML compliance program enhancements and is taking significant steps to remediate the issues identified in the Consent Order.",
+            "context_before": "m Act of 2001, or USA PATRIOT Act. In October 2015, U.S. Bank National Association entered into a Consent Order with the OCC regarding its Bank Secrecy Act/AML compliance program. ",
+            "context_after": " As implemented by federal banking and securities regulators and the Department of the Treasury, AML laws obligate depository institutions and broker/dealers to verify their custom",
+            "context_snippet": "m Act of 2001, or USA PATRIOT Act. In October 2015, U.S. Bank National Association entered into a Consent Order with the OCC regarding its Bank Secrecy Act/AML compliance program. U.S. Bank National Association has implemented a number of Bank Secrecy Act/AML compliance program enhancements and is taking significant steps to remediate the issues identified in the Consent Order. As implemented by federal banking and securities regulators and the Department of the Treasury, AML laws obligate depository institutions and broker/dealers to verify their custom",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516478568/d69262d10k.htm",
+            "filing_date": "2016-02-25",
+            "form": "10-K",
+            "period_label": "FY2015"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 16888,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "USB"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F05",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "FDIC loss-share shield narrows to single-family mortgages",
+        "summary": "At 2014 third quarter the Company disclosed that FDIC loss-sharing coverage would expire at year-end 2014 for all covered assets except single-family residential mortgages with remaining terms up to five years. The 2015 first quarter filing confirmed the commercial and commercial real estate loss-share agreements had expired, shrinking a previously significant credit-loss indemnity.",
+        "why_rag_misses_this": "The expiry is spread between a detailed covered-assets note and later average-loan commentary; a short-context system sees either the covered-asset table or the run-off sentence, not the connection.",
+        "timeline_span": "2014 -> 2015",
+        "topic": "Covered Assets",
+        "tickers_involved": [
+          "USB"
+        ],
+        "evidence": [
+          {
+            "doc_id": "USB_10-Q_2014-11-06",
+            "ticker": "USB",
+            "year": 2014,
+            "section": "Note 5 - Loans and Allowance for Credit Losses",
+            "quote": "Effective December 31, 2014, the loss sharing coverage provided by the FDIC expires on all covered assets, except for single family residential mortgages that remain covered under loss sharing agreements with remaining terms up to five years.",
+            "interpretation": "The 2014 filing flags a major reduction in FDIC loss-share protection at year-end.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 222778,
+            "matched_excerpt": "Effective December 31, 2014, the loss sharing coverage provided by the FDIC expires on all covered assets, except for single family residential mortgages that remain covered under loss sharing agreements with remaining terms up to five years.",
+            "context_before": "rp 55 Covered Assets Covered assets represent loans and other assets acquired from the FDIC, subject to loss sharing agreements, and include expected reimbursements from the FDIC. ",
+            "context_after": " The carrying amount of the covered assets consisted of purchased impaired loans, purchased nonimpaired loans and other assets as shown in the following table: September 30, 2014 D",
+            "context_snippet": "rp 55 Covered Assets Covered assets represent loans and other assets acquired from the FDIC, subject to loss sharing agreements, and include expected reimbursements from the FDIC. Effective December 31, 2014, the loss sharing coverage provided by the FDIC expires on all covered assets, except for single family residential mortgages that remain covered under loss sharing agreements with remaining terms up to five years. The carrying amount of the covered assets consisted of purchased impaired loans, purchased nonimpaired loans and other assets as shown in the following table: September 30, 2014 D",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312514400765/d772448d10q.htm",
+            "filing_date": "2014-11-06",
+            "form": "10-Q",
+            "period_label": "2014 Q3"
+          },
+          {
+            "doc_id": "USB_10-Q_2015-05-06",
+            "ticker": "USB",
+            "year": 2015,
+            "section": "MD&A - Statement of Income Analysis",
+            "quote": "The decreases were primarily the result of the expiration of the loss sharing agreements on commercial and commercial real estate assets at the end of 2014.",
+            "interpretation": "The 2015 filing confirms the commercial and commercial real estate indemnity had actually expired.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 15579,
+            "matched_excerpt": "the same period of 2014, as a result of the expiration of the loss sharing agreements on commercial and commercial real estate assets at the end of 2014.",
+            "context_before": "ncome $2,154 $2,108 2.2% * Not meaningful. sharing agreements with the FDIC (covered loans) decreased to $5.2 billion in the first quarter of 2015, compared with $8.3 billion in ",
+            "context_after": " Average total deposits for the first quarter of 2015 were $21.0 billion (8.1 percent) higher than the first quarter of 2014. Average noninterest-bearing deposits increased $3.7 bi",
+            "context_snippet": "ncome $2,154 $2,108 2.2% * Not meaningful. sharing agreements with the FDIC (covered loans) decreased to $5.2 billion in the first quarter of 2015, compared with $8.3 billion in the same period of 2014, as a result of the expiration of the loss sharing agreements on commercial and commercial real estate assets at the end of 2014. Average total deposits for the first quarter of 2015 were $21.0 billion (8.1 percent) higher than the first quarter of 2014. Average noninterest-bearing deposits increased $3.7 bi",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312515174506/d897379d10q.htm",
+            "filing_date": "2015-05-06",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 51902,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "USB"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F06",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Net interest margin compresses despite earning-asset growth",
+        "summary": "The 2014 third-quarter filing reported net interest margin of 3.16% for the quarter and 3.26% year-to-date, down from 3.43% and 3.45% in 2013. By first-quarter 2016 the margin was 3.06% versus 3.08% a year earlier, showing that balance-sheet growth was accompanied by persistent margin pressure rather than a rebound.",
+        "why_rag_misses_this": "Each filing reports only its own margin comparison; connecting the multi-year compression requires reading the daily average balance tables across several quarters.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Net Interest Margin",
+        "tickers_involved": [
+          "USB"
+        ],
+        "evidence": [
+          {
+            "doc_id": "USB_10-Q_2014-11-06",
+            "ticker": "USB",
+            "year": 2014,
+            "section": "MD&A - Statement of Income Analysis",
+            "quote": "The net interest margin, on a taxable-equivalent basis, in the third quarter and first nine months of 2014 was 3.16 percent and 3.26 percent, respectively, compared with 3.43 percent and 3.45 percent in the third quarter and first nine months of 2013, respectively.",
+            "interpretation": "The 2014 filing documents a sharp year-over-year margin decline.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 16400,
+            "matched_excerpt": "The net interest margin, on a taxable-equivalent basis, in the third quarter and first nine months of 2014 was 3.16 percent and 3.26 percent, respectively, compared with 3.43 percent and 3.45 percent in the third quarter and first nine months of 2013, respectively.",
+            "context_before": "he first nine months of 2014, compared with the same periods of 2013, driven by increases in loans and investment securities, partially offset by decreases in loans held for sale. ",
+            "context_after": " The decreases from the same periods of the prior year primarily reflected lower reinvestment rates on investment securities, as well as growth in the investment portfolio at lower",
+            "context_snippet": "he first nine months of 2014, compared with the same periods of 2013, driven by increases in loans and investment securities, partially offset by decreases in loans held for sale. The net interest margin, on a taxable-equivalent basis, in the third quarter and first nine months of 2014 was 3.16 percent and 3.26 percent, respectively, compared with 3.43 percent and 3.45 percent in the third quarter and first nine months of 2013, respectively. The decreases from the same periods of the prior year primarily reflected lower reinvestment rates on investment securities, as well as growth in the investment portfolio at lower",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312514400765/d772448d10q.htm",
+            "filing_date": "2014-11-06",
+            "form": "10-Q",
+            "period_label": "2014 Q3"
+          },
+          {
+            "doc_id": "USB_10-Q_2016-05-06",
+            "ticker": "USB",
+            "year": 2016,
+            "section": "MD&A - Statement of Income Analysis",
+            "quote": "The net interest margin, on a taxable-equivalent basis, in the first quarter of 2016 was 3.06 percent, compared with 3.08 percent in the first quarter of 2015.",
+            "interpretation": "The 2016 filing shows the margin had not recovered and remained near 3%, well below the 2013 level.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 12518,
+            "matched_excerpt": "The net interest margin, on a taxable-equivalent basis, in the first quarter of 2016 was 3.06 percent, compared with 3.08 percent in the first quarter of 2015.",
+            "context_before": "4 billion (4.8 percent) higher than the first quarter of 2015, driven by increases of $14.3 billion (5.8 percent) in loans and $5.3 billion (5.3 percent) in investment securities. ",
+            "context_after": " The decrease in the net interest margin from the first quarter of 2015 primarily reflected the impact of higher rates offset by a continued shift in loan portfolio mix, as well as",
+            "context_snippet": "4 billion (4.8 percent) higher than the first quarter of 2015, driven by increases of $14.3 billion (5.8 percent) in loans and $5.3 billion (5.3 percent) in investment securities. The net interest margin, on a taxable-equivalent basis, in the first quarter of 2016 was 3.06 percent, compared with 3.08 percent in the first quarter of 2015. The decrease in the net interest margin from the first quarter of 2015 primarily reflected the impact of higher rates offset by a continued shift in loan portfolio mix, as well as",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516581459/d150924d10q.htm",
+            "filing_date": "2016-05-06",
+            "form": "10-Q",
+            "period_label": "2016 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 330728,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "USB"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F07",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "Merchant airline-ticket exposure rises while collateral falls",
+        "summary": "The 2014 third-quarter filing showed $6.8 billion of airline tickets purchased for future delivery supported by $648 million of escrow deposits, letters of credit, indemnities and liens. By second-quarter 2016 the ticket exposure had grown to $9.0 billion while collateral had fallen to $465 million, increasing the Company's contingent merchant-processing exposure.",
+        "why_rag_misses_this": "Both figures sit in a guarantees note that changes only slightly each quarter; retrieval is unlikely to surface the collateral trend alongside the ticket-exposure trend.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Merchant Processing",
+        "tickers_involved": [
+          "USB"
+        ],
+        "evidence": [
+          {
+            "doc_id": "USB_10-Q_2014-11-06",
+            "ticker": "USB",
+            "year": 2014,
+            "section": "Note 16 - Guarantees and Contingent Liabilities",
+            "quote": "At September 30, 2014, the value of airline tickets purchased to be delivered at a future date was $6.8 billion. The Company held collateral of $648 million in escrow deposits, letters of credit and indemnities from financial institutions, and liens on various assets.",
+            "interpretation": "The 2014 filing establishes the ticket-exposure and collateral baseline.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 318724,
+            "matched_excerpt": "At September 30, 2014, the value of airline tickets purchased to be delivered at a future date was $6.8 billion. The Company held collateral of $648 million in escrow deposits, letters of credit and indemnities from financial institutions, and liens on various assets.",
+            "context_before": " is evaluated in a manner similar to credit risk assessments and, as such, merchant processing contracts contain various provisions to protect the Company in the event of default. ",
+            "context_after": " Asset Sales The Company regularly sells loans to GSEs as part of its mortgage banking activities. The Company provides customary representation and warranties to the GSEs in conju",
+            "context_snippet": " is evaluated in a manner similar to credit risk assessments and, as such, merchant processing contracts contain various provisions to protect the Company in the event of default. At September 30, 2014, the value of airline tickets purchased to be delivered at a future date was $6.8 billion. The Company held collateral of $648 million in escrow deposits, letters of credit and indemnities from financial institutions, and liens on various assets. Asset Sales The Company regularly sells loans to GSEs as part of its mortgage banking activities. The Company provides customary representation and warranties to the GSEs in conju",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312514400765/d772448d10q.htm",
+            "filing_date": "2014-11-06",
+            "form": "10-Q",
+            "period_label": "2014 Q3"
+          },
+          {
+            "doc_id": "USB_10-Q_2016-08-05",
+            "ticker": "USB",
+            "year": 2016,
+            "section": "Note 15 - Guarantees and Contingent Liabilities",
+            "quote": "At June 30, 2016, the value of airline tickets purchased to be delivered at a future date was $9.0 billion. The Company held collateral of $465 million in escrow deposits, letters of credit and indemnities from financial institutions, and liens on various assets.",
+            "interpretation": "The 2016 filing shows higher contingent exposure with materially less collateral support.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 309942,
+            "matched_excerpt": "At June 30, 2016, the value of airline tickets purchased to be delivered at a future date was $9.0 billion. The Company held collateral of $465 million in escrow deposits, letters of credit and indemnities from financial institutions, and liens on various assets.",
+            "context_before": " is evaluated in a manner similar to credit risk assessments and, as such, merchant processing contracts contain various provisions to protect the Company in the event of default. ",
+            "context_after": " Asset Sales The Company regularly sells loans to GSEs as part of its mortgage banking activities. The Company provides customary representations and warranties to the GSEs in conj",
+            "context_snippet": " is evaluated in a manner similar to credit risk assessments and, as such, merchant processing contracts contain various provisions to protect the Company in the event of default. At June 30, 2016, the value of airline tickets purchased to be delivered at a future date was $9.0 billion. The Company held collateral of $465 million in escrow deposits, letters of credit and indemnities from financial institutions, and liens on various assets. Asset Sales The Company regularly sells loans to GSEs as part of its mortgage banking activities. The Company provides customary representations and warranties to the GSEs in conj",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516673126/d176571d10q.htm",
+            "filing_date": "2016-08-05",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 395983,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "USB"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F08",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "MEDIUM",
+        "title": "Repurchase reserve falls even as asset-sale exposure grows",
+        "summary": "The representation-and-warranty reserve stood at $62 million at third-quarter 2014 and was cut to $26 million by second-quarter 2016, even though the guarantees note's maximum potential future payments for asset sales rose from about $4.0 billion to $5.5 billion. The reserve release therefore occurred against a larger notional repurchase exposure.",
+        "why_rag_misses_this": "The reserve rollforward and the separate maximum-exposure table are in the same note but different sub-sections; short-context retrieval typically returns one figure without the other.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Repurchase Risk",
+        "tickers_involved": [
+          "USB"
+        ],
+        "evidence": [
+          {
+            "doc_id": "USB_10-Q_2014-11-06",
+            "ticker": "USB",
+            "year": 2014,
+            "section": "Note 16 - Guarantees and Contingent Liabilities",
+            "quote": "At September 30, 2014, the Company had reserved $62 million for potential losses from representation and warranty obligations, compared with $83 million at December 31, 2013.",
+            "interpretation": "The 2014 reserve is the baseline for repurchase-risk coverage.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 319626,
+            "matched_excerpt": "At September 30, 2014, the Company had reserved $62 million for potential losses from representation and warranty obligations, compared with $83 million at December 31, 2013.",
+            "context_before": "nce. If the Company is unable to cure or refute a repurchase request, the Company is generally obligated to repurchase the loan or otherwise reimburse the counterparty for losses. ",
+            "context_after": " The Companys reserve reflects managements best estimate of losses for representation and warranty obligations. The Companys repurchase reserve is modeled at the loan level, tak",
+            "context_snippet": "nce. If the Company is unable to cure or refute a repurchase request, the Company is generally obligated to repurchase the loan or otherwise reimburse the counterparty for losses. At September 30, 2014, the Company had reserved $62 million for potential losses from representation and warranty obligations, compared with $83 million at December 31, 2013. The Companys reserve reflects managements best estimate of losses for representation and warranty obligations. The Companys repurchase reserve is modeled at the loan level, tak",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312514400765/d772448d10q.htm",
+            "filing_date": "2014-11-06",
+            "form": "10-Q",
+            "period_label": "2014 Q3"
+          },
+          {
+            "doc_id": "USB_10-Q_2016-08-05",
+            "ticker": "USB",
+            "year": 2016,
+            "section": "Note 15 - Guarantees and Contingent Liabilities",
+            "quote": "At June 30, 2016, the Company had reserved $26 million for potential losses from representation and warranty obligations, compared with $30 million at December 31, 2015.",
+            "interpretation": "The 2016 reserve is less than half the 2014 level despite larger asset-sale guarantees.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 310824,
+            "matched_excerpt": "At June 30, 2016, the Company had reserved $26 million for potential losses from representation and warranty obligations, compared with $30 million at December 31, 2015.",
+            "context_before": "nce. If the Company is unable to cure or refute a repurchase request, the Company is generally obligated to repurchase the loan or otherwise reimburse the counterparty for losses. ",
+            "context_after": " The Companys reserve reflects managements best estimate of losses for representation and warranty obligations. The Companys repurchase reserve is modeled at the loan level, tak",
+            "context_snippet": "nce. If the Company is unable to cure or refute a repurchase request, the Company is generally obligated to repurchase the loan or otherwise reimburse the counterparty for losses. At June 30, 2016, the Company had reserved $26 million for potential losses from representation and warranty obligations, compared with $30 million at December 31, 2015. The Companys reserve reflects managements best estimate of losses for representation and warranty obligations. The Companys repurchase reserve is modeled at the loan level, tak",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516673126/d176571d10q.htm",
+            "filing_date": "2016-08-05",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 395979,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "USB"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F09",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "MEDIUM",
+        "title": "Long-term debt grows faster than core deposit narrative",
+        "summary": "Long-term debt rose from $20.0 billion at year-end 2013 to $30.8 billion at third-quarter 2014, and then to $36.9 billion by second-quarter 2016. The multi-year increase shows greater reliance on wholesale funding even while the Company emphasized deposit growth and liquidity.",
+        "why_rag_misses_this": "Each balance-sheet discussion explains only its quarter's change; the cumulative ~$17 billion increase is visible only by comparing the debt lines across filings.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Wholesale Funding",
+        "tickers_involved": [
+          "USB"
+        ],
+        "evidence": [
+          {
+            "doc_id": "USB_10-Q_2014-11-06",
+            "ticker": "USB",
+            "year": 2014,
+            "section": "MD&A - Balance Sheet Analysis",
+            "quote": "Long-term debt was $30.8 billion at September 30, 2014, compared with $20.0 billion at December 31, 2013.",
+            "interpretation": "The 2014 filing shows a large step-up in long-term debt.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 37879,
+            "matched_excerpt": "Long-term debt was $30.8 billion at September 30, 2014, compared with $20.0 billion at December 31, 2013.",
+            "context_before": ") increase in short-term borrowings was primarily due to higher commercial paper and other short-term borrowings balances, partially offset by lower repurchase agreement balances. ",
+            "context_after": " The $10.8 billion (53.5 percent) increase was primarily due to the issuances of $7.6 billion of bank notes, $2.3 billion of medium-term notes and $1.0 billion of subordinated note",
+            "context_snippet": ") increase in short-term borrowings was primarily due to higher commercial paper and other short-term borrowings balances, partially offset by lower repurchase agreement balances. Long-term debt was $30.8 billion at September 30, 2014, compared with $20.0 billion at December 31, 2013. The $10.8 billion (53.5 percent) increase was primarily due to the issuances of $7.6 billion of bank notes, $2.3 billion of medium-term notes and $1.0 billion of subordinated note",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312514400765/d772448d10q.htm",
+            "filing_date": "2014-11-06",
+            "form": "10-Q",
+            "period_label": "2014 Q3"
+          },
+          {
+            "doc_id": "USB_10-Q_2016-08-05",
+            "ticker": "USB",
+            "year": 2016,
+            "section": "MD&A - Balance Sheet Analysis",
+            "quote": "Long-term debt was $36.9 billion at June 30, 2016, compared with $32.1 billion at December 31, 2015.",
+            "interpretation": "The 2016 filing confirms continued growth in long-term debt beyond the 2014 level.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 37609,
+            "matched_excerpt": "Long-term debt was $36.9 billion at June 30, 2016, compared with $32.1 billion at December 31, 2015.",
+            "context_before": " 2016, compared with $27.9 billion at December 31, 2015. The $9.5 billion (33.9 percent) decrease in short-term borrowings was primarily driven by lower commercial paper balances. ",
+            "context_after": " The $4.8 billion (15.2 percent) increase was primarily due to the issuances of $4.4 billion of bank notes, $1.2 billion of medium-term notes and $1.0 billion of subordinated notes",
+            "context_snippet": " 2016, compared with $27.9 billion at December 31, 2015. The $9.5 billion (33.9 percent) decrease in short-term borrowings was primarily driven by lower commercial paper balances. Long-term debt was $36.9 billion at June 30, 2016, compared with $32.1 billion at December 31, 2015. The $4.8 billion (15.2 percent) increase was primarily due to the issuances of $4.4 billion of bank notes, $1.2 billion of medium-term notes and $1.0 billion of subordinated notes",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312516673126/d176571d10q.htm",
+            "filing_date": "2016-08-05",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 397786,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "USB"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F10",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "LCR compliance claimed before phase-in completes",
+        "summary": "The 2014 third-quarter filing said LCR transition provisions ran to full implementation on January 1, 2017 but also expected full compliance by December 31, 2014. The 2015 first-quarter filing then asserted compliance with the fully implemented LCR requirement based on its interpretation of the final rule, compressing the stated timeline.",
+        "why_rag_misses_this": "The phase-in schedule and the later compliance assertion are buried in separate liquidity-risk discussions; retrieval returns a single 'compliant' sentence without the transition context.",
+        "timeline_span": "2014 -> 2015",
+        "topic": "Liquidity Coverage",
+        "tickers_involved": [
+          "USB"
+        ],
+        "evidence": [
+          {
+            "doc_id": "USB_10-Q_2014-11-06",
+            "ticker": "USB",
+            "year": 2014,
+            "section": "MD&A - Liquidity Risk Management",
+            "quote": "subject to certain transition provisions over the next two years to full implementation by January 1, 2017. The Company expects it will be compliant with the fully implemented LCR requirement by December 31, 2014.",
+            "interpretation": "The 2014 filing sets a 2017 phase-in but predicts full compliance more than two years early.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 116817,
+            "matched_excerpt": "subject to certain transition provisions over the next two years to full implementation by January 1, 2017. The Company expects it will be compliant with the fully implemented LCR requirement by December 31, 2014.",
+            "context_before": "nencumbered high quality liquid assets to meet estimated liquidity needs over a 30-day stressed period. The LCR requirement is effective for the Company beginning January 1, 2015, ",
+            "context_after": " Refer to Managements Discussion and Analysis  Liquidity Risk Management in the Companys Annual Report on Form 10-K for the year ended December 31, 2013, for further discussio",
+            "context_snippet": "nencumbered high quality liquid assets to meet estimated liquidity needs over a 30-day stressed period. The LCR requirement is effective for the Company beginning January 1, 2015, subject to certain transition provisions over the next two years to full implementation by January 1, 2017. The Company expects it will be compliant with the fully implemented LCR requirement by December 31, 2014. Refer to Managements Discussion and Analysis  Liquidity Risk Management in the Companys Annual Report on Form 10-K for the year ended December 31, 2013, for further discussio",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312514400765/d772448d10q.htm",
+            "filing_date": "2014-11-06",
+            "form": "10-Q",
+            "period_label": "2014 Q3"
+          },
+          {
+            "doc_id": "USB_10-Q_2015-05-06",
+            "ticker": "USB",
+            "year": 2015,
+            "section": "MD&A - Liquidity Risk Management",
+            "quote": "At March 31, 2015, the Company was compliant with the fully implemented LCR requirement based on its interpretation of the final U.S. LCR rule.",
+            "interpretation": "The 2015 filing claims fully implemented compliance during the transition period.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 107294,
+            "matched_excerpt": "At March 31, 2015, the Company was compliant with the fully implemented LCR requirement based on its interpretation of the final U.S. LCR rule.",
+            "context_before": " LCR requirement became effective for the Company January 1, 2015, subject to certain transition provisions over the following two years to full implementation by January 1, 2017. ",
+            "context_after": " Refer to Managements Discussion and Analysis  Liquidity Risk Management in the Companys Annual Report on Form 10-K for the year ended December 31, 2014, for further discussio",
+            "context_snippet": " LCR requirement became effective for the Company January 1, 2015, subject to certain transition provisions over the following two years to full implementation by January 1, 2017. At March 31, 2015, the Company was compliant with the fully implemented LCR requirement based on its interpretation of the final U.S. LCR rule. Refer to Managements Discussion and Analysis  Liquidity Risk Management in the Companys Annual Report on Form 10-K for the year ended December 31, 2014, for further discussio",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312515174506/d897379d10q.htm",
+            "filing_date": "2015-05-06",
+            "form": "10-Q",
+            "period_label": "2015 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 93783,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "USB"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "Energy Credit Risk",
+        "trajectory": "Energy exposure moves from a small, apparently immaterial commercial portfolio to a named source of criticized commitments, nonperforming assets and reserve build.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "USB_10-Q_2015-05-06",
+            "stance": "Deterioration noted but impact deemed immaterial"
+          },
+          {
+            "year": 2016,
+            "doc_id": "USB_10-Q_2016-05-06",
+            "stance": "Criticized commitments and energy NPAs jump"
+          },
+          {
+            "year": 2016,
+            "doc_id": "USB_10-Q_2016-08-05",
+            "stance": "Elevated criticized commitments and NPAs persist"
+          }
+        ]
+      },
+      {
+        "theme": "Capital and Liquidity Regime",
+        "trajectory": "Disclosure moves from Basel I ratios and uncertain Basel III timing to Basel III transitional ratios, LCR compliance and SLR readiness.",
+        "milestones": [
+          {
+            "year": 2013,
+            "doc_id": "USB_10-K_2013-02-22",
+            "stance": "Basel I ratios; Basel III timing unresolved"
+          },
+          {
+            "year": 2015,
+            "doc_id": "USB_10-Q_2015-05-06",
+            "stance": "Basel III transitional ratios; LCR compliance claimed"
+          },
+          {
+            "year": 2016,
+            "doc_id": "USB_10-Q_2016-08-05",
+            "stance": "SLR and LCR embedded in capital management"
+          }
+        ]
+      },
+      {
+        "theme": "Visa Class B Monetization",
+        "trajectory": "Visa Class B conversion is initially expected upon final litigation settlement, but appellate reversal keeps the remaining shares locked up longer.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "USB_10-Q_2014-11-06",
+            "stance": "9.2 million Class B shares convertible on final settlement"
+          },
+          {
+            "year": 2015,
+            "doc_id": "USB_10-Q_2015-05-06",
+            "stance": "8.5 million shares still awaiting settlement"
+          },
+          {
+            "year": 2016,
+            "doc_id": "USB_10-Q_2016-08-05",
+            "stance": "Second Circuit reverses settlement approval; 5.9 million remain"
+          }
+        ]
+      },
+      {
+        "theme": "FDIC Covered-Asset Runoff",
+        "trajectory": "Loss-share coverage narrows from broad covered assets to single-family residential mortgages and then to a shrinking remaining term.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "USB_10-Q_2014-11-06",
+            "stance": "Coverage expires year-end except single-family"
+          },
+          {
+            "year": 2015,
+            "doc_id": "USB_10-Q_2015-05-06",
+            "stance": "Commercial and CRE loss-share agreements expired"
+          },
+          {
+            "year": 2016,
+            "doc_id": "USB_10-Q_2016-05-06",
+            "stance": "Remaining loss-share terms down to three years"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 20,
+      "verified_quotes": 20,
+      "exact_or_normalized_quotes": 19,
+      "exact_or_normalized_rate_pct": 95.0,
+      "verification_rate_pct": 100.0
+    }
+  }
+}

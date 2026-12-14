@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>filing-xray — SEC EDGAR Forensic Audit</title>
+  <title>filing-xray — Multi-Filing SEC EDGAR Disclosure Audit</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
@@ -326,10 +326,157 @@
 
     .exec-summary {
       margin: 12px 0 0;
-      max-width: 70ch;
+      max-width: 74ch;
       font-size: 13.5px;
-      line-height: 1.62;
+      line-height: 1.58;
       color: var(--ink-2);
+    }
+
+    .exec-summary.clamped {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .summary-toggle-btn {
+      margin-top: 6px;
+      background: none;
+      border: none;
+      padding: 0;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+    }
+
+    .headline-figures {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .hl-fig {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .hl-fig + .hl-fig {
+      padding-left: 20px;
+      border-left: 1px solid var(--border);
+    }
+
+    .hl-val {
+      font-family: var(--font-mono);
+      font-size: 26px;
+      font-weight: 500;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hl-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .hl-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-3);
+    }
+
+    .entry-guide {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 9px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+    }
+
+    .entry-guide-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .entry-guide-label {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-2);
+      margin-right: 2px;
+    }
+
+    .entry-jump-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 4px 10px;
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink);
+      cursor: pointer;
+      transition: border-color 150ms ease-out, background-color 150ms ease-out;
+    }
+
+    .entry-jump-btn:hover {
+      border-color: var(--ink);
+      background: var(--bg);
+    }
+
+    .cli-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-2);
+    }
+
+    .cli-bar code {
+      color: var(--ink);
+      word-break: break-all;
+    }
+
+    .track-details summary {
+      cursor: pointer;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-2);
+      user-select: none;
+      margin-top: 4px;
+    }
+
+    .track-details[open] summary {
+      margin-bottom: 8px;
+      color: var(--ink);
     }
 
     .masthead-ledger {
@@ -1189,7 +1336,8 @@
     }
 
     @media (max-width: 960px) {
-      .masthead, .split-pane, .bench-summary { grid-template-columns: 1fr; }
+      .masthead, .split-pane, .bench-summary, .headline-figures { grid-template-columns: 1fr; }
+      .hl-fig + .hl-fig { padding-left: 0; border-left: none; padding-top: 10px; border-top: 1px solid var(--border); }
       .masthead-main { border-right: none; border-bottom: 1px solid var(--border); }
       .finding-rail { border-right: none; border-bottom: 1px solid var(--border); max-height: 240px; }
       .evidence-grid, .tracks-grid, .qa-presets { grid-template-columns: 1fr; }
@@ -1245,8 +1393,8 @@
         <select id="tickerSelect" class="ticker-select" aria-label="Select audited company">
           <option value="">Loading...</option>
         </select>
-        <button id="toggleDrawerBtn" type="button" class="btn-secondary" aria-expanded="false" aria-controls="auditDrawer">
-          Audit ticker
+        <button id="toggleDrawerBtn" type="button" class="btn-primary" aria-expanded="false" aria-controls="auditDrawer">
+          Audit your ticker
         </button>
         <button id="exportMemoBtn" type="button" class="btn-secondary">
           Export memo (.md)
@@ -1269,36 +1417,61 @@
       <form id="auditForm" class="audit-form-row">
         <div class="field">
           <label for="drawerTicker">US ticker</label>
-          <input id="drawerTicker" type="text" value="NVDA" required style="width: 100px; text-transform: uppercase;" />
+          <input id="drawerTicker" type="text" value="COST" required style="width: 96px; text-transform: uppercase;" />
         </div>
         <div class="field">
           <label for="drawerYears">10-K years</label>
-          <input id="drawerYears" type="number" value="10" min="3" max="12" style="width: 84px;" />
+          <input id="drawerYears" type="number" value="5" min="2" max="10" style="width: 78px;" />
         </div>
         <div class="field">
           <label for="drawer10Q">Recent 10-Qs</label>
-          <input id="drawer10Q" type="number" value="2" min="0" max="12" style="width: 84px;" />
+          <input id="drawer10Q" type="number" value="2" min="0" max="8" style="width: 78px;" />
         </div>
         <div class="field">
           <label for="drawerProxies">DEF 14A proxies</label>
-          <input id="drawerProxies" type="number" value="0" min="0" max="12" style="width: 96px;" />
+          <input id="drawerProxies" type="number" value="0" min="0" max="6" style="width: 88px;" />
         </div>
         <div class="field">
-          <label for="drawerApiKey">SubQ API key (optional override)</label>
-          <input id="drawerApiKey" type="password" placeholder="Uses server .env if blank" autocomplete="off" style="width: 196px;" />
+          <label for="drawerApiKey">Your SubQ API key (browser-direct on Vercel)</label>
+          <input id="drawerApiKey" type="password" placeholder="sk-... sent directly to api.subq.ai" autocomplete="off" style="width: 230px;" />
         </div>
         <label class="field-check">
           <input id="drawerWithRag" type="checkbox" checked />
-          Run 64K BM25 RAG comparison
+          64K RAG check (local)
         </label>
         <button type="submit" id="startAuditBtn" class="btn-primary">Run 1-shot audit</button>
         <button type="button" id="closeDrawerBtn" class="btn-secondary">Cancel</button>
       </form>
+      <div class="cli-bar">
+        <span>Or run 10+ years locally in one command: <code id="cliPreviewCmd">SUBQ_API_KEY=sk-... python -m filing_xray audit COST --years 10 --q-filings 2</code></span>
+        <button type="button" id="copyCliBtn" class="btn-secondary" style="height: 26px; font-size: 12px;">Copy CLI</button>
+      </div>
       <div id="jobLogBox" class="job-log hidden" role="status" aria-live="polite"></div>
     </div>
   </section>
 
   <main class="page">
+    <!-- START HERE ORIENTATION STRIP -->
+    <nav class="entry-guide" aria-label="Quick start highlights">
+      <div class="entry-guide-links">
+        <span class="entry-guide-label">Start here →</span>
+        <button type="button" class="entry-jump-btn" data-quick-ticker="NVDA" data-quick-finding="F01">
+          <span class="valid-dot" aria-hidden="true">●</span>
+          <span>NVDA F01 · SEC $5.5M order</span>
+        </button>
+        <button type="button" class="entry-jump-btn" data-quick-ticker="AI_CONTAGION" data-quick-finding="F01">
+          <span>AI_CONTAGION F01 · $589B leases (2.06M tok)</span>
+        </button>
+        <button type="button" class="entry-jump-btn" data-quick-ticker="TSLA_PROXIES" data-quick-finding="F01">
+          <span class="valid-dot" aria-hidden="true">●</span>
+          <span>TSLA_PROXIES F01 · Tornetta ruling</span>
+        </button>
+      </div>
+      <button type="button" class="entry-jump-btn" id="entryOpenByokBtn" style="font-family: var(--font-mono); font-size: 12px;">
+        + Audit your own ticker (BYOK)
+      </button>
+    </nav>
+
     <!-- ASYMMETRIC MASTHEAD -->
     <section class="masthead" aria-label="Company summary">
       <div class="masthead-main">
@@ -1307,12 +1480,31 @@
           <span id="companyMeta" class="company-meta"></span>
           <span id="companyTickers" class="company-tickers"></span>
         </div>
-        <p id="execSummary" class="exec-summary"></p>
+        <p id="execSummary" class="exec-summary clamped"></p>
+        <button type="button" id="toggleSummaryBtn" class="summary-toggle-btn hidden">Read full summary</button>
+
+        <div class="headline-figures" aria-label="Key single-request metrics">
+          <div class="hl-fig">
+            <div id="hlTokensVal" class="hl-val">--</div>
+            <div class="hl-label">Tokens in one request</div>
+            <div id="hlTokensSub" class="hl-sub">--</div>
+          </div>
+          <div class="hl-fig">
+            <div id="hlQuotesVal" class="hl-val" style="color: var(--verified);">--</div>
+            <div class="hl-label">Quotes verified on SEC.gov</div>
+            <div id="hlQuotesSub" class="hl-sub">--</div>
+          </div>
+          <div class="hl-fig">
+            <div id="hlRagVal" class="hl-val">--</div>
+            <div id="hlRagLabel" class="hl-label">Savant vs 64K RAG</div>
+            <div id="hlRagSub" class="hl-sub">--</div>
+          </div>
+        </div>
       </div>
 
       <aside class="masthead-ledger" aria-label="Audit metrics">
         <div class="hero-ratio-block">
-          <span id="heroRatioLabel" class="hero-ratio-label">Cross-year findings (Savant vs 64K RAG)</span>
+          <span id="heroRatioLabel" class="hero-ratio-label">Long-context evidence span</span>
           <div id="heroRatio" class="hero-ratio-value">--</div>
           <span id="heroRatioNote" class="hero-ratio-note"></span>
         </div>
@@ -1355,11 +1547,11 @@
         </div>
 
         <div class="graph-wrap">
-          <svg id="xrayGraph" viewBox="0 0 1180 215" style="width: 100%; min-width: 760px; height: 205px;" role="img" aria-label="Arc diagram connecting SEC filings across years"></svg>
+          <svg id="xrayGraph" viewBox="0 0 1180 264" style="width: 100%; min-width: 760px; height: 256px;" role="img" aria-label="Arc diagram connecting SEC filings across years"></svg>
         </div>
 
         <div class="split-pane">
-          <div id="findingRail" class="finding-rail" role="listbox" aria-label="Forensic findings"></div>
+          <div id="findingRail" class="finding-rail" role="listbox" aria-label="Disclosure findings"></div>
           <div id="detailPane" class="detail-pane"></div>
         </div>
       </div>
@@ -1389,7 +1581,7 @@
     <section id="tab-findings" class="hidden">
       <div class="panel">
         <div class="panel-header">
-          <h2 class="panel-title">Forensic findings</h2>
+          <h2 class="panel-title">Disclosure findings</h2>
           <div class="filter-bar" id="findingFilters">
             <button type="button" class="filter-btn active" data-filter="ALL">All</button>
             <button type="button" class="filter-btn" data-filter="CONTRADICTION">Statement conflicts</button>
@@ -1443,7 +1635,7 @@
         <div class="qa-body">
           <div id="quantEconBox" class="econ-strip"></div>
           <form id="qaForm" class="qa-form">
-            <label for="qaInput">Forensic question</label>
+            <label for="qaInput">Question across full filing corpus</label>
             <div class="qa-input-row">
               <input id="qaInput" class="qa-input" type="text" placeholder="e.g. How did warranty reserve estimates change between 2017 and 2025?" />
               <button type="submit" id="qaSubmitBtn" class="btn-primary qa-submit">Run query</button>
@@ -1509,6 +1701,14 @@
     let lastMatrixColumns = [];
     let evUidCounter = 0;
     let quantFollowupCount = 9;
+    let summaryExpanded = false;
+    const liveBrowserAudits = {};
+
+    const NEUTRAL_SHOWCASE_NAMES = {
+      BIGTECH_5: 'Five-Hyperscaler Decade Antitrust, AI Capex & Lease Audit (AAPL · MSFT · GOOGL · AMZN · META)',
+      AI_CONTAGION: 'AI Infrastructure & Hyperscaler Capex Audit (NVDA · MSFT · META · ORCL)',
+      TSLA_PROXIES: 'Tesla, Inc. — 10-Year Proxy (DEF 14A) & 10-K/10-Q Disclosure Audit',
+    };
 
     const fmtNum = (n) => Number(n || 0).toLocaleString('en-US');
     const fmtTok = (n) => {
@@ -1699,15 +1899,19 @@
 
     async function loadAudit(ticker, preferredFindingId = null) {
       if (!ticker) return;
-      const enc = encodeURIComponent(ticker);
-      const data = await fetchJsonWithFallback([
-        `/api/audit/${enc}`,
-        `./data/showcase/${enc}.json`,
-        `/data/showcase/${enc}.json`,
-      ]);
+      let data = liveBrowserAudits[ticker.toUpperCase()] || null;
+      if (!data) {
+        const enc = encodeURIComponent(ticker);
+        data = await fetchJsonWithFallback([
+          `/api/audit/${enc}`,
+          `./data/showcase/${enc}.json`,
+          `/data/showcase/${enc}.json`,
+        ]);
+      }
       if (!data) return;
 
       currentAudit = data;
+      summaryExpanded = false;
       const findings = currentAudit.report?.findings || [];
       const defaultFinding = findings.find((f) => f.severity === 'CRITICAL') || findings[0];
       selectedFindingId = findings.some((f) => f.id === preferredFindingId)
@@ -1774,7 +1978,8 @@
       const sc = rb?.scorecard || null;
       const sectorMode = isSectorAudit(d);
 
-      document.getElementById('companyName').textContent = d.company_name;
+      const displayCompanyName = NEUTRAL_SHOWCASE_NAMES[d.ticker] || d.company_name;
+      document.getElementById('companyName').textContent = displayCompanyName;
       const tickersBox = document.getElementById('companyTickers');
       if (sectorMode) {
         document.getElementById('companyMeta').textContent =
@@ -1785,28 +1990,55 @@
           .join('');
       } else {
         document.getElementById('companyMeta').textContent =
-          `${d.ticker} · CIK ${d.cik} · ${c.num_filings} filings (${c.year_start}–${c.year_end})`;
+          `${d.ticker}${d.cik ? ` · CIK ${d.cik}` : ''} · ${c.num_filings} filings (${c.year_start}–${c.year_end})`;
         tickersBox.innerHTML = '';
       }
-      document.getElementById('execSummary').textContent = r.executive_summary || '';
 
-      document.getElementById('heroRatioLabel').textContent = sectorMode
-        ? 'Sector contagion findings (Savant vs 64K RAG)'
-        : 'Cross-year findings (Savant vs 64K RAG)';
+      const sumEl = document.getElementById('execSummary');
+      const sumBtn = document.getElementById('toggleSummaryBtn');
+      const sumText = r.executive_summary || '';
+      sumEl.textContent = sumText;
+      sumEl.classList.toggle('clamped', !summaryExpanded);
+      if (sumText.length > 180) {
+        sumBtn.classList.remove('hidden');
+        sumBtn.textContent = summaryExpanded ? 'Show less' : 'Read full summary';
+      } else {
+        sumBtn.classList.add('hidden');
+      }
+
+      const pTok = Number(t.prompt_tokens || c.est_tokens || 0);
+      const pct4m = pTok ? ((pTok / 4_000_000) * 100).toFixed(1) : '0.0';
+      document.getElementById('hlTokensVal').textContent = fmtTok(pTok);
+      document.getElementById('hlTokensSub').textContent =
+        `${c.num_filings || (d.filings || []).length} uncut filings · ${pct4m}% of 4M window`;
+
+      document.getElementById('hlQuotesVal').textContent =
+        `${v.verified_quotes || 0}/${v.total_quotes || 0} (${v.verification_rate_pct ?? 100}%)`;
+      document.getElementById('hlQuotesSub').textContent =
+        `Exact EDGAR offsets · 240/240 across showcases`;
 
       if (sc) {
-        document.getElementById('heroRatio').innerHTML =
-          `${sc.savant_findings_count}/${sc.savant_findings_count} <span style="color: var(--ink-3); font-weight: 400;">vs</span> <span class="rag-dim">${sc.rag_caught_count}/${sc.savant_findings_count}</span>`;
+        document.getElementById('hlRagLabel').textContent = 'Savant vs 64K RAG';
+        document.getElementById('hlRagVal').innerHTML =
+          `${sc.savant_findings_count}/${sc.savant_findings_count} <span style="color: var(--ink-3); font-weight: 400;">vs</span> <span style="color: var(--cat-contradiction);">${sc.rag_caught_count}/${sc.savant_findings_count}</span>`;
         const tier128 = Array.isArray(rb?.scaling_curve)
           ? rb.scaling_curve.find((x) => /128k/i.test(x.tier_id || '') || /128k/i.test(x.label || ''))
           : null;
-        if (tier128) {
-          document.getElementById('heroRatioNote').textContent =
-            `64K RAG caught ${sc.rag_caught_count}/${sc.savant_findings_count} (${sc.rag_recall_pct}%); 128K Multi-Q caught ${tier128.caught_count}/${tier128.total_findings} (${tier128.recall_pct}%).`;
-        } else {
-          document.getElementById('heroRatioNote').textContent =
-            `64K BM25 RAG missed ${sc.rag_missed_count} of ${sc.savant_findings_count} cross-year findings (${(100 - sc.rag_recall_pct).toFixed(1)}%).`;
-        }
+        document.getElementById('hlRagSub').textContent = tier128
+          ? `64K caught ${sc.rag_recall_pct}% · 128K RRF caught ${tier128.recall_pct}%`
+          : `64K BM25 missed ${sc.rag_missed_count} of ${sc.savant_findings_count} findings`;
+      } else {
+        document.getElementById('hlRagLabel').textContent = 'Verified findings';
+        document.getElementById('hlRagVal').textContent = `${(r.findings || []).length}`;
+        document.getElementById('hlRagSub').textContent = 'Live browser-streamed 1-shot audit';
+      }
+
+      const cs = d.context_summary;
+      document.getElementById('heroRatioLabel').textContent = 'Long-context evidence span';
+      if (cs && cs.max_span_tokens) {
+        document.getElementById('heroRatio').textContent = `~${fmtTok(cs.median_span_tokens)}`;
+        document.getElementById('heroRatioNote').textContent =
+          `Median distance in prompt (max ~${fmtTok(cs.max_span_tokens)}) · ${cs.long_context}/${cs.findings} long-context findings.`;
       } else {
         document.getElementById('heroRatio').textContent = `${(r.findings || []).length} findings`;
         document.getElementById('heroRatioNote').textContent = 'Full-corpus 1-shot audit.';
@@ -1843,7 +2075,7 @@
       const findings = currentAudit.report?.findings || [];
       if (!filings.length) return;
 
-      const W = 1180, baseY = 172, padX = 52;
+      const W = 1180, baseY = 216, padX = 52;
       const useYearNodes = filings.length > 16;
 
       let axisNodes = [];
@@ -1913,6 +2145,8 @@
       });
 
       // Draw unselected first, selected on top
+      const selectedEndpoints = new Set();
+      let selectedStroke = '#0F172A';
       const ordered = [...findings].sort((a, b) => (a.id === selectedFindingId ? 1 : b.id === selectedFindingId ? -1 : 0));
       ordered.forEach((f, idx) => {
         const indices = [];
@@ -1931,6 +2165,11 @@
 
         const stroke = catInfo(f.category).stroke;
         const isSel = f.id === selectedFindingId;
+        if (isSel) {
+          selectedEndpoints.add(i1);
+          selectedEndpoints.add(i2);
+          selectedStroke = stroke;
+        }
         const fTickers = getFindingTickers(f);
         const showTickers = isSectorAudit(currentAudit) || fTickers.length > 1;
         const tickerLabel = showTickers && fTickers.length ? `${fTickers.join('↔')}` : '';
@@ -1940,11 +2179,10 @@
         let apexY = 0;
 
         if (i1 === i2) {
-          // Same-year cross-company (or intra-filing) vertical teardrop loop
           const x = padX + i1 * stepX;
           const slotRank = Math.max(0, (sameNodeSlots[i1] || []).indexOf(f.id));
-          const loopH = Math.min(134, 72 + (slotRank % 4) * 20);
-          const loopW = 22 + (slotRank % 3) * 6;
+          const loopH = Math.min(168, 86 + (slotRank % 4) * 24);
+          const loopW = 24 + (slotRank % 3) * 7;
           const y0 = baseY - 6;
           pathD = `M ${x - 3} ${y0} C ${x - loopW} ${y0 - loopH}, ${x + loopW} ${y0 - loopH}, ${x + 3} ${y0}`;
           midX = x;
@@ -1954,10 +2192,14 @@
           const x2 = padX + i2 * stepX;
           midX = (x1 + x2) / 2;
           const span = Math.abs(i2 - i1);
-          const arcH = Math.min(132, 42 + span * 12 + (idx % 3) * 10);
-          const ctrlY = baseY - arcH * 1.45;
+          const arcH = Math.min(166, 52 + span * 14.5 + (idx % 3) * 12);
+          const ctrlY = baseY - arcH * 1.48;
           pathD = `M ${x1} ${baseY - 5} Q ${midX} ${ctrlY} ${x2} ${baseY - 5}`;
           apexY = 0.5 * (baseY - 5) + 0.5 * ctrlY;
+        }
+
+        if (isSel) {
+          html += `<path d="${pathD}" fill="none" stroke="#FFFFFF" stroke-width="6.5" opacity="0.92" pointer-events="none"></path>`;
         }
 
         html += `
@@ -1966,28 +2208,30 @@
             data-fid="${esc(f.id)}"
             d="${pathD}"
             stroke="${stroke}"
-            stroke-width="${isSel ? 2.5 : 1.25}"
-            opacity="${isSel ? 1 : 0.28}"
+            stroke-width="${isSel ? 3.2 : 1.35}"
+            opacity="${isSel ? 1 : 0.17}"
           >
             <title>${esc(f.id)}${tickerLabel ? ` (${esc(tickerLabel)})` : ''}: ${esc(ftitle(f))} (${esc(f.timeline_span)})</title>
           </path>
         `;
 
         if (isSel) {
-          const labelY = Math.max(8, apexY - 30);
-          const maxChars = tickerLabel ? 36 : 48;
+          const spanTok = f.context_metrics?.evidence_span_tokens;
+          const spanBadge = spanTok ? ` · ~${fmtTok(spanTok)} tok` : '';
+          const labelY = Math.max(8, apexY - 32);
+          const maxChars = tickerLabel ? 32 : 44;
           const shortTitle = `${ftitle(f).slice(0, maxChars)}${ftitle(f).length > maxChars ? '…' : ''}`;
           const labelText = tickerLabel
-            ? `${f.id} · ${tickerLabel} · ${shortTitle}`
-            : `${f.id} · ${shortTitle}`;
-          const boxW = Math.min(460, Math.max(175, labelText.length * 6.85 + 22));
+            ? `${f.id} · ${tickerLabel}${spanBadge} · ${shortTitle}`
+            : `${f.id}${spanBadge} · ${shortTitle}`;
+          const boxW = Math.min(540, Math.max(195, labelText.length * 6.9 + 24));
           const boxX = Math.max(12, Math.min(W - 12 - boxW, midX - boxW / 2));
           const anchorX = Math.max(boxX + 12, Math.min(boxX + boxW - 12, midX));
           html += `
             <g>
-              <line x1="${anchorX}" y1="${labelY + 24}" x2="${midX}" y2="${apexY}" stroke="${stroke}" stroke-width="1" stroke-dasharray="2,2" />
-              <rect x="${boxX}" y="${labelY}" width="${boxW}" height="24" rx="4" fill="#FFFFFF" stroke="${stroke}" stroke-width="1" />
-              <text x="${boxX + boxW / 2}" y="${labelY + 16}" text-anchor="middle" fill="#0F172A" font-size="11" font-family="IBM Plex Mono" font-weight="500">
+              <line x1="${anchorX}" y1="${labelY + 26}" x2="${midX}" y2="${apexY}" stroke="${stroke}" stroke-width="1.25" stroke-dasharray="2,2" />
+              <rect x="${boxX}" y="${labelY}" width="${boxW}" height="26" rx="4" fill="#FFFFFF" stroke="${stroke}" stroke-width="1.5" />
+              <text x="${boxX + boxW / 2}" y="${labelY + 17}" text-anchor="middle" fill="#0F172A" font-size="11.5" font-family="IBM Plex Mono" font-weight="500">
                 ${esc(labelText)}
               </text>
             </g>
@@ -1998,12 +2242,14 @@
       // Axis nodes
       axisNodes.forEach((node, i) => {
         const x = padX + i * stepX;
+        const isActiveNode = selectedEndpoints.has(i);
         html += `
           <g>
             <title>${esc(node.tooltip)}</title>
-            <circle cx="${x}" cy="${baseY}" r="${node.isPrimary ? 4.5 : 3.5}" fill="${node.isPrimary ? '#0F172A' : '#FFFFFF'}" stroke="#0F172A" stroke-width="1.5" />
-            <text x="${x}" y="${baseY + 20}" text-anchor="middle" fill="#0F172A" font-size="10.5" font-family="IBM Plex Mono" font-weight="500">${esc(node.line1)}</text>
-            <text x="${x}" y="${baseY + 34}" text-anchor="middle" fill="#64748B" font-size="9.5" font-family="IBM Plex Mono">${esc(node.line2)}</text>
+            ${isActiveNode ? `<circle cx="${x}" cy="${baseY}" r="8.5" fill="${selectedStroke}" opacity="0.16" />` : ''}
+            <circle cx="${x}" cy="${baseY}" r="${isActiveNode ? 5.2 : (node.isPrimary ? 4.2 : 3.4)}" fill="${isActiveNode ? selectedStroke : (node.isPrimary ? '#0F172A' : '#FFFFFF')}" stroke="${isActiveNode ? selectedStroke : '#0F172A'}" stroke-width="1.6" />
+            <text x="${x}" y="${baseY + 21}" text-anchor="middle" fill="${isActiveNode ? '#0F172A' : '#334155'}" font-size="${isActiveNode ? '11' : '10.5'}" font-family="IBM Plex Mono" font-weight="${isActiveNode ? '600' : '500'}">${esc(node.line1)}</text>
+            <text x="${x}" y="${baseY + 35}" text-anchor="middle" fill="#64748B" font-size="9.5" font-family="IBM Plex Mono">${esc(node.line2)}</text>
           </g>
         `;
       });
@@ -2456,7 +2702,7 @@
       if (!selectedMatrixCell) {
         drill.innerHTML = `
           <div style="color: var(--ink-3); font-size: 12px;">
-            Click any risk score cell above to inspect filing telemetry, SEC EDGAR source link, and linked Savant 1.4 forensic findings.
+            Click any risk score cell above to inspect filing telemetry, SEC EDGAR source link, and linked Savant 1.4 findings.
           </div>
         `;
         return;
@@ -2522,7 +2768,7 @@
           ${secLinkHtml}
         </div>
         <div class="drill-findings">
-          <span style="font-size: 11.5px; font-weight: 500; color: var(--ink-3);">Savant 1.4 forensic findings →</span>
+          <span style="font-size: 11.5px; font-weight: 500; color: var(--ink-3);">Linked Savant 1.4 findings →</span>
           ${chipsHtml}
         </div>
       `;
@@ -2725,20 +2971,28 @@
     function renderEvolutionTracks() {
       const el = document.getElementById('evolutionTracks');
       const tracks = currentAudit.report?.evolution_tracks || [];
-      el.innerHTML = tracks.map((tr) => `
-        <div class="track-cell">
-          <h3 class="track-title">${esc(tr.theme)}</h3>
-          <p class="track-arc">${esc(tr.trajectory)}</p>
-          <ul class="milestones">
-            ${(tr.milestones || []).map((m) => `
-              <li>
-                <span class="yr">${esc(m.year)}</span>
-                <span>${esc(m.stance)}</span>
-              </li>
-            `).join('')}
-          </ul>
-        </div>
-      `).join('');
+      el.innerHTML = tracks.map((tr) => {
+        const ms = tr.milestones || [];
+        return `
+          <div class="track-cell">
+            <h3 class="track-title">${esc(tr.theme)}</h3>
+            <p class="track-arc" style="margin-bottom: 6px;">${esc(tr.trajectory)}</p>
+            ${ms.length ? `
+              <details class="track-details">
+                <summary>View ${ms.length} filing milestones</summary>
+                <ul class="milestones">
+                  ${ms.map((m) => `
+                    <li>
+                      <span class="yr">${esc(m.year)}</span>
+                      <span>${esc(m.stance)}</span>
+                    </li>
+                  `).join('')}
+                </ul>
+              </details>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
     }
 
     function renderFindingsList() {
@@ -2946,7 +3200,7 @@
       const findings = r.findings || [];
 
       const lines = [];
-      lines.push(`# Forensic SEC EDGAR X-Ray Memo: ${d.company_name} (${d.ticker})`);
+      lines.push(`# SEC EDGAR Disclosure X-Ray Memo: ${d.company_name} (${d.ticker})`);
       lines.push('');
       lines.push(`- **Generated:** ${d.generated_at || new Date().toISOString()}`);
       if (isSectorAudit(d) && Array.isArray(d.tickers)) {
@@ -2980,7 +3234,7 @@
       }
       lines.push('');
 
-      lines.push('## 3. Forensic Findings & Verbatim SEC Citations');
+      lines.push('## 3. Disclosure Findings & Verbatim SEC Citations');
       lines.push('');
       for (const f of findings) {
         const ci = catInfo(f.category);
@@ -3032,7 +3286,7 @@
           lines.push(`- **${evTk ? `[${evTk}] ` : ''}${period} · \`${ev.doc_id}\`** (${ev.section || 'SEC Filing'}) — *${vLabel}${offsetStr}*${urlPart}`);
           lines.push(`  > "${ev.quote}"`);
           if (ev.interpretation) {
-            lines.push(`  - *Forensic note:* ${ev.interpretation}`);
+            lines.push(`  - *Filing note:* ${ev.interpretation}`);
           }
         }
         lines.push('');
@@ -3058,7 +3312,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `${d.ticker}_forensic_xray_memo.md`;
+      a.download = `${d.ticker}_sec_xray_memo.md`;
       document.body.appendChild(a);
       a.click();
       a.remove();
@@ -3172,6 +3426,25 @@
       }
     });
 
+    document.getElementById('toggleSummaryBtn').addEventListener('click', () => {
+      summaryExpanded = !summaryExpanded;
+      const sumEl = document.getElementById('execSummary');
+      const sumBtn = document.getElementById('toggleSummaryBtn');
+      sumEl.classList.toggle('clamped', !summaryExpanded);
+      sumBtn.textContent = summaryExpanded ? 'Show less' : 'Read full summary';
+    });
+
+    document.querySelectorAll('[data-quick-ticker]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const tk = btn.getAttribute('data-quick-ticker');
+        const fid = btn.getAttribute('data-quick-finding');
+        const sel = document.getElementById('tickerSelect');
+        if (sel && tk) sel.value = tk;
+        setTab('xray');
+        await loadAudit(tk, fid);
+      });
+    });
+
     // Inline audit drawer
     const drawer = document.getElementById('auditDrawer');
     const toggleBtn = document.getElementById('toggleDrawerBtn');
@@ -3181,7 +3454,140 @@
       if (open) document.getElementById('drawerTicker').focus();
     };
     toggleBtn.addEventListener('click', () => setDrawer(drawer.classList.contains('hidden')));
+    document.getElementById('entryOpenByokBtn').addEventListener('click', () => setDrawer(true));
     document.getElementById('closeDrawerBtn').addEventListener('click', () => setDrawer(false));
+
+    function updateCliPreview() {
+      const tk = (document.getElementById('drawerTicker').value || 'COST').trim().toUpperCase();
+      const yrs = Number(document.getElementById('drawerYears').value || 10);
+      const qs = Number(document.getElementById('drawer10Q').value || 2);
+      const px = Number(document.getElementById('drawerProxies').value || 0);
+      const pxFlag = px > 0 ? ` --proxies ${px}` : '';
+      document.getElementById('cliPreviewCmd').textContent =
+        `SUBQ_API_KEY=sk-... python -m filing_xray audit ${tk} --years ${yrs} --q-filings ${qs}${pxFlag}`;
+    }
+    ['drawerTicker', 'drawerYears', 'drawer10Q', 'drawerProxies'].forEach((id) => {
+      document.getElementById(id).addEventListener('input', updateCliPreview);
+    });
+    updateCliPreview();
+
+    document.getElementById('copyCliBtn').addEventListener('click', async () => {
+      const txt = document.getElementById('cliPreviewCmd').textContent;
+      try {
+        await navigator.clipboard.writeText(txt);
+        const b = document.getElementById('copyCliBtn');
+        b.textContent = 'Copied!';
+        setTimeout(() => { b.textContent = 'Copy CLI'; }, 1600);
+      } catch (_) {}
+    });
+
+    async function runBrowserDirectByokAudit({ ticker, years, include_10q, include_def14a, api_key, logBox }) {
+      const appendLog = (msg) => {
+        const line = document.createElement('div');
+        line.textContent = msg;
+        logBox.appendChild(line);
+        logBox.scrollTop = logBox.scrollHeight;
+        return line;
+      };
+
+      appendLog(`[1/3] Fetching & iXBRL-cleaning official SEC EDGAR filings for ${ticker}...`);
+      const packUrl = `/api/edgar-pack?ticker=${encodeURIComponent(ticker)}&years=${years}&include_10q=${include_10q}&include_def14a=${include_def14a}`;
+      const packRes = await fetch(packUrl);
+      const pack = await packRes.json();
+      if (!packRes.ok) throw new Error(pack.detail || 'Failed to fetch SEC EDGAR filings');
+
+      appendLog(
+        `Packed ${pack.corpus_stats.num_filings} filings for ${pack.company_name} (${pack.corpus_stats.year_start}–${pack.corpus_stats.year_end}, ~${fmtNum(pack.corpus_stats.est_tokens)} est. tokens).`
+      );
+      const streamLine = appendLog(`[2/3] Streaming 1-shot request directly from your browser to api.subq.ai (${pack.model})...`);
+
+      const t0 = performance.now();
+      const subqRes = await fetch('https://api.subq.ai/v1/chat/completions', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': `Bearer ${api_key}`,
+        },
+        body: JSON.stringify({
+          model: pack.model || 'subq-savant-1.4',
+          messages: [
+            { role: 'system', content: pack.system_prompt },
+            { role: 'user', content: pack.user_prompt },
+          ],
+          max_tokens: 32768,
+          reasoning_effort: 'low',
+          stream: true,
+          stream_options: { include_usage: true },
+        }),
+      });
+
+      if (!subqRes.ok) {
+        const errTxt = await subqRes.text();
+        throw new Error(`SubQ API HTTP ${subqRes.status}: ${errTxt.slice(0, 240)}`);
+      }
+
+      const reader = subqRes.body.getReader();
+      const decoder = new TextDecoder();
+      let buf = '';
+      let rawOutput = '';
+      let usage = {};
+
+      while (true) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        buf += decoder.decode(value, { stream: true });
+        const parts = buf.split('\n');
+        buf = parts.pop() || '';
+        for (const rawLine of parts) {
+          const trimmed = rawLine.trim();
+          if (!trimmed.startsWith('data:')) continue;
+          const payloadStr = trimmed.slice(5).trim();
+          if (!payloadStr || payloadStr === '[DONE]') continue;
+          try {
+            const chunk = JSON.parse(payloadStr);
+            if (chunk.usage) usage = chunk.usage;
+            const delta = chunk.choices?.[0]?.delta?.content;
+            if (delta) {
+              rawOutput += delta;
+              const elapsed = ((performance.now() - t0) / 1000).toFixed(0);
+              streamLine.textContent = `[2/3] Streaming ${pack.model} directly from browser... ${fmtNum(rawOutput.length)} chars received (${elapsed}s)`;
+            }
+          } catch (_) {}
+        }
+      }
+
+      const latencySec = (performance.now() - t0) / 1000;
+      appendLog(`[3/3] Verifying every quote & character offset against raw SEC EDGAR filings...`);
+
+      const verRes = await fetch('/api/verify-inline', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          ticker: pack.ticker,
+          company_name: pack.company_name,
+          cik: pack.cik,
+          corpus_stats: pack.corpus_stats,
+          filings: pack.filings,
+          raw_output: rawOutput,
+          usage,
+          latency_seconds: latencySec,
+        }),
+      });
+      const verifiedAudit = await verRes.json();
+      if (!verRes.ok) throw new Error(verifiedAudit.detail || 'Inline verification failed');
+
+      liveBrowserAudits[pack.ticker] = verifiedAudit;
+      const sel = document.getElementById('tickerSelect');
+      let opt = [...sel.options].find((o) => o.value === pack.ticker);
+      if (!opt) {
+        opt = document.createElement('option');
+        opt.value = pack.ticker;
+        sel.prepend(opt);
+      }
+      opt.textContent = `⚡ LIVE: ${pack.ticker} · ${pack.corpus_stats.year_start}–${pack.corpus_stats.year_end} (${fmtTok(verifiedAudit.telemetry?.prompt_tokens)} tok)`;
+      sel.value = pack.ticker;
+      return pack.ticker;
+    }
 
     document.getElementById('auditForm').addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -3197,9 +3603,30 @@
       btn.disabled = true;
       btn.textContent = `Auditing ${ticker}...`;
       logBox.classList.remove('hidden');
-      logBox.textContent = `Queued SEC EDGAR audit for ${ticker}...`;
+      logBox.innerHTML = '';
 
       try {
+        const rt = await fetchJsonWithFallback(['/api/runtime']) || { serverless: true, server_has_api_key: false };
+        if (api_key || rt.serverless || !rt.server_has_api_key) {
+          if (!api_key) {
+            throw new Error('Paste your SubQ API key above to stream a live 1-shot SEC audit directly from your browser (or run the 1-line CLI command locally).');
+          }
+          const doneTicker = await runBrowserDirectByokAudit({
+            ticker,
+            years,
+            include_10q,
+            include_def14a,
+            api_key,
+            logBox,
+          });
+          btn.disabled = false;
+          btn.textContent = 'Run 1-shot audit';
+          setDrawer(false);
+          await loadAudit(doneTicker);
+          return;
+        }
+
+        logBox.textContent = `Queued local SEC EDGAR audit for ${ticker}...`;
         const res = await fetch('/api/audit', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -3235,7 +3662,7 @@
           }
         }, 2000);
       } catch (err) {
-        logBox.textContent = `Audit failed to start: ${err.message}`;
+        logBox.textContent = `Audit failed: ${err.message}`;
         btn.disabled = false;
         btn.textContent = 'Run 1-shot audit';
       }

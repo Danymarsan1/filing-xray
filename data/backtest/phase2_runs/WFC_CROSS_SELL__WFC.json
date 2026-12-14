@@ -1,0 +1,1195 @@
+{
+  "run_id": "WFC_CROSS_SELL__WFC",
+  "case_id": "WFC_CROSS_SELL",
+  "is_control": false,
+  "ticker": "WFC",
+  "company_name": "WELLS FARGO & COMPANY/MN",
+  "cik": "0000072971",
+  "is_sector_audit": false,
+  "filed_before": "2016-09-08",
+  "generated_at": "2026-12-14T19:48:24.521397+00:00",
+  "filings": [
+    {
+      "doc_id": "WFC_10-K_2013-02-27",
+      "ticker": "WFC",
+      "company_name": "WELLS FARGO & COMPANY/MN",
+      "form": "10-K",
+      "year": 2012,
+      "filing_date": "2013-02-27",
+      "report_date": "2012-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000119312513078820/d450230d10k.htm",
+      "chars": 89248,
+      "est_tokens": 18908
+    },
+    {
+      "doc_id": "WFC_10-K_2014-02-26",
+      "ticker": "WFC",
+      "company_name": "WELLS FARGO & COMPANY/MN",
+      "form": "10-K",
+      "year": 2013,
+      "filing_date": "2014-02-26",
+      "report_date": "2013-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297114000337/wfc10k_20131231.htm",
+      "chars": 89386,
+      "est_tokens": 18937
+    },
+    {
+      "doc_id": "WFC_10-Q_2014-11-05",
+      "ticker": "WFC",
+      "company_name": "WELLS FARGO & COMPANY/MN",
+      "form": "10-Q",
+      "year": 2014,
+      "filing_date": "2014-11-05",
+      "report_date": "2014-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297114000597/wfc10q_20140930.htm",
+      "chars": 593992,
+      "est_tokens": 125845
+    },
+    {
+      "doc_id": "WFC_10-K_2015-02-25",
+      "ticker": "WFC",
+      "company_name": "WELLS FARGO & COMPANY/MN",
+      "form": "10-K",
+      "year": 2014,
+      "filing_date": "2015-02-25",
+      "report_date": "2014-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297115000449/wfc-12312014x10k.htm",
+      "chars": 87368,
+      "est_tokens": 18510
+    },
+    {
+      "doc_id": "WFC_10-Q_2015-05-06",
+      "ticker": "WFC",
+      "company_name": "WELLS FARGO & COMPANY/MN",
+      "form": "10-Q",
+      "year": 2015,
+      "filing_date": "2015-05-06",
+      "report_date": "2015-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297115000497/wfc-03312015x10q.htm",
+      "chars": 524055,
+      "est_tokens": 111028
+    },
+    {
+      "doc_id": "WFC_10-Q_2015-08-05",
+      "ticker": "WFC",
+      "company_name": "WELLS FARGO & COMPANY/MN",
+      "form": "10-Q",
+      "year": 2015,
+      "filing_date": "2015-08-05",
+      "report_date": "2015-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297115000607/wfc-06302015x10q.htm",
+      "chars": 572490,
+      "est_tokens": 121290
+    },
+    {
+      "doc_id": "WFC_10-Q_2015-11-04",
+      "ticker": "WFC",
+      "company_name": "WELLS FARGO & COMPANY/MN",
+      "form": "10-Q",
+      "year": 2015,
+      "filing_date": "2015-11-04",
+      "report_date": "2015-09-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297115000674/wfc-09302015x10q.htm",
+      "chars": 583255,
+      "est_tokens": 123570
+    },
+    {
+      "doc_id": "WFC_10-K_2016-02-24",
+      "ticker": "WFC",
+      "company_name": "WELLS FARGO & COMPANY/MN",
+      "form": "10-K",
+      "year": 2015,
+      "filing_date": "2016-02-24",
+      "report_date": "2015-12-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001045/wfc-12312015x10k.htm",
+      "chars": 88878,
+      "est_tokens": 18830
+    },
+    {
+      "doc_id": "WFC_10-Q_2016-05-04",
+      "ticker": "WFC",
+      "company_name": "WELLS FARGO & COMPANY/MN",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-05-04",
+      "report_date": "2016-03-31",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001085/wfc-3312016x10q.htm",
+      "chars": 540682,
+      "est_tokens": 114551
+    },
+    {
+      "doc_id": "WFC_10-Q_2016-08-03",
+      "ticker": "WFC",
+      "company_name": "WELLS FARGO & COMPANY/MN",
+      "form": "10-Q",
+      "year": 2016,
+      "filing_date": "2016-08-03",
+      "report_date": "2016-06-30",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001218/wfc-6302016x10q.htm",
+      "chars": 594003,
+      "est_tokens": 125848
+    }
+  ],
+  "telemetry": {
+    "model": "subq-savant-1.4",
+    "prompt_tokens": 955965,
+    "cached_tokens": 0,
+    "completion_tokens": 26123,
+    "reasoning_tokens": 18236,
+    "total_tokens": 982088,
+    "latency_seconds": 282.1,
+    "estimated_cost_usd": 0.1087,
+    "cached_followup_cost_usd": 0.0101,
+    "sonnet_equiv_cost_usd": 2.87
+  },
+  "report": {
+    "executive_summary": "Across 2012-2016 Wells Fargo moved from post-Wachovia triage to a larger, more regulated, more credit-cyclical balance sheet: PCI carrying value fell from $58.8 billion at acquisition to $19.3 billion, with cumulative losses $10.0 billion better than the original $41.0 billion estimate. The same window shows the net interest margin sliding from 3.39% to 2.86% even as core loans grew, so earnings quality came increasingly from fee income, securities gains and lease income rather than spread. The 2015-2016 filings also mark a genuine inflection: the first quarter with no allowance release since 2010, a $2.6 billion oil and gas nonaccrual book from a base of $844 million, and roughly $25 billion of GE Capital loans acquired at fair value that bypassed the allowance. Regulatory disclosures simultaneously escalate (G-SIB surcharge, a 5% supplementary leverage buffer) and collide (a resolution plan the FRB and FDIC called not credible), while the OCC ended its mortgage servicing consent order with a $70 million penalty.",
+    "findings": [
+      {
+        "id": "F01",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Allowance-release guidance reversed: from 'continue to expect' to zero",
+        "summary": "In late 2014 management told investors to keep expecting allowance releases, only qualified by slowing improvement. Twelve months later the third quarter of 2015 produced no release at all, the first such quarter since 2010, and by second quarter 2016 the allowance was being built, not released. The swing matters because several years of earnings depended on that release.",
+        "why_rag_misses_this": "The promise sits in a 2014 quarterly MD&A discussion and the reversal in a 2015 quarterly narrative, hundreds of pages apart with no shared keyword other than the word 'release'.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Credit Allowance Cycle",
+        "tickers_involved": [
+          "WFC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "WFC_10-Q_2014-11-05",
+            "ticker": "WFC",
+            "year": 2014,
+            "section": "Item 2. MD&A - Credit Risk Management - Allowance for Credit Losses",
+            "quote": "We continue to expect future allowance releases absent a significant deterioration in the economy, but expect a lower level of future releases as the rate of credit improvement slows and the loan portfolio continues to grow.",
+            "interpretation": "Management framed further releases as the base case, contingent only on economic deterioration.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 24651,
+            "matched_excerpt": "We continue to expect future allowance releases absent a significant deterioration in the economy, but expect a lower level of future releases as the rate of credit improvement slows and the loan portfolio continues to grow.",
+            "context_before": "ion for credit losses reflected a release from the allowance for credit losses of $300 million in third quarter 2014, which was $600 million less than what we released a year ago. ",
+            "context_after": " In addition to lower net charge-offs and provision expense, NPAs also improved and were down $406 million, or 2%, from June 30, 2014, the eighth consecutive quarter of decline. No",
+            "context_snippet": "ion for credit losses reflected a release from the allowance for credit losses of $300 million in third quarter 2014, which was $600 million less than what we released a year ago. We continue to expect future allowance releases absent a significant deterioration in the economy, but expect a lower level of future releases as the rate of credit improvement slows and the loan portfolio continues to grow. In addition to lower net charge-offs and provision expense, NPAs also improved and were down $406 million, or 2%, from June 30, 2014, the eighth consecutive quarter of decline. No",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297114000597/wfc10q_20140930.htm",
+            "filing_date": "2014-11-05",
+            "form": "10-Q",
+            "period_label": "2014 Q3"
+          },
+          {
+            "doc_id": "WFC_10-Q_2015-11-04",
+            "ticker": "WFC",
+            "year": 2015,
+            "section": "Item 2. MD&A - Overview / Credit Quality",
+            "quote": "We did not have an allowance release in third quarter 2015, the first quarter with no allowance release since first quarter 2010.",
+            "interpretation": "The release engine stopped, reversing the prior expectation and signaling the end of the credit-recovery earnings tailwind.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 17311,
+            "matched_excerpt": "We did not have an allowance release in third quarter 2015, the first quarter with no allowance release since first quarter 2010.",
+            "context_before": " originating high quality loans. Approximately 65% of the consumer first mortgage portfolio was originated after 2008, when more stringent underwriting standards were implemented. ",
+            "context_after": " While we continued to benefit from improvements in the performance of our residential real estate portfolio, we increased our commercial allowance to reflect deterioration in the ",
+            "context_snippet": " originating high quality loans. Approximately 65% of the consumer first mortgage portfolio was originated after 2008, when more stringent underwriting standards were implemented. We did not have an allowance release in third quarter 2015, the first quarter with no allowance release since first quarter 2010. While we continued to benefit from improvements in the performance of our residential real estate portfolio, we increased our commercial allowance to reflect deterioration in the ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297115000674/wfc-09302015x10q.htm",
+            "filing_date": "2015-11-04",
+            "form": "10-Q",
+            "period_label": "2015 Q3"
+          },
+          {
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Item 2. MD&A - Allowance for Credit Losses",
+            "quote": "The allowance for credit losses in second quarter 2016 reflected an allowance build of $150 million for the quarter, due to loan growth in the commercial, automobile and credit card portfolios, partially offset by continued improvement in the residential real estate portfolios.",
+            "interpretation": "Two years after the release guidance, the allowance is being replenished, so the direction of the reserve is now the opposite.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 18223,
+            "matched_excerpt": "The allowance for credit losses in second quarter 2016 reflected an allowance build of $150 million for the quarter, due to loan growth in the commercial, automobile and credit card portfolios, partially offset by continued improvement in the residential real estate portfolios.",
+            "context_before": " originating high quality loans. Approximately 70% of the consumer first mortgage portfolio was originated after 2008, when more stringent underwriting standards were implemented. ",
+            "context_after": " Future allowance levels will be based on a variety of factors, including loan growth, portfolio performance and general economic conditions. Our provision for loan losses was $1.1",
+            "context_snippet": " originating high quality loans. Approximately 70% of the consumer first mortgage portfolio was originated after 2008, when more stringent underwriting standards were implemented. The allowance for credit losses in second quarter 2016 reflected an allowance build of $150 million for the quarter, due to loan growth in the commercial, automobile and credit card portfolios, partially offset by continued improvement in the residential real estate portfolios. Future allowance levels will be based on a variety of factors, including loan growth, portfolio performance and general economic conditions. Our provision for loan losses was $1.1",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001218/wfc-6302016x10q.htm",
+            "filing_date": "2016-08-03",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 632832,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "WFC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F02",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "CRITICAL",
+        "title": "Oil and gas recast from 'only 2%' to $2.6B nonaccrual",
+        "summary": "In mid-2015 the energy book was presented as immaterial by size and shrinking through paydowns. By June 2016 oil and gas nonaccruals had risen from $844 million at year-end 2015 to $2.6 billion, criticized commercial loans jumped from $19.1 billion to $28.2 billion, and $1.6 billion of allowance was explicitly allocated to energy. The percentage-of-loans framing stayed constant while the loss content inside it multiplied.",
+        "why_rag_misses_this": "The reassuring 2015 sentence and the damaging 2016 metrics live in different filings and different subsections (Overview versus Table 12 narrative), so a top-K retriever returns one without the other.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Oil & Gas Exposure",
+        "tickers_involved": [
+          "WFC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "WFC_10-Q_2015-08-05",
+            "ticker": "WFC",
+            "year": 2015,
+            "section": "Item 2. MD&A - Overview - Credit Quality",
+            "quote": "The oil and gas portfolio represented only 2% of our total loan portfolio and balances in this portfolio declined by $1.1 billion from first quarter primarily due to pay downs.",
+            "interpretation": "The portfolio was downplayed on relative size and a declining balance, without reference to stress.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 16942,
+            "matched_excerpt": "The oil and gas portfolio represented only 2% of our total loan portfolio and balances in this portfolio declined by $1.1 billion from first quarter primarily due to pay downs.",
+            "context_before": "1, 2015, the eleventh consecutive quarter of decline. Nonaccrual loans declined $67 million from the prior quarter despite an increase in nonaccrual loans in our energy portfolio. ",
+            "context_after": " In addition, foreclosed assets were down $371 million from the prior quarter. Capital Our financial performance in second quarter 2015 resulted in strong capital generation, which",
+            "context_snippet": "1, 2015, the eleventh consecutive quarter of decline. Nonaccrual loans declined $67 million from the prior quarter despite an increase in nonaccrual loans in our energy portfolio. The oil and gas portfolio represented only 2% of our total loan portfolio and balances in this portfolio declined by $1.1 billion from first quarter primarily due to pay downs. In addition, foreclosed assets were down $371 million from the prior quarter. Capital Our financial performance in second quarter 2015 resulted in strong capital generation, which",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297115000607/wfc-06302015x10q.htm",
+            "filing_date": "2015-08-05",
+            "form": "10-Q",
+            "period_label": "2015 Q2"
+          },
+          {
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Item 2. MD&A - Credit Risk Management - Table 12 narrative",
+            "quote": "Oil and gas nonaccrual loans increased to $2.6 billion at June 30, 2016, compared with $844 million at December 31, 2015, due to weaker borrower financial performance.",
+            "interpretation": "The same 2% portfolio became the dominant driver of commercial nonaccruals within nine months.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 120348,
+            "matched_excerpt": "Oil and gas nonaccrual loans increased to $2.6 billion at June 30, 2016, compared with $844 million at December 31, 2015, due to weaker borrower financial performance.",
+            "context_before": " majority of the other oil and gas loans were to midstream companies. We proactively monitor our oil and gas loan portfolio and work with customers to address any emerging issues. ",
+            "context_after": " Table 12: Commercial and Industrial Loans and Lease Financing by Industry (1) June 30, 2016 (in millions) Nonaccrual loans Total portfolio (2) % of total loans Investors $ 8 53,86",
+            "context_snippet": " majority of the other oil and gas loans were to midstream companies. We proactively monitor our oil and gas loan portfolio and work with customers to address any emerging issues. Oil and gas nonaccrual loans increased to $2.6 billion at June 30, 2016, compared with $844 million at December 31, 2015, due to weaker borrower financial performance. Table 12: Commercial and Industrial Loans and Lease Financing by Industry (1) June 30, 2016 (in millions) Nonaccrual loans Total portfolio (2) % of total loans Investors $ 8 53,86",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001218/wfc-6302016x10q.htm",
+            "filing_date": "2016-08-03",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          },
+          {
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Item 2. MD&A - Allowance for Credit Losses",
+            "quote": "Approximately $1.6 billion of the allowance at June 30, 2016 was allocated to our oil and gas portfolio, compared with $1.2 billion at December 31, 2015.",
+            "interpretation": "Reserve allocation confirms the energy book consumed over a tenth of the total allowance at 2% of loans.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 182769,
+            "matched_excerpt": "Approximately $1.6 billion of the allowance at June 30, 2016 was allocated to our oil and gas portfolio, compared with $1.2 billion at December 31, 2015.",
+            "context_before": "ce for credit losses of $12.7 billion at June 30, 2016, was appropriate to cover credit losses inherent in the loan portfolio, including unfunded credit commitments, at that date. ",
+            "context_after": " This represented 9.2% and 6.7% of total oil and gas loans outstanding at June 30, 2016, and December 31, 2015, respectively. However, the entire allowance is available to absorb c",
+            "context_snippet": "ce for credit losses of $12.7 billion at June 30, 2016, was appropriate to cover credit losses inherent in the loan portfolio, including unfunded credit commitments, at that date. Approximately $1.6 billion of the allowance at June 30, 2016 was allocated to our oil and gas portfolio, compared with $1.2 billion at December 31, 2015. This represented 9.2% and 6.7% of total oil and gas loans outstanding at June 30, 2016, and December 31, 2015, respectively. However, the entire allowance is available to absorb c",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001218/wfc-6302016x10q.htm",
+            "filing_date": "2016-08-03",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 413699,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "WFC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F03",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "HIGH",
+        "title": "GE Capital loans entered outside the allowance regime",
+        "summary": "About $30 billion of GE Capital assets, including $24.2 billion of loans and capital leases plus $2.7 billion of operating leases, were acquired in the first half of 2016. Because they came in at fair value with a lifetime credit mark, the company stated that they did not initially require allowance additions, even though loans grew roughly 5% and operating lease expense rose by hundreds of millions per quarter. Reported loan growth therefore overstates the amount of new credit risk that the reserve actually covers.",
+        "why_rag_misses_this": "One statement is an acquisition footnote, the other a sentence buried in the allowance discussion; neither mentions the other, and the connection requires comparing loan growth to reserve movement across notes.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Acquisition Accounting",
+        "tickers_involved": [
+          "WFC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Note 2. Business Combinations",
+            "quote": "The acquired assets included $24.2 billion of loans and capital leases, $2.7 billion of operating lease assets, and $2.2 billion of goodwill and intangible assets.",
+            "interpretation": "Quantifies a very large first-half 2016 inflow of loans and leases plus goodwill.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 319379,
+            "matched_excerpt": "The acquired assets included $24.2 billion of loans and capital leases, $2.7 billion of operating lease assets, and $2.2 billion of goodwill and intangible assets.",
+            "context_before": "h 1, 2016, we acquired a total of $30.0 billion in assets associated with the North American portion of GE Capital’s Commercial Distribution Finance and Vendor Finance businesses. ",
+            "context_after": " The North American portion represented approximately 90% of the total assets to be acquired. The Asia portion was completed on July 1, 2016, and the Australia and New Zealand port",
+            "context_snippet": "h 1, 2016, we acquired a total of $30.0 billion in assets associated with the North American portion of GE Capital’s Commercial Distribution Finance and Vendor Finance businesses. The acquired assets included $24.2 billion of loans and capital leases, $2.7 billion of operating lease assets, and $2.2 billion of goodwill and intangible assets. The North American portion represented approximately 90% of the total assets to be acquired. The Asia portion was completed on July 1, 2016, and the Australia and New Zealand port",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001218/wfc-6302016x10q.htm",
+            "filing_date": "2016-08-03",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          },
+          {
+            "doc_id": "WFC_10-Q_2016-05-04",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Item 2. MD&A - Allowance for Credit Losses",
+            "quote": "Additionally, loans purchased at fair value, including loans from the GE Capital acquisitions, generally reflect a lifetime credit loss adjustment and therefore do not initially require additions to the allowance as is typically associated with loan growth.",
+            "interpretation": "Confirms the acquired book carries credit marks outside the allowance, so allowance-to-loans ratios are not comparable period to period.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 158055,
+            "matched_excerpt": "Additionally, loans purchased at fair value, including loans from the GE Capital acquisitions, generally reflect a lifetime credit loss adjustment and therefore do not initially require additions to the allowance as is typically associated with loan growth.",
+            "context_before": "d without PCI loan accounting. As a result of PCI loans, certain ratios of the Company may not be directly comparable with credit-related metrics for other financial institutions. ",
+            "context_after": " For additional information on PCI loans, see the “Risk Management – Credit Risk Management – Purchased Credit-Impaired Loans” section and Note 5 (Loans and Allowance for Credit Lo",
+            "context_snippet": "d without PCI loan accounting. As a result of PCI loans, certain ratios of the Company may not be directly comparable with credit-related metrics for other financial institutions. Additionally, loans purchased at fair value, including loans from the GE Capital acquisitions, generally reflect a lifetime credit loss adjustment and therefore do not initially require additions to the allowance as is typically associated with loan growth. For additional information on PCI loans, see the “Risk Management – Credit Risk Management – Purchased Credit-Impaired Loans” section and Note 5 (Loans and Allowance for Credit Lo",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001085/wfc-3312016x10q.htm",
+            "filing_date": "2016-05-04",
+            "form": "10-Q",
+            "period_label": "2016 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 148811,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "WFC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F04",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "Resolution plan went from filed to 'not credible'",
+        "summary": "In 2015 the living will was described as a routine annual submission by both the parent and the national bank. By April 2016 the Federal Reserve and FDIC had jointly determined that the 2015 plan was not credible and would not facilitate orderly resolution, with a remediation deadline of October 1, 2016 and potential leverage, activity or divestiture consequences.",
+        "why_rag_misses_this": "The optimistic submission language is in a 2015 filing's regulatory reform section; the adverse determination is in a 2016 filing, and the two use different vocabulary ('submitted' versus 'not credible').",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Resolution Planning",
+        "tickers_involved": [
+          "WFC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "WFC_10-Q_2015-08-05",
+            "ticker": "WFC",
+            "year": 2015,
+            "section": "Regulatory Reform - 'Living Will' Requirements and Related Matters",
+            "quote": "Wells Fargo submitted its third annual resolution plan under these rules on June 29, 2015. Our national bank subsidiary, Wells Fargo Bank, N.A., is also required to prepare a resolution plan for the FDIC under separate regulatory authority",
+            "interpretation": "Presented as a completed, orderly compliance milestone for both the parent and the bank.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 262380,
+            "matched_excerpt": "Wells Fargo submitted its third annual resolution plan under these rules on June 29, 2015. Our national bank subsidiary, Wells Fargo Bank, N.A., is also required to prepare a resolution plan for the FDIC under separate regulatory authority",
+            "context_before": "ng Wells Fargo, to prepare and periodically revise resolution plans, so-called “living-wills,” that would facilitate their resolution in the event of material distress or failure. ",
+            "context_after": " and submitted its third annual resolution plan on June 29, 2015. Critical Accounting Policies Our significant accounting policies (see Note 1 (Summary of Significant Accounting Po",
+            "context_snippet": "ng Wells Fargo, to prepare and periodically revise resolution plans, so-called “living-wills,” that would facilitate their resolution in the event of material distress or failure. Wells Fargo submitted its third annual resolution plan under these rules on June 29, 2015. Our national bank subsidiary, Wells Fargo Bank, N.A., is also required to prepare a resolution plan for the FDIC under separate regulatory authority and submitted its third annual resolution plan on June 29, 2015. Critical Accounting Policies Our significant accounting policies (see Note 1 (Summary of Significant Accounting Po",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297115000607/wfc-06302015x10q.htm",
+            "filing_date": "2015-08-05",
+            "form": "10-Q",
+            "period_label": "2015 Q2"
+          },
+          {
+            "doc_id": "WFC_10-Q_2016-05-04",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Regulatory Reform - 'Living Will' Requirements and Related Matters",
+            "quote": "On April 12, 2016, the FRB and FDIC notified us that they had jointly determined that our 2015 resolution plan is not credible or would not facilitate an orderly resolution under the Bankruptcy Code.",
+            "interpretation": "The same plan was later judged deficient, a direct reversal of the prior framing.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 244172,
+            "matched_excerpt": "On April 12, 2016, the FRB and FDIC notified us that they had jointly determined that our 2015 resolution plan is not credible or would not facilitate an orderly resolution under the Bankruptcy Code.",
+            "context_before": "ccomplished in a reasonable period of time and in a manner that mitigates the risk that failure would have serious adverse effects on the financial stability of the United States. ",
+            "context_after": " We are required to remedy the deficiencies in a submission to be provided to the FRB and FDIC by October 1, 2016. In the event that our submission does not adequately remedy the d",
+            "context_snippet": "ccomplished in a reasonable period of time and in a manner that mitigates the risk that failure would have serious adverse effects on the financial stability of the United States. On April 12, 2016, the FRB and FDIC notified us that they had jointly determined that our 2015 resolution plan is not credible or would not facilitate an orderly resolution under the Bankruptcy Code. We are required to remedy the deficiencies in a submission to be provided to the FRB and FDIC by October 1, 2016. In the event that our submission does not adequately remedy the d",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001085/wfc-3312016x10q.htm",
+            "filing_date": "2016-05-04",
+            "form": "10-Q",
+            "period_label": "2016 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 260076,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "WFC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F05",
+        "category": "CONTRADICTION",
+        "severity": "MEDIUM",
+        "title": "Cross-sell metric redefined, then history restated upward",
+        "summary": "The February 2016 disclosure showed retail cross-sell falling to 6.09 from 6.13. In the very next quarterly filing the household definition was narrowed to checking-account holders and the product list was broadened, and the historical series was restated to 6.28, 6.32, 6.31, 6.37 and 6.36 for 2016, 2015 and earlier. Investors comparing pre- and post-redefinition numbers would see a decline where the restated series is essentially flat.",
+        "why_rag_misses_this": "The original figure and the restated series appear in adjacent-but-separate filings, and the restatement is disclosed in a methodology paragraph far from the headline metric.",
+        "timeline_span": "2016 -> 2016",
+        "topic": "Cross-Sell Metrics",
+        "tickers_involved": [
+          "WFC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "WFC_10-Q_2016-05-04",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Item 2. MD&A - Operating Segment Results - Community Banking",
+            "quote": "Our retail bank household cross-sell was 6.09 products per household in February 2016, compared with 6.13 in February 2015.",
+            "interpretation": "On the original basis, the signature cross-sell metric was declining year over year.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 51326,
+            "matched_excerpt": "Our retail bank household cross-sell was 6.09 products per household in February 2016, compared with 6.13 in February 2015.",
+            "context_before": "sults of our Corporate Treasury activities net of allocations in support of the other operating segments and results of investments in our affiliated venture capital partnerships. ",
+            "context_after": " Table 4a provides additional financial information for Community Banking. 10 Earnings Performance (continued) Table 4a: Community Banking Quarter ended March 31, (in millions, exc",
+            "context_snippet": "sults of our Corporate Treasury activities net of allocations in support of the other operating segments and results of investments in our affiliated venture capital partnerships. Our retail bank household cross-sell was 6.09 products per household in February 2016, compared with 6.13 in February 2015. Table 4a provides additional financial information for Community Banking. 10 Earnings Performance (continued) Table 4a: Community Banking Quarter ended March 31, (in millions, exc",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001085/wfc-3312016x10q.htm",
+            "filing_date": "2016-05-04",
+            "form": "10-Q",
+            "period_label": "2016 Q1"
+          },
+          {
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Item 2. MD&A - Operating Segment Results - Cross-sell",
+            "quote": "During second quarter 2016, we changed how we determine retail banking households within Community Banking to include only those households that maintain a retail checking account, which we believe provides the foundation for long-term retail banking relationships.",
+            "interpretation": "Discloses a definitional change to the denominator and product set.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 64475,
+            "matched_excerpt": "During second quarter 2016, we changed how we determine retail banking households within Community Banking to include only those households that maintain a retail checking account, which we believe provides the foundation for long-term retail banking relationships.",
+            "context_before": " Community Banking’s business and products. For similar reasons, we are currently in the process of evaluating changes in our cross-sell methodology for Wholesale Banking and WIM. ",
+            "context_after": " Previously, retail banking households were defined as a household that used at least one of the following retail products – a demand deposit account, savings account, savings cert",
+            "context_snippet": " Community Banking’s business and products. For similar reasons, we are currently in the process of evaluating changes in our cross-sell methodology for Wholesale Banking and WIM. During second quarter 2016, we changed how we determine retail banking households within Community Banking to include only those households that maintain a retail checking account, which we believe provides the foundation for long-term retail banking relationships. Previously, retail banking households were defined as a household that used at least one of the following retail products – a demand deposit account, savings account, savings cert",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001218/wfc-6302016x10q.htm",
+            "filing_date": "2016-08-03",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          },
+          {
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Item 2. MD&A - Operating Segment Results - Cross-sell",
+            "quote": "Our Community Banking cross-sell metrics, as revised for prior periods to conform to the current period presentation, were 6.28, 6.32, 6.31, 6.37 and 6.36 as of February 2016, May 2015 and November 2015, 2014 and 2013, respectively",
+            "interpretation": "The restated history is materially higher than the as-reported 6.09/6.13 series, making the trajectory look flat rather than declining.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 65767,
+            "matched_excerpt": "Our Community Banking cross-sell metrics, as revised for prior periods to conform to the current period presentation, were 6.28, 6.32, 6.31, 6.37 and 6.36 as of February 2016, May 2015 and November 2015, 2014 and 2013, respectively",
+            "context_before": "anking, bill pay and direct deposit – are not included. We may periodically update the products included in our cross-sell metrics to account for changes in our product offerings. ",
+            "context_after": ", reflecting a one month reporting lag for each period. Operating Segment Results The following discussion provides a description of each of our operating segments, including cross",
+            "context_snippet": "anking, bill pay and direct deposit – are not included. We may periodically update the products included in our cross-sell metrics to account for changes in our product offerings. Our Community Banking cross-sell metrics, as revised for prior periods to conform to the current period presentation, were 6.28, 6.32, 6.31, 6.37 and 6.36 as of February 2016, May 2015 and November 2015, 2014 and 2013, respectively, reflecting a one month reporting lag for each period. Operating Segment Results The following discussion provides a description of each of our operating segments, including cross",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001218/wfc-6302016x10q.htm",
+            "filing_date": "2016-08-03",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 117691,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "WFC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": false,
+          "context_tier": "local"
+        }
+      },
+      {
+        "id": "F06",
+        "category": "TIMELINE_SLIP",
+        "severity": "HIGH",
+        "title": "Net interest margin slid 53bp while earning assets ballooned",
+        "summary": "The margin fell from 3.39% in third quarter 2013 to 3.06% in third quarter 2014, then to 2.86% by second quarter 2016. Management repeatedly attributed the dilution to customer deposit growth and regulatory liquidity build, which are hard to reverse, so each filing's 'lower for longer' explanation quietly extends the timeline rather than resolving it.",
+        "why_rag_misses_this": "The comparison requires collecting the same margin sentence from four separate quarterly and annual filings and noticing the monotonic direction; each individual passage sounds benign and local.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Net Interest Margin",
+        "tickers_involved": [
+          "WFC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "WFC_10-Q_2014-11-05",
+            "ticker": "WFC",
+            "year": 2014,
+            "section": "Item 2. MD&A - Net Interest Income",
+            "quote": "The net interest margin was 3.06% and 3.13% for the third quarter and first nine months of 2014, down from 3.39% and 3.45% in the same periods a year ago.",
+            "interpretation": "Establishes the starting deterioration, about 33 basis points in one year.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 30812,
+            "matched_excerpt": "The net interest margin was 3.06% and 3.13% for the third quarter and first nine months of 2014, down from 3.39% and 3.45% in the same periods a year ago.",
+            "context_before": "sis was $11.2 billion and $33.0 billion in the third quarter and first nine months of 2014, up from $10.9 billion and $32.6 billion, respectively, for the same periods a year ago. ",
+            "context_after": " The increase in net interest income in the third quarter and first nine months of 2014 from the same periods a year ago was largely driven by growth in earning assets, including l",
+            "context_snippet": "sis was $11.2 billion and $33.0 billion in the third quarter and first nine months of 2014, up from $10.9 billion and $32.6 billion, respectively, for the same periods a year ago. The net interest margin was 3.06% and 3.13% for the third quarter and first nine months of 2014, down from 3.39% and 3.45% in the same periods a year ago. The increase in net interest income in the third quarter and first nine months of 2014 from the same periods a year ago was largely driven by growth in earning assets, including l",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297114000597/wfc10q_20140930.htm",
+            "filing_date": "2014-11-05",
+            "form": "10-Q",
+            "period_label": "2014 Q3"
+          },
+          {
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Item 2. MD&A - Net Interest Income",
+            "quote": "The net interest margin was 2.86% and 2.88% for the second quarter and first half of 2016, down from 2.97% and 2.96% for the same periods a year ago.",
+            "interpretation": "Two years later the margin is 53 basis points below the 2013 level, with the same deposit-growth explanation recurring.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 27043,
+            "matched_excerpt": "The net interest margin was 2.86% and 2.88% for the second quarter and first half of 2016, down from 2.97% and 2.96% for the same periods a year ago.",
+            "context_before": "asis was $12.0 billion and $24.0 billion in the second quarter and first half of 2016, respectively, compared with $11.5 billion and $22.8 billion for the same periods a year ago. ",
+            "context_after": " The increase in net interest income in the second quarter and first half of 2016 from the same periods a year ago was driven by growth in commercial and consumer loans, including ",
+            "context_snippet": "asis was $12.0 billion and $24.0 billion in the second quarter and first half of 2016, respectively, compared with $11.5 billion and $22.8 billion for the same periods a year ago. The net interest margin was 2.86% and 2.88% for the second quarter and first half of 2016, down from 2.97% and 2.96% for the same periods a year ago. The increase in net interest income in the second quarter and first half of 2016 from the same periods a year ago was driven by growth in commercial and consumer loans, including ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001218/wfc-6302016x10q.htm",
+            "filing_date": "2016-08-03",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 633396,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "WFC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F07",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "MEDIUM",
+        "title": "Mortgage repurchase liability shrank 80% via settlements, not perfection",
+        "summary": "The repurchase liability stood at $1.4 billion at September 30, 2013, and was worked down largely through lump settlements, including $746 million with FHLMC and $508 million with FNMA, plus later private-investor settlements. By June 30, 2016 the balance was $255 million and the high end of reasonably possible excess loss had fallen from $984 million to $179 million. Much of the reduction reflects paid settlements rather than a structural elimination of repurchase risk.",
+        "why_rag_misses_this": "The settlement explanation appears in one filing's narrative while the residual exposure and range-of-loss disclosures appear in later filings' notes; connecting cash payments to the liability balance requires the rollforward tables across years.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Mortgage Repurchase Risk",
+        "tickers_involved": [
+          "WFC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "WFC_10-Q_2014-11-05",
+            "ticker": "WFC",
+            "year": 2014,
+            "section": "Item 2. MD&A - Liability for Mortgage Loan Repurchase Losses",
+            "quote": "Third quarter 2013 losses included $746 million for the FHLMC settlement agreement that resolved substantially all repurchase liabilities related to loans sold to FHLMC prior to January 1, 2009.",
+            "interpretation": "Shows a single settlement consuming most of the prior liability, so the decline was cash-driven.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 182907,
+            "matched_excerpt": "Third quarter 2013 losses included $746 million for the FHLMC settlement agreement that resolved substantially all repurchase liabilities related to loans sold to FHLMC prior to January 1, 2009.",
+            "context_before": "r liability based on recently observed trends. Total losses charged to mortgage repurchase liability were $16 million in third quarter 2014, compared with $829 million a year ago. ",
+            "context_after": " Losses for fourth quarter 2013 included $508 million for the FNMA settlement agreement that resolved substantially all repurchase liabilities related to loans sold to FNMA that we",
+            "context_snippet": "r liability based on recently observed trends. Total losses charged to mortgage repurchase liability were $16 million in third quarter 2014, compared with $829 million a year ago. Third quarter 2013 losses included $746 million for the FHLMC settlement agreement that resolved substantially all repurchase liabilities related to loans sold to FHLMC prior to January 1, 2009. Losses for fourth quarter 2013 included $508 million for the FNMA settlement agreement that resolved substantially all repurchase liabilities related to loans sold to FNMA that we",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297114000597/wfc10q_20140930.htm",
+            "filing_date": "2014-11-05",
+            "form": "10-Q",
+            "period_label": "2014 Q3"
+          },
+          {
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Note 8. Mortgage Banking Activities - Repurchase Liability",
+            "quote": "In second quarter 2016, we released $81 million, which increased net gains on mortgage loan origination/sales activities, compared with a release of $18 million in second quarter 2015.",
+            "interpretation": "By 2016 releases are still boosting mortgage banking income, meaning earnings included a shrinking one-time reserve benefit.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 186121,
+            "matched_excerpt": "In second quarter 2016, we released $81 million, which increased net gains on mortgage loan origination/sales activities, compared with a release of $18 million in second quarter 2015.",
+            "context_before": "epresentations and warranties in the contractual provisions of our sales of mortgage loans. The liability was $255 million at June 30, 2016, and $378 million at December 31, 2015. ",
+            "context_after": " The release in second quarter 2016 was predominantly due to resolution of certain exposures in the quarter. We incurred net losses on repurchased loans and investor reimbursements",
+            "context_snippet": "epresentations and warranties in the contractual provisions of our sales of mortgage loans. The liability was $255 million at June 30, 2016, and $378 million at December 31, 2015. In second quarter 2016, we released $81 million, which increased net gains on mortgage loan origination/sales activities, compared with a release of $18 million in second quarter 2015. The release in second quarter 2016 was predominantly due to resolution of certain exposures in the quarter. We incurred net losses on repurchased loans and investor reimbursements",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001218/wfc-6302016x10q.htm",
+            "filing_date": "2016-08-03",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 634875,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "WFC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F08",
+        "category": "CONTRADICTION",
+        "severity": "HIGH",
+        "title": "OCC mortgage servicing restrictions imposed in 2015, ended in 2016 with $70M penalty",
+        "summary": "The June 2015 amendment barred the bank from acquiring new mortgage servicing rights or new servicing contracts outside normal origination and correspondent activity. One year later the OCC terminated both the amendment and the original 2011 consent order after finding compliance, while assessing a $70 million civil money penalty that had been accrued in third quarter 2015. The filings thus record a business restriction, then its removal, then a fine for the conduct that prompted the restriction.",
+        "why_rag_misses_this": "The restriction, the termination and the penalty are in three different passages spanning three filings, and the penalty is described as already-accrued, so no current-period headline captures it.",
+        "timeline_span": "2015 -> 2016",
+        "topic": "Servicing Consent Order",
+        "tickers_involved": [
+          "WFC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "WFC_10-Q_2015-08-05",
+            "ticker": "WFC",
+            "year": 2015,
+            "section": "Item 2. MD&A - Risks Relating to Servicing Activities",
+            "quote": "In addition, this amendment prohibits us from acquiring new mortgage servicing rights or entering into new mortgage servicing contracts, other than mortgage servicing associated with originating mortgage loans or purchasing loans from correspondent clients in our normal course of business.",
+            "interpretation": "Documents a binding operational constraint on the mortgage servicing business.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 173997,
+            "matched_excerpt": "In addition, this amendment prohibits us from acquiring new mortgage servicing rights or entering into new mortgage servicing contracts, other than mortgage servicing associated with originating mortgage loans or purchasing loans from correspondent clients in our normal course of business.",
+            "context_before": "practices and allows for the OCC to take additional supervisory action, including possible civil money penalties, if we do not comply with the terms of this amended Consent Order. ",
+            "context_after": " Additionally, this amendment prohibits any new off-shoring of new mortgage servicing activities and requires OCC approval to outsource or sub-service any new mortgage servicing ac",
+            "context_snippet": "practices and allows for the OCC to take additional supervisory action, including possible civil money penalties, if we do not comply with the terms of this amended Consent Order. In addition, this amendment prohibits us from acquiring new mortgage servicing rights or entering into new mortgage servicing contracts, other than mortgage servicing associated with originating mortgage loans or purchasing loans from correspondent clients in our normal course of business. Additionally, this amendment prohibits any new off-shoring of new mortgage servicing activities and requires OCC approval to outsource or sub-service any new mortgage servicing ac",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297115000607/wfc-06302015x10q.htm",
+            "filing_date": "2015-08-05",
+            "form": "10-Q",
+            "period_label": "2015 Q2"
+          },
+          {
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Item 2. MD&A - Risks Relating to Servicing Activities",
+            "quote": "On May 25, 2016, the OCC announced that it had terminated the amended Consent Order and the underlying April 2011 Consent Order after determining that we were in compliance with their requirements.",
+            "interpretation": "The restriction was lifted, implying the earlier prohibition period was temporary but costly.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 189521,
+            "matched_excerpt": "On May 25, 2016, the OCC announced that it had terminated the amended Consent Order and the underlying April 2011 Consent Order after determining that we were in compliance with their requirements.",
+            "context_before": "ly, this amendment prohibited any new off-shoring of new mortgage servicing activities and required OCC approval to outsource or sub-service any new mortgage servicing activities. ",
+            "context_after": " The termination of the orders ends the business restrictions affecting Wells Fargo that the OCC mandated in June 2015. The OCC also assessed a $70 million civil money penalty agai",
+            "context_snippet": "ly, this amendment prohibited any new off-shoring of new mortgage servicing activities and required OCC approval to outsource or sub-service any new mortgage servicing activities. On May 25, 2016, the OCC announced that it had terminated the amended Consent Order and the underlying April 2011 Consent Order after determining that we were in compliance with their requirements. The termination of the orders ends the business restrictions affecting Wells Fargo that the OCC mandated in June 2015. The OCC also assessed a $70 million civil money penalty agai",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001218/wfc-6302016x10q.htm",
+            "filing_date": "2016-08-03",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          },
+          {
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Item 2. MD&A - Risks Relating to Servicing Activities",
+            "quote": "The OCC also assessed a $70 million civil money penalty against us for previous violations of the orders. This penalty was accrued for in our financial statements in third quarter 2015 and was paid in second quarter 2016.",
+            "interpretation": "Termination came with a monetary penalty, so 'compliance achieved' coexists with a finding of prior violations.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 189838,
+            "matched_excerpt": "The OCC also assessed a $70 million civil money penalty against us for previous violations of the orders. This penalty was accrued for in our financial statements in third quarter 2015 and was paid in second quarter 2016.",
+            "context_before": "ermining that we were in compliance with their requirements. The termination of the orders ends the business restrictions affecting Wells Fargo that the OCC mandated in June 2015. ",
+            "context_after": " For additional information about the risks and various settlements related to our servicing activities, see the “Risk Management – Credit Risk Management – Risks Relating to Servi",
+            "context_snippet": "ermining that we were in compliance with their requirements. The termination of the orders ends the business restrictions affecting Wells Fargo that the OCC mandated in June 2015. The OCC also assessed a $70 million civil money penalty against us for previous violations of the orders. This penalty was accrued for in our financial statements in third quarter 2015 and was paid in second quarter 2016. For additional information about the risks and various settlements related to our servicing activities, see the “Risk Management – Credit Risk Management – Risks Relating to Servi",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001218/wfc-6302016x10q.htm",
+            "filing_date": "2016-08-03",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 381922,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "WFC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "cross_filing"
+        }
+      },
+      {
+        "id": "F09",
+        "category": "SILENT_RISK_SHIFT",
+        "severity": "HIGH",
+        "title": "Wachovia PCI losses came in $10B below the $41B projection",
+        "summary": "PCI loans acquired from Wachovia were carried at $58.8 billion in 2008 and had fallen to $24.2 billion by September 30, 2014 and $19.3 billion by June 30, 2016. Over the same period the company transferred $9.8 billion from the nonaccretable difference to accrete into income and ultimately reported cumulative losses $10.0 billion lower than the original $41.0 billion expectation. The legacy book turned from a source of feared losses into a source of interest income.",
+        "why_rag_misses_this": "The payoff is stated as a cumulative comparison against a 2008 baseline in a 2016 note, while the baseline figures appear in 2014 filings; no single chunk contains both the expectation and the outcome.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Legacy PCI Runoff",
+        "tickers_involved": [
+          "WFC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "WFC_10-Q_2014-11-05",
+            "ticker": "WFC",
+            "year": 2014,
+            "section": "Item 2. MD&A - Purchased Credit-Impaired Loans",
+            "quote": "The carrying value of PCI loans totaled $24.2 billion at September 30, 2014, down from $26.7 billion and $58.8 billion at December 31, 2013 and 2008, respectively.",
+            "interpretation": "Establishes the steep runoff of the acquired portfolio against its 2008 carrying value.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 97613,
+            "matched_excerpt": "The carrying value of PCI loans totaled $24.2 billion at September 30, 2014, down from $26.7 billion and $58.8 billion at December 31, 2013 and 2008, respectively.",
+            "context_before": "n on December 31, 2008. PCI loans are recorded at fair value at the date of acquisition, and the historical allowance for credit losses related to these loans is not carried over. ",
+            "context_after": " Such loans are considered to be accruing due to the existence of the accretable yield and not based on consideration given to contractual interest payments. For additional informa",
+            "context_snippet": "n on December 31, 2008. PCI loans are recorded at fair value at the date of acquisition, and the historical allowance for credit losses related to these loans is not carried over. The carrying value of PCI loans totaled $24.2 billion at September 30, 2014, down from $26.7 billion and $58.8 billion at December 31, 2013 and 2008, respectively. Such loans are considered to be accruing due to the existence of the accretable yield and not based on consideration given to contractual interest payments. For additional informa",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297114000597/wfc10q_20140930.htm",
+            "filing_date": "2014-11-05",
+            "form": "10-Q",
+            "period_label": "2014 Q3"
+          },
+          {
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Item 2. MD&A - Purchased Credit-Impaired Loans",
+            "quote": "The net result is a $10.0 billion reduction from December 31, 2008, through June 30, 2016, in our initial projected losses of $41.0 billion on all PCI loans acquired in the Wachovia acquisition.",
+            "interpretation": "Reveals the acquisition loss estimate was roughly a quarter too pessimistic, a multi-billion-dollar swing never captured in any single year's headline.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 115018,
+            "matched_excerpt": "The net result is a $10.0 billion reduction from December 31, 2008, through June 30, 2016, in our initial projected losses of $41.0 billion on all PCI loans acquired in the Wachovia acquisition.",
+            "context_before": "solutions. Also, we have provided $1.7 billion for losses on certain PCI loans or pools of PCI loans that have had credit-related decreases to cash flows expected to be collected. ",
+            "context_after": " At June 30, 2016, $2.2 billion in nonaccretable difference, which included $308 million from the GE Capital acquisitions, remained to absorb losses on PCI loans. For additional in",
+            "context_snippet": "solutions. Also, we have provided $1.7 billion for losses on certain PCI loans or pools of PCI loans that have had credit-related decreases to cash flows expected to be collected. The net result is a $10.0 billion reduction from December 31, 2008, through June 30, 2016, in our initial projected losses of $41.0 billion on all PCI loans acquired in the Wachovia acquisition. At June 30, 2016, $2.2 billion in nonaccretable difference, which included $308 million from the GE Capital acquisitions, remained to absorb losses on PCI loans. For additional in",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001218/wfc-6302016x10q.htm",
+            "filing_date": "2016-08-03",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 637882,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "WFC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F10",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "Efficiency target drifted from 'within range' to 'higher end'",
+        "summary": "In 2014 management expected to operate within the 55-59% efficiency range for the next quarter, backed by an improvement to 57.7%. The ratio then stalled in the high 50s and each subsequent filing moved the language toward the top of the range, with 2016 guidance explicitly at the higher end while expense growth outran revenue in the first half by regulatory, litigation and technology spending.",
+        "why_rag_misses_this": "Guidance sentences are nearly identical year to year, so retrieval returns near-duplicates and the subtle qualifier shift from 'within' to 'higher end' is invisible unless the full sequence is compared.",
+        "timeline_span": "2014 -> 2016",
+        "topic": "Expense Efficiency",
+        "tickers_involved": [
+          "WFC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "WFC_10-Q_2014-11-05",
+            "ticker": "WFC",
+            "year": 2014,
+            "section": "Item 2. MD&A - Noninterest Expense",
+            "quote": "Our efficiency ratio improved to 57.7% in third quarter 2014, compared with 59.1% in third quarter 2013. The Company expects to operate within its targeted efficiency ratio range of 55 to 59% in fourth quarter 2014.",
+            "interpretation": "Confident guidance anchored mid-range after a year-over-year improvement.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 60269,
+            "matched_excerpt": "Our efficiency ratio improved to 57.7% in third quarter 2014, compared with 59.1% in third quarter 2013. The Company expects to operate within its targeted efficiency ratio range of 55 to 59% in fourth quarter 2014.",
+            "context_before": " same periods in 2013, reflecting lower expenses associated with foreclosed properties and lower write-downs, partially offset by decreased gains on sale of foreclosed properties. ",
+            "context_after": " Income Tax Expense Our effective tax rate was 31.6% and 31.9% for third quarter 2014 and 2013, respectively. Our effective tax rate was 31.0% in the first nine months of 2014, dow",
+            "context_snippet": " same periods in 2013, reflecting lower expenses associated with foreclosed properties and lower write-downs, partially offset by decreased gains on sale of foreclosed properties. Our efficiency ratio improved to 57.7% in third quarter 2014, compared with 59.1% in third quarter 2013. The Company expects to operate within its targeted efficiency ratio range of 55 to 59% in fourth quarter 2014. Income Tax Expense Our effective tax rate was 31.6% and 31.9% for third quarter 2014 and 2013, respectively. Our effective tax rate was 31.0% in the first nine months of 2014, dow",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297114000597/wfc10q_20140930.htm",
+            "filing_date": "2014-11-05",
+            "form": "10-Q",
+            "period_label": "2014 Q3"
+          },
+          {
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Item 2. MD&A - Noninterest Expense",
+            "quote": "The efficiency ratio was 58.1% in second quarter 2016, compared with 58.5% in second quarter 2015. The Company expects to operate at the higher end of its targeted efficiency ratio range of 55-59% for full year 2016.",
+            "interpretation": "Same metric, same range, but the expected position moved to the ceiling, implying structural expense pressure.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 59634,
+            "matched_excerpt": "The efficiency ratio was 58.1% in second quarter 2016, compared with 58.5% in second quarter 2015. The Company expects to operate at the higher end of its targeted efficiency ratio range of 55-59% for full year 2016.",
+            "context_before": "g expense was down 16% and 17% in the second quarter and first half of 2016, respectively, compared with the same periods a year ago, largely due to lower card processing expense. ",
+            "context_after": " Income Tax Expense Our effective tax rate was 32.3% and 32.6% for second quarter 2016 and 2015, respectively. Our effective tax rate was 32.1% in the first half of 2016, up from 3",
+            "context_snippet": "g expense was down 16% and 17% in the second quarter and first half of 2016, respectively, compared with the same periods a year ago, largely due to lower card processing expense. The efficiency ratio was 58.1% in second quarter 2016, compared with 58.5% in second quarter 2015. The Company expects to operate at the higher end of its targeted efficiency ratio range of 55-59% for full year 2016. Income Tax Expense Our effective tax rate was 32.3% and 32.6% for second quarter 2016 and 2015, respectively. Our effective tax rate was 32.1% in the first half of 2016, up from 3",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001218/wfc-6302016x10q.htm",
+            "filing_date": "2016-08-03",
+            "form": "10-Q",
+            "period_label": "2016 Q2"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 634060,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "WFC"
+          ],
+          "cross_company": false,
+          "cross_form": false,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F11",
+        "category": "HIDDEN_EXPOSURE",
+        "severity": "MEDIUM",
+        "title": "FDIC surcharge adds roughly $400M a year of fixed cost",
+        "summary": "Deposit insurance expense was about $1.0 billion in 2013 and $928 million in 2014, with little visibility into future change. The FDIC's 2016 final rule then added a 4.5 cent per $100 surcharge on large banks, which the company estimated would raise its assessment expense by about $100 million per quarter even after lower base rates, and which could be followed by a shortfall assessment if the reserve ratio lags.",
+        "why_rag_misses_this": "Historical assessment totals sit in the 10-K's deposit insurance section while the forward estimate sits in a 2016 quarterly filing's regulatory reform discussion; nothing links the two numbers computationally in retrieval.",
+        "timeline_span": "2013 -> 2016",
+        "topic": "Regulatory Costs",
+        "tickers_involved": [
+          "WFC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "WFC_10-K_2014-02-26",
+            "ticker": "WFC",
+            "year": 2013,
+            "section": "Item 1. Business - Deposit Insurance Assessments",
+            "quote": "For the year ended December 31, 2013, the Company’s FDIC deposit insurance assessments, including FICO assessments, totaled $1.0 billion.",
+            "interpretation": "Sets the baseline annual assessment cost before the surcharge.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 36618,
+            "matched_excerpt": "For the year ended December 31, 2013, the Company’s FDIC deposit insurance assessments, including FICO assessments, totaled $1.0 billion.",
+            "context_before": "Savings and Loan Insurance Corporation. This assessment was 0.64% of the assessable deposit base during 2013, and 5 is 0.62% of the assessable deposit base for first quarter 2014. ",
+            "context_after": " The FDIC may terminate a depository institution’s deposit insurance upon a finding that the institution’s financial condition is unsafe or unsound or that the institution has enga",
+            "context_snippet": "Savings and Loan Insurance Corporation. This assessment was 0.64% of the assessable deposit base during 2013, and 5 is 0.62% of the assessable deposit base for first quarter 2014. For the year ended December 31, 2013, the Company’s FDIC deposit insurance assessments, including FICO assessments, totaled $1.0 billion. The FDIC may terminate a depository institution’s deposit insurance upon a finding that the institution’s financial condition is unsafe or unsound or that the institution has enga",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297114000337/wfc10k_20131231.htm",
+            "filing_date": "2014-02-26",
+            "form": "10-K",
+            "period_label": "FY2013"
+          },
+          {
+            "doc_id": "WFC_10-Q_2016-05-04",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Regulatory Reform - Deposit Insurance Assessments",
+            "quote": "combined with the benefit of lower base assessment rates previously adopted by the FDIC, our overall deposit insurance assessment expense will increase by approximately $100 million per quarter.",
+            "interpretation": "A roughly $400 million annualized step-up, disclosed as a side note rather than as a material expense item.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 242753,
+            "matched_excerpt": "combined with the benefit of lower base assessment rates previously adopted by the FDIC, our overall deposit insurance assessment expense will increase by approximately $100 million per quarter.",
+            "context_before": "increase the overall amount of their deposit insurance assessments. When this new surcharge becomes effective, based on our assessment base as of March 31, 2016, we estimate that, ",
+            "context_after": " The FDIC expects the surcharge to be in effect for approximately two years, however, if the DIF reserve ratio does not reach 1.35% by December 31, 2018 (provided it is at least 1.",
+            "context_snippet": "increase the overall amount of their deposit insurance assessments. When this new surcharge becomes effective, based on our assessment base as of March 31, 2016, we estimate that, combined with the benefit of lower base assessment rates previously adopted by the FDIC, our overall deposit insurance assessment expense will increase by approximately $100 million per quarter. The FDIC expects the surcharge to be in effect for approximately two years, however, if the DIF reserve ratio does not reach 1.35% by December 31, 2018 (provided it is at least 1.",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001085/wfc-3312016x10q.htm",
+            "filing_date": "2016-05-04",
+            "form": "10-Q",
+            "period_label": "2016 Q1"
+          }
+        ],
+        "verified_count": 2,
+        "total_evidence": 2,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 582253,
+          "distinct_filings": 2,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "WFC"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      },
+      {
+        "id": "F12",
+        "category": "TIMELINE_SLIP",
+        "severity": "MEDIUM",
+        "title": "Basel II parallel run stretched from 2012 into a live Advanced Approach",
+        "summary": "The 2012 10-K described entry into the Basel II parallel run in July 2012 with regulatory approval. The parallel run then persisted for years while regulators layered on Basel III, a supplementary leverage buffer and a G-SIB surcharge, and it was only in March 2015 that the FRB and OCC directed the company to exit the phase and begin using the Advanced Approaches from second quarter 2015. The eventual capital regime is materially stricter than the one entered, and the company targets a 10% CET1 to accommodate a 2% G-SIB add-on.",
+        "why_rag_misses_this": "Entry and exit are described in annual and quarterly filings years apart with nearly identical technical vocabulary, so retrieval surfaces one endpoint and not the arc.",
+        "timeline_span": "2012 -> 2016",
+        "topic": "Capital Regime",
+        "tickers_involved": [
+          "WFC"
+        ],
+        "evidence": [
+          {
+            "doc_id": "WFC_10-K_2013-02-27",
+            "ticker": "WFC",
+            "year": 2012,
+            "section": "Item 1. Business - Capital Requirements",
+            "quote": "Wells Fargo is implementing the advanced approaches under Basel II, and entered the parallel run in July 2012 with regulatory approval.",
+            "interpretation": "Marks the start of an open-ended parallel run with no stated end date.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 31504,
+            "matched_excerpt": "Wells Fargo is implementing the advanced approaches under Basel II, and entered the parallel run in July 2012 with regulatory approval.",
+            "context_before": "place the transitional floors in the advanced approaches with a permanent capital floor equal to the risk-based capital requirements under the Basel I capital adequacy guidelines. ",
+            "context_after": " In addition, the federal bank regulatory agencies have established minimum leverage (Tier 1 capital to adjusted average total assets) guidelines for banks within their regulatory ",
+            "context_snippet": "place the transitional floors in the advanced approaches with a permanent capital floor equal to the risk-based capital requirements under the Basel I capital adequacy guidelines. Wells Fargo is implementing the advanced approaches under Basel II, and entered the parallel run in July 2012 with regulatory approval. In addition, the federal bank regulatory agencies have established minimum leverage (Tier 1 capital to adjusted average total assets) guidelines for banks within their regulatory ",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000119312513078820/d450230d10k.htm",
+            "filing_date": "2013-02-27",
+            "form": "10-K",
+            "period_label": "FY2012"
+          },
+          {
+            "doc_id": "WFC_10-Q_2014-11-05",
+            "ticker": "WFC",
+            "year": 2014,
+            "section": "Item 2. MD&A - Capital Management",
+            "quote": "The rule, which becomes effective on January 1, 2018, will require a covered BHC to maintain a SLR of at least 5% to avoid restrictions on capital distributions and discretionary bonus payments.",
+            "interpretation": "Shows the leverage constraint tightening during the parallel run, extending the capital build timeline.",
+            "verified": true,
+            "match_type": "near_verbatim",
+            "char_offset": 257404,
+            "matched_excerpt": "The rule, which becomes effective on January 1, 2018, will require a covered BHC to maintain a supplementary leverage ratio of at least 5% to avoid restrictions on capital distributions and discretionary bonus payments.",
+            "context_before": "ederal banking regulators finalized a rule that enhances the supplementary leverage ratio requirements for large BHCs, like Wells Fargo, and their insured depository institutions. ",
+            "context_after": " The rule will also require that all of our insured depository institutions maintain a supplementary leverage ratio of 6% in order to be considered well capitalized. Based on our r",
+            "context_snippet": "ederal banking regulators finalized a rule that enhances the supplementary leverage ratio requirements for large BHCs, like Wells Fargo, and their insured depository institutions. The rule, which becomes effective on January 1, 2018, will require a covered BHC to maintain a supplementary leverage ratio of at least 5% to avoid restrictions on capital distributions and discretionary bonus payments. The rule will also require that all of our insured depository institutions maintain a supplementary leverage ratio of 6% in order to be considered well capitalized. Based on our r",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297114000597/wfc10q_20140930.htm",
+            "filing_date": "2014-11-05",
+            "form": "10-Q",
+            "period_label": "2014 Q3"
+          },
+          {
+            "doc_id": "WFC_10-Q_2016-05-04",
+            "ticker": "WFC",
+            "year": 2016,
+            "section": "Item 2. MD&A - Capital Management",
+            "quote": "In March 2015, the FRB and OCC directed the Company and its subsidiary national banks to exit the parallel run phase",
+            "interpretation": "Confirms the phase lasted roughly three years and ended only by regulator direction, not by a scheduled milestone.",
+            "verified": true,
+            "match_type": "exact",
+            "char_offset": 220103,
+            "matched_excerpt": "In March 2015, the FRB and OCC directed the Company and its subsidiary national banks to exit the parallel run phase",
+            "context_before": "al rules contain two frameworks for calculating capital requirements, a Standardized Approach, which replaced Basel I, and an Advanced Approach applicable to certain institutions. ",
+            "context_after": " and begin using the Basel III Advanced Approaches capital framework, in addition to the Standardized Approach, to determine our compliance with risk-based capital requirements sta",
+            "context_snippet": "al rules contain two frameworks for calculating capital requirements, a Standardized Approach, which replaced Basel I, and an Advanced Approach applicable to certain institutions. In March 2015, the FRB and OCC directed the Company and its subsidiary national banks to exit the parallel run phase and begin using the Basel III Advanced Approaches capital framework, in addition to the Standardized Approach, to determine our compliance with risk-based capital requirements sta",
+            "sec_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001085/wfc-3312016x10q.htm",
+            "filing_date": "2016-05-04",
+            "form": "10-Q",
+            "period_label": "2016 Q1"
+          }
+        ],
+        "verified_count": 3,
+        "total_evidence": 3,
+        "fully_verified": true,
+        "context_metrics": {
+          "evidence_span_tokens": 597527,
+          "distinct_filings": 3,
+          "distinct_forms": [
+            "10-K",
+            "10-Q"
+          ],
+          "distinct_tickers": [
+            "WFC"
+          ],
+          "cross_company": false,
+          "cross_form": true,
+          "exceeds_128k_window": true,
+          "context_tier": "long_context"
+        }
+      }
+    ],
+    "evolution_tracks": [
+      {
+        "theme": "Wachovia PCI and Pick-a-Pay Runoff",
+        "trajectory": "The acquired $58.8 billion PCI portfolio shrank steadily while better-than-expected performance released billions from the nonaccretable difference into interest income.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "WFC_10-Q_2014-11-05",
+            "stance": "PCI down to $24.2B from $58.8B"
+          },
+          {
+            "year": 2015,
+            "doc_id": "WFC_10-Q_2015-11-04",
+            "stance": "PCI $20.7B; non-strategic book $54B"
+          },
+          {
+            "year": 2016,
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "stance": "Cumulative losses $10.0B below initial $41.0B"
+          }
+        ]
+      },
+      {
+        "theme": "Oil & Gas Credit Stress",
+        "trajectory": "Energy exposure was framed by relative size and declining balances, then became the largest driver of commercial nonaccruals and allowance allocation within a year.",
+        "milestones": [
+          {
+            "year": 2015,
+            "doc_id": "WFC_10-Q_2015-08-05",
+            "stance": "Portfolio only 2% of loans, shrinking"
+          },
+          {
+            "year": 2015,
+            "doc_id": "WFC_10-Q_2015-11-04",
+            "stance": "Oil and gas nonaccruals rise to $566M"
+          },
+          {
+            "year": 2016,
+            "doc_id": "WFC_10-Q_2016-05-04",
+            "stance": "Nonaccruals $1.9B; allowance $1.7B"
+          },
+          {
+            "year": 2016,
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "stance": "Nonaccruals $2.6B; heavy criticized growth"
+          }
+        ]
+      },
+      {
+        "theme": "Net Interest Margin Compression",
+        "trajectory": "The margin declined monotonically across four years of filings, with deposit growth, liquidity build and long-term debt repeatedly cited as the dilutive causes.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "WFC_10-Q_2014-11-05",
+            "stance": "3.06% versus 3.39% a year earlier"
+          },
+          {
+            "year": 2015,
+            "doc_id": "WFC_10-Q_2015-11-04",
+            "stance": "2.96%, down from 3.06%"
+          },
+          {
+            "year": 2016,
+            "doc_id": "WFC_10-Q_2016-05-04",
+            "stance": "2.90%, funding balances dilutive"
+          },
+          {
+            "year": 2016,
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "stance": "2.86%, deposits dilute margin"
+          }
+        ]
+      },
+      {
+        "theme": "Mortgage Repurchase and Servicing Regulatory Arc",
+        "trajectory": "A multi-billion repurchase liability was resolved through settlements and a servicing consent order moved from imposed restriction to termination with a civil penalty.",
+        "milestones": [
+          {
+            "year": 2014,
+            "doc_id": "WFC_10-Q_2014-11-05",
+            "stance": "$1.4B liability; FHLMC settlement $746M"
+          },
+          {
+            "year": 2015,
+            "doc_id": "WFC_10-Q_2015-08-05",
+            "stance": "OCC order bars new MSR purchases"
+          },
+          {
+            "year": 2016,
+            "doc_id": "WFC_10-Q_2016-05-04",
+            "stance": "Liability $355M; 215 unresolved demands"
+          },
+          {
+            "year": 2016,
+            "doc_id": "WFC_10-Q_2016-08-03",
+            "stance": "Order terminated; $70M penalty paid"
+          }
+        ]
+      }
+    ],
+    "verification_stats": {
+      "total_quotes": 29,
+      "verified_quotes": 29,
+      "exact_or_normalized_quotes": 28,
+      "exact_or_normalized_rate_pct": 96.6,
+      "verification_rate_pct": 100.0
+    }
+  }
+}
