@@ -3,11 +3,13 @@
 from __future__ import annotations
 
 import json
+import random
 import re
 import time
 from typing import Any
 
-from openai import OpenAI
+import httpx
+from openai import APIConnectionError, APIStatusError, APITimeoutError, OpenAI
 
 from .config import (
     PRICE_CACHED_INPUT_PER_1M,
@@ -149,11 +151,37 @@ JSON SCHEMA:
 Produce 12 to 14 verified findings and 4 sector-wide evolution_tracks."""
 
 
+# SubQ Savant 1.4 limits (docs.subq.ai: Models, Chat Completions, Rate limits)
+SAVANT_CONTEXT_WINDOW = 4_000_000  # prompt + max_tokens must fit, else 400 context_length_exceeded
+SAVANT_MAX_TOKENS_LENGTH_RETRY = 65536
+RETRYABLE_STATUS = {429, 500, 502, 503, 504, 529}
+MAX_ATTEMPTS = 3
+
+
+class IncompleteStreamError(RuntimeError):
+    """The stream closed without a finish_reason (SubQ: treat as failed, retry)."""
+
+
 def get_client(api_key: str | None = None) -> OpenAI:
     key = api_key or SUBQ_API_KEY
     if not key:
         raise ValueError("SUBQ_API_KEY is not set. Add it to .env or pass it in the request.")
-    return OpenAI(base_url=SUBQ_BASE_URL, api_key=key, timeout=1800.0, max_retries=1)
+    # Retries are handled in `stream_chat_completion` (backoff + jitter, incomplete-stream aware).
+    return OpenAI(base_url=SUBQ_BASE_URL, api_key=key, timeout=1800.0, max_retries=0)
+
+
+def estimate_message_tokens(messages: list[dict[str, str]]) -> int:
+    """Conservative pre-flight token estimate (calibrated ~4.72 chars/token on SEC text, +5% margin)."""
+    chars = sum(len(m.get("content") or "") for m in messages)
+    return int(chars / 4.72 * 1.05)
+
+
+def _is_retryable(exc: Exception) -> bool:
+    if isinstance(exc, (IncompleteStreamError, APIConnectionError, APITimeoutError, httpx.TransportError)):
+        return True
+    if isinstance(exc, APIStatusError):
+        return exc.status_code in RETRYABLE_STATUS
+    return False
 
 
 def stream_chat_completion(
@@ -162,11 +190,66 @@ def stream_chat_completion(
     messages: list[dict[str, str]],
     max_tokens: int = 32768,
     reasoning_effort: str = "low",
+    sleep=time.sleep,
 ) -> tuple[str, Any, float]:
-    """Stream a chat completion so long-context prefills never hit proxy idle timeouts.
+    """Stream a Savant completion with the settings SubQ documents for long inputs.
 
-    NOTE: Never pass `temperature` to `subq-savant-1.4` (SubQ rejects non-default temperature).
+    - `temperature` is never sent (Savant is fixed at 1; other values return 400).
+    - `max_tokens` (not `max_completion_tokens`) covers reasoning + answer; keep it above 16K.
+    - prompt + max_tokens must fit the 4M window; checked before sending.
+    - A stream that ends without a finish_reason is a failed request and is retried.
+    - finish_reason == "length" means the answer was cut (or never started): retry once at 64K.
+    - 429 / 5xx / 529 are retried with exponential backoff and jitter (no Retry-After is sent).
     """
+    est = estimate_message_tokens(messages)
+    if est + max_tokens > SAVANT_CONTEXT_WINDOW:
+        raise ValueError(
+            f"Prompt (~{est:,} tokens) + max_tokens ({max_tokens:,}) exceeds Savant's "
+            f"{SAVANT_CONTEXT_WINDOW:,}-token window; trim the corpus first."
+        )
+
+    last_exc: Exception | None = None
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        try:
+            raw, usage, latency_s, finish_reason = _stream_once(
+                client, model, messages, max_tokens, reasoning_effort
+            )
+        except Exception as exc:  # noqa: BLE001 - classified below
+            if not _is_retryable(exc) or attempt == MAX_ATTEMPTS:
+                raise
+            last_exc = exc
+            sleep(min(60.0, 5.0 * 2 ** (attempt - 1)) + random.uniform(0, 3))
+            continue
+
+        if finish_reason == "length":
+            if max_tokens < SAVANT_MAX_TOKENS_LENGTH_RETRY and est + SAVANT_MAX_TOKENS_LENGTH_RETRY <= SAVANT_CONTEXT_WINDOW:
+                return stream_chat_completion(
+                    client=client,
+                    model=model,
+                    messages=messages,
+                    max_tokens=SAVANT_MAX_TOKENS_LENGTH_RETRY,
+                    reasoning_effort=reasoning_effort,
+                    sleep=sleep,
+                )
+            raise RuntimeError(
+                f"{model} hit max_tokens={max_tokens} (finish_reason=length); output would be truncated. usage={usage}"
+            )
+        if not raw:
+            raise RuntimeError(
+                f"Empty streamed content from {model} (finish_reason={finish_reason}, usage={usage})"
+            )
+        return raw, usage, latency_s
+
+    raise RuntimeError(f"{model} request failed after {MAX_ATTEMPTS} attempts: {last_exc}")
+
+
+def _stream_once(
+    client: OpenAI,
+    model: str,
+    messages: list[dict[str, str]],
+    max_tokens: int,
+    reasoning_effort: str,
+) -> tuple[str, Any, float, str]:
     t0 = time.perf_counter()
     stream = client.chat.completions.create(
         model=model,
@@ -189,20 +272,9 @@ def stream_chat_completion(
             if ch.delta and ch.delta.content:
                 chunks.append(ch.delta.content)
     latency_s = time.perf_counter() - t0
-    raw = "".join(chunks).strip()
-    if not raw and finish_reason == "length" and max_tokens < 65536:
-        return stream_chat_completion(
-            client=client,
-            model=model,
-            messages=messages,
-            max_tokens=65536,
-            reasoning_effort=reasoning_effort,
-        )
-    if not raw:
-        raise RuntimeError(
-            f"Empty streamed content from {model} (finish_reason={finish_reason}, usage={usage})"
-        )
-    return raw, usage, latency_s
+    if finish_reason is None:
+        raise IncompleteStreamError(f"{model} stream closed without a finish_reason after {latency_s:.0f}s")
+    return "".join(chunks).strip(), usage, latency_s, finish_reason
 
 
 def extract_json_payload(raw: str) -> dict[str, Any]:
